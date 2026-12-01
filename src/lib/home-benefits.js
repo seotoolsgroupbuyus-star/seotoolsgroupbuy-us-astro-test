@@ -24,5 +24,21 @@ export function upgradeBenefits(markup){
    const icon=paths[n++];return icon?open+svg(icon)+close:_whole;
  });
  if(n!==6)return markup;
+ // Approved document text mapped into the EXISTING six cards.
+ const approved={"heading":"Why Consider SEOToolsGroupBuy.us?","intros":["When looking for an SEO tools provider, you need to do more than just pick the lowest advertised price. It's important to understand what you're buying and what access you can get at it.","SEOToolsGroupBuy.us provides visitors with a starting point to compare the categories of tools and packages that are available."],"points":["Several categories of tools: Try different types of SEO, content, design and ecommerce research.","Compare plans: See the details of the package before deciding to buy.","For tools which require individual accounts: Check availability of individual accounts.","Accessibility around the world: Check payment and access possibilities for your country.","Make sure to understand the pricing, applications included, account terms, and policies prior to purchase.","Our goal is to enable you to make the best decision for your specific job and budget."],"titles":["Several categories of tools","Compare plans","Individual accounts","Accessibility around the world","Pricing and account terms","Our goal"]};
+ const esc=value=>value.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+ part=part.replace(/(<div class="stgb-features__head">[\s\S]*?<h2>)[\s\S]*?(<\/h2>)/,(_all,a,b)=>a+esc(approved.heading)+b);
+ const hStart=part.indexOf('<div class="stgb-features__head">');
+ const hClose=hStart<0?-1:part.indexOf('</div>',hStart);
+ if(hClose<0)return markup;
+ const intro='<div class="stgb-features__intro">'+approved.intros.map(s=>'<p>'+esc(s)+'</p>').join('')+'</div>';
+ part=part.slice(0,hClose+6)+intro+part.slice(hClose+6);
+ let cardIndex=0;
+ part=part.replace(/(<h3>)[\s\S]*?(<\/h3>\s*<p>)[\s\S]*?(<\/p>)/g,(all,a,b,c)=>{
+   if(cardIndex>=6)return all;
+   const i=cardIndex++;
+   return a+esc(approved.titles[i])+b+esc(approved.points[i])+c;
+ });
+ if(cardIndex!==6)return markup;
  return markup.slice(0,begin)+part+markup.slice(end+10);
 }
