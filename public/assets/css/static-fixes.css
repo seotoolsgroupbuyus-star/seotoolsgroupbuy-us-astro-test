@@ -52,3 +52,8 @@
   aspect-ratio: 1 / 1;
   object-fit: cover;
 }
+
+/* Ahrefs source artwork is wide: show the complete logo instead of cropping it to a square. */
+.stgb-product-detail--ahrefs .stgb-product-detail__logo-img {
+  object-fit: contain;
+}
