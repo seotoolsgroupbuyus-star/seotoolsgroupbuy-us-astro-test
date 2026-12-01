@@ -11,6 +11,7 @@ import {upgradeHomeGuide} from '../lib/home-guide.js';
 import {upgradeHomeFaq} from '../lib/home-faq.js';
 import {upgradeHomeSupport} from '../lib/home-support.js';
 import {workShelvesMarkup} from '../lib/home-work-shelves.js';
+import {reviewReadingMarkup} from '../lib/home-review-reading.js';
 const page=home();
 const sourceMarkup=fixInternalLinks(applyHomeEditor(page?.content||'<h1>SEO Tools Group Buy</h1>'),siteSettings.paymentBaseUrl);
 // Copy-only hero update. Existing markup, animations, tools, styling and links remain intact.
@@ -31,7 +32,7 @@ const markup=heroCopyMarkup.includes(heroStart)?heroCopyMarkup.replace(heroStart
 // Derive tools from Pages CMS without editing the source content.
 const catalogBase=upgradeHomeSupport(upgradeHomeFaq(upgradeHomeGuide(upgradeBenefits(upgradeCatalog(markup,load('products'))))));
 const categoriesEnd='<!-- /STGB:SECTION:features-categories -->';
-const catalogMarkup=catalogBase.includes(categoriesEnd)?catalogBase.replace(categoriesEnd,categoriesEnd+'\n'+workShelvesMarkup):catalogBase;
+const catalogMarkup=catalogBase.includes(categoriesEnd)?catalogBase.replace(categoriesEnd,categoriesEnd+'\n'+workShelvesMarkup+'\n'+reviewReadingMarkup):catalogBase;
 const shortcode='[stgb_home_blogs]';
 const pos=catalogMarkup.indexOf(shortcode);
 const before=pos<0?catalogMarkup:catalogMarkup.slice(0,pos);
