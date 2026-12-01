@@ -43,3 +43,19 @@
 
 /* Let visitors scroll the main page normally; topics change only by hover, focus or click. */
 .us6-guide.us6-tabs-ready .us6-guide-main{max-height:none;overflow:visible;overscroll-behavior:auto}
+
+/* Remove the content box's own vertical scrollbar. The article uses natural page height. */
+body.home .stgb-home-main .us6-guide,
+body.home .stgb-home-main .us6-guide-shell,
+body.home .stgb-home-main .us6-guide-main,
+body.home .stgb-home-main .us6-guide-main > .us6-article {
+  height: auto !important;
+  max-height: none !important;
+  overflow-y: visible !important;
+  overscroll-behavior-y: auto !important;
+}
+body.home .stgb-home-main .us6-guide-main {
+  overflow-x: visible !important;
+  scrollbar-width: none !important;
+}
+body.home .stgb-home-main .us6-guide-main::-webkit-scrollbar { display: none !important; }
