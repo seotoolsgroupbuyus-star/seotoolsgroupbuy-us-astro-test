@@ -32,7 +32,7 @@ export function upgradeBenefits(markup){
  const hClose=hStart<0?-1:part.indexOf('</div>',hStart);
  if(hClose<0)return markup;
  const intro='<div class="stgb-features__intro">'+approved.intros.map(s=>'<p>'+esc(s)+'</p>').join('')+'</div>';
- part=part.slice(0,hClose+6)+intro+part.slice(hClose+6);
+ part=part.slice(0,hClose)+intro+part.slice(hClose);
  let cardIndex=0;
  part=part.replace(/(<h3>)[\s\S]*?(<\/h3>\s*<p>)[\s\S]*?(<\/p>)/g,(all,a,b,c)=>{
    if(cardIndex>=6)return all;
