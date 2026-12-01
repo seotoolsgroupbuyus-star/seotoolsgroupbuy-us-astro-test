@@ -35,7 +35,7 @@
    const panel=root.querySelector('.us6-guide-main');
    root.addEventListener('wheel',event=>{
     if(event.ctrlKey||Math.abs(event.deltaY)<2||!panel)return;
-    if(event.target.closest('a, button, input, textarea, select'))return;
+    if(event.target.closest('button, input, textarea, select'))return;
     const rect=root.getBoundingClientRect();
     // Only take over wheel events while the guide itself is onscreen.
     if(rect.bottom<window.innerHeight*.18||rect.top>window.innerHeight*.85)return;
