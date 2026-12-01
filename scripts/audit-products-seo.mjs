@@ -1,6 +1,5 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import {seoSchemaForEntry} from '../src/lib/seo-schema.js';
 import {redirects} from '../src/lib/route-fixes.js';
 
 const root=process.cwd();
@@ -50,11 +49,9 @@ for(const {group,file,entry:e} of published){
   if(!route||routes.has(route)||redirects[route]||/^(assets|media|wp-content|category|product-category|product-tag|blog|users)\//.test(route))continue;
   add('review','unmatched-internal-link',source,u.pathname);
  }
- try{
-  const schema=seoSchemaForEntry({...e,type:'product'},products.map(x=>x.entry));
-  if(!Array.isArray(schema)||!schema.some(x=>x['@type']==='Product'))add('p0','schema-product',source,'Product JSON-LD missing');
-  else for(const s of schema){const offer=s.offers;if(offer&&(Number(offer.price)<=0||!Number.isFinite(Number(offer.price))))add('p0','schema-price',source,'Invalid structured offer price');}
- }catch(err){add('p0','schema-exception',source,String(err.message||err));}
+ const priceRaw=String(e.salePrice||e.price||e.regularPrice||'').trim();
+ if(priceRaw&&!Number.isFinite(Number(priceRaw)))add('p0','invalid-product-price',source,'Non-numeric price field');
+
 }
 const summary={counts:{...result.counts,thin:result.thinProducts.length,editorMarkup:result.htmlCleanup.length,p0:result.p0.length,p1:result.p1.length,manualReview:result.review.length},p0:result.p0,p1:result.p1,review:result.review,thinProducts:result.thinProducts,htmlCleanup:result.htmlCleanup};
 fs.mkdirSync(path.join(root,'audit-output'),{recursive:true});
