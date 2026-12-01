@@ -15,3 +15,9 @@ body.home .stgb-features__card p{font-size:15px;line-height:1.65;color:#536277;m
 @media(max-width:980px){body.home .stgb-features{padding:72px 0}body.home .stgb-features__grid{grid-template-columns:repeat(2,minmax(0,1fr))}body.home .stgb-features .stgb-container{padding:0 24px}body.home .stgb-features__head{margin-bottom:48px}}
 @media(max-width:620px){body.home .stgb-features__grid{grid-template-columns:1fr}body.home .stgb-features .stgb-container{padding:0 16px}body.home .stgb-features__card{padding:20px}body.home .stgb-features__head{margin-bottom:32px}}
 @media(prefers-reduced-motion:reduce){body.home .stgb-features__card{transition:none}}
+
+/* Copy-only expansion above the unchanged six benefits cards. */
+body.home .stgb-features__intro{max-width:830px;margin:-66px auto 55px;text-align:center;color:#536277}
+body.home .stgb-features__intro p{font-size:15px;line-height:1.75;margin:0 auto 10px}
+@media(max-width:980px){body.home .stgb-features__intro{margin:-24px auto 35px}}
+@media(max-width:620px){body.home .stgb-features__intro{margin:-12px auto 26px}body.home .stgb-features__intro p{font-size:14px}}
