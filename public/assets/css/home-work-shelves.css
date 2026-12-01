@@ -1,0 +1,37 @@
+/* Ported shelf-and-console layout from the supplied DigitaVision HTML design.
+   Theme tokens changed to local teal, navy and white. */
+body.home .dv-work{--dv-paper:#fff;--dv-secondary:#f4faf8;--dv-ink:#10233e;--dv-muted:#536277;--dv-rule:#d8e8e4;--dv-accent:#0d9488;box-sizing:border-box;padding:86px 0 92px;background:var(--dv-paper);color:var(--dv-ink);font-family:inherit}
+body.home .dv-work *{box-sizing:border-box}
+body.home .dv-work__container{max-width:1280px;margin:0 auto;padding:0 clamp(18px,4vw,54px)}
+body.home .dv-work__header{display:grid;grid-template-columns:1.08fr .92fr;align-items:end;gap:clamp(24px,5vw,65px)}
+body.home .dv-work__eyebrow{margin:0 0 20px;color:var(--dv-accent);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+body.home .dv-work__header h2{margin:0;color:var(--dv-ink);font-size:clamp(34px,4.2vw,62px);font-weight:800;letter-spacing:-.04em;line-height:1.08}
+body.home .dv-work__intro{margin:0 0 7px;color:var(--dv-muted);font-size:clamp(15px,1.4vw,18px);line-height:1.75}
+body.home .dv-shelves-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(25px,4vw,64px);margin-top:clamp(40px,5vw,64px);align-items:start}
+body.home .dv-shelf-list{list-style:none;display:flex;flex-direction:column;margin:0;padding:0}
+body.home .dv-shelf-item{position:relative;border-bottom:1px solid var(--dv-rule)}
+body.home .dv-shelf{width:100%;display:block;padding:21px 14px 22px 0;cursor:pointer;text-align:left;background:transparent;color:var(--dv-ink);font:inherit;border:0;border-radius:0;transition:padding .3s,background .3s}
+body.home .dv-shelf:hover,body.home .dv-shelf:focus-visible{background:var(--dv-secondary);padding-left:14px;outline-offset:2px}
+body.home .dv-shelf-item.is-active .dv-shelf{padding-left:17px;background:var(--dv-secondary)}
+body.home .dv-shelf-top{display:flex;justify-content:space-between;gap:10px;color:var(--dv-muted);font-size:11px;font-weight:700;letter-spacing:.075em;text-transform:uppercase}
+body.home .dv-shelf-item.is-active .dv-shelf-top span:first-child{color:var(--dv-accent)}
+body.home .dv-shelf-name{display:block;position:relative;overflow:hidden;margin-top:12px;font-size:clamp(21px,2vw,30px);font-weight:800;letter-spacing:-.03em;line-height:1.22}
+body.home .dv-shelf-a{display:block;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+body.home .dv-shelf-b{position:absolute;top:100%;left:0;color:var(--dv-accent);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+body.home .dv-shelf-item.is-active .dv-shelf-a,body.home .dv-shelf:hover .dv-shelf-a{transform:translateY(-100%)}
+body.home .dv-shelf-item.is-active .dv-shelf-b,body.home .dv-shelf:hover .dv-shelf-b{transform:translateY(-100%)}
+body.home .dv-shelf-prog{position:absolute;left:0;bottom:-1px;height:2px;background:var(--dv-accent);display:block;width:0;transition:width .3s}
+body.home .dv-shelf-item.is-active .dv-shelf-prog{width:100%}
+body.home .dv-stage{position:sticky;top:95px;min-height:385px;border-radius:18px;overflow:hidden;background:#10233e;color:#f4fbf9;box-shadow:0 35px 75px -38px rgba(16,35,62,.52)}
+body.home .dv-stage__bar{display:flex;justify-content:space-between;gap:10px;padding:16px 23px;border-bottom:1px solid #ffffff24;color:#b1d3d2;font-size:11px;font-weight:650;letter-spacing:.06em}
+body.home .dv-stage__content{padding:30px 29px 35px;animation:dvWorkReveal .46s cubic-bezier(.2,.7,.2,1) both}
+body.home .dv-stage__number{display:block;margin:0 0 15px;font-size:clamp(76px,8vw,112px);line-height:.85;letter-spacing:-.07em;font-weight:900;color:transparent;-webkit-text-stroke:1px #8cceca}
+body.home .dv-stage__content h3{margin:0 0 19px;color:#fff;font-size:clamp(26px,2.7vw,39px);font-weight:800;line-height:1.13;letter-spacing:-.035em}
+body.home .dv-stage__content p{margin:0;color:#d7e6e8;font-size:16px;line-height:1.75}
+body.home .dv-stage__rule{height:1px;margin:27px 0 18px;background:#ffffff24}
+body.home .dv-stage__foot{color:#8ee0d5;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+body.home .dv-work__closing{max-width:900px;margin:36px 0 0;font-size:16px;line-height:1.7;color:var(--dv-muted)}
+@keyframes dvWorkReveal{from{opacity:.55;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:920px){body.home .dv-work{padding:65px 0}body.home .dv-work__header{grid-template-columns:1fr}body.home .dv-shelves-grid{gap:26px}}
+@media(max-width:720px){body.home .dv-shelves-grid{grid-template-columns:1fr}body.home .dv-stage{position:relative;top:auto;min-height:320px}body.home .dv-shelf-name{font-size:22px}body.home .dv-shelf{padding:17px 9px}body.home .dv-stage__content{padding:24px 23px}body.home .dv-stage__number{font-size:75px}}
+@media(prefers-reduced-motion:reduce){body.home .dv-shelf,body.home .dv-shelf-a,body.home .dv-shelf-b,body.home .dv-shelf-prog{transition:none}body.home .dv-stage__content{animation:none}}
