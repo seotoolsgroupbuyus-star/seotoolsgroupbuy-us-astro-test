@@ -13,6 +13,40 @@
      p.textContent=value;
      note.append(p);
    });
+   // Progressive-disclosure pattern adapted to this site's existing pricing section.
+   // The original complete text is retained; the six pricing cards are untouched.
+   const plans=[{"heading":"Lite Options and Starter Options.","paragraph":"Ideal for those who wish to delve into the fundamentals for smaller tasks. Check the applications that came with it to find out if it meets your major research and content needs."},{"heading":"SEO Research Packages","paragraph":"Try to go for packages that include keyword research, competitor research, backlink research, and combined with other SEO tasks. Don't just pick a plan by name, but look at the tools available."},{"heading":"Content and Writing Packages.","paragraph":"Content professionals and writers may use editing and writing software to help with research, drafting and content enhancement for their blogs and publishers. As a rule, be sure to check what applications are covered before you subscribe."},{"heading":"E-commerce and All-in-One Packages","paragraph":"Those with a more comprehensive requirement can consider packages that encompass multiple software categories such as SEO and e-commerce research. Look through all the tools that are included to find the one that is the best."}];
+   const selector=document.createElement('div');
+   selector.className='us3-guide-selector';
+   const nav=document.createElement('div');
+   nav.className='us3-guide-selector__nav';
+   nav.setAttribute('aria-label','Compare plan types');
+   const detail=document.createElement('div');
+   detail.className='us3-guide-selector__detail';
+   const heading=document.createElement('h4');
+   const paragraph=document.createElement('p');
+   detail.append(heading,paragraph);
+   const buttons=plans.map((plan,i)=>{
+     const button=document.createElement('button');
+     button.type='button';
+     button.className='us3-guide-selector__option';
+     button.textContent=plan.heading;
+     button.setAttribute('aria-pressed',i===0?'true':'false');
+     button.addEventListener('click',()=>choose(i));
+     nav.append(button);
+     return button;
+   });
+   function choose(i){
+     buttons.forEach((button,index)=>{
+       button.setAttribute('aria-pressed',index===i?'true':'false');
+       button.classList.toggle('is-active',index===i);
+     });
+     heading.textContent=plans[i].heading;
+     paragraph.textContent=plans[i].paragraph;
+   }
+   selector.append(nav,detail);
+   note.append(selector);
+   choose(0);
    grid.insertAdjacentElement('beforebegin',note);
  }
 
