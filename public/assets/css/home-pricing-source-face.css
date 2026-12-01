@@ -83,13 +83,6 @@ body.home #pricing-plans .s3-pricing__name{
 /* Owner-supplied plan selection copy, single box ABOVE original six pricing cards.
    No changes to the original card dimensions, faces, badges, or flipping. */
 body.home #pricing-plans .us3-plan-overview{box-sizing:border-box;width:100%;height:auto;margin:0 0 28px;padding:24px 28px;background:#fff;border:1px solid #d7e7e5;border-radius:20px;box-shadow:0 5px 15px rgba(21,17,12,.045);color:#10233e}
-body.home #pricing-plans .us3-plan-overview h3{font-size:clamp(20px,2.2vw,27px);line-height:1.26;font-weight:800;margin:0 0 13px;color:#10233e}
-body.home #pricing-plans .us3-plan-overview>p{font-size:14px;line-height:1.72;color:#536277;margin:0 0 11px}
-body.home #pricing-plans .us3-plan-overview-content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:25px;row-gap:19px;margin:20px 0 0;padding-top:17px;border-top:1px solid #e1ecea}
-body.home #pricing-plans .us3-plan-overview-item{min-width:0}
-body.home #pricing-plans .us3-plan-overview-item h4{font-size:15px;line-height:1.4;font-weight:800;color:#10233e;margin:0 0 7px}
-body.home #pricing-plans .us3-plan-overview-item p{font-size:13px;line-height:1.66;color:#536277;margin:0}
-body.home #pricing-plans .us3-plan-overview-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:23px}
-body.home #pricing-plans .us3-plan-overview-actions a{display:inline-flex;justify-content:center;align-items:center;min-height:38px;border:1px solid #0d9488;background:#fff;border-radius:999px;padding:8px 16px;text-decoration:none;color:#0b766d;font-size:12px;font-weight:800}
-body.home #pricing-plans .us3-plan-overview-actions a:hover{background:#0d9488;color:#fff}
-@media(max-width:650px){body.home #pricing-plans .us3-plan-overview{padding:18px 16px;border-radius:16px;margin-bottom:22px}body.home #pricing-plans .us3-plan-overview-content{grid-template-columns:1fr;row-gap:17px}body.home #pricing-plans .us3-plan-overview>p{font-size:13px}}
+body.home #pricing-plans .us3-plan-overview>p{font-size:15px;line-height:1.7;color:#536277;margin:0 0 12px}
+body.home #pricing-plans .us3-plan-overview>p:last-child{margin-bottom:0}
+@media(max-width:650px){body.home #pricing-plans .us3-plan-overview{padding:18px 16px;border-radius:16px;margin-bottom:22px}body.home #pricing-plans .us3-plan-overview>p{font-size:13px}}
