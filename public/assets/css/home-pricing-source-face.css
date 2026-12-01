@@ -121,3 +121,30 @@ body.home #pricing-plans .us3-guide-selector__detail p{font-size:14px;line-heigh
 @media(max-width:850px){body.home #pricing-plans .us3-guide-selector__nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){body.home #pricing-plans .us3-guide-selector__nav{grid-template-columns:1fr}body.home #pricing-plans .us3-guide-selector__option{min-height:39px}body.home #pricing-plans .us3-guide-selector__detail{padding:14px}}
 @media(prefers-reduced-motion:reduce){body.home #pricing-plans .us3-guide-selector__option{transition:none}}
+
+
+/* Restore smooth physical 3D card rotation and a real manual back control. */
+body.home #pricing-plans .s3-pricing__card-wrap{perspective:1400px!important}
+body.home #pricing-plans .s3-pricing__card-inner{
+ transform:rotateY(0deg);
+ transform-style:preserve-3d!important;
+ -webkit-transform-style:preserve-3d!important;
+ transition:transform .68s cubic-bezier(.22,.61,.36,1)!important;
+ -webkit-transition:-webkit-transform .68s cubic-bezier(.22,.61,.36,1)!important;
+ will-change:transform;
+}
+body.home #pricing-plans .s3-pricing__card-wrap.is-flipped .s3-pricing__card-inner{transform:rotateY(180deg)!important}
+body.home #pricing-plans .s3-pricing__card,body.home #pricing-plans .s3-pricing__card-back{
+ backface-visibility:hidden!important;-webkit-backface-visibility:hidden!important;
+}
+body.home #pricing-plans .s3-pricing__card-back{transform:rotateY(180deg)!important;-webkit-transform:rotateY(180deg)!important}
+body.home #pricing-plans .s3-pricing__back-button{
+ flex:none;display:inline-flex;justify-content:center;align-items:center;align-self:flex-start;
+ font:700 12px/1.3 Arial,Helvetica,sans-serif;padding:8px 13px;margin:0 0 10px;
+ color:#0b766d;background:#e8f7f3;border:1px solid #afdcd5;border-radius:999px;cursor:pointer;
+}
+body.home #pricing-plans .s3-pricing__back-button:hover,
+body.home #pricing-plans .s3-pricing__back-button:focus-visible{background:#0d9488;color:#fff;border-color:#0d9488}
+@media(prefers-reduced-motion:reduce){
+ body.home #pricing-plans .s3-pricing__card-inner{transition:none!important;-webkit-transition:none!important}
+}
