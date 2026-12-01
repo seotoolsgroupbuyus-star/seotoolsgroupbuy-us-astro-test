@@ -52,13 +52,25 @@
   }
   items.forEach((item,index)=>{
    const button=item.querySelector('.dv-shelf');
-   item.addEventListener('pointerenter',e=>{
-      if(e.pointerType==='mouse'||e.pointerType==='pen'){hovering=true;activate(index)}
-   });
+   item.addEventListener('mouseenter',()=>{hovering=true;activate(index)});
+   item.addEventListener('pointerenter',()=>{hovering=true;activate(index)});
    button.addEventListener('focus',()=>{hovering=true;activate(index)});
    button.addEventListener('click',()=>activate(index));
   });
+  // Event delegation handles nested labels/spans and mouse movement reliably.
   const list=root.querySelector('.dv-shelf-list');
+  list.addEventListener('mouseover',event=>{
+    const item=event.target.closest('.dv-shelf-item');
+    if(!item||!list.contains(item))return;
+    const index=items.indexOf(item);
+    if(index!==-1){hovering=true;activate(index);}
+  });
+  list.addEventListener('pointerover',event=>{
+    const item=event.target.closest('.dv-shelf-item');
+    if(!item||!list.contains(item))return;
+    const index=items.indexOf(item);
+    if(index!==-1){hovering=true;activate(index);}
+  });
   list.addEventListener('pointerleave',()=>{hovering=false});
   list.addEventListener('focusout',event=>{
    if(!list.contains(event.relatedTarget))hovering=false;
