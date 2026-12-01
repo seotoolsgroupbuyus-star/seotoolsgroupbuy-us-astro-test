@@ -1,0 +1,32 @@
+name: Visual image and mobile health audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/visual-health-smoke.mjs
+      - .github/workflows/visual-health-smoke.yml
+permissions:
+  contents: read
+jobs:
+  browser-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - name: Install browser audit dependency without changing lockfile
+        run: npm install --no-save --package-lock=false playwright
+      - name: Install Chromium
+        run: npx playwright install chromium --with-deps
+      - name: Audit current live pages (read only)
+        run: node scripts/visual-health-smoke.mjs
+      - name: Save mobile screenshots and health report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-image-mobile-audit
+          path: reports/visual-health/
+          if-no-files-found: warn
