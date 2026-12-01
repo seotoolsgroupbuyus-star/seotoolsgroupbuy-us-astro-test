@@ -31,6 +31,12 @@
        const destination=open?180:0;
        wrap.classList.toggle('is-flipped',open);
        view.setAttribute('aria-expanded',String(open));
+       // Homepage card-face styles use their own CSS transition; force the final
+       // 3D orientation directly to avoid conflicts with the Web Animations API.
+       if(document.body.classList.contains('home') && wrap.closest('#pricing-plans')){
+         inner.style.transform='rotateY('+(open?180:0)+'deg)';
+         return;
+       }
        if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches && typeof inner.animate==='function'){
          const animation=inner.animate([{transform:'rotateY('+currentAngle+'deg)'},{transform:'rotateY('+destination+'deg)'}],{duration:Math.max(160,Math.round(680*Math.abs(destination-currentAngle)/180)),easing:'cubic-bezier(.22,.61,.36,1)'});
          running=animation;
