@@ -18,9 +18,14 @@ const sourceMarkup=fixInternalLinks(applyHomeEditor(page?.content||'<h1>SEO Tool
 const heroEndMarker='</section><!-- /STGB:SECTION:hero -->';
 const heroEndAt=sourceMarkup.indexOf(heroEndMarker);
 const heroSource=heroEndAt>=0?sourceMarkup.slice(0,heroEndAt+heroEndMarker.length):'';
-let updatedHero=heroSource;
+// Keep hero focused on the heading, one supporting paragraph and its CTAs.
+// Move the two extra approved explanations to the existing informational guide.
+const additionalHeroCopy=[
+  'SEOToolsGroupBuy.us is a resource that lets you research tool packages, backlinks, competitor data, content, e-commerce research and digital marketing. Review plans, applications included and select the plan that is appropriate for your projects.',
+  'Searching for a group buy SEO tools service that allows you to have simpler selection of tools? Always consider the features you require, the account type the tools are offered for, and the price before ordering.'
+];
+let updatedHero=heroSource.replace(/<p class="s1-hero__text">[\\s\\S]*?<\\/p>/,'');
 if(heroSource.includes('<div class="s1-hero__cta">')){
-  updatedHero=updatedHero.replace('<div class="s1-hero__cta">','<p class="s1-hero__text">'+"Searching for a group buy SEO tools service that allows you to have simpler selection of tools? Always consider the features you require, the account type the tools are offered for, and the price before ordering."+'</p>\n<div class="s1-hero__cta">');
   updatedHero=updatedHero.replace('Get Started – $4.99/mo','Review Plans').replace('>Get Started</span>','>Review Plans</span>').replace('href="/#tools"','href="/#pricing-plans"');
   updatedHero=updatedHero.replace('Explore Tools</span>','Check Available Tools</span>').replace('>Explore</span>','>Available Tools</span>');
 }
@@ -31,9 +36,14 @@ const heroStart='<section class="s1-hero">';
 const markup=heroCopyMarkup.includes(heroStart)?heroCopyMarkup.replace(heroStart,heroStart+"<div class=\"s1-hero__decor\" aria-hidden=\"true\"><span class=\"s1-hero__float s1-hero__float--1\"><img src=\"/assets/images/hero-logos/semrush.png\" alt=\"\" loading=\"eager\"/></span><span class=\"s1-hero__float s1-hero__float--2\"><img src=\"/assets/images/hero-logos/ahrefs.png\" alt=\"\" loading=\"eager\"/></span><span class=\"s1-hero__float s1-hero__float--3\"><img src=\"/assets/images/hero-logos/chatgpt.png\" alt=\"\" loading=\"eager\"/></span><span class=\"s1-hero__float s1-hero__float--4\"><img src=\"/assets/images/hero-logos/grammarly.png\" alt=\"\" loading=\"eager\"/></span><span class=\"s1-hero__float s1-hero__float--5\"><img src=\"/assets/images/hero-logos/canva.png\" alt=\"\" loading=\"eager\"/></span><span class=\"s1-hero__float s1-hero__float--6\"><img src=\"/assets/images/hero-logos/envato-elements.png\" alt=\"\" loading=\"eager\"/></span><span class=\"s1-hero__float s1-hero__float--7\"><img src=\"/assets/images/hero-logos/moz.png\" alt=\"\" loading=\"eager\"/></span><span class=\"s1-hero__float s1-hero__float--8\"><img src=\"/assets/images/hero-logos/helium10.png\" alt=\"\" loading=\"eager\"/></span></div>").replace(/(<\/section>)/,"<div class=\"s1-hero__waves\" aria-hidden=\"true\"><svg preserveAspectRatio=\"none\" viewBox=\"0 0 1440 240\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"usHeroUpper\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#ffad7e\"/><stop offset=\".5\" stop-color=\"#ffead8\"/><stop offset=\"1\" stop-color=\"#ffd1a8\"/></linearGradient><linearGradient id=\"usHeroLower\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#f87933\"/><stop offset=\".48\" stop-color=\"#fbd7b6\"/><stop offset=\"1\" stop-color=\"#0d9488\"/></linearGradient></defs><path fill=\"#ffe0c6\" opacity=\".82\" d=\"M0 90 C180 140 220 40 380 114 C500 170 630 165 730 125 C840 95 930 190 1050 113 C1200 35 1290 140 1440 84 L1440 240 L0 240Z\"/><path fill=\"url(#usHeroUpper)\" d=\"M0 112 C140 170 190 60 340 136 C530 225 600 142 735 169 C890 203 1050 105 1174 109 C1310 121 1360 181 1440 115 L1440 240 L0 240 Z\"/><path fill=\"url(#usHeroLower)\" d=\"M0 155 C140 230 225 105 340 166 C500 227 590 201 730 199 C870 195 950 210 1080 163 C1240 104 1350 136 1440 133 L1440 240 L0 240 Z\"/></svg></div>"+'$1'):heroCopyMarkup;
 // Derive tools from Pages CMS without editing the source content.
 const catalogBase=upgradeHomeSupport(upgradeHomeFaq(upgradeHomeGuide(upgradeBenefits(upgradeCatalog(markup,load('products'))))));
+// The secondary hero copy belongs in the guide, not above the fold.
+// Preserve its exact wording and keep the existing guide design/navigation.
+const guideFirstHeading=/(<h2 class="s4-content__h2 us6-heading" id="us6-heading-1">[\\s\\S]*?<\\/h2>)/;
+const escapeHeroCopy=value=>value.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const leanCatalog=catalogBase.replace(guideFirstHeading,(_all,heading)=>heading+additionalHeroCopy.map(copy=>'<p class="s4-content__p">'+escapeHeroCopy(copy)+'</p>').join(''));
 // Place comparison after the existing Group Buy Guide, before the blog section.
 const contentEnd='<!-- /STGB:SECTION:content -->';
-const withComparison=catalogBase.includes(contentEnd)?catalogBase.replace(contentEnd,homeComparisonMarkup+'\n'+contentEnd):catalogBase;
+const withComparison=leanCatalog.includes(contentEnd)?leanCatalog.replace(contentEnd,homeComparisonMarkup+'\n'+contentEnd):leanCatalog;
 const categoriesEnd='<!-- /STGB:SECTION:features-categories -->';
 const catalogMarkup=withComparison.includes(categoriesEnd)?withComparison.replace(categoriesEnd,categoriesEnd+'\n'+workShelvesMarkup):withComparison;
 const shortcode='[stgb_home_blogs]';
