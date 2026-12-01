@@ -80,32 +80,16 @@ body.home #pricing-plans .s3-pricing__name{
 }
 
 
-/* Section 3 content-only refinement: preserve six fixed-height flip cards and original palette. */
-body.home #pricing-plans .us3-body-chip{font-size:11px;line-height:1.4;white-space:normal}
-body.home #pricing-plans .s3-pricing__benefits{gap:7px}
-body.home #pricing-plans .s3-pricing__benefits li{font-size:12px;line-height:1.38;gap:8px}
-body.home #pricing-plans .s3-pricing__benefits li:before{font-size:12px;line-height:17px}
-body.home #pricing-plans .us3-selection-guide{width:100%;max-width:1200px;box-sizing:border-box;height:auto;margin:36px auto 0;padding:28px 30px;border:1px solid #cce4df;border-radius:22px;background:linear-gradient(145deg,#fff,#f4fbf9);box-shadow:0 6px 20px rgba(16,35,62,.045);color:#10233e}
-body.home #pricing-plans .us3-selection-guide h3{font-size:clamp(22px,2.5vw,30px);font-weight:800;line-height:1.25;margin:0 0 14px;color:#10233e}
-body.home #pricing-plans .us3-selection-intro{font-size:14px;line-height:1.75;color:#536277;margin:0 0 12px;max-width:100ch}
-body.home #pricing-plans .us3-selection-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:21px 0 0}
-body.home #pricing-plans .us3-selection-item{min-width:0;border:1px solid #d7e7e5;border-radius:15px;background:#fff;padding:19px 20px}
-body.home #pricing-plans .us3-selection-item h4{font-size:16px;font-weight:800;line-height:1.35;color:#10233e;margin:0 0 9px}
-body.home #pricing-plans .us3-selection-item p{font-size:13px;line-height:1.7;color:#536277;margin:0}
-body.home #pricing-plans .us3-selection-links{display:flex;gap:11px;flex-wrap:wrap;margin:23px 0 0}
-body.home #pricing-plans .us3-selection-links a{display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border:1px solid #0d9488;border-radius:999px;color:#0b766d;background:#fff;font-size:13px;font-weight:800;text-decoration:none}
-body.home #pricing-plans .us3-selection-links a:hover{background:#0d9488;color:#fff}
-@media(max-width:650px){body.home #pricing-plans .us3-selection-guide{padding:19px 16px;margin-top:25px;border-radius:17px}body.home #pricing-plans .us3-selection-grid{grid-template-columns:1fr;gap:10px}body.home #pricing-plans .us3-selection-item{padding:15px 16px}body.home #pricing-plans .us3-selection-intro{font-size:13px}}
-
-
-/* Preserve original 490px/480px card heights and existing card geometry.
-   Fit complete Google Doc text into the current front-card body only. */
-body.home #pricing-plans .us3-body{padding:14px 8px 6px}
-body.home #pricing-plans .us3-body-chip{font-size:10.5px;line-height:1.25;white-space:normal;max-width:100%;padding:5px 9px;margin-bottom:8px}
-body.home #pricing-plans .s3-pricing__benefits{display:block;flex:1 1 auto;min-height:0;margin:0 0 5px}
-body.home #pricing-plans .s3-pricing__benefits li.us3-document-tools{display:flex;flex-direction:column;align-items:flex-start;gap:4px;font-size:11px;line-height:1.38;overflow-wrap:anywhere;color:#364b62}
-body.home #pricing-plans .s3-pricing__benefits li.us3-document-tools:before{display:none}
-body.home #pricing-plans .us3-document-tools strong{font-size:10.5px;font-weight:800;color:#0b766d}
-body.home #pricing-plans .s3-pricing__view{flex-shrink:0;margin-top:4px;margin-bottom:6px}
-body.home #pricing-plans .s3-pricing__btn{flex-shrink:0}
-@media(max-width:600px){body.home #pricing-plans .s3-pricing__benefits li.us3-document-tools{font-size:10.5px;line-height:1.32}}
+/* Owner-supplied plan selection copy, single box ABOVE original six pricing cards.
+   No changes to the original card dimensions, faces, badges, or flipping. */
+body.home #pricing-plans .us3-plan-overview{box-sizing:border-box;width:100%;height:auto;margin:0 0 28px;padding:24px 28px;background:#fff;border:1px solid #d7e7e5;border-radius:20px;box-shadow:0 5px 15px rgba(21,17,12,.045);color:#10233e}
+body.home #pricing-plans .us3-plan-overview h3{font-size:clamp(20px,2.2vw,27px);line-height:1.26;font-weight:800;margin:0 0 13px;color:#10233e}
+body.home #pricing-plans .us3-plan-overview>p{font-size:14px;line-height:1.72;color:#536277;margin:0 0 11px}
+body.home #pricing-plans .us3-plan-overview-content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:25px;row-gap:19px;margin:20px 0 0;padding-top:17px;border-top:1px solid #e1ecea}
+body.home #pricing-plans .us3-plan-overview-item{min-width:0}
+body.home #pricing-plans .us3-plan-overview-item h4{font-size:15px;line-height:1.4;font-weight:800;color:#10233e;margin:0 0 7px}
+body.home #pricing-plans .us3-plan-overview-item p{font-size:13px;line-height:1.66;color:#536277;margin:0}
+body.home #pricing-plans .us3-plan-overview-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:23px}
+body.home #pricing-plans .us3-plan-overview-actions a{display:inline-flex;justify-content:center;align-items:center;min-height:38px;border:1px solid #0d9488;background:#fff;border-radius:999px;padding:8px 16px;text-decoration:none;color:#0b766d;font-size:12px;font-weight:800}
+body.home #pricing-plans .us3-plan-overview-actions a:hover{background:#0d9488;color:#fff}
+@media(max-width:650px){body.home #pricing-plans .us3-plan-overview{padding:18px 16px;border-radius:16px;margin-bottom:22px}body.home #pricing-plans .us3-plan-overview-content{grid-template-columns:1fr;row-gap:17px}body.home #pricing-plans .us3-plan-overview>p{font-size:13px}}
