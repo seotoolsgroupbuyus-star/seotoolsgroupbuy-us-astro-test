@@ -78,3 +78,21 @@ body.home #pricing-plans .s3-pricing__name{
  body.home #pricing-plans .us3-issuer{font-size:8px}
  body.home #pricing-plans .s3-pricing__name{font-size:11px;padding:6px 5px}
 }
+
+
+/* Section 3 content-only refinement: preserve six fixed-height flip cards and original palette. */
+body.home #pricing-plans .us3-body-chip{font-size:11px;line-height:1.4;white-space:normal}
+body.home #pricing-plans .s3-pricing__benefits{gap:7px}
+body.home #pricing-plans .s3-pricing__benefits li{font-size:12px;line-height:1.38;gap:8px}
+body.home #pricing-plans .s3-pricing__benefits li:before{font-size:12px;line-height:17px}
+body.home #pricing-plans .us3-selection-guide{width:100%;max-width:1200px;box-sizing:border-box;height:auto;margin:36px auto 0;padding:28px 30px;border:1px solid #cce4df;border-radius:22px;background:linear-gradient(145deg,#fff,#f4fbf9);box-shadow:0 6px 20px rgba(16,35,62,.045);color:#10233e}
+body.home #pricing-plans .us3-selection-guide h3{font-size:clamp(22px,2.5vw,30px);font-weight:800;line-height:1.25;margin:0 0 14px;color:#10233e}
+body.home #pricing-plans .us3-selection-intro{font-size:14px;line-height:1.75;color:#536277;margin:0 0 12px;max-width:100ch}
+body.home #pricing-plans .us3-selection-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:21px 0 0}
+body.home #pricing-plans .us3-selection-item{min-width:0;border:1px solid #d7e7e5;border-radius:15px;background:#fff;padding:19px 20px}
+body.home #pricing-plans .us3-selection-item h4{font-size:16px;font-weight:800;line-height:1.35;color:#10233e;margin:0 0 9px}
+body.home #pricing-plans .us3-selection-item p{font-size:13px;line-height:1.7;color:#536277;margin:0}
+body.home #pricing-plans .us3-selection-links{display:flex;gap:11px;flex-wrap:wrap;margin:23px 0 0}
+body.home #pricing-plans .us3-selection-links a{display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border:1px solid #0d9488;border-radius:999px;color:#0b766d;background:#fff;font-size:13px;font-weight:800;text-decoration:none}
+body.home #pricing-plans .us3-selection-links a:hover{background:#0d9488;color:#fff}
+@media(max-width:650px){body.home #pricing-plans .us3-selection-guide{padding:19px 16px;margin-top:25px;border-radius:17px}body.home #pricing-plans .us3-selection-grid{grid-template-columns:1fr;gap:10px}body.home #pricing-plans .us3-selection-item{padding:15px 16px}body.home #pricing-plans .us3-selection-intro{font-size:13px}}
