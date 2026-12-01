@@ -123,21 +123,7 @@ body.home #pricing-plans .us3-guide-selector__detail p{font-size:14px;line-heigh
 @media(prefers-reduced-motion:reduce){body.home #pricing-plans .us3-guide-selector__option{transition:none}}
 
 
-/* Restore smooth physical 3D card rotation and a real manual back control. */
-body.home #pricing-plans .s3-pricing__card-wrap{perspective:1400px!important}
-body.home #pricing-plans .s3-pricing__card-inner{
- transform:rotateY(0deg);
- transform-style:preserve-3d!important;
- -webkit-transform-style:preserve-3d!important;
- transition:transform .68s cubic-bezier(.22,.61,.36,1)!important;
- -webkit-transition:-webkit-transform .68s cubic-bezier(.22,.61,.36,1)!important;
- will-change:transform;
-}
-body.home #pricing-plans .s3-pricing__card-wrap.is-flipped .s3-pricing__card-inner{transform:rotateY(180deg)}
-body.home #pricing-plans .s3-pricing__card,body.home #pricing-plans .s3-pricing__card-back{
- backface-visibility:hidden!important;-webkit-backface-visibility:hidden!important;
-}
-body.home #pricing-plans .s3-pricing__card-back{transform:rotateY(180deg)!important;-webkit-transform:rotateY(180deg)!important}
+/* Homepage uses the shared pricing-page 3D flip rules. */
 body.home #pricing-plans .s3-pricing__back-button{
  flex:none;display:inline-flex;justify-content:center;align-items:center;align-self:flex-start;
  font:700 12px/1.3 Arial,Helvetica,sans-serif;padding:8px 13px;margin:0 0 10px;
