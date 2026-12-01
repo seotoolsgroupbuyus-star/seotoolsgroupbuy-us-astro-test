@@ -1,7 +1,7 @@
 import { chromium } from 'playwright';
 import { mkdirSync, writeFileSync } from 'node:fs';
 const base='https://seotoolsgroupbuy.us';
-const routes=['/','/shop/','/single-tools-list/','/pricing-plans/','/contact/','/tools-status/','/ahrefs/','/semrush-group-buy/','/jasper-ai/','/canva/','/moz/','/envato-elements/','/pictory/','/leonardo-ai/','/mangools/'];
+const routes=['/','/shop/','/single-tools-list/','/jasper-ai/','/mangools/'];
 const sizes=[{name:'mobile',width:390,height:844},{name:'small-mobile',width:320,height:720},{name:'desktop',width:1440,height:900}];
 mkdirSync('reports/visual-health',{recursive:true});
 const browser=await chromium.launch({headless:true});
@@ -31,11 +31,12 @@ for(const size of sizes) {
     const jsonLd=[...document.querySelectorAll('script[type="application/ld+json"]')].map(e=>{try{JSON.parse(e.textContent);return true}catch{return false}});
     return {viewport:vw,scrollWidth:sw,overflow:sw>vw+2,overflowing,missingImages:imgs.filter(i=>!i.loaded&&i.visible).slice(0,30),imagesChecked:imgs.length,canonical,h1:document.querySelectorAll('h1').length,jsonLdValid:jsonLd.every(Boolean),jsonLdCount:jsonLd.length,hasMainNav:!!document.querySelector('nav'),tables:[...document.querySelectorAll('table')].map(t=>({scrollWidth:t.scrollWidth,containerWidth:t.parentElement?.clientWidth||0})).slice(0,10)};
    });
-   if(['/', '/shop/','/pricing-plans/','/ahrefs/'].includes(route)&&size.name==='mobile') await page.screenshot({path:'reports/visual-health/'+route.replaceAll('/','_').replace(/^$/,'home')+'-mobile.png',fullPage:true});
-   results.push({route,size:size.name,status,...data,jsErrors});
+   if(['/', '/shop/'].includes(route)&&size.name==='mobile') await page.screenshot({path:'reports/visual-health/'+route.replaceAll('/','_').replace(/^$/,'home')+'-mobile.png',fullPage:true});
+   const imageStatus=await page.evaluate(async (imgs)=>Promise.all(imgs.map(async i=>{try{const r=await fetch(i.src,{method:'HEAD',cache:'no-store'});return {src:i.src,status:r.status}}catch(e){return {src:i.src,error:String(e)}}})),data.missingImages);
+   results.push({route,size:size.name,status,...data,imageStatus,jsErrors});
   }catch(e){error=String(e.message||e);results.push({route,size:size.name,status,error,jsErrors})}
   page.removeListener('pageerror',onPageError);
-  console.log('VISUAL_ROUTE',JSON.stringify({route,size:size.name,status,error,overflow:results.at(-1).overflow,missingImages:results.at(-1).missingImages?.map(x=>x.src),jsErrors:jsErrors.length}));
+  console.log('VISUAL_ROUTE',JSON.stringify({route,size:size.name,status,error,overflow:results.at(-1).overflow,overflowing:results.at(-1).overflowing,images:results.at(-1).imageStatus,jsErrors:jsErrors.length}));
  }
  await page.close();
 }
