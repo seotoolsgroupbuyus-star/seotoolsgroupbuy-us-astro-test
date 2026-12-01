@@ -32,6 +32,15 @@ jobs:
           if-no-files-found: ignore
       - name: Build static website
         run: npm run build
+      - name: Verify rendered product HTML and structured data
+        run: node scripts/verify-rendered-products.mjs
+      - name: Save rendered product verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rendered-product-seo
+          path: audit-output/rendered-products.json
+          if-no-files-found: ignore
       - name: Verify generated SEO endpoints
         run: |
           test -f dist/index.html
