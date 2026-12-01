@@ -106,3 +106,18 @@ body.home #pricing-plans .us3-pricing-copy__detail{
  body.home #pricing-plans .us3-pricing-copy__lead{font-size:15px;line-height:1.6}
  body.home #pricing-plans .us3-pricing-copy__detail{font-size:13px;line-height:1.7}
 }
+
+
+/* Reference-inspired progressive disclosure inside the EXISTING pricing intro box.
+   Original cards, sizes, badges, tool lists and flip remain untouched. */
+body.home #pricing-plans .us3-guide-selector{margin-top:18px;padding-top:18px;border-top:1px solid #deebe8}
+body.home #pricing-plans .us3-guide-selector__nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+body.home #pricing-plans .us3-guide-selector__option{cursor:pointer;min-width:0;min-height:47px;padding:11px 12px;border:1px solid #d1e4e1;border-radius:12px;background:#fff;color:#334b59;font:700 12px/1.4 Arial,Helvetica,sans-serif;text-align:left;transition:background .15s,border-color .15s}
+body.home #pricing-plans .us3-guide-selector__option:hover,body.home #pricing-plans .us3-guide-selector__option:focus-visible{border-color:#0d9488;outline-offset:2px}
+body.home #pricing-plans .us3-guide-selector__option.is-active{background:#e1f5f1;border-color:#0d9488;color:#095e58;box-shadow:inset 0 0 0 1px #0d9488}
+body.home #pricing-plans .us3-guide-selector__detail{margin-top:12px;padding:16px 19px;border:1px solid #d8eae6;border-radius:13px;background:#fff}
+body.home #pricing-plans .us3-guide-selector__detail h4{font-size:15px;line-height:1.4;color:#10233e;font-weight:800;margin:0 0 7px}
+body.home #pricing-plans .us3-guide-selector__detail p{font-size:14px;line-height:1.7;color:#536277;margin:0;max-width:none}
+@media(max-width:850px){body.home #pricing-plans .us3-guide-selector__nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){body.home #pricing-plans .us3-guide-selector__nav{grid-template-columns:1fr}body.home #pricing-plans .us3-guide-selector__option{min-height:39px}body.home #pricing-plans .us3-guide-selector__detail{padding:14px}}
+@media(prefers-reduced-motion:reduce){body.home #pricing-plans .us3-guide-selector__option{transition:none}}
