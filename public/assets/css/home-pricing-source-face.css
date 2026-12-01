@@ -133,7 +133,7 @@ body.home #pricing-plans .s3-pricing__card-inner{
  -webkit-transition:-webkit-transform .68s cubic-bezier(.22,.61,.36,1)!important;
  will-change:transform;
 }
-body.home #pricing-plans .s3-pricing__card-wrap.is-flipped .s3-pricing__card-inner{transform:rotateY(180deg)!important}
+body.home #pricing-plans .s3-pricing__card-wrap.is-flipped .s3-pricing__card-inner{transform:rotateY(180deg)}
 body.home #pricing-plans .s3-pricing__card,body.home #pricing-plans .s3-pricing__card-back{
  backface-visibility:hidden!important;-webkit-backface-visibility:hidden!important;
 }
