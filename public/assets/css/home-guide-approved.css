@@ -40,3 +40,8 @@
 .us6-guide.us6-tabs-ready .us6-guide-main{min-height:250px}
 @media(max-width:1023px){.us6-guide.us6-tabs-ready .us6-guide-rail a[aria-current="true"]{background:var(--us6-soft);color:var(--us6-brand);border-color:var(--us6-brand)}}
 @media(max-width:680px){.us6-guide.us6-tabs-ready{padding:38px 0 46px}.us6-guide.us6-tabs-ready .us6-article{border-radius:16px;padding:22px 18px!important}}
+
+/* Allow full reading of long topics while the surrounding section switches on wheel. */
+.us6-guide.us6-tabs-ready .us6-guide-main{max-height:min(72vh,650px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#9abcb6 transparent}
+.us6-guide.us6-tabs-ready .us6-guide-main>.us6-article{min-height:100%}
+@media(max-width:680px){.us6-guide.us6-tabs-ready .us6-guide-main{max-height:min(68vh,580px)}}
