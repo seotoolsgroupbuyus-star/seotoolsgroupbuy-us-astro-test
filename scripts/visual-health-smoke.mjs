@@ -49,6 +49,17 @@ for(const size of sizes) {
       return {tag:e.tagName,cls:String(e.className||'').slice(0,80),id:e.id||'',right:Math.round(r.right),left:Math.round(r.left),width:Math.round(r.width),overflowX:cs.overflowX,position:cs.position,ancestors};
      }).filter(Boolean).sort((a,b)=>b.right-a.right).slice(0,35)
     });
+    const detail=await page.evaluate(()=>{
+     const vw=document.documentElement.clientWidth;
+     const widthOffenders=[...document.querySelectorAll('body *')].map(e=>{
+       const box=e.getBoundingClientRect(),cs=getComputedStyle(e),r=Math.round(box.right);
+       if(r<vw+2||r>vw+180)return null;
+       return {tag:e.tagName,cls:String(e.className||'').slice(0,100),left:Math.round(box.left),right:r,width:Math.round(box.width),position:cs.position,overflow:cs.overflowX,transform:cs.transform.slice(0,100),parent:String(e.parentElement?.className||'').slice(0,70)};
+     }).filter(Boolean).slice(0,75);
+     const scrollContainers=[document.documentElement,document.body,...document.querySelectorAll('body *')].filter(e=>e.clientWidth>0&&e.scrollWidth>e.clientWidth+30).map(e=>({tag:e.tagName,cls:String(e.className||'').slice(0,80),client:e.clientWidth,scroll:e.scrollWidth,cssOverflow:getComputedStyle(e).overflowX})).slice(0,60);
+     return {htmlScroll:document.documentElement.scrollWidth,bodyScroll:document.body.scrollWidth,widthOffenders,scrollContainers};
+    });
+    console.log('MOBILE_OVERFLOW_DIAGNOSTICS',JSON.stringify({route,size:size.name,...detail}));
     console.log('MOBILE_OVERFLOW_SUSPECTS',JSON.stringify({route,size:size.name,viewport:data.viewport,scrollWidth:data.scrollWidth,suspects}));
    }
    const imageStatus=await page.evaluate(async (imgs)=>Promise.all(imgs.map(async i=>{try{const r=await fetch(i.src,{method:'HEAD',cache:'no-store'});return {src:i.src,status:r.status}}catch(e){return {src:i.src,error:String(e)}}})),data.missingImages);
