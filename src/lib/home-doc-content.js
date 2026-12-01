@@ -54,7 +54,7 @@ export function applyApprovedHomepageCopy(markup) {
       let area=markup.slice(categoryBegin,categoryEnd+10);
       area=area.replace('<h2>Browse SEO Tools Group Buy Categories</h2>', '<h2>Browse SEO Tools Group Buy Categories</h2><p class="stgb-categories__intro">Find the tools that match your work, from SEO and backlink research to content, ecommerce, design and AI.</p>');
       let cardIndex=0;
-      area=area.replace(/(<a href="[^"]+" class="stgb-categories__card[^"]*"[^>]*>[\\s\\S]*?<h3>[^<]+<\\/h3>)[\\s\\S]*?(<span class="stgb-categories__btn">)/g,(whole,start,end)=>{
+      area=area.replace(/(<a href="[^"]+" class="stgb-categories__card[^"]*"[^>]*>[\s\S]*?<h3>[^<]+<\\/h3>)[\s\S]*?(<span class="stgb-categories__btn">)/g,(whole,start,end)=>{
         const description=categoryDescriptions[cardIndex++];
         return description ? start+'<p class="stgb-categories__detail">'+description+'</p>'+end : whole;
       });
