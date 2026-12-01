@@ -1,13 +1,19 @@
 /* Recompose the EXISTING homepage pricing front only. CMS plan values and flip backs stay intact. */
 (function(){
  const section=document.querySelector('body.home #pricing-plans');if(!section)return;
- // One compact document-content box ABOVE the original six plan cards.
+ // A single styled note underneath the existing pricing heading; no duplicate heading.
  const grid=section.querySelector('.s3-pricing__grid');
- if(grid && !section.querySelector('.us3-plan-overview')){
-   const box=document.createElement('div');box.className='us3-plan-overview';
-   const paragraphs=["The best plan will depend on what you do, what you need to use, and what access you have to your account for each tool.","When picking a package, you'll need to review the tools in the package, the account type, usage conditions, subscription costs, and support offered. If you have to pay for individual account access, ensure that the account access is offered through the particular application and plan before paying."];
-   paragraphs.forEach(value=>{const p=document.createElement('p');p.textContent=value;box.append(p)});
-   grid.insertAdjacentElement('beforebegin',box);
+ if(grid && !section.querySelector('.us3-pricing-copy')){
+   const note=document.createElement('div');
+   note.className='us3-pricing-copy';
+   const lines=["The best plan will depend on what you do, what you need to use, and what access you have to your account for each tool.","When picking a package, you'll need to review the tools in the package, the account type, usage conditions, subscription costs, and support offered. If you have to pay for individual account access, ensure that the account access is offered through the particular application and plan before paying."];
+   lines.forEach((value,i)=>{
+     const p=document.createElement('p');
+     p.className=i===0?'us3-pricing-copy__lead':'us3-pricing-copy__detail';
+     p.textContent=value;
+     note.append(p);
+   });
+   grid.insertAdjacentElement('beforebegin',note);
  }
 
  section.querySelectorAll('.s3-pricing__card-wrap').forEach(wrap=>{
