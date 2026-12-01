@@ -27,39 +27,49 @@
     event.preventDefault();
     select(id,true);
    }));
+   // Match the work-shelves interaction: hover instantly changes the visible article.
+   // Event delegation works for the text and the numbered marker area alike.
+   [root.querySelector('.us6-guide-nav'),root.querySelector('.us6-guide-rail')].filter(Boolean).forEach(nav=>{
+    nav.addEventListener('pointerover',event=>{
+     if(event.pointerType==='touch')return;
+     const link=event.target.closest('a[href^="#us-guide-"]');
+     if(link&&nav.contains(link))select(link.getAttribute('href').slice(1),false);
+    });
+    nav.addEventListener('focusin',event=>{
+     const link=event.target.closest('a[href^="#us-guide-"]');
+     if(link&&nav.contains(link))select(link.getAttribute('href').slice(1),false);
+    });
+   });
    // Section-wide wheel switching. Long content scrolls normally inside the article panel.
    // At the content boundary a further wheel gesture opens the next or previous topic.
    let lastWheelAt=0;
    let wheelAccum=0;
-   let lastDirection=0;
+   let lastWheelDirection=0;
    const panel=root.querySelector('.us6-guide-main');
    root.addEventListener('wheel',event=>{
     if(event.ctrlKey||Math.abs(event.deltaY)<2||!panel)return;
-    if(event.target.closest('button, input, textarea, select'))return;
+    if(event.target.closest('button,input,textarea,select'))return;
     const rect=root.getBoundingClientRect();
-    // Only take over wheel events while the guide itself is onscreen.
-    if(rect.bottom<window.innerHeight*.18||rect.top>window.innerHeight*.85)return;
+    if(rect.bottom<window.innerHeight*.1||rect.top>window.innerHeight*.9)return;
     const direction=event.deltaY>0?1:-1;
-    const article=articles.find(item=>!item.hidden);
-    if(!article)return;
-    const canScrollDown=panel.scrollTop+panel.clientHeight<panel.scrollHeight-2;
-    const canScrollUp=panel.scrollTop>2;
-    // Give the user full access to article text before switching topics.
-    if((direction>0&&canScrollDown)||(direction<0&&canScrollUp))return;
-    const active=articles.indexOf(article),next=active+direction;
+    const active=articles.findIndex(article=>!article.hidden);
+    const next=active+direction;
     if(next<0||next>=articles.length)return;
+    const overNav=!!event.target.closest('.us6-guide-nav,.us6-guide-rail');
+    const panelScrollable=panel.scrollHeight>panel.clientHeight+3;
+    const hasMore=direction>0?panel.scrollTop+panel.clientHeight<panel.scrollHeight-3:panel.scrollTop>3;
+    // Reading the full long-form article takes priority when scrolling over its body.
+    if(!overNav&&panelScrollable&&hasMore)return;
     event.preventDefault();
     const now=performance.now();
-    if(lastDirection!==direction){wheelAccum=0;lastDirection=direction;}
-    if(now-lastWheelAt<450)return;
+    if(direction!==lastWheelDirection){wheelAccum=0;lastWheelDirection=direction;}
     wheelAccum+=Math.abs(event.deltaY);
-    if(wheelAccum<55)return;
+    if(now-lastWheelAt<350)return;
+    if(wheelAccum<24)return;
     wheelAccum=0;
     lastWheelAt=now;
     select(articles[next].id,false);
     panel.scrollTop=direction>0?0:panel.scrollHeight;
-    const mobileLink=root.querySelector('.us6-guide-rail a[href="#'+articles[next].id+'"]');
-    if(mobileLink&&window.innerWidth<1024)mobileLink.scrollIntoView({block:'nearest',inline:'nearest'});
    },{passive:false});
    // Support arrow keys on the navigation, without altering standard document scroll.
    links.forEach(link=>link.addEventListener('keydown',event=>{
