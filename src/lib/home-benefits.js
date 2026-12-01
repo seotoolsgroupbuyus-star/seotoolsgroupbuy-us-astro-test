@@ -1,11 +1,11 @@
 /** Section 4: same Toolsurf line icons, eyebrow and visual structure. Preserve CMS six headings/descriptions. */
 const paths=[
- '<path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/>',
- '<path d="M17.5 19H7a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 11a4 4 0 0 1-1.5 8z"/>',
- '<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
- '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
- '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>',
- '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>'
+ '<rect x="3" y="4" width="8" height="7" rx="1.7"/><rect x="13" y="4" width="8" height="7" rx="1.7"/><rect x="3" y="13" width="8" height="7" rx="1.7"/><rect x="13" y="13" width="8" height="7" rx="1.7"/>',
+ '<path d="M4 7h15m0 0-4-4m4 4-4 4"/><path d="M20 17H5m0 0 4-4m-4 4 4 4"/>',
+ '<circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2"/><circle cx="17.5" cy="14.5" r="2"/><path d="M19.5 14.5H22m-1 0v2"/>',
+ '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3.5 4-3.5 14 0 18M12 3c3.5 4 3.5 14 0 18"/>',
+ '<path d="M6 2h9l4 4v16l-3-2-4 2-4-2-3 2V3a1 1 0 0 1 1-1z"/><path d="M14 2v5h5M9 11h6M9 15h6"/>',
+ '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/><path d="m15.5 8.5 6-6"/>'
 ];
 const svg=body=>'<svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">'+body+'</svg>';
 export function upgradeBenefits(markup){
@@ -31,7 +31,7 @@ export function upgradeBenefits(markup){
  const hStart=part.indexOf('<div class="stgb-features__head">');
  const hClose=hStart<0?-1:part.indexOf('</div>',hStart);
  if(hClose<0)return markup;
- const intro='<div class="stgb-features__intro">'+approved.intros.map(s=>'<p>'+esc(s)+'</p>').join('')+'</div>';
+ const intro='<div class="stgb-features__intro"><span class="stgb-features__intro-accent" aria-hidden="true"></span><div class="stgb-features__intro-text">'+approved.intros.map((s,i)=>'<p class="stgb-features__intro-paragraph stgb-features__intro-paragraph--'+(i===0?'lead':'support')+'">'+esc(s)+'</p>').join('')+'</div></div>';
  part=part.slice(0,hClose)+intro+part.slice(hClose);
  let cardIndex=0;
  part=part.replace(/(<h3>)[\s\S]*?(<\/h3>\s*<p>)[\s\S]*?(<\/p>)/g,(all,a,b,c)=>{
