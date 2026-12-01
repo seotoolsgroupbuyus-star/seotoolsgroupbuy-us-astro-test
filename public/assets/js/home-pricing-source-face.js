@@ -138,9 +138,5 @@
    if(badge)wrap.append(badge);front.replaceChildren(face,body);
    view.setAttribute('aria-label','View included tools for '+name.textContent.trim());
    view.setAttribute('aria-expanded',String(wrap.classList.contains('is-flipped')));
-   const back=wrap.querySelector('.s3-pricing__card-back');
-   if(back){const hint=back.querySelector('.s3-pricing__card-back-hint');if(hint){hint.tabIndex=0;hint.setAttribute('role','button');hint.setAttribute('aria-label','Return to plan');hint.addEventListener('click',()=>{wrap.classList.remove('is-flipped');view.setAttribute('aria-expanded','false')});hint.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();hint.click()}})}}
-   view.addEventListener('click',()=>{requestAnimationFrame(()=>view.setAttribute('aria-expanded',String(wrap.classList.contains('is-flipped'))))});
-   wrap.addEventListener('mouseleave',()=>{view.setAttribute('aria-expanded','false')});
  });
 })();
