@@ -28,3 +28,15 @@
 @media(max-width:1023px){.us6-guide-shell{grid-template-columns:minmax(0,1fr)}.us6-guide-nav{display:none}.us6-guide-rail{display:block;position:relative;margin:0 -24px 28px}.us6-guide-rail ol{display:flex;gap:8px;overflow-x:auto;padding:4px 24px;list-style:none;margin:0;scrollbar-width:none}.us6-guide-rail ol::-webkit-scrollbar{display:none}.us6-guide-rail a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:100px;border:1px solid var(--us6-line);background:var(--us6-surface);color:var(--us6-text);font-size:13px;font-weight:650;white-space:nowrap;text-decoration:none}}
 @media(max-width:680px){.us6-guide{padding:54px 0 68px}.us6-guide .us6-container{padding:0 18px}.us6-guide-rail{margin:0 -18px 24px}.us6-guide-rail ol{padding:4px 18px}.us6-guide-main>.us6-article{padding:40px 0}.us6-guide .us6-heading{font-size:27px}.us6-guide .us6-article h3{font-size:20px}.us6-guide .s4-content__p,.us6-guide .us6-article p{font-size:16px;line-height:1.7}.us6-guide .s4-content__ul,.us6-guide .s4-content__ol{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.us6-guide-nav a{transition:none}}
+
+/* Compact tabbed guide: one full article visible at a time, without removing SEO content. */
+.us6-guide.us6-tabs-ready{padding-top:56px;padding-bottom:64px}
+.us6-guide.us6-tabs-ready .us6-guide-main>.us6-article{padding:0;border:0;scroll-margin-top:108px}
+.us6-guide.us6-tabs-ready .us6-guide-main>.us6-article[hidden]{display:none!important}
+.us6-guide.us6-tabs-ready .us6-guide-nav{position:relative;top:auto}
+.us6-guide.us6-tabs-ready .us6-guide-nav a[aria-current="true"]{background:var(--us6-soft);color:var(--us6-brand)}
+.us6-guide.us6-tabs-ready .us6-article{background:var(--us6-surface);border:1px solid var(--us6-line)!important;border-radius:20px;padding:clamp(23px,3vw,40px)!important;box-shadow:0 8px 26px rgba(16,35,62,.045)}
+.us6-guide.us6-tabs-ready .us6-article .s4-content__p:last-child{margin-bottom:0}
+.us6-guide.us6-tabs-ready .us6-guide-main{min-height:250px}
+@media(max-width:1023px){.us6-guide.us6-tabs-ready .us6-guide-rail a[aria-current="true"]{background:var(--us6-soft);color:var(--us6-brand);border-color:var(--us6-brand)}}
+@media(max-width:680px){.us6-guide.us6-tabs-ready{padding:38px 0 46px}.us6-guide.us6-tabs-ready .us6-article{border-radius:16px;padding:22px 18px!important}}
