@@ -16,16 +16,34 @@ body.home .stgb-features__card p{font-size:15px;line-height:1.65;color:#536277;m
 @media(max-width:620px){body.home .stgb-features__grid{grid-template-columns:1fr}body.home .stgb-features .stgb-container{padding:0 16px}body.home .stgb-features__card{padding:20px}body.home .stgb-features__head{margin-bottom:32px}}
 @media(prefers-reduced-motion:reduce){body.home .stgb-features__card{transition:none}}
 
-/* Copy-only expansion above the unchanged six benefits cards. */
-body.home .stgb-features__intro{max-width:830px;margin:-66px auto 55px;text-align:center;color:#536277}
-body.home .stgb-features__intro p{font-size:15px;line-height:1.75;margin:0 auto 10px}
-@media(max-width:980px){body.home .stgb-features__intro{margin:-24px auto 35px}}
-@media(max-width:620px){body.home .stgb-features__intro{margin:-12px auto 26px}body.home .stgb-features__intro p{font-size:14px}}
-
-/* Keep the approved introductory text directly under the section heading. */
+/* Editorial intro beneath the existing heading; six cards retain original geometry. */
 body.home .stgb-features{scroll-margin-top:100px}
-body.home .stgb-features__head{max-width:960px;margin:0 auto 42px;text-align:center}
-body.home .stgb-features__intro{max-width:850px;margin:22px auto 0;text-align:center;color:#536277}
-body.home .stgb-features__intro p{font-size:15px;line-height:1.72;margin:0 auto 10px}
-@media(max-width:980px){body.home .stgb-features__head{margin-bottom:35px}body.home .stgb-features__intro{margin:18px auto 0}}
-@media(max-width:620px){body.home .stgb-features__head{margin-bottom:26px}body.home .stgb-features__intro{margin:16px auto 0}body.home .stgb-features__intro p{font-size:14px}}
+body.home .stgb-features__head{max-width:1020px;margin:0 auto 42px;text-align:center}
+body.home .stgb-features__head h2{max-width:950px;line-height:1.15}
+body.home .stgb-features__intro{
+  display:flex;align-items:stretch;gap:0;box-sizing:border-box;
+  max-width:930px;margin:27px auto 0;padding:0;
+  border:1px solid #d4e8e3;border-radius:17px;
+  background:linear-gradient(120deg,#fff 0%,#f5fbf9 100%);
+  box-shadow:0 8px 28px rgba(16,35,62,.055);
+  color:#536277;text-align:left;overflow:hidden;
+}
+body.home .stgb-features__intro-accent{display:block;flex:0 0 5px;background:#0d9488}
+body.home .stgb-features__intro-text{min-width:0;flex:1;padding:23px 29px}
+body.home .stgb-features__intro p{max-width:none;margin:0;font-size:15px;line-height:1.72;overflow-wrap:break-word}
+body.home .stgb-features__intro .stgb-features__intro-paragraph--lead{color:#243a51;font-size:16px;font-weight:600;line-height:1.64}
+body.home .stgb-features__intro .stgb-features__intro-paragraph--support{
+  margin-top:14px;padding-top:14px;border-top:1px solid #e3efec;color:#536277
+}
+@media(max-width:980px){
+ body.home .stgb-features__head{margin-bottom:35px}
+ body.home .stgb-features__intro{margin-top:23px}
+ body.home .stgb-features__intro-text{padding:20px 23px}
+}
+@media(max-width:620px){
+ body.home .stgb-features__head{margin-bottom:27px}
+ body.home .stgb-features__intro{margin-top:20px;border-radius:14px}
+ body.home .stgb-features__intro-text{padding:19px 17px}
+ body.home .stgb-features__intro p{font-size:14px;line-height:1.65}
+ body.home .stgb-features__intro .stgb-features__intro-paragraph--lead{font-size:15px}
+}
