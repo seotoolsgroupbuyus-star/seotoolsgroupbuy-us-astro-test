@@ -47,3 +47,6 @@ body.home .stgb-features__intro .stgb-features__intro-paragraph--support{
  body.home .stgb-features__intro p{font-size:14px;line-height:1.65}
  body.home .stgb-features__intro .stgb-features__intro-paragraph--lead{font-size:15px}
 }
+
+/* Keep the long benefits heading inside very narrow phone screens. */
+@media(max-width:355px){body.home .stgb-features__head h2{max-width:100%;overflow-wrap:anywhere;word-break:normal}}
