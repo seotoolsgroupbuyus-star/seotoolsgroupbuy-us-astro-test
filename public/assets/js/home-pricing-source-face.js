@@ -1,6 +1,25 @@
 /* Recompose the EXISTING homepage pricing front only. CMS plan values and flip backs stay intact. */
 (function(){
  const section=document.querySelector('body.home #pricing-plans');if(!section)return;
+ // Style shipped with this component, so cached external CSS cannot leave default buttons.
+ if(!document.getElementById('us3-guide-inline-style')){
+   const style=document.createElement('style');style.id='us3-guide-inline-style';
+   style.textContent=`
+     #pricing-plans .us3-guide-selector{display:block;margin-top:22px;padding-top:20px;border-top:1px solid #d9ebe7;font-family:inherit}
+     #pricing-plans .us3-guide-selector__nav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:10px!important;width:100%;align-items:stretch}
+     #pricing-plans button.us3-guide-selector__option{appearance:none!important;-webkit-appearance:none!important;display:flex!important;align-items:center;justify-content:center;text-align:center!important;white-space:normal!important;overflow-wrap:break-word;min-width:0!important;width:100%!important;min-height:66px!important;padding:13px 11px!important;border:1px solid #cce3df!important;border-radius:13px!important;background:#fff!important;color:#10233e!important;box-shadow:0 2px 7px rgba(16,35,62,.035)!important;font:700 13px/1.4 Arial,Helvetica,sans-serif!important;cursor:pointer!important;transition:background .2s ease,border-color .2s ease,box-shadow .2s ease}
+     #pricing-plans button.us3-guide-selector__option:hover,#pricing-plans button.us3-guide-selector__option:focus-visible{border-color:#0d9488!important;background:#edf9f6!important;outline-offset:2px}
+     #pricing-plans button.us3-guide-selector__option.is-active{background:#e4f6f2!important;border:2px solid #0d9488!important;color:#08756b!important;box-shadow:0 3px 11px rgba(13,148,136,.12)!important}
+     #pricing-plans .us3-guide-selector__detail{display:block!important;box-sizing:border-box!important;margin-top:13px!important;padding:19px 21px!important;border:1px solid #d3e8e3!important;border-radius:14px!important;background:#fff!important;color:#10233e!important;box-shadow:0 2px 8px rgba(16,35,62,.025)}
+     #pricing-plans .us3-guide-selector__detail h4{display:block;font:800 16px/1.45 Arial,Helvetica,sans-serif!important;color:#10233e!important;margin:0 0 9px!important}
+     #pricing-plans .us3-guide-selector__detail p{font:400 14px/1.75 Arial,Helvetica,sans-serif!important;color:#536277!important;margin:0!important;max-width:none!important}
+     @media(max-width:900px){#pricing-plans .us3-guide-selector__nav{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+     @media(max-width:520px){#pricing-plans .us3-guide-selector__nav{grid-template-columns:1fr!important}#pricing-plans button.us3-guide-selector__option{min-height:48px!important}#pricing-plans .us3-guide-selector__detail{padding:16px!important}}
+     @media(prefers-reduced-motion:reduce){#pricing-plans button.us3-guide-selector__option{transition:none}}
+   `;
+   document.head.append(style);
+ }
+
  // A single styled note underneath the existing pricing heading; no duplicate heading.
  const grid=section.querySelector('.s3-pricing__grid');
  if(grid && !section.querySelector('.us3-pricing-copy')){
