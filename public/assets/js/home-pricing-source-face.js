@@ -5,23 +5,8 @@
  const grid=section.querySelector('.s3-pricing__grid');
  if(grid && !section.querySelector('.us3-plan-overview')){
    const box=document.createElement('div');box.className='us3-plan-overview';
-   const heading=document.createElement('h3');heading.textContent='Choose Your SEO Tools Group Buy Plan';box.append(heading);
-   const paragraphs=["SEO Title: SEOToolsGroupBuy.us | Affordable Group Buy SEO Tools","The best plan will depend on what you do, what you need to use, and what access you have to your account for each tool.","When picking a package, you'll need to review the tools in the package, the account type, usage conditions, subscription costs, and support offered. If you have to pay for individual account access, ensure that the account access is offered through the particular application and plan before paying."];
+   const paragraphs=["The best plan will depend on what you do, what you need to use, and what access you have to your account for each tool.","When picking a package, you'll need to review the tools in the package, the account type, usage conditions, subscription costs, and support offered. If you have to pay for individual account access, ensure that the account access is offered through the particular application and plan before paying."];
    paragraphs.forEach(value=>{const p=document.createElement('p');p.textContent=value;box.append(p)});
-   const segments=[{"heading":"Lite Options and Starter Options.","body":"Ideal for those who wish to delve into the fundamentals for smaller tasks. Check the applications that came with it to find out if it meets your major research and content needs."},{"heading":"SEO Research Packages","body":"Try to go for packages that include keyword research, competitor research, backlink research, and combined with other SEO tasks. Don't just pick a plan by name, but look at the tools available."},{"heading":"Content and Writing Packages.","body":"Content professionals and writers may use editing and writing software to help with research, drafting and content enhancement for their blogs and publishers. As a rule, be sure to check what applications are covered before you subscribe."},{"heading":"E-commerce and All-in-One Packages","body":"Those with a more comprehensive requirement can consider packages that encompass multiple software categories such as SEO and e-commerce research. Look through all the tools that are included to find the one that is the best."}];
-   const list=document.createElement('div');list.className='us3-plan-overview-content';
-   segments.forEach(({heading,body})=>{
-     const item=document.createElement('div');item.className='us3-plan-overview-item';
-     const label=document.createElement('h4');label.textContent=heading;
-     const paragraph=document.createElement('p');paragraph.textContent=body;
-     item.append(label,paragraph);list.append(item);
-   });
-   box.append(list);
-   const links=document.createElement('div');links.className='us3-plan-overview-actions';
-   [['View Pricing Plans','/pricing-plans/'],['View All Tools','/single-tools-list/']].forEach(([label,href])=>{
-      const link=document.createElement('a');link.href=href;link.textContent=label;links.append(link);
-   });
-   box.append(links);
    grid.insertAdjacentElement('beforebegin',box);
  }
 
