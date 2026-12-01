@@ -27,27 +27,40 @@
     event.preventDefault();
     select(id,true);
    }));
-   // Like the work shelves, scrolling on topic navigation changes the active article.
-   // Do not intercept scrolling inside a long article: visitors must be able to read all text.
+   // Section-wide wheel switching. Long content scrolls normally inside the article panel.
+   // At the content boundary a further wheel gesture opens the next or previous topic.
    let lastWheelAt=0;
-   const topicWheel=(event)=>{
-    if(Math.abs(event.deltaY)<4||event.ctrlKey)return;
-    const now=performance.now();
-    const active=articles.findIndex(article=>!article.hidden);
+   let wheelAccum=0;
+   let lastDirection=0;
+   const panel=root.querySelector('.us6-guide-main');
+   root.addEventListener('wheel',event=>{
+    if(event.ctrlKey||Math.abs(event.deltaY)<2||!panel)return;
+    if(event.target.closest('a, button, input, textarea, select'))return;
+    const rect=root.getBoundingClientRect();
+    // Only take over wheel events while the guide itself is onscreen.
+    if(rect.bottom<window.innerHeight*.18||rect.top>window.innerHeight*.85)return;
     const direction=event.deltaY>0?1:-1;
-    const next=active+direction;
-    if(next<0||next>=articles.length)return; // Natural page scroll at first/last item.
+    const article=articles.find(item=>!item.hidden);
+    if(!article)return;
+    const canScrollDown=panel.scrollTop+panel.clientHeight<panel.scrollHeight-2;
+    const canScrollUp=panel.scrollTop>2;
+    // Give the user full access to article text before switching topics.
+    if((direction>0&&canScrollDown)||(direction<0&&canScrollUp))return;
+    const active=articles.indexOf(article),next=active+direction;
+    if(next<0||next>=articles.length)return;
     event.preventDefault();
-    if(now-lastWheelAt<360)return;
+    const now=performance.now();
+    if(lastDirection!==direction){wheelAccum=0;lastDirection=direction;}
+    if(now-lastWheelAt<450)return;
+    wheelAccum+=Math.abs(event.deltaY);
+    if(wheelAccum<55)return;
+    wheelAccum=0;
     lastWheelAt=now;
     select(articles[next].id,false);
-    // Keep touchpads/mobile topic strip synced with the selected article.
+    panel.scrollTop=direction>0?0:panel.scrollHeight;
     const mobileLink=root.querySelector('.us6-guide-rail a[href="#'+articles[next].id+'"]');
-    if(mobileLink&&window.innerWidth<1024)mobileLink.scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'});
-   };
-   [root.querySelector('.us6-guide-nav'),root.querySelector('.us6-guide-rail')].filter(Boolean).forEach(nav=>{
-    nav.addEventListener('wheel',topicWheel,{passive:false});
-   });
+    if(mobileLink&&window.innerWidth<1024)mobileLink.scrollIntoView({block:'nearest',inline:'nearest'});
+   },{passive:false});
    // Support arrow keys on the navigation, without altering standard document scroll.
    links.forEach(link=>link.addEventListener('keydown',event=>{
     if(event.key!=='ArrowDown'&&event.key!=='ArrowUp')return;
