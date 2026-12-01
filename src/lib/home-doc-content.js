@@ -24,9 +24,12 @@ export function applyApprovedHomepageCopy(markup) {
   addAfter('<!-- /STGB:SECTION:features-categories -->',sections.categories);
   const start=markup.indexOf('<section class="s4-content">');
   if(start>=0){const end=markup.indexOf('</section>',start);if(end>=0)markup=markup.slice(0,start)+[sections.trust,sections.reviews,sections.accounts,sections.choose,sections.worth,sections.compare,sections.checklist].join('')+markup.slice(end+10);}
-  addAfter('<!-- /STGB:SECTION:faq -->',sections.faq+sections.final);
+  const faqStart=markup.indexOf('<section class="s5-faq"');
+  if(faqStart>=0){const faqEnd=markup.indexOf('</section>',faqStart);if(faqEnd>=0)markup=markup.slice(0,faqStart)+sections.faq+sections.final+markup.slice(faqEnd+10);}
+  else addAfter('<!-- /STGB:SECTION:faq -->',sections.faq+sections.final);
   markup=markup.replace('SEO Tools Group Buy — Access to 90+ Tools','Group Buy SEO Tools for Freelancers, Agencies and Businesses');
   markup=markup.replace('SEO Tools Group Buy provides instant access to 90+ premium SEO, content writing, designer, Amazon, streaming, and spy tools at affordable prices.',"Having to pay for multiple SEO sites can strain your budget, particularly when you are running multiple client websites, publishing content or expanding your online business.");
   markup=markup.replace('Affordable plans for marketers, freelancers, and businesses who need premium tools without full retail pricing.',"SEOToolsGroupBuy.us is a resource that lets you research tool packages, backlinks, competitor data, content, e-commerce research and digital marketing. Review plans, applications included and select the plan that is appropriate for your projects.");
+  markup=markup.replace('Searching for a group buy SEO tools service that allows you to have simpler selection of tools?', 'Searching for a group buy SEO tools service that allows you to have simpler selection of tools?');
   return markup;
 }
