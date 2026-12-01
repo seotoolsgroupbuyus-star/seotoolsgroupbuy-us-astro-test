@@ -57,10 +57,6 @@
        hint.textContent='Move your mouse away or use Back to plan';
        hint.addEventListener('click',()=>setFlip(false));
      }
-     if(list)list.addEventListener('wheel',e=>{
-       const top=list.scrollTop<=0,bottom=list.scrollTop+list.clientHeight>=list.scrollHeight-1;
-       if(!((e.deltaY<0&&top)||(e.deltaY>0&&bottom)))e.stopPropagation();
-     },{passive:true});
      wrap.addEventListener('focusout',e=>{
        if(!wrap.contains(e.relatedTarget))setFlip(false);
      });
