@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - scripts/visual-health-smoke.mjs
+      - public/assets/css/home-benefits-approved.css
       - .github/workflows/visual-health-smoke.yml
 permissions:
   contents: read
