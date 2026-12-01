@@ -32,6 +32,25 @@ for(const size of sizes) {
     return {viewport:vw,scrollWidth:sw,overflow:sw>vw+2,overflowing,missingImages:imgs.filter(i=>!i.loaded&&i.visible).slice(0,30),imagesChecked:imgs.length,canonical,h1:document.querySelectorAll('h1').length,jsonLdValid:jsonLd.every(Boolean),jsonLdCount:jsonLd.length,hasMainNav:!!document.querySelector('nav'),tables:[...document.querySelectorAll('table')].map(t=>({scrollWidth:t.scrollWidth,containerWidth:t.parentElement?.clientWidth||0})).slice(0,10)};
    });
    if(['/', '/shop/'].includes(route)&&size.name==='mobile') await page.screenshot({path:'reports/visual-health/'+route.replaceAll('/','_').replace(/^$/,'home')+'-mobile.png',fullPage:true});
+   if(data.overflow) {
+    const suspects=await page.evaluate(()=>{
+     const vw=document.documentElement.clientWidth;
+     return [...document.body.querySelectorAll('*')].map(e=>{
+      const r=e.getBoundingClientRect(),cs=getComputedStyle(e);
+      if(r.right<=vw+2||r.left>=vw||r.width<4||cs.display==='none'||cs.visibility==='hidden')return null;
+      let clipped=false,p=e.parentElement;const ancestors=[];
+      while(p&&p!==document.documentElement){
+       const style=getComputedStyle(p),box=p.getBoundingClientRect();
+       if(/hidden|clip|scroll|auto/.test(style.overflowX)&&box.right<=vw+2){clipped=true;break}
+       if(ancestors.length<4)ancestors.push((p.tagName||'')+'.'+String(p.className||'').split(' ')[0]);
+       p=p.parentElement;
+      }
+      if(clipped||cs.position==='fixed'||String(e.className||'').includes('drawer')||String(e.className||'').includes('shimmer'))return null;
+      return {tag:e.tagName,cls:String(e.className||'').slice(0,80),id:e.id||'',right:Math.round(r.right),left:Math.round(r.left),width:Math.round(r.width),overflowX:cs.overflowX,position:cs.position,ancestors};
+     }).filter(Boolean).sort((a,b)=>b.right-a.right).slice(0,35)
+    });
+    console.log('MOBILE_OVERFLOW_SUSPECTS',JSON.stringify({route,size:size.name,viewport:data.viewport,scrollWidth:data.scrollWidth,suspects}));
+   }
    const imageStatus=await page.evaluate(async (imgs)=>Promise.all(imgs.map(async i=>{try{const r=await fetch(i.src,{method:'HEAD',cache:'no-store'});return {src:i.src,status:r.status}}catch(e){return {src:i.src,error:String(e)}}})),data.missingImages);
    results.push({route,size:size.name,status,...data,imageStatus,jsErrors});
   }catch(e){error=String(e.message||e);results.push({route,size:size.name,status,error,jsErrors})}
