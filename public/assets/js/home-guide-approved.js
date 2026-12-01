@@ -16,9 +16,6 @@
     });
     if(fromClick){
      window.history.replaceState(null,'','#'+id);
-     // Keep reader near the guide; don't jump to a stale, formerly long article offset.
-     const rect=root.getBoundingClientRect();
-     if(rect.top<0||rect.top>window.innerHeight*.6)root.scrollIntoView({behavior:'smooth',block:'start'});
     }
    }
    links.forEach(link=>link.addEventListener('click',event=>{
@@ -40,37 +37,6 @@
      if(link&&nav.contains(link))select(link.getAttribute('href').slice(1),false);
     });
    });
-   // Section-wide wheel switching. Long content scrolls normally inside the article panel.
-   // At the content boundary a further wheel gesture opens the next or previous topic.
-   let lastWheelAt=0;
-   let wheelAccum=0;
-   let lastWheelDirection=0;
-   const panel=root.querySelector('.us6-guide-main');
-   root.addEventListener('wheel',event=>{
-    if(event.ctrlKey||Math.abs(event.deltaY)<2||!panel)return;
-    if(event.target.closest('button,input,textarea,select'))return;
-    const rect=root.getBoundingClientRect();
-    if(rect.bottom<window.innerHeight*.1||rect.top>window.innerHeight*.9)return;
-    const direction=event.deltaY>0?1:-1;
-    const active=articles.findIndex(article=>!article.hidden);
-    const next=active+direction;
-    if(next<0||next>=articles.length)return;
-    const overNav=!!event.target.closest('.us6-guide-nav,.us6-guide-rail');
-    const panelScrollable=panel.scrollHeight>panel.clientHeight+3;
-    const hasMore=direction>0?panel.scrollTop+panel.clientHeight<panel.scrollHeight-3:panel.scrollTop>3;
-    // Reading the full long-form article takes priority when scrolling over its body.
-    if(!overNav&&panelScrollable&&hasMore)return;
-    event.preventDefault();
-    const now=performance.now();
-    if(direction!==lastWheelDirection){wheelAccum=0;lastWheelDirection=direction;}
-    wheelAccum+=Math.abs(event.deltaY);
-    if(now-lastWheelAt<350)return;
-    if(wheelAccum<24)return;
-    wheelAccum=0;
-    lastWheelAt=now;
-    select(articles[next].id,false);
-    panel.scrollTop=direction>0?0:panel.scrollHeight;
-   },{passive:false});
    // Support arrow keys on the navigation, without altering standard document scroll.
    links.forEach(link=>link.addEventListener('keydown',event=>{
     if(event.key!=='ArrowDown'&&event.key!=='ArrowUp')return;
