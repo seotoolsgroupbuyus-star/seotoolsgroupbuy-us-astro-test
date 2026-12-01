@@ -1,7 +1,7 @@
 import { chromium } from 'playwright';
 import { mkdirSync, writeFileSync } from 'node:fs';
 const base='https://seotoolsgroupbuy.us';
-const routes=['/','/shop/','/single-tools-list/','/jasper-ai/','/mangools/'];
+const routes=['/ahrefs/'];
 const sizes=[{name:'mobile',width:390,height:844},{name:'small-mobile',width:320,height:720},{name:'desktop',width:1440,height:900}];
 mkdirSync('reports/visual-health',{recursive:true});
 const browser=await chromium.launch({headless:true});
@@ -62,6 +62,9 @@ for(const size of sizes) {
     console.log('MOBILE_OVERFLOW_DIAGNOSTICS',JSON.stringify({route,size:size.name,...detail}));
     console.log('MOBILE_OVERFLOW_SUSPECTS',JSON.stringify({route,size:size.name,viewport:data.viewport,scrollWidth:data.scrollWidth,suspects}));
    }
+   const ahrefsLogo=await page.evaluate(()=>{const img=document.querySelector('.stgb-product-detail__logo-img');if(!img)return null;const style=getComputedStyle(img);return {src:img.currentSrc,objectFit:style.objectFit,objectPosition:style.objectPosition,width:Math.round(img.getBoundingClientRect().width),height:Math.round(img.getBoundingClientRect().height),naturalWidth:img.naturalWidth,naturalHeight:img.naturalHeight,inline:img.getAttribute('style')}});
+   if(ahrefsLogo)console.log('AHREFS_LOGO_COMPUTED',JSON.stringify({route,size:size.name,...ahrefsLogo}));
+   if(size.name==='desktop')await page.screenshot({path:'reports/visual-health/ahrefs-after-fix-desktop.png',fullPage:false});
    const imageStatus=await page.evaluate(async (imgs)=>Promise.all(imgs.map(async i=>{try{const r=await fetch(i.src,{method:'HEAD',cache:'no-store'});return {src:i.src,status:r.status}}catch(e){return {src:i.src,error:String(e)}}})),data.missingImages);
    results.push({route,size:size.name,status,...data,imageStatus,jsErrors});
   }catch(e){error=String(e.message||e);results.push({route,size:size.name,status,error,jsErrors})}
