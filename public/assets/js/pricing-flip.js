@@ -19,14 +19,13 @@
      function setFlip(open){
        const already=wrap.classList.contains('is-flipped');
        if(open===already && !running)return;
-       const from=running ? parseFloat(getComputedStyle(inner).transform.split(',').at(-2)) : null;
        // Canceling old animation allows reversing direction mid-turn.
        if(running){running.cancel();running=null;}
        const computed=getComputedStyle(inner).transform;
        let currentAngle=already?180:0;
        if(computed && computed!=='none'){
          const match=computed.match(/^matrix3d\((.+)\)$/);
-         if(match){const vals=match[1].split(',').map(Number);currentAngle=Math.atan2(vals[8],vals[0])*180/Math.PI;}
+         if(match){const vals=match[1].split(',').map(Number);currentAngle=Math.atan2(-vals[8],vals[0])*180/Math.PI;}
          else {const m=computed.match(/^matrix\((.+)\)$/);if(m){const vals=m[1].split(',').map(Number);currentAngle=Math.atan2(vals[2],vals[0])*180/Math.PI;}}
        }
        const destination=open?180:0;
