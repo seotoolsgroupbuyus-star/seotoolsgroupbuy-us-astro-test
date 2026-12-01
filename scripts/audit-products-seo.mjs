@@ -57,5 +57,9 @@ const summary={counts:{...result.counts,thin:result.thinProducts.length,editorMa
 fs.mkdirSync(path.join(root,'audit-output'),{recursive:true});
 fs.writeFileSync(path.join(root,'audit-output','products-seo.json'),JSON.stringify(summary,null,2)+'\n');
 console.log(JSON.stringify(summary.counts,null,2));
+console.log('P1_BY_TYPE',JSON.stringify(Object.fromEntries([...new Set(result.p1.map(x=>x.code))].map(code=>[code,result.p1.filter(x=>x.code===code).length]))));
+console.log('REVIEW_BY_TYPE',JSON.stringify(Object.fromEntries([...new Set(result.review.map(x=>x.code))].map(code=>[code,result.review.filter(x=>x.code===code).length]))));
+console.log('EDITOR_MARKUP_FILES',JSON.stringify(result.htmlCleanup));
+console.log('THIN_CONTENT_FIRST_30',JSON.stringify(result.thinProducts.sort((a,b)=>a.words-b.words).slice(0,30)));
 for(const x of result.p0.slice(0,60))console.log('P0',x.code,x.source,x.details);
 if(process.argv.includes('--strict')&&result.p0.length)process.exitCode=1;
