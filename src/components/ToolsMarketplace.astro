@@ -1,11 +1,20 @@
 ---
-import {load,url} from '../lib/content.js';
+import {load,url,home} from '../lib/content.js';
 import labels from '../lib/site-default-copy.json';
 import chatSettings from '../../content/settings/chat-widget.json';
 const supportWhatsApp=chatSettings.options.find(o=>o.key==='wa')?.href||'/contact/';
 import {productPrice,formatProductPrice,productCategories,productCategoryName} from '../lib/catalog.js';
 import {productLogoData} from '../lib/legacy-render.js';
-const products=load('products').sort((a,b)=>a.title.localeCompare(b.title));
+// Keep the 36 homepage featured tools in precisely the same order in /shop/
+ // and /single-tools-list/. The remaining catalog follows alphabetically.
+const homepageAliases={'midjourney-group-buy':'midjourney','gamma-ai-group-buy':'gamma-ai','elevenlabs-group-buy':'elevenlabs','vidiq-group-buy':'vidiq'};
+const homepageSlugs=[...String(home()?.content||'').matchAll(/<a href="\/([^"/?#]+)" class="s2-tools__card">/g)]
+  .map(match=>homepageAliases[match[1]]||match[1]);
+const homepageRank=new Map(homepageSlugs.map((slug,index)=>[slug,index]));
+const products=load('products').sort((a,b)=>
+  (homepageRank.get(a.slug)??Number.MAX_SAFE_INTEGER)-(homepageRank.get(b.slug)??Number.MAX_SAFE_INTEGER)
+  || a.title.localeCompare(b.title,'en',{sensitivity:'base'})
+);
 const tabs=[[labels.tools_tab_all,'all'],[labels.tools_tab_seo,'seo'],[labels.tools_tab_content,'content'],[labels.tools_tab_amazon,'amazon'],[labels.tools_tab_design,'design'],[labels.tools_tab_ai,'ai']];
 const tab=p=>{
   let cats=String(productCategories(p)[0]||'').toLowerCase(),name=String(p.title||'').toLowerCase();
