@@ -1,0 +1,27 @@
+name: Live deployment and redirect smoke
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/live-deployment-smoke.mjs
+      - .github/workflows/live-deployment-smoke.yml
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check actual production redirects and SEO endpoints
+        run: node scripts/live-deployment-smoke.mjs
+      - name: Save deployment smoke report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-deployment-smoke-results
+          path: reports/live-deployment-smoke.json
+          if-no-files-found: warn
