@@ -1,0 +1,24 @@
+name: Phase 2 topical inventory audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/phase2-topical-inventory.mjs
+      - .github/workflows/phase2-topical-inventory.yml
+permissions:
+  contents: read
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Analyze published product categories and topical radius
+        run: node scripts/phase2-topical-inventory.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase2-topical-inventory
+          path: reports/phase2-step2-topical-inventory.json
