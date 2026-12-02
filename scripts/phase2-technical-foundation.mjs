@@ -25,7 +25,15 @@ for(const file of htmlFiles){
  const schemas=[...h.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)].map(x=>{try{return JSON.parse(x[1])}catch{return null}});
  const types=schemas.flatMap(x=>x?Array.isArray(x)?x.map(y=>y['@type']):[x['@type']]:[]);
  types.forEach(t=>{const k=String(t||'unknown');schemaTypes[k]=(schemaTypes[k]||0)+1});
- if(types.includes('BreadcrumbList'))breadcrumbPages.push(route);
+ if(types.includes('BreadcrumbList')){
+  breadcrumbPages.push(route);
+  const bread=schemas.find(x=>x?.['@type']==='BreadcrumbList');
+  const items=bread?.itemListElement||[];
+  const nav=h.includes('aria-label="Breadcrumb"');
+  const expectedLast=BASE+route;
+  if(!nav||items.length!==3||items[0]?.item!==BASE+'/'||items.at(-1)?.item!==expectedLast)
+   metaProblems.push({route,kind:'breadcrumb-ui-schema-mismatch',nav,count:items.length,last:items.at(-1)?.item});
+ }
  const indexable=!robots?.includes('noindex');
  if(indexable&&canonical!==BASE+route)metaProblems.push({route,kind:'canonical',canonical});
  if(indexable&&h1!==1)metaProblems.push({route,kind:'h1-count',count:h1});
