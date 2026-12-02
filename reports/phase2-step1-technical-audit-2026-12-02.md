@@ -42,3 +42,32 @@ No arbitrary ranking keyword, unseen GSC result, Core Web Vitals value or Google
 - Browser UX checks: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/46775622063
 - Confirmed 404 images: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/46776406339
 - Live redirect samples: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/46776999190
+
+## Follow-up: Breadcrumbs, GSC and measured performance (2026-12-02)
+
+### Breadcrumb schema — completed and verified
+- Product URL hierarchy: Home > Shop > Product. Article hierarchy: Home > Blog > Article.
+- Rendered visible navigation is emitted alongside schema; no nonexistent category paths are generated.
+- New technical build reports **186 BreadcrumbList JSON-LD pages** and **zero breadcrumb UI/schema mismatch, canonical, H1 or sitemap problems** across **205 built pages**.
+- Evidence: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/46778403084
+
+### GSC indexing — Google account-level data still needed
+- Existing GitHub/static checks verify robots, sitemap and canonical output but **do not reveal actual indexed/not-indexed counts or Google's Crawled/Discovered statuses**.
+- An SEO account connector was requested and user connected it, but this session has not received an actionable Search Console indexing export/result for this property. Do not state a percentage indexed or an absence of indexing problems.
+- Need GSC Page Indexing report (at least indexed count, reason-by-reason exclusions, relevant exact URLs) associated with https://seotoolsgroupbuy.us/.
+
+### Core Web Vitals — lab measurements obtained; field INP pending
+- PageSpeed Insights API yielded 429 daily quota exceeded on both tested URLs (mobile/desktop); **no Google field CrUX readings** from API.
+- Independent Lighthouse lab audit succeeded for 4 configurations:
+  - Homepage mobile: performance 92/100; LCP 1842 ms; CLS 0; TBT 298 ms.
+  - Homepage desktop: performance 100/100; LCP 660 ms; CLS 0.0032; TBT 0 ms.
+  - Ahrefs mobile: performance 94/100; LCP 2920 ms; CLS 0; TBT 0 ms.
+  - Ahrefs desktop: performance 99/100; LCP 861 ms; CLS 0.0229; TBT 0 ms.
+- **Lighthouse does not measure real-user INP**. No INP value is asserted; requires GSC CWV / CrUX field source.
+- Note Ahrefs 2.92 sec mobile lab LCP is slower than 2.5 sec target; perform element-specific LCP audit before changing hero image/layout. Run-to-run lab variance exists.
+- Evidence: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/46778157838
+
+### Protected areas
+The breadcrumb change does not edit pricing, purchase destinations, product content, live status monitoring or previously-deferred missing images. Product/blog breadcrumb visual row is new but narrow and scoped.
+
+**Status: Breadcrumb schema completed, Lighthouse lab data completed. Search Console indexing and real-user INP still pending reliable connected site data.**
