@@ -16,11 +16,6 @@
       "domain": "product_cat"
     },
     {
-      "name": "ebay tools",
-      "slug": "ebay-tools",
-      "domain": "product_cat"
-    },
-    {
       "name": "Ecom tools",
       "slug": "ecom-tools",
       "domain": "product_cat"
