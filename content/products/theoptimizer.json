@@ -16,13 +16,18 @@
       "domain": "product_type"
     },
     {
-      "name": "SEO TOOLS",
-      "slug": "seo-tools",
+      "name": "AdSpy Tools",
+      "slug": "adspy-tools",
+      "domain": "product_cat"
+    },
+    {
+      "name": "Marketing tools",
+      "slug": "marketing-tools",
       "domain": "product_cat"
     }
   ],
-  "seoTitle": "TheOptimizer Group Buy - Improve Website Performance",
-  "seoDescription": "Boost your website’s SEO and performance with TheOptimizer. Join our group buy and gain access to this all-in-one optimization tool for faster load times, higher rankings, and improved user experience.",
+  "seoTitle": "TheOptimizer Group Buy – Paid Ads Automation Platform",
+  "seoDescription": "Learn how TheOptimizer manages ad campaigns across Meta, Google Ads and native networks with automated rules. Check account integrations and access.",
   "focusKeyword": "TheOptimizer Group Buy",
   "price": "4.99",
   "regularPrice": "10",
