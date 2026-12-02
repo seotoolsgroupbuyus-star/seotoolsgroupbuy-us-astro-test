@@ -1,0 +1,24 @@
+name: Phase 2 cannibalization intent inventory
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/phase2-cannibalization-inventory.mjs
+      - .github/workflows/phase2-cannibalization-inventory.yml
+permissions:
+  contents: read
+jobs:
+  intent-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Audit title and intent overlap without site edits
+        run: node scripts/phase2-cannibalization-inventory.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase2-step3-overlap-inventory
+          path: reports/phase2-step3-overlap-inventory.json
