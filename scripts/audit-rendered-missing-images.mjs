@@ -37,6 +37,7 @@ for(let i=0;i<entries.length;i+=concurrency){
   try {
    const response=await fetch(BASE+entry.url,{method:'HEAD',signal:AbortSignal.timeout(12000),redirect:'follow'});
    entry.httpStatus=response.status;
+   try {const original=await fetch('https://app.seotoolsgroupbuy.us'+entry.url,{method:'HEAD',signal:AbortSignal.timeout(10000),redirect:'follow'});entry.originSourceStatus=original.status;entry.originSourceType=original.headers.get('content-type')}catch(e){entry.originSourceError=String(e)}
   }catch(e){entry.httpStatus=null;entry.error=String(e)}
  }));
 }
@@ -47,9 +48,10 @@ const report={
  confirmed404:entries.filter(x=>x.httpStatus===404).length,
  networkUnverified:entries.filter(x=>!x.httpStatus).length,
  exactNameRecoverable:entries.filter(x=>x.exactNameCandidates.length===1).length,
+ sourceHostAvailable:entries.filter(x=>x.originSourceStatus===200).length,
  entries
 };
 fs.mkdirSync(path.join(ROOT,'reports'),{recursive:true});
 fs.writeFileSync(path.join(ROOT,'reports','rendered-missing-images.json'),JSON.stringify(report,null,2)+'\n');
-console.log('RENDERED_MISSING_MEDIA_SUMMARY='+JSON.stringify({pages:report.pageCount,missingImageURLs:report.missingImageURLCount,confirmed404:report.confirmed404,networkUnverified:report.networkUnverified,exactNameRecoverable:report.exactNameRecoverable}));
+console.log('RENDERED_MISSING_MEDIA_SUMMARY='+JSON.stringify({pages:report.pageCount,missingImageURLs:report.missingImageURLCount,confirmed404:report.confirmed404,networkUnverified:report.networkUnverified,exactNameRecoverable:report.exactNameRecoverable,sourceHostAvailable:report.sourceHostAvailable}));
 console.log('RENDERED_MISSING_MEDIA_ITEMS='+JSON.stringify(entries));
