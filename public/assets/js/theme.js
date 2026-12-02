@@ -21,11 +21,25 @@
 
   if (toggle) {
     toggle.addEventListener('click', function () {
-      setDrawer(!drawer.classList.contains('is-open'));
+      var opening = !drawer.classList.contains('is-open');
+      setDrawer(opening);
+      if (opening && closeBtn) closeBtn.focus();
     });
   }
-  if (backdrop) backdrop.addEventListener('click', function () { setDrawer(false); });
-  if (closeBtn) closeBtn.addEventListener('click', function () { setDrawer(false); });
+  if (backdrop) backdrop.addEventListener('click', function () {
+    setDrawer(false);
+    if (toggle) toggle.focus();
+  });
+  if (closeBtn) closeBtn.addEventListener('click', function () {
+    setDrawer(false);
+    if (toggle) toggle.focus();
+  });
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && drawer && drawer.classList.contains('is-open')) {
+      setDrawer(false);
+      if (toggle) toggle.focus();
+    }
+  });
 
   drawer && drawer.querySelectorAll('.stgb-mobile-drawer__links a, .stgb-mobile-drawer__topbar a, .stgb-mobile-drawer__cta a').forEach(function (link) {
     link.addEventListener('click', function () { setDrawer(false); });
