@@ -1,0 +1,29 @@
+name: Rendered legacy image 404 audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/audit-rendered-missing-images.mjs
+      - .github/workflows/rendered-missing-images.yml
+permissions:
+  contents: read
+jobs:
+  image-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - name: Validate actual live missing image HTTP statuses
+        run: node scripts/audit-rendered-missing-images.mjs
+      - name: Save exact affected pages and image URL findings
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rendered-missing-image-audit
+          path: reports/rendered-missing-images.json
+          if-no-files-found: warn
