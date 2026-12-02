@@ -53,3 +53,35 @@ Title similarity pairs include /ecomhunt/ vs /pexda/, /lumen5/ vs /pictory/, /ke
 ## Artifacts
 - GitHub run: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/46779498249
 - Full 13-pair list: reports/phase2-step3-overlap-inventory.json (GitHub Actions artifact)
+
+## Follow-up: Direct product and template verification (2026-12-02)
+
+The owner requested to personally inspect and verify the three highest-priority candidates. The following findings are derived from the current GitHub source at this date, with live marketplace page HTML separately confirmed.
+
+### 1) /get-stencil/ versus /stencil/ — confirmed same underlying named software, possible duplicate offer
+
+**Facts:** Both titles refer to Stencil/Get Stencil, the online graphical design editor. Both records have salePrice=4.99, regularPrice=10, price=4.99, buttonText="Order Now", externalUrl="https://seotoolsgroupbuy.us/contact/". /get-stencil/ contains roughly 2,142 content characters and /stencil/ only 139; different featured images and some category assignments exist. Current public vendor identity matches GetStencil/Stencil (https://getstencil.com/blog/how-to-rebrand/).
+
+**Conclusion:** Two published product listings for the same software with indistinguishable offer fields; likely duplicated product search intent. They have not been proven to provide separate access modes or packages. **Suggested primary for a future consolidation review: /get-stencil/** because it is the more detailed listing, but **this is not an instruction to 301, canonicalize or remove /stencil/** until backlinks, GSC performance and incoming links are considered. Prices and purchase behavior must stay unchanged.
+
+### 2) /shop/ versus /single-tools-list/ — exact rendering duplicate confirmed
+
+**Facts:** src/pages/[...slug].astro uses isShop=['shop','single-tools-list','tools'] and renders the same <ToolsMarketplace /> for both. The file src/components/ToolsMarketplace.astro supplies the same products, ordering, filters, cards, descriptions and UI. Both live pages show the same "Access Every Premium Tool From One Dashboard" H1 and listing text, despite different SEO title/description values. Both navigation links are exposed in the shared header, and both are included as separate published pages in sitemap.
+
+**Conclusion:** Actual page body and user journey duplicate. **Recommendation for future owner decision:** treat /shop/ as main marketplace and /single-tools-list/ as an alternate navigation entry only after GSC/backlink evaluation. A 301 or canonical would affect existing working menu destinations; do not change automatically. Avoid inventing differentiating content while content rewrites are on hold.
+
+### 3) /content-and-writing/ — not proven duplicate of other vendor software
+
+**Facts:** Record's title is generic "Content and Writing", content field is only "<p>Content and Writing</p>", sale/regular price 4.99/10, externalUrl contact, buttonText="Order Now", categories "Ai writer" and "Writing Tools", featuredImage generic SEOPTIMER image. Its title and description sound like a category/bundle, but no exact included-tools list or distinct account/service is established by record.
+
+**Conclusion:** **Listing-purpose ambiguity / thin product data**, not evidence that /content-and-writing/ is the same product as /ai-content-labs/ or /peppercontent/. The business must confirm whether this is a real bundle/service before any category conversion, product deletion or redirect. Content remains on hold.
+
+### Action classification
+
+| Case | Factual outcome | Safe action now | Change blocked pending |
+| --- | --- | --- | --- |
+| Get Stencil / Stencil | Same named software, matching price/contact fields | Note /get-stencil/ as candidate primary for future decision | GSC page-level performance/backlinks and business product offer confirmation |
+| Shop / Single Tools List | Same rendered marketplace; separate indexed URLs | Flag exact rendered duplication; preserve URLs | GSC/backlink checks and owner decision on canonical/301 |
+| Content and Writing | No described distinct tool/offer; not proven same as other writing vendors | Flag listing identity for owner review | Business confirmation / content authorization |
+
+**No production site content, product record, link, prices, Buy Now, canonical, redirect or index setting was modified in this verification.**
