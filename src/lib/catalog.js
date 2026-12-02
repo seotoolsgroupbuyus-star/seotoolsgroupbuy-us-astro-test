@@ -35,7 +35,7 @@ export const postCategoryTags = p => [
  * unavailable in imported JSON, so first imported product_cat is the best mapping. */
 export function relatedProducts(current,products,limit=4) {
   const cs=productCategories(current);
-  const others=products.filter(p=>p.slug!==current.slug && p.slug && p.title && p.status==='publish');
+  const others=products.filter(p=>p.slug!==current.slug && p.slug && p.title && p.status==='publish' && p.stockStatus!=='outofstock');
   const alphabetical=[...others].sort((a,b)=>a.title.localeCompare(b.title,'en',{sensitivity:'base'}));
   const newest=[...others].sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
   const selected=[];
