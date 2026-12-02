@@ -57,9 +57,9 @@ export function upgradeHomeGuide(markup){
  for(const section of conciseSections){
    const expected='<h2 class="s4-content__h2">'+section.heading+'</h2>';
    if(!blocks[section.index].includes(expected))throw new Error('Unexpected guide section at '+section.index);
-   const match=blocks[section.index].match(/^([\\s\\S]*?<h2 class="s4-content__h2">[\\s\\S]*?<\\/h2>)[\\s\\S]*$/);
+   const match=blocks[section.index].match(/^([\s\S]*?<h2 class="s4-content__h2">[\s\S]*?<\/h2>)[\s\S]*$/);
    if(!match)throw new Error('Cannot find heading boundary for '+section.heading);
-   blocks[section.index]=match[1]+'\\n'+section.body+'\\n';
+   blocks[section.index]=match[1]+'\n'+section.body+'\n';
  }
  const headings=blocks.map(block=>block.match(/<h2 class="s4-content__h2">([\s\S]*?)<\/h2>/));
  if(headings.some(h=>!h))return markup;
