@@ -35,12 +35,13 @@ const anchors=new Map(), inlinks=new Map(), outbound=new Map(), broken=[];
 for(const [source,html] of pages){
   const outgoing=new Set(), entries=[];
   // Generated server-side HTML only: scripts and JS-only links are not counted.
-  for(const tag of html.match(/<a\b[^>]*>/gi)||[]){
+  for(const match of html.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)){
+    const tag=match[0];
     const href=tag.match(/\bhref\s*=\s*["']([^"']*)["']/i)?.[1];
     if(!href)continue;
     const target=normalize(href,source);
     if(!target||ignoredPrefixes.some(x=>target.startsWith(x)))continue;
-    const title=tag.replace(/<[^>]*>/g,' ').trim();
+    const title=match[1].replace(/<[^>]*>/g,' ').replace(/&(?:amp|nbsp);/gi,' ').replace(/\s+/g,' ').trim();
     outgoing.add(target);
     entries.push({target,anchor:title,href});
     if(targets.has(target)){
