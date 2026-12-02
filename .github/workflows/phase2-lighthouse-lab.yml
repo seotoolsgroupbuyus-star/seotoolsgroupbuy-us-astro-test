@@ -1,0 +1,30 @@
+name: Phase 2 Lighthouse lab CWV
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/phase2-lighthouse-lab.mjs
+      - .github/workflows/phase2-lighthouse-lab.yml
+permissions:
+  contents: read
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm install --no-save --package-lock=false lighthouse
+      - name: Measure mobile and desktop lab LCP and CLS
+        run: node scripts/phase2-lighthouse-lab.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: phase2-lighthouse-lab-results
+          path: |
+            reports/phase2-lighthouse-lab.json
+            reports/lighthouse/*.json
+          if-no-files-found: warn
