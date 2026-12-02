@@ -1,0 +1,22 @@
+import fs from 'node:fs';
+import path from 'node:path';
+const root=process.cwd();
+const read=g=>fs.readdirSync(path.join(root,'content',g)).filter(n=>n.endsWith('.json')).map(n=>({...JSON.parse(fs.readFileSync(path.join(root,'content',g,n),'utf8')),_group:g})).filter(x=>x.status==='publish');
+const products=read('products'),posts=read('posts'),pages=read('pages');
+const home=pages.find(x=>x.slug==='home');
+const categoryMap=new Map();
+const categories=p=>Array.isArray(p.categories)?p.categories.filter(c=>c?.domain==='product_cat'&&c.slug&&!['uncategorized','default'].includes(c.slug)).map(c=>({slug:c.slug,name:c.name})):[];
+for(const p of products){let cc=categories(p);if(!cc.length)cc=[{slug:'unclassified',name:'Unclassified'}];for(const c of cc){if(!categoryMap.has(c.slug))categoryMap.set(c.slug,{name:c.name,slug:c.slug,count:0,examples:[],urls:[]});const entry=categoryMap.get(c.slug);entry.count++;entry.urls.push('/'+p.slug+'/');if(entry.examples.length<12)entry.examples.push(p.title)}}
+const flat=[...categoryMap.values()].sort((a,b)=>b.count-a.count);
+const text=s=>String(s||'').replace(/<[^>]*>/g,' ').replace(/&[a-z]+;/gi,' ').replace(/\s+/g,' ').trim();
+const h2=[...String(home?.content||'').matchAll(/<h[1-3][^>]*>([\s\S]*?)<\/h[1-3]>/gi)].map(m=>text(m[1])).filter(Boolean);
+const support=posts.map(p=>({slug:p.slug,title:p.title,categories:(p.categories||[]).filter(c=>c.domain==='category').map(c=>c.name)}));
+const otherPages=pages.filter(p=>p.slug!=='home').map(p=>({slug:p.slug,title:p.title}));
+const possibleRadius=products.filter(p=>/\b(netflix|crunchyroll|skillshare|udemy|coursera|streaming|disney|spotify|entertainment|movie|movies)\b/i.test([p.slug,p.title,...categories(p).map(c=>c.name)].join(' '))).map(p=>({slug:p.slug,title:p.title,actualCategories:categories(p).map(c=>c.name),action:'manual keep/re-categorize/prune review only'}));
+const report={asOf:new Date().toISOString(),counts:{products:products.length,posts:posts.length,pages:pages.length,categories:flat.length},sourceContext:{homeTitle:home?.seoTitle,heroHeadline:h2[0]||'',firstHeadingSections:h2.slice(0,22),homeSeoDescription:home?.seoDescription},categoryInventory:flat,posts:support,otherPages,possibleTopicalRadius:possibleRadius,limitations:['Category grouping uses existing product_cat records, not observed search demand','Out-of-focus candidates are for owner review: do not auto-delete or redirect any URL','No content, price, metadata or live URLs changed']};
+fs.mkdirSync(path.join(root,'reports'),{recursive:true});
+fs.writeFileSync('reports/phase2-step2-topical-inventory.json',JSON.stringify(report,null,2)+'\n');
+console.log('PHASE2_STEP2_SUMMARY',JSON.stringify(report.counts));
+console.log('PHASE2_STEP2_CATEGORIES',JSON.stringify(flat.map(x=>({slug:x.slug,name:x.name,count:x.count,examples:x.examples.slice(0,5)}))));
+console.log('PHASE2_STEP2_RADIUS',JSON.stringify(possibleRadius));
+console.log('PHASE2_STEP2_POSTS',JSON.stringify(support));
