@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - scripts/ux-functional-smoke.mjs
+      - public/assets/js/home-catalog.js
       - .github/workflows/ux-functional-smoke.yml
 permissions:
   contents: read
