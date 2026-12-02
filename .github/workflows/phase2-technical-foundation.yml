@@ -4,6 +4,9 @@ on:
   push:
     paths:
       - scripts/phase2-technical-foundation.mjs
+      - src/lib/seo-schema.js
+      - src/pages/[...slug].astro
+      - public/assets/css/static-fixes.css
       - .github/workflows/phase2-technical-foundation.yml
 permissions:
   contents: read
