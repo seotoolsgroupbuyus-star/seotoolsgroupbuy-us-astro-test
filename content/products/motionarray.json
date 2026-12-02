@@ -16,13 +16,18 @@
       "domain": "product_type"
     },
     {
-      "name": "SEO TOOLS",
-      "slug": "seo-tools",
+      "name": "Videos tools",
+      "slug": "videos-tools",
+      "domain": "product_cat"
+    },
+    {
+      "name": "Graphic Stock tools",
+      "slug": "graphic-stock-tools",
       "domain": "product_cat"
     }
   ],
-  "seoTitle": "MotionArray Group Buy | Premium Templates at Shared Costs",
-  "seoDescription": "Access MotionArray’s templates, stock videos, and more at a shared price. Perfect for video creators and designers. Join today!",
+  "seoTitle": "Motion Array Group Buy – Video Templates and Stock Assets",
+  "seoDescription": "Explore Motion Array video templates, motion graphics, footage, audio and editing presets. Check compatible software, downloads and usage licenses.",
   "focusKeyword": "MotionArray Group Buy",
   "price": "4.99",
   "regularPrice": "10",
