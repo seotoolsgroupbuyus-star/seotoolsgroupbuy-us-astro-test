@@ -1,0 +1,30 @@
+name: UX functional smoke checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/ux-functional-smoke.mjs
+      - .github/workflows/ux-functional-smoke.yml
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install chromium --with-deps
+      - name: Test homepage, shop and mobile interactions
+        run: node scripts/ux-functional-smoke.mjs
+      - name: Archive UI results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ux-functional-smoke-results
+          path: reports/ux-functional-check.json
+          if-no-files-found: warn
