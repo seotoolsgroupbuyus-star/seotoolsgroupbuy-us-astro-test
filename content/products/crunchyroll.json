@@ -21,18 +21,13 @@
       "domain": "product_type"
     },
     {
-      "name": "keyword tools",
-      "slug": "keyword-tools",
-      "domain": "product_cat"
-    },
-    {
       "name": "Streaming",
       "slug": "streaming",
       "domain": "product_cat"
     }
   ],
-  "seoTitle": "Crunchyroll Group Buy - Watch Anime for Less",
-  "seoDescription": "Enjoy unlimited anime streaming with Crunchyroll Group Buy. Get access to premium shows and exclusive content at a discounted price.",
+  "seoTitle": "Crunchyroll Group Buy – Anime Streaming and Access",
+  "seoDescription": "Explore Crunchyroll anime streaming, regional availability, supported devices and account access conditions. Check the viewing options before subscribing.",
   "focusKeyword": "Crunchyroll Group Buy",
   "price": "4.99",
   "regularPrice": "10",
