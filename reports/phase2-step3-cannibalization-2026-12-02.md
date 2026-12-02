@@ -85,3 +85,19 @@ The owner requested to personally inspect and verify the three highest-priority 
 | Content and Writing | No described distinct tool/offer; not proven same as other writing vendors | Flag listing identity for owner review | Business confirmation / content authorization |
 
 **No production site content, product record, link, prices, Buy Now, canonical, redirect or index setting was modified in this verification.**
+
+## Applied safe consolidations — 2026-12-02 (owner requested corrections)
+
+After direct source comparison and owner authorization, two verified duplicate user journeys were consolidated with **real HTTP 301 redirects**:
+
+1. **/stencil/ → /get-stencil/**. Both product records represented the same Stencil service and identical price/contact/order fields. /get-stencil/ has the complete existing content, which was not rewritten. Original /stencil/ JSON is preserved with status **draft**, not deleted.
+2. **/single-tools-list/ → /shop/**. Both published URLs were rendering the same ToolsMarketplace component and identical catalog. Original Single Tools List JSON is preserved as **draft**; header **TOOLS LIST** continues to work and now targets /shop/. Shop UI and purchase destinations are unchanged.
+
+- The static redirect generator and committed `public/_redirects` match byte-for-byte; updated redirect inventory contains **324** rules.
+- Astro build, SEO verification and redirect map parity workflow: successful.
+- Live browser/HTTP check confirmed both legacy URLs now return **301** to the intended primary destinations, not 200 or meta refresh.
+- Live smoke run completed **14/14 passed, 0 failed**, after a first attempt occurred before live deployment finished: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/46780636832
+- /content-and-writing/ remains unchanged because the real underlying bundle/access identity is not verified.
+- No prices, Buy Now URLs, account login, live monitoring, product content, image records or support policy were modified.
+
+**Applied status: two confirmed duplicates safely consolidated; one unclear offering left for business verification.** Actual GSC indexing state and external backlink transfer results are not yet independently verified.
