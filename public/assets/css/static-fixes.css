@@ -57,3 +57,10 @@
 .stgb-product-detail--ahrefs .stgb-product-detail__logo-img {
   object-fit: contain;
 }
+
+/* Accessible breadcrumbs match product/blog JSON-LD; do not disturb the hero layout. */
+.stgb-semantic-breadcrumb{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem;max-width:1160px;margin:0 auto;padding:12px 22px 0;font-size:.78rem;line-height:1.5;color:#64748b}
+.stgb-semantic-breadcrumb a{color:#2563eb;text-decoration:none}
+.stgb-semantic-breadcrumb a:hover{text-decoration:underline}
+.stgb-semantic-breadcrumb [aria-current="page"]{min-width:0;overflow-wrap:anywhere}
+@media(max-width:720px){.stgb-semantic-breadcrumb{padding:10px 15px 0;font-size:.74rem}}
