@@ -16,11 +16,6 @@
       "domain": "product_type"
     },
     {
-      "name": "AdSpy Tools",
-      "slug": "adspy-tools",
-      "domain": "product_cat"
-    },
-    {
       "name": "Marketing tools",
       "slug": "marketing-tools",
       "domain": "product_cat"
