@@ -8,7 +8,9 @@ const tests=[
 {from:'/screaming-frog',to:'/screaming-frog-group-buy/'},
 {from:'/blog/',to:'/category/seo-tools-blog/'},
 {from:'/product-tag/buy-cheap-ahrefs/',to:'/ahrefs/'},
-{from:'/product/ahref-group-buy/',to:'/ahrefs/'}
+{from:'/product/ahref-group-buy/',to:'/ahrefs/'},
+{from:'/stencil/',to:'/get-stencil/'},
+{from:'/single-tools-list/',to:'/shop/'}
 ];
 const outcome=[];
 async function probe(name,url,verify){
