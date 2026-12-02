@@ -34,6 +34,33 @@ export function upgradeHomeGuide(markup){
  for(let i=0;i<6;i++)for(const [oldText,newText] of legacyCorrections){
    if(blocks[i].includes(oldText))blocks[i]=blocks[i].replace(oldText,newText);
  }
+
+ // Keep the original SEO headings and section order. Edit only these three
+ // repeated guide sections. The checklist, pricing cards and links are untouched.
+ const conciseSections=[
+   {
+     index:2,
+     heading:'Why Join Group Buy SEO Tools?',
+     body:'<ol class="s4-content__ol"><li>Group buy SEO tools let you explore several applications through a package rather than buying a separate subscription for every platform.</li><li>You can use the tools included in your plan for tasks such as keyword research and backlink checks. Some packages also include tools for content and competitor research.</li><li>Before you buy a plan check which tools are included and what kind of access they provide. Pick the package that fits your everyday work.</li></ol>'
+   },
+   {
+     index:3,
+     heading:'What Makes SEO Tools Group Buy Outstanding',
+     body:'<p class="s4-content__p">Different projects call for different tools. A blogger may need keyword research and writing software while an SEO agency may focus more on backlinks and website audits.</p><p class="s4-content__p">If you run an online store you may also want tools for product research and competitor analysis. The available selection depends on the package you choose.</p><p class="s4-content__p">Take a look at the tools in each plan before deciding. It makes more sense to choose software you will use than to pay for features you do not need.</p>'
+   },
+   {
+     index:5,
+     heading:'Your Trusted Partner for Reliable &amp; Premium SEO Tools',
+     body:'<p class="s4-content__p">At SEOToolsGroupBuy.us you can compare the available packages and see which tools are listed before placing an order.</p><h3>Why Choose Our SEO Tools Group Buy Service?</h3><p class="s4-content__p">Each tool may have its own access conditions and feature limits. Check the plan details first. If anything is unclear you can contact support before buying.</p><p class="s4-content__p">It is also worth checking the billing period and renewal terms so you know what to expect.</p><h3>Premium Tools and Reliable Support</h3><p class="s4-content__p">Review the support options and account requirements for the package you want. This can help you avoid choosing a plan that does not suit your needs.</p>'
+   }
+ ];
+ for(const section of conciseSections){
+   const expected='<h2 class="s4-content__h2">'+section.heading+'</h2>';
+   if(!blocks[section.index].includes(expected))throw new Error('Unexpected guide section at '+section.index);
+   const match=blocks[section.index].match(/^([\\s\\S]*?<h2 class="s4-content__h2">[\\s\\S]*?<\\/h2>)[\\s\\S]*$/);
+   if(!match)throw new Error('Cannot find heading boundary for '+section.heading);
+   blocks[section.index]=match[1]+'\\n'+section.body+'\\n';
+ }
  const headings=blocks.map(block=>block.match(/<h2 class="s4-content__h2">([\s\S]*?)<\/h2>/));
  if(headings.some(h=>!h))return markup;
  const linkItems=headings.map((h,i)=>'<li><a href="#us-guide-'+(i+1)+'"'+(i===0?' aria-current="true"':'')+'>'+h[1]+'</a></li>').join('');
