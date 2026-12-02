@@ -53,3 +53,22 @@ The playbook describes uploading dist/ to cPanel and protecting PHP/.htaccess. T
 - https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/46776406305
 - https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/46775622063
 - https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/46776406339
+
+## Step 5 live smoke test follow-up (2026-12-02)
+
+**Confirmed read-only live test: 12/12 passed, 0 failed.** GitHub Actions run 46776999190 used actual HTTP responses from the production domain (not only a generated _redirects file).
+
+- 5 canonical/SEO endpoints returned HTTP 200: homepage, /ahrefs/, /shop/, /sitemap.xml and /robots.txt; sitemap contained expected canonical products, robots referenced the sitemap.
+- Seven representative historical URLs returned HTTP 301 with correct Location targets:
+  - /ahrefs-group-buy/ to /ahrefs/
+  - /semrush/ to /semrush-group-buy/
+  - /canva-group-buy/ to /canva/
+  - /screaming-frog to /screaming-frog-group-buy/
+  - /blog/ to /category/seo-tools-blog/
+  - /product-tag/buy-cheap-ahrefs/ to /ahrefs/
+  - /product/ahref-group-buy/ to /ahrefs/
+- All 322 redirect rules are generated and build-verified. **Only these 7 redirects have been exercised in the live smoke test**, not the full 322-route mapping.
+- Cloudflare account-side deployment trigger, linked production worker/environment, and commit-to-live release provenance are still not directly visible in this test. Avoid reporting that verification as complete.
+- The 23 broken image URLs and deferred content issues remain open and do not affect the above pass results.
+
+Test: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/46776999190
