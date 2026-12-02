@@ -5,7 +5,10 @@ const contentEntries = [...load('products'),...load('posts'),...load('pages')];
 const entries = new Set(contentEntries.map(x=>x.slug));
 const explicit = {
   'faq':'frequently-asked-questions-faqs-for-an-seo-group-buy',
-  'tools':'single-tools-list',
+  'tools':'shop',
+  // Verified duplicate listings: old URLs remain usable via direct 301 to primary.
+  'stencil':'get-stencil',
+  'single-tools-list':'shop',
   'contact-us':'contact',
   'semrush':'semrush-group-buy',
   // Former canonical Screaming Frog URL now permanently redirects to the new slug.
