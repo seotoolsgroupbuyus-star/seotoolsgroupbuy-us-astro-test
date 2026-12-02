@@ -32,6 +32,7 @@ const sitemap=fs.existsSync(sitemapFile)?fs.readFileSync(sitemapFile,'utf8'):'';
 const indexed=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>normalize(m[1])).filter(Boolean);
 const targets=new Set(indexed.filter(p=>!blocked.has(p)));
 const anchors=new Map(), inlinks=new Map(), outbound=new Map(), broken=[];
+const selfLinks=[];
 for(const [source,html] of pages){
   const outgoing=new Set(), entries=[];
   // Generated server-side HTML only: scripts and JS-only links are not counted.
@@ -45,6 +46,8 @@ for(const [source,html] of pages){
     outgoing.add(target);
     entries.push({target,anchor:title,href});
     if(targets.has(target)){
+      // A page linking to itself must not count as a distinct inbound source.
+      if(source===target){selfLinks.push({source,target});continue;}
       if(!inlinks.has(target))inlinks.set(target,new Set());
       inlinks.get(target).add(source);
     }else if(!pages.has(target)&&!blocked.has(target)&&!/\.[a-z0-9]+$/i.test(target)){
@@ -77,14 +80,15 @@ const genericAnchors=[...anchors].flatMap(([source,list])=>list.filter(x=>generi
 const money=data.filter(x=>x.type==='catalog'||x.type==='pricing'||(x.url!=='/'&&x.type==='page'&&!x.url.includes('/category/')));
 const result={
   generatedAt:new Date().toISOString(),
-  methodology:'Production-built static HTML anchors, breadth-first homepage graph; URL directory depth is not crawl depth',
+  methodology:'Production-built static HTML anchors, unique inbound source pages excluding self-links; breadth-first homepage graph; URL directory depth is not crawl depth',
   scope:{renderedHtmlPages:pages.size,sitemapUrls:targets.size},
-  summary:{unreachableFromHomepage:data.filter(x=>x.crawlDepth===null).length,zeroInlinks:data.filter(x=>x.uniqueInlinks===0).length,oneInlink:data.filter(x=>x.uniqueInlinks===1).length,moneyDepth4Plus:money.filter(x=>x.crawlDepth>=4).length,missingRenderedPages:data.filter(x=>!x.rendered).length,possibleBrokenLocalRoutes:broken.length,genericAnchors:genericAnchors.length},
+  summary:{unreachableFromHomepage:data.filter(x=>x.crawlDepth===null).length,zeroInlinks:data.filter(x=>x.uniqueInlinks===0).length,oneInlink:data.filter(x=>x.uniqueInlinks===1).length,moneyDepth4Plus:money.filter(x=>x.crawlDepth>=4).length,missingRenderedPages:data.filter(x=>!x.rendered).length,possibleBrokenLocalRoutes:broken.length,genericAnchors:genericAnchors.length,selfLinksExcludedFromInlinks:selfLinks.length},
   unreachable:data.filter(x=>x.crawlDepth===null),
   lowInlinks:data.filter(x=>x.uniqueInlinks<=1),
   deepMoneyPages:money.filter(x=>x.crawlDepth>=4),
   missingRenderedPages:data.filter(x=>!x.rendered),
   genericAnchors:genericAnchors.slice(0,500),
+  selfLinks:selfLinks.slice(0,500),
   possibleBrokenLocalRoutes:broken.slice(0,500),
   pages:data
 };
