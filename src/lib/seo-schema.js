@@ -46,3 +46,20 @@ export function itemListSchema(products,slug='shop',name='Browse Tools'){
  }));
  return {'@context':'https://schema.org','@type':'ItemList',name,url:absolute('/'+slug+'/'),numberOfItems:items.length,itemListElement:items};
 }
+
+/** Breadcrumbs follow actual published navigation: Home > Shop > product,
+ * or Home > Blog archive > article. Do not invent nonexistent category routes. */
+export function breadcrumbSchemaForEntry(entry){
+ if(!entry?.slug||!['product','post'].includes(entry.type))return null;
+ const parent=entry.type==='product'
+  ?{name:'Shop',url:'/shop/'}
+  :{name:'Blog',url:'/category/seo-tools-blog/'};
+ const nodes=[
+  {name:'Home',url:'/'},
+  parent,
+  {name:entry.title,url:'/'+encodeURIComponent(entry.slug)+'/'}
+ ];
+ return {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:nodes.map((node,index)=>({
+  '@type':'ListItem',position:index+1,name:node.name,item:absolute(node.url)
+ }))};
+}
