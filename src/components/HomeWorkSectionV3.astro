@@ -1,0 +1,88 @@
+---
+import {workShelvesMarkup} from '../lib/home-work-shelves.js';
+const unescapeMarkup=s=>s.replace(/\\"/g,'"').replace(/\\n/g,'\n');
+const sectionSource=unescapeMarkup(workShelvesMarkup);
+const raw=sectionSource.match(/const records=(\[[\s\S]*?\]);\s*let active/);
+if(!raw)throw new Error('Original workflow descriptions unavailable');
+const records=JSON.parse(raw[1]);
+const originalHeading=sectionSource.match(/<h2 id="dv-work-title">([^<]+)<\/h2>/)?.[1];
+const originalIntro=sectionSource.match(/class="dv-work__intro">([^<]+)<\/p>/)?.[1];
+const originalClose=sectionSource.match(/class="dv-work__closing">([^<]+)<\/p>/)?.[1];
+if(!originalHeading||!originalIntro||!originalClose||records.length!==6)throw new Error('Original workflow content unavailable');
+---
+<section id="work-by-tool" class="wv3" aria-labelledby="wv3-title">
+  <div class="wv3-container">
+    <header class="wv3-header">
+      <p class="wv3-eyebrow">Find your tools</p>
+      <h2 id="wv3-title">{originalHeading}</h2>
+      <p class="wv3-lead">{originalIntro}</p>
+    </header>
+    <div class="wv3-grid">
+      <div class="wv3-list" aria-label="Tool workflows">
+        {records.map((rec,i)=><button type="button" class:list={['wv3-tab',{'is-selected':i===0}]} aria-pressed={i===0?'true':'false'} data-index={i} aria-controls="wv3-panel">
+          <span class="wv3-symbol" aria-hidden="true"><i></i></span><span class="wv3-tab-content"><strong>{rec.title}</strong><span>Explore category</span></span><span class="wv3-arrow" aria-hidden="true">↗</span>
+        </button>)}
+      </div>
+      <article id="wv3-panel" class="wv3-stage" aria-live="polite">
+        <div class="wv3-stage-top"><span class="wv3-live">TOOL WORKFLOW</span><span>EXPLORE CATEGORY</span></div>
+        <div class="wv3-stage-body">
+          <div class="wv3-stage-label">SELECTED CATEGORY</div>
+          <h3 id="wv3-active-title">{records[0].title}</h3>
+          <p id="wv3-active-copy">{records[0].text}</p>
+          <div class="wv3-concept" aria-hidden="true">
+            <div class="wv3-concept-grid"></div><div class="wv3-circle wv3-c1"></div><div class="wv3-circle wv3-c2"></div><div class="wv3-circle wv3-c3"></div>
+            <div class="wv3-axis wv3-axish"></div><div class="wv3-axis wv3-axisv"></div>
+            <i class="wv3-marker wv3-m1"></i><i class="wv3-marker wv3-m2"></i><i class="wv3-marker wv3-m3"></i>
+            <div class="wv3-tile"><span>WORKFLOW</span><div class="wv3-bars"><i></i><i></i><i></i></div><div class="wv3-progress"><i></i><i></i><i></i></div></div>
+            <div class="wv3-concept-caption">RESEARCH <span>•</span> REVIEW <span>•</span> CREATE</div>
+          </div>
+        </div>
+        <div class="wv3-stage-foot">EXPLORE YOUR OPTIONS</div>
+      </article>
+    </div>
+    <p class="wv3-closing">{originalClose}</p>
+  </div>
+</section>
+<script define:vars={{records}}>
+(function(){
+const root=document.getElementById('work-by-tool');if(!root||root.dataset.ready==='1')return;root.dataset.ready='1';
+const tabs=[...root.querySelectorAll('.wv3-tab')];
+const title=root.querySelector('#wv3-active-title'),copy=root.querySelector('#wv3-active-copy'),stage=root.querySelector('.wv3-stage-body');
+function select(i){if(!records[i])return;tabs.forEach((t,k)=>{t.classList.toggle('is-selected',i===k);t.setAttribute('aria-pressed',String(i===k))});title.textContent=records[i].title;copy.textContent=records[i].text;stage.classList.remove('wv3-swap');void stage.offsetWidth;stage.classList.add('wv3-swap')}
+tabs.forEach(t=>{const i=Number(t.dataset.index);t.addEventListener('click',()=>select(i));t.addEventListener('mouseenter',()=>{if(window.matchMedia('(hover:hover)').matches)select(i)})});
+})();
+</script>
+<style>
+.wv3{position:relative;isolation:isolate;overflow:hidden;padding:64px 24px 98px;background:radial-gradient(circle at 0 90%,#d9f7e6 0%,transparent 38%),linear-gradient(180deg,#fcfffd,#f0f9f4);color:#082f2b;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.wv3 *{box-sizing:border-box}.wv3-container{max-width:1220px;margin:auto}.wv3-header{max-width:1110px}
+.wv3-eyebrow{margin:0 0 14px;text-transform:uppercase;color:#007d4d;letter-spacing:.14em;font-size:12px;font-weight:850}
+.wv3-header h2{font-size:clamp(32px,3.6vw,52px);line-height:1.09;letter-spacing:-.055em;margin:0;color:#052e26;font-weight:850}
+.wv3-lead{max-width:1000px;margin:17px 0 0;font-size:15px;line-height:1.72;color:#62786e}
+.wv3-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:26px;margin-top:35px;align-items:stretch}
+.wv3-list{display:flex;flex-direction:column;gap:9px}
+.wv3-tab{min-height:79px;width:100%;border:1px solid #d8eae0;background:#fff;display:flex;align-items:center;gap:16px;text-align:left;padding:13px 17px;border-radius:16px;cursor:pointer;transition:background .26s,border-color .26s,transform .26s,box-shadow .26s;color:#183f35;font:inherit}
+.wv3-tab:hover{border-color:#63c996;transform:translateX(3px)}.wv3-tab.is-selected{background:linear-gradient(115deg,#d5f7e3,#f3fff9);border-color:#72cea3;box-shadow:0 8px 23px #09734d13}
+.wv3-symbol{display:grid;place-items:center;flex:none;width:42px;height:44px;background:#f0f9f3;border-radius:11px}.wv3-symbol i{display:block;width:15px;height:15px;border:2px solid #008853;border-radius:5px;transform:rotate(45deg)}.wv3-tab.is-selected .wv3-symbol{background:#006d43}.wv3-tab.is-selected .wv3-symbol i{border-color:#e0ffed;background:#9af3c540}
+.wv3-tab-content{display:grid;gap:5px;min-width:0}.wv3-tab-content strong{font-size:clamp(15px,1.45vw,19px);font-weight:780;letter-spacing:-.025em;line-height:1.23}.wv3-tab-content>span{color:#67847a;font-size:11px;font-weight:620}.wv3-arrow{color:#00814c;margin-left:auto;font-size:22px}
+.wv3-stage{position:sticky;top:20px;min-height:510px;overflow:hidden;border-radius:27px;background:radial-gradient(circle at 78% 43%,#08704f 0%,#064832 38%,#052d2b 78%);box-shadow:0 25px 60px #06482d2c;color:white;border:1px solid #197956}
+.wv3-stage:before{content:"";position:absolute;right:-160px;top:-110px;width:500px;height:500px;border:1px solid #a1f5c028;border-radius:50%;box-shadow:0 0 0 60px #a1f5c009,0 0 0 115px #a1f5c006}
+.wv3-stage-top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid #d5ffe72b;font-size:11px;font-weight:750;letter-spacing:.09em;color:#a8e9cc}
+.wv3-live{display:inline-flex;align-items:center;gap:7px}.wv3-live:before{content:"";width:7px;height:7px;background:#58ecac;border-radius:50%;box-shadow:0 0 0 4px #49e59b22}
+.wv3-stage-body{padding:26px 31px 0;position:relative;z-index:2}.wv3-stage-label{color:#8bf0b3;letter-spacing:.13em;font-size:12px;font-weight:850}
+.wv3-stage h3{font-size:clamp(27px,2.7vw,39px);max-width:490px;line-height:1.13;letter-spacing:-.05em;margin:15px 0;color:white}
+.wv3-stage-body>p{color:#c5f0df;font-size:14px;max-width:475px;line-height:1.66;margin:0}
+.wv3-concept{height:185px;overflow:hidden;isolation:isolate;margin-top:12px;position:relative}.wv3-concept-grid{position:absolute;inset:0;opacity:.45;background-image:linear-gradient(#71e8ac1b 1px,transparent 1px),linear-gradient(90deg,#71e8ac1b 1px,transparent 1px);background-size:27px 27px;mask-image:linear-gradient(90deg,transparent,#000 30%,#000 90%,transparent)}
+.wv3-circle{position:absolute;border:1px solid #69f0a55e;border-radius:50%;right:67px;top:-71px;width:250px;height:250px;transform:rotate(-12deg)}.wv3-c2{top:-37px;right:103px;width:176px;height:176px;border-style:dashed;border-color:#89f0b65a}.wv3-c3{top:3px;right:141px;width:94px;height:94px;border-color:#b5ffdc85;background:radial-gradient(circle,#2ff0a525,transparent 73%)}
+.wv3-axis{position:absolute;background:#a2ffd438;transform-origin:center}.wv3-axish{width:265px;height:1px;right:51px;top:67px;transform:rotate(-20deg)}.wv3-axisv{height:205px;width:1px;right:198px;top:-7px;transform:rotate(24deg)}
+.wv3-marker{position:absolute;width:10px;height:10px;background:#a2ffce;border:3px solid #0e704e;border-radius:50%;box-shadow:0 0 0 7px #65f2aa25}.wv3-m1{right:91px;top:41px}.wv3-m2{right:275px;top:129px}.wv3-m3{right:170px;top:105px}
+.wv3-tile{position:absolute;right:67px;top:26px;display:flex;flex-direction:column;justify-content:center;width:140px;height:134px;padding:17px 18px;border:1px solid #8df6b077;background:linear-gradient(145deg,#0b9b6699,#06523b9c);backdrop-filter:blur(11px);border-radius:19px;box-shadow:0 15px 25px #022e264d;transform:rotate(-7deg)}
+.wv3-tile>span{font-size:9px;letter-spacing:.17em;color:#d2ffe7;font-weight:850}.wv3-bars{display:flex;align-items:flex-end;gap:9px;height:59px;margin:11px 0 0}.wv3-bars i{display:block;width:13px;border-radius:9px;background:linear-gradient(#c0ffe0,#5eeaae);box-shadow:0 0 15px #a9ffd540;transform:rotate(13deg)}.wv3-bars i:first-child{height:30px}.wv3-bars i:nth-child(2){height:52px}.wv3-bars i:nth-child(3){height:40px}
+.wv3-progress{display:flex;gap:5px;margin-top:5px}.wv3-progress i{display:block;border-radius:8px;width:28px;height:4px;background:#92ffd1}.wv3-progress i:nth-child(2){width:16px;opacity:.75}.wv3-progress i:nth-child(3){width:10px;opacity:.4}
+.wv3-concept-caption{position:absolute;bottom:8px;right:60px;color:#a0e8c4;font-size:9px;letter-spacing:.12em;font-weight:850}.wv3-concept-caption span{padding:0 6px;color:#fff}
+.wv3-stage-foot{position:absolute;left:29px;bottom:20px;right:29px;border-top:1px solid #d2ffe72c;padding-top:12px;font-size:10px;letter-spacing:.1em;font-weight:750;color:#86deb6}
+.wv3-closing{color:#5c7568;font-size:14px;line-height:1.6;margin:26px 0 0}.wv3-swap{animation:wv3Fade .35s ease both}@keyframes wv3Fade{from{opacity:.5;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.wv3-grid{grid-template-columns:1fr}.wv3-stage{position:relative;top:auto;min-height:490px}.wv3-list{display:grid;grid-template-columns:1fr 1fr}.wv3-tab-content strong{font-size:16px}.wv3{padding:54px 18px}}
+@media(max-width:600px){.wv3{padding:42px 14px 58px}.wv3-header h2{font-size:32px}.wv3-lead{font-size:13px}.wv3-grid{margin-top:26px;gap:19px}.wv3-list{grid-template-columns:1fr;gap:8px}.wv3-tab{min-height:66px;padding:11px 12px;border-radius:13px}.wv3-symbol{width:38px;height:39px}.wv3-tab-content strong{font-size:15px}.wv3-stage{min-height:530px;border-radius:19px}.wv3-stage-top{padding:16px 19px}.wv3-stage-body{padding:23px 20px 0}.wv3-stage h3{font-size:28px}.wv3-stage-body>p{font-size:13px}.wv3-concept{height:160px}.wv3-c1{right:15px}.wv3-c2{right:51px}.wv3-c3{right:89px}.wv3-tile{right:34px;top:14px;transform:rotate(-7deg) scale(.84);transform-origin:top right}.wv3-concept-caption{right:17px}.wv3-axish{right:-2px}.wv3-axisv{right:146px}.wv3-m1{right:39px}.wv3-m2{right:223px}.wv3-m3{right:118px}.wv3-stage-foot{left:20px;right:20px}}
+@media(max-width:360px){.wv3-stage{min-height:575px}.wv3-stage h3{font-size:25px}.wv3-tile{right:16px;transform:rotate(-7deg) scale(.78)}.wv3-concept-caption{right:10px;font-size:8px}}
+@media(prefers-reduced-motion:reduce){.wv3-tab,.wv3-stage-body{animation:none!important;transition:none!important}}
+</style>
