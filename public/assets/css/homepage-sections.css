@@ -1,5 +1,4 @@
 /* All sections – one file. Paste in Elementor → Custom CSS */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 .s1-container,.s2-container,.s3-container,.s4-container,.s5-container,.s6-container{
   width:100%;max-width:72rem;margin:0 auto;padding-left:1rem;padding-right:1rem;box-sizing:border-box;
