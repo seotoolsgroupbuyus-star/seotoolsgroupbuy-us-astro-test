@@ -1,0 +1,46 @@
+---
+const {loginUrl='https://pay.seotoolsgroupbuy.us'}=Astro.props;
+const links=[
+ {label:'Home',href:'/',active:true},
+ {label:'Tools',href:'/shop/',chevron:true},
+ {label:'Pricing Plans',href:'/pricing-plans/'},
+ {label:'Categories',href:'/shop/',chevron:true},
+ {label:'Blogs',href:'/category/seo-tools-blog/'},
+ {label:'Contact',href:'/contact/'}
+];
+---
+<header id="stgb-header" class="stgb-header stgb-header--home">
+  <nav class="home-nav" aria-label="Main navigation">
+    <a href="/" class="home-nav__brand" aria-label="SEO Tools Group Buy homepage">
+      <svg viewBox="0 0 46 46" width="44" height="44" fill="none" aria-hidden="true"><path d="M5 39V29h8v10H5Zm12 0V22h8v17h-8Zm12 0V14h8v25h-8Z" fill="#19B66B"/><path d="M6 23 19 16l8 2L39 5" stroke="#15B66A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="m33 5 6 0v6" stroke="#15B66A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>SEO Tools<br/>Group Buy</span>
+    </a>
+    <div class="home-nav__links">
+      {links.map(link=><a href={link.href} class:list={['home-nav__link',link.active&&'is-current']}>{link.label}{link.chevron&&<span aria-hidden="true" class="home-nav__chevron">⌄</span>}</a>)}
+    </div>
+    <div class="home-nav__actions">
+      <a href="#us-hero-v2-search" class="home-nav__search" aria-label="Search tools"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.1" stroke="currentColor" stroke-width="2.4"/><path d="m16.2 16.2 5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
+      <a class="home-nav__login" href={loginUrl} rel="noopener noreferrer">♙ <span>Login / Register</span></a>
+      <button type="button" class="stgb-header__toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+<style>
+  :global(body.home){--stgb-header-h:90px!important}
+  .stgb-header--home{height:90px;background:#fff!important;border-bottom:1px solid #edf0ef;box-shadow:0 2px 12px #172e2407!important;backdrop-filter:none}
+  .home-nav{width:min(100% - 84px,1460px);height:100%;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:28px}
+  .home-nav__brand{display:inline-flex;flex-shrink:0;align-items:center;gap:8px;text-decoration:none;color:#111a32;font-weight:800;letter-spacing:-.06em;font-size:25px;line-height:.94}
+  .home-nav__brand svg{width:46px;height:46px;flex-shrink:0}
+  .home-nav__links{display:flex;align-items:center;justify-content:center;gap:10px;min-width:0}
+  .home-nav__link{display:inline-flex;align-items:center;gap:7px;color:#151c2b;text-decoration:none;font-size:15px;font-weight:600;white-space:nowrap;padding:14px 16px;border-radius:999px}
+  .home-nav__link:hover,.home-nav__link.is-current{background:#e7fbf1;color:#08713f}
+  .home-nav__chevron{font-size:19px;line-height:0}
+  .home-nav__actions{display:flex;align-items:center;gap:28px}
+  .home-nav__search{display:grid;place-items:center;flex-shrink:0;background:#edfdf9;color:#101a31;width:55px;height:55px;border-radius:50%}
+  .home-nav__login{min-height:56px;padding:12px 24px;border-radius:18px;background:linear-gradient(110deg,#0bb962,#007d43);display:inline-flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap;color:#fff;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 8px 16px #067e4214}
+  .home-nav__login>span{display:inline}
+  .home-nav__actions :global(.stgb-header__toggle){display:none}
+  @media(max-width:1250px){.home-nav{width:calc(100% - 38px);gap:10px}.home-nav__brand{font-size:21px}.home-nav__brand svg{width:38px}.home-nav__links{gap:0}.home-nav__link{font-size:12px;padding:10px}.home-nav__actions{gap:10px}.home-nav__login{padding:12px 16px;font-size:13px}}
+  @media(max-width:900px){:global(body.home){--stgb-header-h:74px!important}.stgb-header--home{height:74px}.home-nav__links{display:none}.home-nav__actions :global(.stgb-header__toggle){display:flex}.home-nav__brand{font-size:20px}.home-nav__search{width:44px;height:44px}.home-nav__login{min-height:42px;padding:10px 14px;font-size:12px}.home-nav__actions{gap:9px}}
+  @media(max-width:520px){.home-nav{width:calc(100% - 26px)}.home-nav__brand{font-size:16px;gap:5px}.home-nav__brand svg{width:32px;height:35px}.home-nav__login{font-size:0;padding:8px 11px;min-height:38px}.home-nav__login>span{display:none}.home-nav__search{width:38px;height:38px}.home-nav__actions{gap:5px}}
+</style>
