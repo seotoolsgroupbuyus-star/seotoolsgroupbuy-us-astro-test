@@ -5,10 +5,11 @@ const start = src.indexOf('<!-- STGB:SECTION:pricing -->');
 const end = src.indexOf('<!-- /STGB:SECTION:pricing -->', start);
 if (start < 0 || end < 0) throw new Error('Original homepage pricing section missing');
 const pricing = src.slice(start, end);
+const originalTitle = pricing.match(/class="s3-pricing__title"[^>]*>([^<]*)/)?.[1] || '';
+const originalSubtitle = pricing.match(/class="s3-pricing__sub"[^>]*>([^<]*)/)?.[1] || '';
 const wrappers = pricing.split('<div class="s3-pricing__card-wrap">').slice(1);
 const decode = text => String(text || '').replace(/&amp;/g, '&').replace(/&#0?39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const field = (chunk, cls) => decode(chunk.match(new RegExp('class="' + cls + '"[^>]*>([^<]*)'))?.[1] || '');
-const classes = ['SEO & CONTENT','ADVANCED SEO','ALL-IN-ONE','STARTER TOOLS','AI & WRITING','DESIGN TOOLS'];
 const logos = [
  ['semrush.png','grammarly.png','canva.png'],
  ['ahrefs.png','semrush.png','chatgpt.png'],
@@ -25,26 +26,21 @@ const plans = wrappers.map((chunk, i) => ({
  benefits: [...chunk.matchAll(/<li>([^<]*)<\/li>/g)].map(m => decode(m[1])),
  tools: [...chunk.matchAll(/class="s3-pricing__card-back-tool"[^>]*>[\s\S]*?<\/svg>([^<]*)/g)].map(m => decode(m[1])),
  href: chunk.match(/class="s3-pricing__btn" href="([^"]+)"/)?.[1] || 'https://pay.seotoolsgroupbuy.us',
- category: classes[i],
  logos: logos[i]
 }));
-if (plans.length !== 6 || plans.some(p => !p.name || !p.price || !p.tools.length)) throw new Error('Original pricing data invalid; refusing to show placeholder plans');
+if (!originalTitle || !originalSubtitle || plans.length !== 6 || plans.some(p => !p.name || !p.price || !p.tools.length)) throw new Error('Original pricing data invalid; refusing to show placeholder plans');
 ---
 <section id="pricing-plans" class="pricing-v5" aria-labelledby="pricing-v5-heading">
  <div class="pricing-v5__inner">
   <header class="pricing-v5__intro">
    <div class="pricing-v5__introleft">
-    <span class="pricing-v5__kicker">SIX WAYS TO GROW</span>
-    <h2 id="pricing-v5-heading">Find the tools. <em>Pick your plan.</em></h2>
-    <p>Get instant access to premium tools at unbeatable prices</p>
+    <h2 id="pricing-v5-heading">{decode(originalTitle)}</h2>
+    <p>{decode(originalSubtitle)}</p>
    </div>
-   <div class="pricing-v5__stamp"><strong>Six original plans</strong><span>Explore every package at a glance. All plans remain visible.</span></div>
   </header>
   <div class="pricing-v5__grid">
    {plans.map((plan, i) => <article class:list={['pricing-v5__plan',{'pricing-v5__plan--featured':i===1}]}>
-    {i===1 && <span class="pricing-v5__feature-label">✦ BEST VALUE</span>}
     <div class="pricing-v5__head">
-     <div class="pricing-v5__head-top"><span class="pricing-v5__number">{String(i+1).padStart(2,'0')} / 06</span><span class="pricing-v5__class">{plan.category}</span></div>
      <div class="pricing-v5__brand-stack" aria-hidden="true">
       {plan.logos.map((logo,j)=><span class:list={['pricing-v5__logo-tile','pricing-v5__logo-tile--'+(j+1)]}><img src={'/assets/images/hero-logos/'+logo} alt="" loading="lazy" width="120" height="55"/></span>)}
      </div>
@@ -62,11 +58,10 @@ if (plans.length !== 6 || plans.some(p => !p.name || !p.price || !p.tools.length
     </div>
    </article>)}
   </div>
-  <div class="pricing-v5__closing"><span>✓ Original website plan data</span><span>✓ Complete tool lists</span><span>✓ Existing payment links</span></div>
  </div>
  <div class="pricing-v5__overlay" hidden>
   <div class="pricing-v5__modal" role="dialog" aria-modal="true" aria-labelledby="pricing-v5-modal-title">
-   <header class="pricing-v5__modal-head"><div><small>WHAT'S INCLUDED</small><h2 id="pricing-v5-modal-title"></h2></div><button class="pricing-v5__close" type="button" aria-label="Close tools list">×</button></header>
+   <header class="pricing-v5__modal-head"><div><small>INCLUDED TOOLS</small><h2 id="pricing-v5-modal-title"></h2></div><button class="pricing-v5__close" type="button" aria-label="Close tools list">×</button></header>
    <div class="pricing-v5__modal-list"></div>
    <div class="pricing-v5__modal-foot"></div>
   </div>
@@ -97,7 +92,7 @@ function initPricingV5(){
    list.replaceChildren(...tools.map(name=>{
     const item=document.createElement('div');item.className='pricing-v5__modal-tool';item.textContent=name;return item;
    }));
-   foot.textContent=tools.length+' tools listed in the original website plan';
+   foot.textContent=tools.length+' included tools';
    previousOverflow=document.body.style.overflow;
    document.body.style.overflow='hidden';
    overlay.hidden=false;close.focus();
@@ -125,11 +120,11 @@ document.addEventListener('astro:page-load',initPricingV5);
 .pricing-v5:after{content:"";position:absolute;width:520px;height:520px;border-radius:100%;left:-230px;bottom:-240px;background:radial-gradient(circle,#b6f2ce88,transparent 72%);z-index:-1}
 .pricing-v5 *{box-sizing:border-box}
 .pricing-v5__inner{max-width:1370px;margin:0 auto}
-.pricing-v5__intro{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px}
-.pricing-v5__introleft{max-width:815px}
+.pricing-v5__intro{display:flex;justify-content:center;align-items:center;text-align:center;gap:30px;margin-bottom:44px}
+.pricing-v5__introleft{max-width:1000px}
 .pricing-v5__kicker{display:inline-flex;align-items:center;gap:10px;color:#007f49;letter-spacing:.16em;font-size:11px;font-weight:900}
 .pricing-v5__kicker:before{content:"";width:8px;height:8px;background:#05b46d;border-radius:50%;box-shadow:0 0 0 5px #d7f9e6}
-.pricing-v5__intro h2{font-size:clamp(39px,4.5vw,64px);line-height:1.055;letter-spacing:-.065em;margin:19px 0 15px;font-weight:860;color:var(--pv-navy);text-transform:none}
+.pricing-v5__intro h2{font-size:clamp(32px,4vw,50px);line-height:1.1;letter-spacing:-.04em;margin:0 0 15px;font-weight:860;color:var(--pv-navy);text-transform:none}
 .pricing-v5__intro h2 em{font-style:normal;color:#008a4c}
 .pricing-v5__introleft>p{font-size:16px;color:#587081;line-height:1.6;max-width:620px;margin:0}
 .pricing-v5__stamp{flex:none;display:grid;gap:5px;min-width:210px;border-left:3px solid #00ad61;padding:8px 0 8px 18px}
