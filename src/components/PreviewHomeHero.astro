@@ -1,0 +1,48 @@
+---
+const logos=[
+{name:'Ahrefs',path:'/assets/images/hero-logos/ahrefs.png',type:'ahrefs'},
+{name:'Semrush',path:'/assets/images/hero-logos/semrush.png',type:'semrush'},
+{name:'ChatGPT',path:'/assets/images/hero-logos/chatgpt.png',type:'chatgpt'},
+{name:'Canva',path:'/assets/images/hero-logos/canva.png',type:'canva'},
+{name:'Grammarly',path:'/assets/images/hero-logos/grammarly.png',type:'grammarly'},
+{name:'Envato',path:'',type:'envato'}
+];
+const benefits=[
+{title:'Instant activation',symbol:'ϟ'},
+{title:'Flexible plans',symbol:'▱'},
+{title:'Secure access',symbol:'♢'},
+{title:'Helpful support',symbol:'♧'}
+];
+---
+<section class="preview-hero" aria-labelledby="preview-h1">
+ <div class="preview-layout">
+  <div class="preview-copy">
+   <div class="preview-pill"><span aria-hidden="true">♛</span> PREMIUM SEO &amp; AI TOOLS</div>
+   <h1 id="preview-h1">SEO Tools Group Buy <span>Access to 90+ Tools</span></h1>
+   <h2>Premium tools for every workflow</h2>
+   <p>Access top SEO, AI, content, and design tools in one place. Get the software you need to research, create, optimize, and grow online.</p>
+   <div class="preview-ctas"><a class="preview-primary" href="/shop/">Explore Tools <span aria-hidden="true">→</span></a><a class="preview-secondary" href="/pricing-plans/"><span aria-hidden="true">▱</span> View Pricing Plans</a></div>
+   <form class="preview-search" role="search" id="preview-hero-search"><label for="preview-tool-query" class="preview-sr-only">Search tools</label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="preview-tool-query" name="search" placeholder="Search Ahrefs, Semrush, Canva, AI tools…" autocomplete="off"/><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button></form>
+   <div class="preview-filters" aria-label="Popular tool categories">{['SEO','AI','Writing','Design','Video'].map((name,i)=><button type="button" data-query={name}><span aria-hidden="true">{['⌁','✦','✎','◉','▷'][i]}</span>{name}</button>)}</div>
+  </div>
+  <div class="preview-art" aria-label="Premium tools dashboard with popular tool logos">
+   <div class="preview-halo" aria-hidden="true"></div>
+   <div class="preview-dashboard">
+    <div class="preview-window-controls" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="preview-window-content">
+     <aside><strong>▦ Tools Dashboard</strong><span>▦ All Tools</span><span>⌁ SEO Tools</span><span>✦ AI Tools</span><span>▤ Content Tools</span><span>◉ Design Tools</span><span>▷ Video Tools</span></aside>
+     <div class="preview-panel"><strong>Tools Dashboard</strong><div class="preview-panel-search">⌕ &nbsp; Search tools…</div>
+      <div class="preview-rows"><div><b>Ahrefs</b><small>SEO</small>›</div><div><b>Semrush</b><small>SEO</small>›</div><div><b>ChatGPT</b><small>AI</small>›</div><div><b>Canva</b><small>Design</small>›</div></div>
+     </div>
+     <div class="preview-stats"><div class="preview-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="preview-chart-circle"></div><div class="preview-stat-lines"></div></div>
+    </div>
+   </div>
+   {logos.map(logo=><div class:list={['preview-floating-logo','logo-'+logo.type]}>{logo.path?<img src={logo.path} alt="" loading="eager"/>:<span class="preview-envato-mark">❧</span>}<strong>{logo.name}</strong></div>)}
+  </div>
+ </div>
+ <div class="preview-benefits">{benefits.map(b=><div class="preview-benefit"><span aria-hidden="true">{b.symbol}</span><strong>{b.title}</strong></div>)}</div>
+</section>
+<script>
+document.querySelectorAll('.preview-filters button').forEach(button=>button.addEventListener('click',()=>{const field=document.getElementById('preview-tool-query');if(field){field.value=button.dataset.query||'';field.focus();}}));
+document.querySelector('#preview-hero-search')?.addEventListener('submit',event=>{event.preventDefault();const query=document.getElementById('preview-tool-query')?.value?.trim()||'';const listing=document.getElementById('tools');const field=document.getElementById('us-s2-search');if(listing&&field){field.value=query;field.dispatchEvent(new Event('input',{bubbles:true}));listing.scrollIntoView({behavior:'smooth'});}else{window.location.href='/shop/'+(query?'?search='+encodeURIComponent(query):'');}});
+</script>
