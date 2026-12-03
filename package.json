@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "node scripts/materialize-legacy-media.mjs && node scripts/generate-redirects.mjs && astro build",
+    "build": "node scripts/materialize-legacy-media.mjs && node scripts/generate-redirects.mjs && astro build && node scripts/minify-static-assets.mjs",
     "preview": "astro preview",
     "verify": "node scripts/verify.mjs && node scripts/verify-seo.mjs",
     "audit": "node scripts/audit-migration.mjs",
@@ -15,6 +15,7 @@
     "deploy": "npm run build && npx wrangler deploy"
   },
   "dependencies": {
-    "astro": "^5.16.0"
+    "astro": "^5.16.0",
+    "esbuild": "0.27.7"
   }
 }
