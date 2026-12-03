@@ -2,6 +2,7 @@
 import SiteLayout from '../layouts/SiteLayout.astro';
 import HomeBlogs from '../components/HomeBlogs.astro';
 import ExactHomeHero from '../components/ExactHomeHero.astro';
+import HomePricingV5 from '../components/HomePricingV5.astro';
 import {home,load} from '../lib/content.js';
 import siteSettings from '../../content/site.json';
 import {fixInternalLinks} from '../lib/route-fixes.js';
@@ -59,11 +60,21 @@ const before=pos<0?catalogMarkup:catalogMarkup.slice(0,pos);
 const oldHeroPattern=/^<section class="s1-hero">[\s\S]*?<\/section><!-- \/STGB:SECTION:hero -->/;
 if(!oldHeroPattern.test(before))throw new Error('Cannot locate original CMS hero section');
 const withoutOldHero=before.replace(oldHeroPattern,'');
+const pricingStartMarker='<!-- STGB:SECTION:pricing -->';
+const pricingEndMarker='<!-- /STGB:SECTION:pricing -->';
+const pricingStart=withoutOldHero.indexOf(pricingStartMarker);
+const pricingEnd=withoutOldHero.indexOf(pricingEndMarker, pricingStart);
+if(pricingStart<0 || pricingEnd<0)throw new Error('Cannot isolate original homepage pricing section');
+const beforeNewPricing=withoutOldHero.slice(0,pricingStart);
+const afterNewPricing=withoutOldHero.slice(pricingEnd+pricingEndMarker.length);
+
 const after=pos<0?'':catalogMarkup.slice(pos+shortcode.length);
 ---
 <SiteLayout title={page?.seoTitle||'SEO Tools Group Buy'} description={page?.seoDescription||page?.excerpt||'Affordable access to premium digital marketing tools'} image={page?.featuredImage||''} type="home">
   <ExactHomeHero />
-  <Fragment set:html={withoutOldHero} />
+  <Fragment set:html={beforeNewPricing} />
+  <HomePricingV5 />
+  <Fragment set:html={afterNewPricing} />
   {pos>=0&&<HomeBlogs />}
   {pos>=0&&<Fragment set:html={after}/>}
 </SiteLayout>
