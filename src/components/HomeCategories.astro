@@ -1,0 +1,54 @@
+---
+const categories=[
+ {name:'SEO Tools',count:'Explore tools',kind:'seo',icon:'search'},
+ {name:'Keyword Tools',count:'Keyword research',kind:'seo',icon:'key'},
+ {name:'Backlink Tools',count:'Link analysis',kind:'seo',icon:'link'},
+ {name:'AI Tools',count:'AI applications',kind:'AI',icon:'cpu'},
+ {name:'AI Content Tools',count:'Content assistants',kind:'Writing',icon:'pen'},
+ {name:'Writing Tools',count:'Writing & editing',kind:'Writing',icon:'file'},
+ {name:'Design Tools',count:'Creative assets',kind:'Design',icon:'palette'},
+ {name:'Video Tools',count:'Video creation',kind:'Video',icon:'play'},
+ {name:'YouTube Tools',count:'Channel growth',kind:'Video',icon:'youtube'},
+ {name:'More Categories',count:'Browse all tools',kind:'all',icon:'grid'}
+];
+---
+<section class="us-categories-v2" aria-labelledby="us-categories-v2-title" id="browse-categories">
+  <div class="us-categories-v2__panel">
+    <header class="us-categories-v2__head">
+      <h2 id="us-categories-v2-title">Browse Tools by <span>Category</span></h2>
+      <p>Explore our range of SEO, AI, design and marketing tools, organized by category for easy access.</p>
+    </header>
+    <div class="us-categories-v2__grid">
+      {categories.map(item=><a class="us-categories-v2__card" href={item.kind==='all'?'/shop/':'/#tools'} data-category-filter={item.kind}>
+        <span class="us-categories-v2__icon" aria-hidden="true">
+          {item.icon==='search'&&<svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.4"/><path d="m15.3 15.3 5.1 5.1"/></svg>}
+          {item.icon==='key'&&<svg viewBox="0 0 24 24"><circle cx="16.7" cy="7.2" r="3.5"/><path d="M14.2 9.7 4 20h4l2-3h3l2-3"/></svg>}
+          {item.icon==='link'&&<svg viewBox="0 0 24 24"><path d="m9.8 14.2 4.4-4.4M8.5 17.1l-1.4 1.4a4 4 0 0 1-5.6-5.6l4.7-4.7a4 4 0 0 1 5.6 0M15.5 6.9l1.4-1.4a4 4 0 0 1 5.6 5.6l-4.7 4.7a4 4 0 0 1-5.6 0"/></svg>}
+          {item.icon==='cpu'&&<svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 9h6v6H9zM9 2v4m6-4v4m-6 12v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg>}
+          {item.icon==='pen'&&<svg viewBox="0 0 24 24"><path d="m4 20 4.6-1 10.7-10.7a3 3 0 0 0-4.2-4.2L4.4 14.8 4 20Z"/><path d="m13 6 4.2 4.2"/></svg>}
+          {item.icon==='file'&&<svg viewBox="0 0 24 24"><path d="M6 2h8l5 5v14H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"/><path d="M14 2v5h5M8 12h8M8 16h8"/></svg>}
+          {item.icon==='palette'&&<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0 0 20h1a3 3 0 0 0 2-5 2 2 0 0 1 1-3h3a3 3 0 0 0 3-3A10 10 0 0 0 12 2Z"/><circle cx="7" cy="11" r="1"/><circle cx="11" cy="7" r="1"/><circle cx="16" cy="8" r="1"/></svg>}
+          {item.icon==='play'&&<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4V8Z"/></svg>}
+          {item.icon==='youtube'&&<svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3V9Z"/></svg>}
+          {item.icon==='grid'&&<svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>}
+        </span>
+        <span class="us-categories-v2__details"><strong>{item.name}</strong><small>{item.count}</small></span>
+        <svg class="us-categories-v2__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      </a>)}
+    </div>
+  </div>
+</section>
+<script>
+  document.querySelectorAll('.us-categories-v2__card[data-category-filter]').forEach(link=>{
+    link.addEventListener('click',event=>{
+      const filter=link.dataset.categoryFilter;
+      if(!filter||filter==='all')return;
+      const catalog=document.querySelector('.us-s2-store');
+      const button=[...document.querySelectorAll('.us-s2-store [data-filter]')].find(el=>el.dataset.filter===filter);
+      if(!catalog||!button)return;
+      event.preventDefault();
+      button.click();
+      catalog.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  });
+</script>
