@@ -14,7 +14,7 @@ import {upgradeBenefits} from '../lib/home-benefits.js';
 import {upgradeHomeGuide} from '../lib/home-guide.js';
 import {upgradeHomeFaq} from '../lib/home-faq.js';
 import {upgradeHomeSupport} from '../lib/home-support.js';
-import {workShelvesMarkup} from '../lib/home-work-shelves.js';
+import HomeWorkSectionV3 from '../components/HomeWorkSectionV3.astro';
 import {homeComparisonMarkup} from '../lib/home-plan-comparison.js';
 const page=home();
 const sourceMarkup=fixInternalLinks(applyHomeEditor(page?.content||'<h1>SEO Tools Group Buy</h1>'),siteSettings.paymentBaseUrl);
@@ -55,7 +55,7 @@ const purchaseChecklistMarkup=homeComparisonMarkup
 const contentEnd='<!-- /STGB:SECTION:content -->';
 const withComparison=leanCatalog.includes(contentEnd)?leanCatalog.replace(contentEnd,purchaseChecklistMarkup+'\n'+contentEnd):leanCatalog;
 const categoriesEnd='<!-- /STGB:SECTION:features-categories -->';
-const catalogMarkup=withComparison.includes(categoriesEnd)?withComparison.replace(categoriesEnd,categoriesEnd+'\n'+workShelvesMarkup):withComparison;
+const catalogMarkup=withComparison;
 const shortcode='[stgb_home_blogs]';
 const pos=catalogMarkup.indexOf(shortcode);
 const before=pos<0?catalogMarkup:catalogMarkup.slice(0,pos);
@@ -82,6 +82,10 @@ if(categoriesStart<0||categorySectionEnd<0)throw Error('Cannot isolate original 
 const categorySource=afterBenefits.slice(categoriesStart,categorySectionEnd+'</section>'.length);
 const beforeCategories=afterBenefits.slice(0,categoriesStart);
 const afterCategories=afterBenefits.slice(categorySectionEnd+'</section>'.length);
+const workInsertAt=afterCategories.indexOf(categoriesEnd);
+if(workInsertAt<0)throw new Error('Original categories section end marker missing');
+const beforeWork=afterCategories.slice(0,workInsertAt+categoriesEnd.length);
+const afterWork=afterCategories.slice(workInsertAt+categoriesEnd.length);
 
 
 const after=pos<0?'':catalogMarkup.slice(pos+shortcode.length);
@@ -94,7 +98,9 @@ const after=pos<0?'':catalogMarkup.slice(pos+shortcode.length);
   <HomeBenefitsV2 source={benefitsSource} />
   <Fragment set:html={beforeCategories} />
   <HomeCategoriesV2 source={categorySource} />
-  <Fragment set:html={afterCategories} />
+  <Fragment set:html={beforeWork} />
+  <HomeWorkSectionV3 />
+  <Fragment set:html={afterWork} />
   {pos>=0&&<HomeBlogs />}
   {pos>=0&&<Fragment set:html={after}/>}
 </SiteLayout>
