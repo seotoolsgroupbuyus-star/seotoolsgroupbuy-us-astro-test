@@ -4,6 +4,7 @@ import HomeBlogs from '../components/HomeBlogs.astro';
 import ExactHomeHero from '../components/ExactHomeHero.astro';
 import HomePricingV5 from '../components/HomePricingV5.astro';
 import HomeBenefitsV2 from '../components/HomeBenefitsV2.astro';
+import HomeCategoriesV2 from '../components/HomeCategoriesV2.astro';
 import {home,load} from '../lib/content.js';
 import siteSettings from '../../content/site.json';
 import {fixInternalLinks} from '../lib/route-fixes.js';
@@ -75,6 +76,12 @@ if(benefitsStart<0 || benefitsEnd<0)throw new Error('Cannot isolate existing hom
 const benefitsSource=afterNewPricing.slice(benefitsStart,benefitsEnd+'</section>'.length);
 const beforeBenefits=afterNewPricing.slice(0,benefitsStart);
 const afterBenefits=afterNewPricing.slice(benefitsEnd+'</section>'.length);
+const categoriesStart=afterBenefits.indexOf('<section class="stgb-categories');
+const categoriesEnd=afterBenefits.indexOf('</section>',categoriesStart);
+if(categoriesStart<0||categoriesEnd<0)throw Error('Cannot isolate original homepage categories section');
+const categorySource=afterBenefits.slice(categoriesStart,categoriesEnd+'</section>'.length);
+const beforeCategories=afterBenefits.slice(0,categoriesStart);
+const afterCategories=afterBenefits.slice(categoriesEnd+'</section>'.length);
 
 
 const after=pos<0?'':catalogMarkup.slice(pos+shortcode.length);
@@ -85,7 +92,9 @@ const after=pos<0?'':catalogMarkup.slice(pos+shortcode.length);
   <HomePricingV5 />
   <Fragment set:html={beforeBenefits} />
   <HomeBenefitsV2 source={benefitsSource} />
-  <Fragment set:html={afterBenefits} />
+  <Fragment set:html={beforeCategories} />
+  <HomeCategoriesV2 source={categorySource} />
+  <Fragment set:html={afterCategories} />
   {pos>=0&&<HomeBlogs />}
   {pos>=0&&<Fragment set:html={after}/>}
 </SiteLayout>
