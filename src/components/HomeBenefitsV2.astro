@@ -1,0 +1,81 @@
+---
+const {source=''}=Astro.props;
+const decode=x=>String(x||'').replace(/&amp;/g,'&').replace(/&#39;|&#x27;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>');
+const title=decode(source.match(/class="stgb-features__head"[\s\S]*?<h2>([^<]*)<\/h2>/)?.[1]);
+const intro=[...source.matchAll(/class="stgb-features__intro-paragraph[^"]*"[^>]*>([\s\S]*?)<\/p>/g)].map(m=>decode(m[1]));
+const cards=[...source.matchAll(/class="stgb-features__card stgb-reveal-item"[\s\S]*?<h3>([^<]+)<\/h3>\s*<p>([^<]+)<\/p>/g)].map(m=>({title:decode(m[1]),text:decode(m[2])}));
+if(!title||intro.length!==2||cards.length!==6) throw new Error('Approved homepage benefits text unavailable. Preserve original source.');
+const icons=['','compare-plans','individual-account','world-access','pricing-receipt','our-goal'];
+const logos=['ahrefs.png','semrush.png','chatgpt.png','canva.png','envato-elements.png'];
+---
+<section id="why-benefits-v2" class="bv2" aria-labelledby="bv2-title">
+ <div class="bv2-container">
+  <header class="bv2-header">
+   <span class="bv2-eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m12 2 8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="m8 12 2.5 2.5L16 9"/></svg> SEO Tools Group Buy</span>
+   <h2 id="bv2-title">{title}</h2>
+   <div class="bv2-intro">{intro.map(copy=><p>{copy}</p>)}</div>
+  </header>
+  <div class="bv2-grid">
+   {cards.map((card,i)=><article class:list={['bv2-card','bv2-card--'+(i+1),i===0?'bv2-large':i<3?'bv2-small':'bv2-medium']}>
+    <div class="bv2-content">
+     <span class="bv2-symbol">
+      {i===0
+       ? <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>
+       : <img src={'/assets/images/benefits-v2/'+icons[i]+'.svg'} alt="" width="24" height="24" loading="lazy"/>}
+     </span>
+     <h3>{card.title}</h3>
+     <p>{card.text}</p>
+    </div>
+    {i===0?
+     <div class="bv2-art-logos" aria-hidden="true">
+      <span class="bv2-orbit"></span><span class="bv2-orbit bv2-orbit--two"></span>
+      {logos.map((logo,j)=><span class:list={['bv2-app-icon','bv2-app-icon--'+(j+1)]}><img src={'/assets/images/hero-logos/'+logo} alt="" width="48" height="48" loading="lazy"/></span>)}
+      <span class="bv2-star bv2-star--one">✦</span><span class="bv2-star bv2-star--two">✦</span>
+     </div>:
+     <div class:list={['bv2-icon-art','bv2-icon-art--'+(i+1)]} aria-hidden="true">
+      <span class="bv2-icon-halo"></span>
+      <span class="bv2-icon-card"><img src={'/assets/images/benefits-v2/'+icons[i]+'.svg'} alt="" width="82" height="82" loading="lazy"/></span>
+      <span class="bv2-dot bv2-dot--one"></span><span class="bv2-dot bv2-dot--two"></span>
+     </div>}
+   </article>)}
+  </div>
+ </div>
+</section>
+<style>
+.bv2{position:relative;isolation:isolate;overflow:hidden;padding:87px 25px 110px;background:linear-gradient(180deg,#fbfffd 0%,#f2fcf6 75%,#fafffc 100%);color:#03132a;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.bv2 *{box-sizing:border-box}.bv2:before,.bv2:after{content:"";position:absolute;pointer-events:none;z-index:-1;border-radius:50%}
+.bv2:before{right:-190px;top:20px;width:550px;height:550px;background:radial-gradient(circle,#c2f6d97c,transparent 68%)}.bv2:after{left:-230px;bottom:-230px;width:570px;height:570px;background:radial-gradient(circle,#c8f7df70,transparent 69%)}
+.bv2-container{max-width:1250px;margin:auto}.bv2-header{text-align:center;max-width:860px;margin:0 auto 39px}.bv2-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;background:#e2f8eb;color:#007746;border:1px solid #cbefda;border-radius:999px;font-size:11px;font-weight:850;letter-spacing:.09em;margin-bottom:15px}
+.bv2-eyebrow svg{width:15px;height:15px}.bv2-header h2{font-size:clamp(35px,4vw,55px);letter-spacing:-.055em;line-height:1.08;font-weight:850;margin:0;color:#05293a;text-wrap:balance}
+.bv2-intro{display:grid;grid-template-columns:1.18fr .82fr;gap:25px;align-items:start;margin:23px auto 0;max-width:1000px}
+.bv2-intro p{font-size:14px;line-height:1.7;color:#566c78;margin:0;text-align:left}.bv2-intro p:first-child{font-weight:600;color:#304956}.bv2-intro p:nth-child(2){border-left:2px solid #56dba1;padding-left:18px}
+.bv2-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:19px}
+.bv2-card{position:relative;isolation:isolate;min-width:0;overflow:hidden;border-radius:26px;border:1px solid #d3eddf;box-shadow:0 12px 40px #004b2412;background:#fff;min-height:273px;transition:transform .28s cubic-bezier(.2,.8,.2,1),border-color .28s,box-shadow .28s}
+.bv2-card:hover{transform:translateY(-6px);box-shadow:0 25px 55px #015e3223;border-color:#8cddb3}
+.bv2-card:after{content:"";position:absolute;inset:auto -70px -150px auto;width:250px;height:250px;border-radius:50%;background:radial-gradient(circle,#d7fbea70,transparent 74%);z-index:-1}
+.bv2-large{grid-column:span 6;min-height:316px;background:linear-gradient(128deg,#e8fff1,#c9f2dc)}.bv2-small{grid-column:span 3;min-height:316px}.bv2-medium{grid-column:span 4;min-height:319px}
+.bv2-content{position:relative;z-index:4;padding:27px 26px;max-width:100%}.bv2-symbol{display:grid;place-items:center;width:42px;height:42px;background:#e3f9eb;border:1px solid #c9eed7;border-radius:13px;color:#00864c;margin-bottom:20px}
+.bv2-symbol svg,.bv2-symbol img{width:24px;height:24px}.bv2-large .bv2-symbol{background:#fff9}
+.bv2-card h3{font-size:clamp(20px,1.9vw,26px);line-height:1.19;letter-spacing:-.04em;font-weight:820;color:#083b2a;margin:0 0 12px}
+.bv2-card p{font-size:13px;line-height:1.67;color:#58716a;margin:0;max-width:390px}
+.bv2-large .bv2-content{width:65%;padding:32px 35px}.bv2-large h3{font-size:30px}.bv2-large p{font-size:14px;max-width:340px;color:#3b6955}
+.bv2-small .bv2-content{padding:27px 22px}.bv2-small h3{font-size:21px}.bv2-small p{font-size:12.6px;line-height:1.6}
+.bv2-art-logos{position:absolute;z-index:1;pointer-events:none;top:5px;right:-3px;width:265px;height:280px;filter:drop-shadow(0 14px 20px #04673419)}
+.bv2-orbit{position:absolute;width:240px;height:240px;border-radius:50%;border:1px dashed #14a56853;top:11px;left:6px;transform:rotate(-20deg)}.bv2-orbit--two{width:176px;height:176px;top:45px;left:39px;border:1px solid #4cc58d55}
+.bv2-app-icon{position:absolute;display:grid;place-items:center;width:58px;height:58px;border-radius:17px;background:#fff;border:1px solid #d9f1df;box-shadow:0 12px 26px #0c754321;padding:11px;transition:transform .3s}.bv2-app-icon img{width:100%;height:100%;object-fit:contain}
+.bv2-app-icon--1{top:65px;left:22px;transform:rotate(-13deg)}.bv2-app-icon--2{top:17px;left:112px;transform:rotate(10deg)}.bv2-app-icon--3{top:105px;left:130px;transform:rotate(-6deg);width:72px;height:72px}.bv2-app-icon--4{top:195px;left:34px;transform:rotate(12deg)}.bv2-app-icon--5{top:186px;left:177px;transform:rotate(-8deg)}
+.bv2-star{position:absolute;color:#08ac63;font-size:27px}.bv2-star--one{top:9px;left:40px}.bv2-star--two{top:115px;right:10px;font-size:16px}
+.bv2-card:hover .bv2-app-icon--1{transform:translate(-6px,-9px) rotate(-17deg)}.bv2-card:hover .bv2-app-icon--2{transform:translate(3px,-9px) rotate(16deg)}.bv2-card:hover .bv2-app-icon--3{transform:translate(0,-10px) rotate(-3deg)}.bv2-card:hover .bv2-app-icon--4{transform:translate(-6px,5px) rotate(16deg)}.bv2-card:hover .bv2-app-icon--5{transform:translate(5px,5px) rotate(-13deg)}
+.bv2-icon-art{position:absolute;right:13px;bottom:8px;width:127px;height:124px;display:grid;place-items:center;transition:transform .3s ease;opacity:.97}
+.bv2-icon-halo{position:absolute;left:5px;top:1px;width:118px;height:118px;border-radius:50%;background:linear-gradient(140deg,#edfff4,#b1efd1);border:1px solid #bbe7ce;box-shadow:inset -9px -12px 17px #53bd8730,0 12px 28px #13885018}
+.bv2-icon-halo:before{content:"";position:absolute;inset:9px;border:1px dashed #36b77f75;border-radius:50%}
+.bv2-icon-card{position:relative;display:grid;place-items:center;width:91px;height:91px;border-radius:24px;transform:rotate(-8deg);background:linear-gradient(150deg,#fff,#e0f9eb);border:1px solid #b6e7cb;box-shadow:0 18px 38px #046c3d33,inset 0 1px #fff}
+.bv2-icon-card img{width:67px;height:67px;object-fit:contain;filter:drop-shadow(0 4px 8px #05633825)}
+.bv2-icon-art--2 .bv2-icon-card{transform:rotate(9deg)}.bv2-icon-art--3 .bv2-icon-card{transform:rotate(-8deg)}.bv2-icon-art--4 .bv2-icon-card{transform:rotate(6deg)}.bv2-icon-art--5 .bv2-icon-card{transform:rotate(-7deg)}.bv2-icon-art--6 .bv2-icon-card{transform:rotate(10deg)}
+.bv2-dot{position:absolute;width:12px;height:12px;border-radius:50%;border:3px solid white;background:#00af67;box-shadow:0 4px 11px #057c4726}.bv2-dot--one{right:2px;top:6px}.bv2-dot--two{bottom:12px;left:-1px;width:9px;height:9px}
+.bv2-card:hover .bv2-icon-art{transform:translateY(-8px)}
+@media(max-width:1050px){.bv2-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.bv2-large{grid-column:span 6}.bv2-small,.bv2-medium{grid-column:span 3}.bv2-card{min-height:290px}.bv2-large{min-height:320px}.bv2-large .bv2-content{width:62%}}
+@media(max-width:660px){.bv2{padding:53px 16px 70px}.bv2-header{margin-bottom:25px}.bv2-header h2{font-size:clamp(30px,8vw,42px)}.bv2-intro{grid-template-columns:1fr;gap:12px;margin-top:17px}.bv2-intro p{font-size:13px}.bv2-intro p:nth-child(2){border-left:2px solid #56dba1;padding-left:12px}.bv2-grid{grid-template-columns:1fr;gap:15px}.bv2-large,.bv2-small,.bv2-medium{grid-column:span 1;min-height:325px}.bv2-large{min-height:410px}.bv2-content,.bv2-small .bv2-content{padding:24px 22px}.bv2-large .bv2-content{padding:25px 23px;width:100%}.bv2-large h3{font-size:24px}.bv2-card h3{font-size:22px}.bv2-card p{font-size:13px}.bv2-large p{font-size:12px}.bv2-art-logos{right:-30px;top:195px;transform:scale(.71);transform-origin:top right}.bv2-icon-art{right:11px;bottom:11px}.bv2-card:hover .bv2-icon-art{transform:translateY(-5px)}}
+@media(max-width:370px){.bv2-large p{font-size:12px}.bv2-art-logos{right:-30px;top:207px;opacity:.9}}
+@media(prefers-reduced-motion:reduce){.bv2-card,.bv2-app-icon,.bv2-icon-art{transition:none!important}}
+</style>
