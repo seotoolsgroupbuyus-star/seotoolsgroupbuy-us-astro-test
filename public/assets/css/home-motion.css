@@ -42,3 +42,43 @@ body.home .hm-reveal-visible{opacity:1;transform:translate3d(0,0,0);transition:o
  body.home .eh-cta,body.home .eh-filter-pills button,body.home .eh-benefit img,body.home .us-s2-card,body.home .stgb-categories__card,body.home .stgb-features__card{transition:none!important}
  body.home .eh-cta:hover,body.home .eh-filter-pills button:hover,body.home .us-s2-card:hover,body.home .stgb-categories__card:hover,body.home .stgb-features__card:hover{transform:none!important}
 }
+
+/* Interaction pass — unmistakable hover feedback and visible motion. */
+@keyframes hm-sweep{0%{transform:translateX(-145%) skewX(-22deg)}100%{transform:translateX(255%) skewX(-22deg)}}
+@keyframes hm-soft-pulse{0%,100%{box-shadow:0 0 0 0 rgba(7,177,105,.13)}50%{box-shadow:0 0 0 12px rgba(7,177,105,0)}}
+@keyframes hm-card-appear{from{opacity:.35;transform:translateY(14px) scale(.975)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes hm-background-drift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+body.home .eh-copy .eh-eyebrow{background:linear-gradient(105deg,#d9f9e9,#bff4dc,#e8fff4);background-size:200% 200%;animation:hm-enter .55s ease-out both,hm-background-drift 7s ease-in-out infinite}
+body.home .eh-tool-search{box-shadow:0 5px 16px rgba(4,115,73,.11);transition:box-shadow .25s ease,border-color .25s ease}
+body.home .eh-tool-search:focus-within{border-color:#00a966;box-shadow:0 0 0 4px rgba(0,164,91,.12),0 10px 30px rgba(0,116,67,.16)}
+body.home .eh-cta.eh-primary,body.home .eh-tool-search button{position:relative;overflow:hidden;isolation:isolate}
+body.home .eh-cta.eh-primary::after,body.home .eh-tool-search button::after{content:"";position:absolute;top:-70%;bottom:-70%;left:0;width:28%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.38),transparent);transform:translateX(-145%) skewX(-22deg);pointer-events:none;z-index:1}
+body.home .eh-cta.eh-primary:hover::after,body.home .eh-tool-search button:hover::after{animation:hm-sweep .8s ease-out both}
+body.home .eh-cta.eh-primary:hover{transform:translateY(-6px) scale(1.025);box-shadow:0 17px 32px rgba(0,127,70,.3);filter:brightness(1.06)}
+body.home .eh-cta.eh-secondary:hover{transform:translateY(-5px) scale(1.02);background:#effef6;box-shadow:0 14px 30px rgba(0,118,67,.16)}
+body.home .eh-filter-pills button:hover{transform:translateY(-5px) scale(1.065);background:#c7f7df;box-shadow:0 11px 23px rgba(0,142,81,.19)}
+body.home .eh-filter-pills button:hover img{transform:rotate(-13deg) scale(1.16)}
+body.home .eh-filter-pills img{transition:transform .28s cubic-bezier(.2,.8,.3,1)}
+body.home .eh-benefits{background:linear-gradient(115deg,#e8fcf3,#d1f8e5,#e7fff4);background-size:200% 200%;animation:hm-background-drift 11s ease-in-out infinite}
+body.home .eh-benefit{transition:transform .25s ease,color .25s ease}
+body.home .eh-benefit:hover{transform:translateY(-4px);color:#006c3b}
+body.home .eh-benefit:hover img{transform:scale(1.16) rotate(-5deg)}
+body.home .eh-site-hero .eh-visual{transition:filter .45s ease,scale .45s ease;filter:drop-shadow(0 8px 10px rgba(0,108,67,.04))}
+body.home .eh-site-hero .eh-visual:hover{scale:1.025;filter:drop-shadow(0 18px 25px rgba(0,131,83,.16))}
+body.home .us-s2-card{position:relative;transition:transform .3s cubic-bezier(.2,.8,.25,1),box-shadow .3s ease,border-color .3s ease,background-color .3s ease}
+body.home .us-s2-card:hover{transform:translateY(-9px) scale(1.025);box-shadow:0 22px 44px rgba(0,98,62,.19)!important;border-color:#40d79c!important;background-color:#f5fff9}
+body.home .us-s2-card img{transition:transform .35s cubic-bezier(.2,.8,.3,1),filter .3s ease}
+body.home .us-s2-card:hover img{transform:scale(1.09);filter:saturate(1.12)}
+body.home .us-s2-card:focus-within{outline:2px solid #00a866;outline-offset:3px}
+body.home .us-s2-card:not([hidden]){animation:hm-card-appear .5s ease-out both}
+body.home .us-s2-card:not([hidden]):nth-child(3n+2){animation-delay:.055s}
+body.home .us-s2-card:not([hidden]):nth-child(3n+3){animation-delay:.11s}
+body.home .stgb-categories__card:hover,body.home .stgb-features__card:hover{transform:translateY(-7px) scale(1.02);border-color:#4cdda8;box-shadow:0 19px 33px rgba(0,110,65,.15)}
+@media(hover:none){body.home .eh-cta.eh-primary:hover,body.home .eh-cta.eh-secondary:hover,body.home .eh-filter-pills button:hover,body.home .us-s2-card:hover,body.home .stgb-categories__card:hover,body.home .stgb-features__card:hover{transform:none;box-shadow:inherit}}
+@media(prefers-reduced-motion:reduce){
+ body.home .eh-copy .eh-eyebrow,body.home .eh-benefits,body.home .us-s2-card:not([hidden]){animation:none!important}
+ body.home .eh-cta.eh-primary:hover::after,body.home .eh-tool-search button:hover::after{animation:none!important}
+ body.home .eh-site-hero .eh-visual:hover{scale:1!important;filter:none!important}
+ body.home .eh-filter-pills button:hover img,body.home .us-s2-card:hover img{transform:none!important}
+ body.home .eh-benefit:hover,body.home .eh-benefit:hover img{transform:none!important}
+}
