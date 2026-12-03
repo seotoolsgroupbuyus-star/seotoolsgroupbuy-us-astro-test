@@ -63,3 +63,41 @@ html:has(body.home)::-webkit-scrollbar{width:8px;height:8px}
 html:has(body.home)::-webkit-scrollbar-thumb{background:#b8cdc2;border-radius:8px}
 html:has(body.home)::-webkit-scrollbar-track{background:#f5f9f7}
 body.home{overflow-x:clip}
+
+/* Genuine icon assets and compact benefit positioning. */
+.eh-filter-pills img,.eh-benefit img{
+ display:block;
+ flex-shrink:0;
+ object-fit:contain;
+ filter:brightness(0) saturate(100%) invert(36%) sepia(84%) saturate(1348%) hue-rotate(125deg) brightness(91%) contrast(102%);
+}
+.eh-filter-pills img{height:23px;width:23px}
+.eh-benefit img{height:46px;width:46px}
+@media(min-width:951px){
+ .eh-site-hero{
+   height:auto;
+   min-height:0;
+   display:flex;
+   flex-direction:column;
+   padding-bottom:26px;
+ }
+ .eh-benefits{
+   position:relative;
+   left:auto;
+   right:auto;
+   bottom:auto;
+   width:100%;
+   margin-top:27px;
+   height:96px;
+   flex-shrink:0;
+ }
+}
+@media(min-width:951px) and (max-width:1450px){
+ .eh-copy{margin-bottom:-42px}
+}
+@media(max-width:950px){
+ .eh-benefit img{width:32px;height:32px}
+}
+@media(max-width:550px){
+ .eh-benefit img{width:26px;height:26px}
+}
