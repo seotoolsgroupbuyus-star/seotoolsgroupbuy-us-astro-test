@@ -19,3 +19,47 @@
 /* Global Astro layout already contributes its own spacer; this homepage header is in document flow. */
 body.home .stgb-header-spacer{display:none!important;height:0!important}
 .eh-site-header,.eh-site-hero{box-sizing:border-box}
+/* Navigation menus and viewport-safe artwork positioning. */
+.eh-site-header{overflow:visible}
+.eh-nav{min-width:0}
+.eh-dropdown{position:relative;flex-shrink:0}
+.eh-dropdown summary{display:flex;align-items:center;gap:6px;cursor:pointer;list-style:none;white-space:nowrap;font-size:20px;font-weight:600;padding:14px 10px;color:#08182e}
+.eh-dropdown summary::-webkit-details-marker{display:none}
+.eh-dropdown summary svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .16s}
+.eh-dropdown[open] summary svg{transform:rotate(180deg)}
+.eh-dropdown summary:hover,.eh-dropdown[open] summary{color:#00834b}
+.eh-dropdown summary:focus-visible,.eh-mobile-nav summary:focus-visible{outline:2px solid #008b56;outline-offset:3px;border-radius:8px}
+.eh-dropdown-panel{position:absolute;top:calc(100% + 8px);left:0;min-width:220px;border-radius:15px;border:1px solid #dcece4;background:#fff;padding:9px;box-shadow:0 14px 30px rgba(5,48,32,.16);display:flex;flex-direction:column;gap:3px;z-index:1001}
+.eh-dropdown-panel a{display:block;padding:11px 12px;border-radius:9px;color:#132b27;font-size:14px;line-height:1.25;font-weight:600;text-decoration:none}
+.eh-dropdown-panel a:hover,.eh-dropdown-panel a:focus-visible{background:#e5faf0;color:#007c47}
+.eh-mobile-nav{display:none;position:relative}
+.eh-mobile-nav summary{width:39px;height:39px;border:1px solid #d4e9de;border-radius:10px;display:grid;place-items:center;list-style:none;cursor:pointer;color:#075f3d}
+.eh-mobile-nav summary::-webkit-details-marker{display:none}
+.eh-mobile-nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.eh-mobile-panel{position:absolute;right:0;top:calc(100% + 10px);width:min(82vw,265px);padding:8px;background:#fff;border:1px solid #d9e9df;border-radius:15px;box-shadow:0 15px 35px #042b221e;display:flex;flex-direction:column;z-index:1001}
+.eh-mobile-panel a{padding:12px 14px;font-weight:700;font-size:14px;border-radius:9px;color:#11283b}
+.eh-mobile-panel a:hover{background:#e4f9ed}
+@media(min-width:951px){
+ .eh-site-hero{max-width:100%;overflow:hidden}
+ .eh-visual{left:auto;right:0;top:11px;width:min(55vw,922px);height:auto;aspect-ratio:922/670;background-size:100% 100%;background-position:center}
+ .eh-site-hero .eh-copy{max-width:min(47vw,725px)}
+ .eh-copy h1{font-size:clamp(42px,3.88vw,65px)}
+}
+@media(min-width:951px) and (max-width:1450px){
+ .eh-visual{left:auto;right:0;width:min(54vw,850px);height:auto}
+ .eh-dropdown summary{font-size:15px;padding:12px 7px}
+}
+@media(max-width:950px){
+ .eh-mobile-nav{display:block}
+ .eh-visual{right:auto;aspect-ratio:922/670}
+}
+@media(max-width:550px){
+ .eh-site-header{gap:6px}
+ .eh-header-right{gap:5px}
+ .eh-mobile-nav summary{width:35px;height:35px}
+}
+/* The orange strip was the old global scrollbar theme, not a hero slider. */
+html:has(body.home)::-webkit-scrollbar{width:8px;height:8px}
+html:has(body.home)::-webkit-scrollbar-thumb{background:#b8cdc2;border-radius:8px}
+html:has(body.home)::-webkit-scrollbar-track{background:#f5f9f7}
+body.home{overflow-x:clip}
