@@ -1,4 +1,4 @@
-/* Section 8, SOURCE-MATCHED from toolsurf/css/inline-001.css (FAQ styles). Scope all selectors. */
+/* Homepage FAQ section styling. */
 .s5-faq{--bg:#f2faf9;--surface:#fff;--line:#d7e7e5;--ink:#10233e;--ink-2:#536277;--brand:#0d9488;--brand-soft:#e4f6f3;--brand-line:#9bd9d2;box-sizing:border-box;overflow:visible;background:var(--bg);padding:92px 0 100px;color:var(--ink);font-family:Inter,Arial,sans-serif}
 .s5-faq *{box-sizing:border-box}
 .s5-faq .s5-container{width:100%;max-width:1264px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:340px minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}

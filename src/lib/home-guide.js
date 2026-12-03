@@ -1,5 +1,5 @@
 /**
- * Homepage Section 6 — Toolsurf Group Buy Guide layout.
+ * Homepage section 6 — group buy guide layout.
  * Derive navigation and articles from the six existing CMS H2 content blocks.
  * Original headings, paragraphs, lists and inline links are not rewritten.
  */

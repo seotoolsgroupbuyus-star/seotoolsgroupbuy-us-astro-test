@@ -1,4 +1,4 @@
-/* Section 3 pricing: Toolsurf-source card geometry; original six CMS plans, prices, included tool lists and flip retained. */
+/* Homepage pricing-card layout. */
 body.home #pricing-plans.s3-pricing{padding:110px 20px 106px;background:#f2faf9;color:#10233e;font-family:Arial,Helvetica,sans-serif}
 body.home #pricing-plans .s3-container{max-width:1200px;margin:auto;padding:0}
 body.home #pricing-plans .s3-pricing__head{text-align:center;margin-bottom:48px}
@@ -108,7 +108,7 @@ body.home #pricing-plans .us3-pricing-copy__detail{
 }
 
 
-/* Reference-inspired progressive disclosure inside the EXISTING pricing intro box.
+/* Progressive disclosure inside the pricing introduction.
    Original cards, sizes, badges, tool lists and flip remain untouched. */
 body.home #pricing-plans .us3-guide-selector{margin-top:18px;padding-top:18px;border-top:1px solid #deebe8}
 body.home #pricing-plans .us3-guide-selector__nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
