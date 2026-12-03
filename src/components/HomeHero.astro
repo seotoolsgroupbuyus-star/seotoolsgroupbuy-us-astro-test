@@ -1,0 +1,110 @@
+---
+const logos = [
+  {name:'Ahrefs',image:'/assets/images/hero-logos/ahrefs.png',cls:'ahrefs'},
+  {name:'Semrush',image:'/assets/images/hero-logos/semrush.png',cls:'semrush'},
+  {name:'ChatGPT',image:'/assets/images/hero-logos/chatgpt.png',cls:'chatgpt'},
+  {name:'Canva',image:'/assets/images/hero-logos/canva.png',cls:'canva'},
+  {name:'Jasper',image:'',cls:'jasper'},
+  {name:'Grammarly',image:'/assets/images/hero-logos/grammarly.png',cls:'grammarly'},
+  {name:'Surfer',image:'',cls:'surfer'}
+];
+---
+<section class="us-hero-v2" aria-labelledby="us-hero-v2-title">
+  <div class="us-hero-v2__glow" aria-hidden="true"></div>
+  <div class="us-hero-v2__main">
+    <div class="us-hero-v2__copy">
+      <span class="us-hero-v2__eyebrow"><span aria-hidden="true">✦</span> Premium SEO &amp; AI Tools at Group Buy Prices</span>
+      <h1 id="us-hero-v2-title">Access Premium SEO, AI &amp; Marketing Tools <em>at an Affordable Price</em></h1>
+      <p>Explore shared access to SEO, AI, design and marketing tools, including Ahrefs, Semrush, ChatGPT, Canva and Grammarly. Compare available tools and plans before ordering.</p>
+      <div class="us-hero-v2__actions">
+        <a class="us-hero-v2__primary" href="/pricing-plans/">Choose a Plan <span aria-hidden="true">→</span></a>
+        <a class="us-hero-v2__secondary" href="#us-hero-v2-benefits"><span aria-hidden="true">▷</span> How It Works</a>
+      </div>
+    </div>
+    <div class="us-hero-v2__visual" aria-label="Popular tools available to explore">
+      <div class="us-hero-v2__halo" aria-hidden="true"></div>
+      {logos.map(logo=><div class:list={['us-hero-v2__logo','us-hero-v2__logo--'+logo.cls]}>
+        {logo.image&&<img src={logo.image} alt="" loading="eager" decoding="async"/>}
+        <span>{logo.name}</span>
+      </div>)}
+      <div class="us-hero-v2__laptop" aria-hidden="true">
+        <div class="us-hero-v2__screen"><div class="us-hero-v2__screen-brand"><span class="us-hero-v2__brand-icon">▥</span><span>SEO Tools<br/>Group Buy</span></div></div>
+        <div class="us-hero-v2__base"></div>
+      </div>
+    </div>
+  </div>
+  <div class="us-hero-v2__benefits" id="us-hero-v2-benefits">
+    <div><span class="us-hero-v2__benefit-icon" aria-hidden="true">♢</span><span><strong>Secure Access</strong><small>Explore account options</small></span></div>
+    <div><span class="us-hero-v2__benefit-icon" aria-hidden="true">ϟ</span><span><strong>Instant Activation</strong><small>Access after confirmation</small></span></div>
+    <div><span class="us-hero-v2__benefit-icon" aria-hidden="true">♧</span><span><strong>Multiple Plans</strong><small>Choose what fits you best</small></span></div>
+    <div><span class="us-hero-v2__benefit-icon" aria-hidden="true">♧</span><span><strong>Dedicated Support</strong><small>Help when you need it</small></span></div>
+  </div>
+  <form class="us-hero-v2__search" role="search" id="us-hero-v2-search">
+    <label for="us-hero-v2-search-input" class="us-hero-v2__search-label"><span aria-hidden="true">⌕</span><input id="us-hero-v2-search-input" name="tool" type="search" placeholder="Search tools, plans or categories (e.g. Semrush, Canva, AI Tools...)" autocomplete="off"/></label>
+    <button type="submit">Search</button>
+  </form>
+</section>
+<script>
+  const form=document.getElementById('us-hero-v2-search');
+  form?.addEventListener('submit',event=>{
+    event.preventDefault();
+    const input=form.querySelector('input');
+    const query=input?.value?.trim()||'';
+    const catalogue=document.getElementById('tools');
+    const catalogueSearch=document.getElementById('us-s2-search');
+    if(catalogue&&catalogueSearch){
+      catalogueSearch.value=query;
+      catalogueSearch.dispatchEvent(new Event('input',{bubbles:true}));
+      catalogue.scrollIntoView({behavior:'smooth',block:'start'});
+      return;
+    }
+    window.location.href='/shop/'+(query?'?search='+encodeURIComponent(query):'');
+  });
+</script>
+<style>
+  .us-hero-v2{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(circle at 86% 34%,#d5fff0 0%,#f0fffb 28%,#ffffff 63%);color:#101a33;padding:86px clamp(20px,5.6vw,90px) 54px;font-family:'Poppins',sans-serif}
+  .us-hero-v2 *{box-sizing:border-box}
+  .us-hero-v2__glow{position:absolute;right:-12%;top:-220px;width:50%;height:580px;background:linear-gradient(135deg,#d9fff1,#a0f5ca);border-radius:50%;opacity:.75;z-index:-1}
+  .us-hero-v2__main{max-width:1410px;margin:auto;display:grid;grid-template-columns:1.06fr .94fr;align-items:center;gap:28px}
+  .us-hero-v2__copy{position:relative;z-index:2;padding:12px 0 32px}
+  .us-hero-v2__eyebrow{display:inline-flex;align-items:center;gap:10px;background:#e1faee;padding:12px 18px;border-radius:99px;color:#087440;font-size:15px;font-weight:700}
+  .us-hero-v2__eyebrow span{font-size:20px}
+  .us-hero-v2 h1{font-size:clamp(38px,4.2vw,67px);line-height:1.12;letter-spacing:-.045em;font-weight:800;margin:28px 0 29px;max-width:810px;color:#111b32;text-wrap:balance}
+  .us-hero-v2 h1 em{font-style:normal;color:#078344;display:block}
+  .us-hero-v2__copy>p{font-size:clamp(16px,1.3vw,20px);line-height:1.65;color:#555f76;max-width:660px;margin:0 0 31px}
+  .us-hero-v2__actions{display:flex;gap:18px;flex-wrap:wrap}
+  .us-hero-v2__actions a{text-decoration:none;min-height:65px;padding:17px 29px;border-radius:21px;font-size:17px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:16px;transition:transform .2s,box-shadow .2s}
+  .us-hero-v2__actions a:hover{transform:translateY(-2px)}
+  .us-hero-v2__primary{background:linear-gradient(110deg,#1bc56d,#00753a);color:white;box-shadow:0 10px 28px #0f8c5030}
+  .us-hero-v2__secondary{border:1px solid #bdd5d0;background:#fff;color:#0e1830}
+  .us-hero-v2__visual{height:480px;position:relative;min-width:0}
+  .us-hero-v2__halo{position:absolute;inset:5% 12% 0;background:radial-gradient(circle,#bbffe4,#dafff1 63%,transparent 65%);border-radius:50%}
+  .us-hero-v2__logo{position:absolute;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;background:#fff;border-radius:26px;box-shadow:0 18px 35px #21483812;padding:12px 16px;width:23%;height:22%;font-size:clamp(12px,1.35vw,20px);font-weight:800;white-space:nowrap}
+  .us-hero-v2__logo img{max-width:78%;max-height:55%;object-fit:contain}
+  .us-hero-v2__logo--ahrefs{left:6%;top:12%;color:#2251d1}
+  .us-hero-v2__logo--semrush{left:42%;top:2%;color:#171717}
+  .us-hero-v2__logo--chatgpt{right:2%;top:11%;color:#096c42}
+  .us-hero-v2__logo--canva{left:1%;top:43%;color:#7554d3}
+  .us-hero-v2__logo--jasper{right:0;top:42%;color:#4d2aba}
+  .us-hero-v2__logo--grammarly{left:6%;bottom:4%;color:#078d65}
+  .us-hero-v2__logo--surfer{right:0;bottom:4%;color:#ef5679}
+  .us-hero-v2__laptop{position:absolute;z-index:1;left:24%;right:21%;top:41%;bottom:8%;filter:drop-shadow(0 18px 16px #334c4d32)}
+  .us-hero-v2__screen{width:100%;height:92%;border:10px solid #172b31;background:linear-gradient(145deg,#14b877,#047343);border-radius:13px 13px 4px 4px;display:flex;justify-content:center;align-items:center;color:#fff}
+  .us-hero-v2__screen-brand{display:flex;gap:14px;align-items:center;font-size:clamp(17px,1.6vw,29px);font-weight:800;line-height:1.1}
+  .us-hero-v2__brand-icon{font-size:45px}
+  .us-hero-v2__base{height:8%;width:118%;margin-left:-9%;background:linear-gradient(#e9f1f2,#91acb0);border-radius:3px 3px 50% 50%}
+  .us-hero-v2__benefits{max-width:1410px;margin:14px auto 52px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+  .us-hero-v2__benefits>div{display:flex;align-items:center;gap:15px;padding:3px 16px;border-right:1px solid #d5e1e3}
+  .us-hero-v2__benefits>div:last-child{border-right:0}
+  .us-hero-v2__benefit-icon{font-size:35px;color:#0c9651;min-width:40px;text-align:center}
+  .us-hero-v2__benefits strong{display:block;color:#10182e;font-size:16px}
+  .us-hero-v2__benefits small{display:block;color:#59647a;font-size:13px;line-height:1.4}
+  .us-hero-v2__search{max-width:1250px;min-height:82px;margin:0 auto;display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #dce6eb;border-radius:30px;padding:10px 12px 10px 29px;box-shadow:0 12px 35px #a3b8bf24}
+  .us-hero-v2__search-label{display:flex;align-items:center;gap:14px;flex:1;min-width:0;color:#2f4159}
+  .us-hero-v2__search-label span{font-size:33px}
+  .us-hero-v2__search input{width:100%;background:transparent;border:none;outline:none;font:400 16px 'Poppins',sans-serif;color:#14233b;min-width:0}
+  .us-hero-v2__search button{border:0;background:linear-gradient(105deg,#12ad59,#017341);color:#fff;font:700 16px 'Poppins',sans-serif;border-radius:20px;min-width:162px;min-height:59px;cursor:pointer}
+  @media(max-width:1080px){.us-hero-v2{padding:60px 32px 45px}.us-hero-v2__main{gap:12px}.us-hero-v2__visual{height:410px}.us-hero-v2 h1{font-size:clamp(35px,4.5vw,52px)}.us-hero-v2__benefits{grid-template-columns:repeat(2,1fr)}.us-hero-v2__benefits>div:nth-child(2){border-right:0}}
+  @media(max-width:720px){.us-hero-v2{padding:40px 18px 36px}.us-hero-v2__main{grid-template-columns:1fr}.us-hero-v2__copy{text-align:center;padding:0}.us-hero-v2__eyebrow{font-size:11px;padding:10px 12px}.us-hero-v2 h1{font-size:clamp(33px,8.4vw,49px);margin:21px 0}.us-hero-v2__copy>p{font-size:15px;margin-bottom:24px}.us-hero-v2__actions{justify-content:center}.us-hero-v2__actions a{font-size:14px;min-height:52px;padding:12px 18px;border-radius:15px}.us-hero-v2__visual{height:320px;margin:18px -6px 0}.us-hero-v2__logo{border-radius:15px;padding:7px 5px;font-size:10px}.us-hero-v2__laptop{left:24%;right:21%}.us-hero-v2__screen{border-width:6px}.us-hero-v2__screen-brand{font-size:14px;gap:4px}.us-hero-v2__brand-icon{font-size:22px}.us-hero-v2__benefits{margin:10px auto 28px;gap:8px}.us-hero-v2__benefits>div{padding:6px 3px;gap:8px;border:0}.us-hero-v2__benefit-icon{font-size:23px;min-width:25px}.us-hero-v2__benefits strong{font-size:12px}.us-hero-v2__benefits small{font-size:10px}.us-hero-v2__search{min-height:64px;border-radius:20px;padding:7px;gap:6px}.us-hero-v2__search-label{gap:4px;padding-left:5px}.us-hero-v2__search-label span{font-size:23px}.us-hero-v2__search input{font-size:12px}.us-hero-v2__search button{min-width:81px;min-height:49px;border-radius:14px;font-size:12px}}
+  @media(prefers-reduced-motion:reduce){.us-hero-v2__actions a{transition:none}}
+</style>
