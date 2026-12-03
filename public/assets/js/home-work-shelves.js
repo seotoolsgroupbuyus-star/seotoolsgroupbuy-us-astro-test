@@ -1,4 +1,4 @@
-/* DigitaVision shelf model: hover to preview, scroll to follow, click/keyboard/touch to select. */
+
 (function(){
  'use strict';
  function init(){
