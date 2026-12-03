@@ -3,7 +3,7 @@
   'use strict';
   if(!document.body.classList.contains('home'))return;
   if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  const selectors=['.us-s2-store','.stgb-home-white-wrap','.s4-content','.stgb-home-guide','.stgb-home-faq'];
+  const selectors=['.stgb-home-white-wrap','.s4-content','.stgb-home-guide','.stgb-home-faq'];
   const nodes=[...new Set(selectors.flatMap(selector=>[...document.querySelectorAll('main '+selector)]))]
     .filter(node=>!node.classList.contains('stgb-reveal')&&!node.closest('.stgb-reveal')&&node.getBoundingClientRect().top>window.innerHeight*.95);
   if(!nodes.length)return;
