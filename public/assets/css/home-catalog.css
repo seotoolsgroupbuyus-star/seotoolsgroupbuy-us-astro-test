@@ -13,3 +13,30 @@
 @media(max-width:1050px){.us-s2-results{grid-template-columns:repeat(3,minmax(0,1fr))}.us-s2-card-shell{padding:20px}}
 @media(max-width:760px){.us-s2-store{padding:0 12px 52px}.us-s2-card-shell{padding:14px;border-radius:19px;margin:-20px auto 0}.us-s2-search{height:56px}.us-s2-search input{height:54px;font-size:15px}.us-s2-tabs button{font-size:12px;height:38px;min-height:38px;padding:0 12px}.us-s2-results{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.us-s2-card{min-height:176px;padding:11px;gap:10px;grid-template-rows:auto auto 36px}.us-s2-identity{grid-template-columns:38px minmax(0,1fr);gap:8px}.us-s2-logo{width:38px;height:38px;border-radius:10px}.us-s2-logo img{width:28px;height:28px}.us-s2-tool-name{font-size:12px}.us-s2-tool-cat{font-size:10px}.us-s2-price-row{gap:3px}.us-s2-lock{font-size:12px}.us-s2-price-row strong{font-size:11px}.us-s2-price-side{font-size:14px}.us-s2-tool-cta{font-size:10px;height:36px;min-height:36px}.us-s2-count{font-size:12px}.us-s2-count a{font-size:10px;padding:9px}.us-s2-bottom-copy{min-width:0}.us-s2-heading h2{font-size:15px}.us-s2-more{width:100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){.us-s2-card,.us-s2-tool-cta{transition:none}}
+
+/* Match the approved homepage hero's green/mint palette.
+   Original catalogue structure, card sizing and interaction rules stay intact. */
+body.home .us-s2-store{background:#f2fcf7;color:#071b2d}
+body.home .us-s2-card-shell{background:#fff;border-color:#d8f0e4;box-shadow:0 20px 50px rgba(0,99,58,.085)}
+body.home .us-s2-search{background:#fafffc;border-color:#ccead9;color:#087b4b}
+body.home .us-s2-search:focus-within{border-color:#00a766;box-shadow:0 0 0 4px rgba(0,167,102,.12)}
+body.home .us-s2-search input{color:#081b2d}
+body.home .us-s2-search>svg{color:#008c56}
+body.home .us-s2-tabs button{border-color:#d6efe1;background:#f5fff9;color:#154f37}
+body.home .us-s2-tabs button:hover{background:#e0faed;border-color:#8cddaf}
+body.home .us-s2-tabs button.active{background:linear-gradient(135deg,#00ab65,#007d44);border-color:#008d53;color:#fff}
+body.home .us-s2-tabs button.active::first-letter{color:inherit}
+body.home .us-s2-count{color:#0c6445}
+body.home .us-s2-count a{background:#e7fbf0;color:#007f4d}
+body.home .us-s2-card{background:#fff;border-color:#d9eee3;color:#071b2d}
+body.home .us-s2-card:hover{border-color:#3cc58d;box-shadow:0 14px 30px rgba(0,118,70,.13)}
+body.home .us-s2-logo{border-color:#d7eee1}
+body.home .us-s2-wordmark,body.home .us-s2-lock,body.home .us-s2-price-side{color:#008d55}
+body.home .us-s2-tool-name,body.home .us-s2-heading h2{color:#071b2d}
+body.home .us-s2-tool-cat,body.home .us-s2-heading p{color:#5e7180}
+body.home .us-s2-price-row{border-top-color:#cce9da}
+body.home .us-s2-tool-cta{background:#e2f9ee;color:#007c48}
+body.home .us-s2-card:hover .us-s2-tool-cta{background:linear-gradient(135deg,#00a965,#007d44);color:#fff}
+body.home .us-s2-bottom{border-top-color:#d9eee3}
+body.home .us-s2-more-button{background:#fff;border-color:#a9ddc3;color:#00683b}
+body.home .us-s2-more-button:hover{background:#e8fbf1;border-color:#009f62}
