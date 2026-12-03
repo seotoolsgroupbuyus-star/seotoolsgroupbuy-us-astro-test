@@ -74,3 +74,14 @@ body.home .stgb-categories__card:hover,body.home .stgb-features__card:hover{tran
  body.home .eh-filter-pills button:hover img{transform:none!important}
  body.home .eh-benefit:hover,body.home .eh-benefit:hover img{transform:none!important}
 }
+
+/* Homepage-only: never gate section content behind scroll reveal classes.
+   Keep card hover, hero decoration, and other motion rules untouched. */
+body.home .stgb-reveal,
+body.home .stgb-reveal-item,
+body.home .hm-reveal-pending,
+body.home .hm-reveal-visible {
+  opacity:1;
+  transform:none;
+  transition:none;
+}
