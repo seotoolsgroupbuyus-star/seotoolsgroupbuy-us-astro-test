@@ -1,0 +1,44 @@
+/* Homepage motion layer: additive, low-cost, and independent of existing styles. */
+@keyframes hm-enter{from{opacity:0;transform:translate3d(0,18px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+@keyframes hm-art-enter{from{opacity:0;transform:translate3d(0,16px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+@keyframes hm-float{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@keyframes hm-glow{0%,100%{box-shadow:0 6px 18px rgba(0,135,76,.15)}50%{box-shadow:0 10px 27px rgba(0,135,76,.25)}}
+body.home .eh-copy .eh-eyebrow{animation:hm-enter .55s ease-out both}
+body.home .eh-copy h1{animation:hm-enter .65s .07s ease-out both}
+body.home .eh-copy h2,body.home .eh-copy>p{animation:hm-enter .65s .14s ease-out both}
+body.home .eh-cta-row,body.home .eh-tool-search,body.home .eh-filter-pills{animation:hm-enter .7s .21s ease-out both}
+body.home .eh-visual{animation:hm-art-enter .7s .15s ease-out both}
+body.home .eh-visual{translate:0 0}
+@media(min-width:951px){body.home .eh-visual{animation:hm-art-enter .7s .15s ease-out both,hm-float 9s 1s ease-in-out infinite}}
+body.home .eh-cta.eh-primary{animation:hm-glow 6s ease-in-out infinite}
+body.home .eh-cta,body.home .eh-filter-pills button,body.home .eh-tool-search button{
+ transition:transform .22s ease,box-shadow .22s ease,background-color .22s ease,filter .22s ease;
+}
+body.home .eh-cta:hover,body.home .eh-filter-pills button:hover,body.home .eh-tool-search button:hover{transform:translateY(-3px)}
+body.home .eh-cta:active,body.home .eh-filter-pills button:active{transform:translateY(0)}
+body.home .eh-cta.eh-primary:hover,body.home .eh-tool-search button:hover{filter:brightness(1.06)}
+body.home .eh-cta.eh-secondary:hover{box-shadow:0 10px 25px rgba(0,112,70,.13)}
+body.home .eh-filter-pills button:hover{box-shadow:0 8px 20px rgba(0,112,70,.12)}
+body.home .eh-benefit img{transition:transform .28s ease}
+body.home .eh-benefit:hover img{transform:translateY(-4px) scale(1.06)}
+body.home .eh-site-header .eh-account{transition:transform .2s ease,box-shadow .2s ease}
+body.home .eh-site-header .eh-account:hover{transform:translateY(-2px);box-shadow:0 7px 18px rgba(0,120,75,.12)}
+body.home .us-s2-card,body.home .stgb-categories__card,body.home .stgb-features__card{
+ transition:transform .26s ease,box-shadow .26s ease,border-color .26s ease;
+}
+body.home .us-s2-card:hover,body.home .stgb-categories__card:hover,body.home .stgb-features__card:hover{
+ transform:translateY(-5px);box-shadow:0 16px 34px rgba(11,78,56,.12);
+}
+/* Reveals only activate after JS observes an offscreen element. No-JS retains content. */
+body.home .hm-reveal-pending{opacity:0;transform:translate3d(0,19px,0)}
+body.home .hm-reveal-visible{opacity:1;transform:translate3d(0,0,0);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.65,.3,1)}
+@media(max-width:950px){
+ body.home .eh-visual{animation:hm-art-enter .65s .12s ease-out both}
+ body.home .us-s2-card:hover,body.home .stgb-categories__card:hover{transform:translateY(-2px)}
+}
+@media(prefers-reduced-motion:reduce){
+ body.home .eh-copy .eh-eyebrow,body.home .eh-copy h1,body.home .eh-copy h2,body.home .eh-copy>p,body.home .eh-cta-row,body.home .eh-tool-search,body.home .eh-filter-pills,body.home .eh-visual,body.home .eh-cta.eh-primary{animation:none!important}
+ body.home .hm-reveal-pending,body.home .hm-reveal-visible{opacity:1!important;transform:none!important;transition:none!important}
+ body.home .eh-cta,body.home .eh-filter-pills button,body.home .eh-benefit img,body.home .us-s2-card,body.home .stgb-categories__card,body.home .stgb-features__card{transition:none!important}
+ body.home .eh-cta:hover,body.home .eh-filter-pills button:hover,body.home .us-s2-card:hover,body.home .stgb-categories__card:hover,body.home .stgb-features__card:hover{transform:none!important}
+}
