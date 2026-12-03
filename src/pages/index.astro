@@ -3,6 +3,7 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 import HomeBlogs from '../components/HomeBlogs.astro';
 import ExactHomeHero from '../components/ExactHomeHero.astro';
 import HomePricingV5 from '../components/HomePricingV5.astro';
+import HomeBenefitsV2 from '../components/HomeBenefitsV2.astro';
 import {home,load} from '../lib/content.js';
 import siteSettings from '../../content/site.json';
 import {fixInternalLinks} from '../lib/route-fixes.js';
@@ -67,6 +68,14 @@ const pricingEnd=withoutOldHero.indexOf(pricingEndMarker, pricingStart);
 if(pricingStart<0 || pricingEnd<0)throw new Error('Cannot isolate original homepage pricing section');
 const beforeNewPricing=withoutOldHero.slice(0,pricingStart);
 const afterNewPricing=withoutOldHero.slice(pricingEnd+pricingEndMarker.length);
+// Replace only Section 4 visual markup. Keep original approved benefit copy from CMS transforms.
+const benefitsStart=afterNewPricing.indexOf('<section class="stgb-features');
+const benefitsEnd=afterNewPricing.indexOf('</section>',benefitsStart);
+if(benefitsStart<0 || benefitsEnd<0)throw new Error('Cannot isolate existing homepage benefits section');
+const benefitsSource=afterNewPricing.slice(benefitsStart,benefitsEnd+'</section>'.length);
+const beforeBenefits=afterNewPricing.slice(0,benefitsStart);
+const afterBenefits=afterNewPricing.slice(benefitsEnd+'</section>'.length);
+
 
 const after=pos<0?'':catalogMarkup.slice(pos+shortcode.length);
 ---
@@ -74,7 +83,9 @@ const after=pos<0?'':catalogMarkup.slice(pos+shortcode.length);
   <ExactHomeHero />
   <Fragment set:html={beforeNewPricing} />
   <HomePricingV5 />
-  <Fragment set:html={afterNewPricing} />
+  <Fragment set:html={beforeBenefits} />
+  <HomeBenefitsV2 source={benefitsSource} />
+  <Fragment set:html={afterBenefits} />
   {pos>=0&&<HomeBlogs />}
   {pos>=0&&<Fragment set:html={after}/>}
 </SiteLayout>
