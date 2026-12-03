@@ -1,4 +1,29 @@
 ---
-// Homepage navigation, based on the approved browser preview.
+const dropdowns = {
+ tools:[{label:'All Tools',href:'/shop/'},{label:'SEO Tools',href:'/shop/?search=SEO'},{label:'AI Tools',href:'/shop/?search=AI'},{label:'Writing Tools',href:'/shop/?search=Writing'},{label:'Design Tools',href:'/shop/?search=Design'}],
+ categories:[{label:'SEO & Keywords',href:'/shop/?search=SEO'},{label:'Backlink Tools',href:'/shop/?search=Backlink'},{label:'AI & Writing',href:'/shop/?search=AI'},{label:'Video & YouTube',href:'/shop/?search=Video'},{label:'All Categories',href:'/shop/'}]
+};
 ---
-<header class="eh-site-header"><a aria-label="SEO Tools Group Buy home" class="eh-brand" href="/"></a><nav aria-label="Main navigation" class="eh-nav"><a class="eh-active" href="/">Home</a><a href="/shop/">Tools <span class="eh-chev">⌄</span></a><a href="/pricing-plans/">Pricing Plans</a><a href="/shop/">Categories <span class="eh-chev">⌄</span></a><a href="/category/seo-tools-blog/">Blogs</a><a href="/contact/">Contact</a></nav><div class="eh-header-right"><a class="eh-account eh-account-login" href="https://pay.seotoolsgroupbuy.us" rel="noopener" target="_blank">Login</a><a class="eh-account eh-account-register" href="https://pay.seotoolsgroupbuy.us" rel="noopener" target="_blank">Register</a></div></header>
+<header class="eh-site-header">
+  <a aria-label="SEO Tools Group Buy home" class="eh-brand" href="/"></a>
+  <nav aria-label="Main navigation" class="eh-nav">
+    <a class="eh-active" href="/">Home</a>
+    <details class="eh-dropdown"><summary>Tools <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="eh-dropdown-panel">{dropdowns.tools.map(item=><a href={item.href}>{item.label}</a>)}</div></details>
+    <a href="/pricing-plans/">Pricing Plans</a>
+    <details class="eh-dropdown"><summary>Categories <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="eh-dropdown-panel">{dropdowns.categories.map(item=><a href={item.href}>{item.label}</a>)}</div></details>
+    <a href="/category/seo-tools-blog/">Blogs</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <div class="eh-header-right">
+    <a class="eh-account eh-account-login" href="https://pay.seotoolsgroupbuy.us" rel="noopener noreferrer" target="_blank">Login</a>
+    <a class="eh-account eh-account-register" href="https://pay.seotoolsgroupbuy.us" rel="noopener noreferrer" target="_blank">Register</a>
+    <details class="eh-mobile-nav"><summary aria-label="Open navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></summary><div class="eh-mobile-panel"><a href="/">Home</a><a href="/shop/">Tools</a><a href="/pricing-plans/">Pricing Plans</a><a href="/shop/">Categories</a><a href="/category/seo-tools-blog/">Blogs</a><a href="/contact/">Contact</a></div></details>
+  </div>
+</header>
+<script is:inline>
+  document.addEventListener('click',event=>{
+    document.querySelectorAll('.eh-site-header details[open]').forEach(menu=>{if(!menu.contains(event.target))menu.removeAttribute('open')});
+  });
+  document.addEventListener('keydown',event=>{if(event.key==='Escape')document.querySelectorAll('.eh-site-header details[open]').forEach(menu=>menu.removeAttribute('open'))});
+  document.querySelectorAll('.eh-site-header .eh-dropdown').forEach(menu=>menu.addEventListener('toggle',()=>{if(menu.open)document.querySelectorAll('.eh-site-header .eh-dropdown').forEach(other=>{if(other!==menu)other.removeAttribute('open')})}));
+</script>
