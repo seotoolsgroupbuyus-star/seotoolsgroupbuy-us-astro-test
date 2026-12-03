@@ -1,6 +1,7 @@
 // Minify copied static assets only after Astro has generated dist/.
 // Source files, URLs and runtime loading order remain unchanged.
 import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { styles } from '../src/lib/style-manifest.js';
 import { join, extname } from 'node:path';
 import { transform } from 'esbuild';
 
@@ -45,3 +46,22 @@ async function visit(dir) {
 
 await visit(root.pathname);
 console.log(`Minified ${processed} static CSS/JS files: ${originalBytes} -> ${minifiedBytes} bytes.`);
+
+
+// Bundle the existing stylesheets in their exact original cascade order.
+// All individual source and dist CSS files remain available unchanged.
+const cssDir = new URL('../dist/assets/css/', import.meta.url);
+if (styles.length !== 31 || new Set(styles).size !== styles.length) {
+  throw new Error('Unexpected stylesheet manifest; refusing to change production layout.');
+}
+const chunks = [];
+for (const name of styles) {
+  const css = await readFile(new URL(name, cssDir), 'utf8');
+  if (/(?:^|\n)\s*@import\s/i.test(css)) {
+    throw new Error('CSS import needs review before bundling: ' + name);
+  }
+  chunks.push('/* ' + name + ' */\n' + css + '\n');
+}
+const bundle = chunks.join('\n');
+await writeFile(new URL('site-bundle.css', cssDir), bundle, 'utf8');
+console.log('Bundled ' + styles.length + ' CSS files into site-bundle.css (' + Buffer.byteLength(bundle) + ' bytes).');
