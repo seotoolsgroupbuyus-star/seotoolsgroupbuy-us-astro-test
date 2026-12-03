@@ -12,6 +12,10 @@ export function seoSchemaForEntry(entry,products=[]){
  const image=entry.featuredImage?absolute(entry.featuredImage):undefined;
  const description=text(entry.seoDescription||entry.excerpt||entry.shortDescription||'').slice(0,450);
  const common={name:entry.title,url,description,...(image?{image}:{})};
+ const unavailableTools=new Set(['alexa','content-samurai','freshdrop','pipio','vidnami']);
+ if(entry.type==='product'&&unavailableTools.has(entry.slug)){
+  return [{'@context':'https://schema.org','@type':'WebPage',...common}];
+ }
  if(entry.type==='product'){
   const sale=String(entry.salePrice||'').trim();
   const regular=String(entry.price||entry.regularPrice||'').trim();
