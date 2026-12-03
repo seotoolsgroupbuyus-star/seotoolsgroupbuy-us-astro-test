@@ -77,11 +77,11 @@ const benefitsSource=afterNewPricing.slice(benefitsStart,benefitsEnd+'</section>
 const beforeBenefits=afterNewPricing.slice(0,benefitsStart);
 const afterBenefits=afterNewPricing.slice(benefitsEnd+'</section>'.length);
 const categoriesStart=afterBenefits.indexOf('<section class="stgb-categories');
-const categoriesEnd=afterBenefits.indexOf('</section>',categoriesStart);
-if(categoriesStart<0||categoriesEnd<0)throw Error('Cannot isolate original homepage categories section');
-const categorySource=afterBenefits.slice(categoriesStart,categoriesEnd+'</section>'.length);
+const categorySectionEnd=afterBenefits.indexOf('</section>',categoriesStart);
+if(categoriesStart<0||categorySectionEnd<0)throw Error('Cannot isolate original homepage categories section');
+const categorySource=afterBenefits.slice(categoriesStart,categorySectionEnd+'</section>'.length);
 const beforeCategories=afterBenefits.slice(0,categoriesStart);
-const afterCategories=afterBenefits.slice(categoriesEnd+'</section>'.length);
+const afterCategories=afterBenefits.slice(categorySectionEnd+'</section>'.length);
 
 
 const after=pos<0?'':catalogMarkup.slice(pos+shortcode.length);
