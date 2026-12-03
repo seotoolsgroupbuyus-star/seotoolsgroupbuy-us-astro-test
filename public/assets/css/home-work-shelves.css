@@ -1,5 +1,4 @@
-/* Ported shelf-and-console layout from the supplied DigitaVision HTML design.
-   Theme tokens changed to local teal, navy and white. */
+
 body.home .dv-work{--dv-paper:#fff;--dv-secondary:#f4faf8;--dv-ink:#10233e;--dv-muted:#536277;--dv-rule:#d8e8e4;--dv-accent:#0d9488;box-sizing:border-box;padding:86px 0 92px;background:var(--dv-paper);color:var(--dv-ink);font-family:inherit}
 body.home .dv-work *{box-sizing:border-box}
 body.home .dv-work__container{max-width:1280px;margin:0 auto;padding:0 clamp(18px,4vw,54px)}
