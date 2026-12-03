@@ -101,3 +101,7 @@ body.home{overflow-x:clip}
 @media(max-width:550px){
  .eh-benefit img{width:26px;height:26px}
 }
+
+/* Place hero immediately below the homepage header without the empty white band. */
+body.home .eh-site-hero{padding-top:12px}
+@media(max-width:950px){body.home .eh-site-hero{padding-top:14px}}
