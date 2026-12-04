@@ -40,7 +40,7 @@ export const batchFourLegacyRetained = {
     ],
     [
       "Understanding cancellation and support routes",
-      "Before subscribing, check renewal terms, account support, the cancellation method and any used-period refund rules on the seller's current policy page. Do not rely on old email addresses or promises copied from archived listings."
+      "Before subscribing, check renewal terms, account support, the cancellation method and any used-period refund rules on the seller's current policy page. Check the current cancellation policy and support channels instead of assuming old contact information or promises still apply."
     ]
   ],
   "majestic": [
