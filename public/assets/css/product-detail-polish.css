@@ -577,3 +577,16 @@
   gap:9px;padding:11px;
  }
 }
+
+/* Review gallery footer: preserve the WhatsApp support message, omit dead controls. */
+.stgb-product-detail .stgb-product-detail__content-html .stgb-review-gallery__footer{
+ display:flex;align-items:center;gap:12px;
+ margin:0 0 30px;padding:15px 18px;
+ border:1px solid #dcece3;border-radius:11px;
+ background:#f4faf6;color:#28513c;
+ font-size:clamp(14px,1.1vw,16px);line-height:1.6;
+}
+.stgb-product-detail .stgb-product-detail__content-html .stgb-review-gallery__footer::before{
+ content:'';display:block;flex:0 0 8px;width:8px;height:8px;
+ border-radius:50%;background:#0b995f;
+}
