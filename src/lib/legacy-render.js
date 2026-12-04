@@ -108,3 +108,18 @@ export function productHeroShortDescription(html) {
     return rows?'<div class="stgb-hero-facts">'+rows+'</div>':whole;
   });
 }
+
+/** Remove only orphaned, empty responsive-media shells left by WP imports.
+ * They have a zero-height inner div with percentage padding but no actual
+ * img/iframe/video. Original CMS records and meaningful embeds stay intact. */
+export function removeEmptyMediaPlaceholders(html) {
+  return String(html??'').replace(
+    /<div\b([^>]*)>\s*<div\b([^>]*)>\s*<\/div>\s*(?:<\/p>\s*)?<\/div>/gi,
+    (whole,outer,inner)=>{
+      const isMediaShell=/max-width\s*:\s*\d+(?:\.\d+)?(?:vh|vw|px|%)/i.test(outer);
+      const hasRatio=/padding-bottom\s*:\s*\d+(?:\.\d+)?%/i.test(inner);
+      const zeroHeight=/height\s*:\s*0(?:px)?(?:\s*;|\s*$)/i.test(inner);
+      return isMediaShell&&hasRatio&&zeroHeight?'':whole;
+    }
+  );
+}
