@@ -32,9 +32,8 @@ const whatsapp='https://wa.me/447845432224?text=Hi%2C%20I%20have%20a%20question%
           </ul>
         </div>
         <aside class="pc tzt-hero-card" aria-label="QuillBot purchase summary">
-          <div class="tzt-card-product">
-            {entry.featuredImage&&<img src={entry.featuredImage} alt={entry.featuredAlt||entry.title} width="112" height="112" loading="eager" decoding="async"/>}
-            <div><div class="tzt-card-kicker">WRITING &amp; EDITING</div><div class="tzt-card-name">{entry.title}</div><div class="tzt-card-type">Individual tool listing</div></div>
+          <div class="tzt-card-product tzt-card-product--logo">
+            {entry.featuredImage&&<img src={entry.featuredImage} alt={entry.featuredAlt||entry.title} width="184" height="184" loading="eager" decoding="async"/>}
           </div>
           <div class="tzt-card-divider"></div>
           <div class="tzt-card-pricebox"><span class="tzt-card-caption">Starting from</span><div class="tzt-card-amount">{price}<span>/ month</span></div></div>
