@@ -223,34 +223,6 @@ export const batchFiveAuditedEditorial={
       "Plan changes and measure progress using consistent timeframes."
     ]
   },
-  "seoprofiler": {
-    "faqQuestions": [
-      "What tools has SEOprofiler offered?",
-      "Is SEOprofiler currently available through this listing?",
-      "Can it create SEO campaign reports?",
-      "Are old retail prices and trial claims reliable?",
-      "Can I use it instead of manual site verification?"
-    ],
-    "faqAnswers": [
-      "Archived listings describe keyword research, rank tracking, website auditing and backlink reports.",
-      "Because product availability can change, verify the exact working interface and functionality before payment.",
-      "Some older references describe reporting features. Confirm current exports and active project capacity.",
-      "No. Archived prices, trials and plan names may no longer apply.",
-      "No. Important technical, keyword and link findings should be checked against current live data."
-    ],
-    "audience": [
-      "Verify the currently supported campaign functionality before onboarding a client.",
-      "Use domain and keyword research as starting points for SEO recommendations.",
-      "Evaluate whether the tool can support small-business monitoring needs.",
-      "Check the availability of reporting and export features for agency work."
-    ],
-    "workflow": [
-      "Verify the product is functioning and inspect account permissions.",
-      "Select an active domain or campaign for research.",
-      "Review supported keyword, site or link reports.",
-      "Validate conclusions against current live search and website data."
-    ]
-  },
   "seobility": {
     "faqQuestions": [
       "What does the Seobility website audit check?",
@@ -277,6 +249,34 @@ export const batchFiveAuditedEditorial={
       "Review affected pages, indexing signals and internal link paths.",
       "Verify major errors and assign fixes by severity.",
       "Run a follow-up check to confirm the issues were resolved."
+    ]
+  },
+  "seositecheckup": {
+    "faqQuestions": [
+      "What can SEO Site Checkup analyze?",
+      "Will it fix website problems automatically?",
+      "Can I export audit reports for clients?",
+      "Does an audit score guarantee Google rankings?",
+      "What restrictions apply to group-buy access?"
+    ],
+    "faqAnswers": [
+      "It provides technical and on-page SEO review reports, subject to the available subscription features.",
+      "No. Tool findings need human verification and implementation.",
+      "Check the provided account for reporting, PDF exports and active site limits.",
+      "No. SEO audit scores are diagnostic indicators, not search ranking guarantees.",
+      "Confirm audit counts, saved results, export permissions and data privacy with the seller."
+    ],
+    "audience": [
+      "Prioritize technical problems affecting important business pages.",
+      "Turn audits into a verified client action list with affected URLs.",
+      "Investigate broken paths, mobile problems and site metadata before making changes.",
+      "Recheck fixes and communicate clear outcomes rather than only scores."
+    ],
+    "workflow": [
+      "Choose a site and clarify which pages the check should cover.",
+      "Run the available test and review its actual URL coverage.",
+      "Inspect high-priority warnings in a browser and live crawl.",
+      "Apply fixes, run follow-up checks and document outcomes."
     ]
   }
 };
