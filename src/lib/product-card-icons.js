@@ -1,6 +1,17 @@
 // Semantic icons for the approved product-card layout.
 // Each product has distinct feature visuals; cards never rely on an index-only generic icon.
 export const featureIconSets={
+  prowritingaid:['tzt-check','tzt-text','tzt-book','tzt-layout'],
+  peppertype:['tzt-type','tzt-chat','tzt-mail','tzt-list'],
+  closerscopy:['tzt-target','tzt-layout','tzt-mail','tzt-chart'],
+  wordtune:['tzt-refresh','tzt-chat','tzt-text','tzt-pen'],
+  spinrewriter:['tzt-refresh','tzt-layers','tzt-filetext','tzt-shield'],
+  quetext:['tzt-search','tzt-eye','tzt-book','tzt-check'],
+  turnitin:['tzt-filetext','tzt-search','tzt-book','tzt-shield'],
+  'jenni-ai':['tzt-filetext','tzt-sparkles','tzt-book','tzt-pen'],
+  'copymatic-ai':['tzt-filetext','tzt-target','tzt-card','tzt-refresh'],
+  smartcopy:['tzt-layout','tzt-target','tzt-mail','tzt-pen'],
+
   grammarly:['tzt-check','tzt-text','tzt-chat','tzt-pen'],
   wordai:['tzt-refresh','tzt-layers','tzt-filetext','tzt-shield'],
   writesonic:['tzt-filetext','tzt-target','tzt-search','tzt-eye'],
