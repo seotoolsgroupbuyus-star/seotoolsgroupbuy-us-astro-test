@@ -285,7 +285,7 @@ export const batchThreeEditorial = {
       ],
       [
         "Editing books and longer documents",
-        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and third-party shared access."
+        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and shared access."
       ],
       [
         "Check account-specific integrations",
@@ -351,7 +351,7 @@ export const batchThreeEditorial = {
       ],
       [
         "Writing for different channels",
-        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and third-party shared access."
+        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and shared access."
       ],
       [
         "Confirm current product availability",
@@ -417,7 +417,7 @@ export const batchThreeEditorial = {
       ],
       [
         "Consistent messaging across a funnel",
-        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and third-party shared access."
+        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and shared access."
       ],
       [
         "Shared login and seat restrictions",
@@ -483,7 +483,7 @@ export const batchThreeEditorial = {
       ],
       [
         "Formal versus casual tone",
-        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and third-party shared access."
+        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and shared access."
       ],
       [
         "Which integrations are actually available",
@@ -549,7 +549,7 @@ export const batchThreeEditorial = {
       ],
       [
         "Bulk rewriting needs human checks",
-        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and third-party shared access."
+        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and shared access."
       ],
       [
         "Respect source attribution",
@@ -615,7 +615,7 @@ export const batchThreeEditorial = {
       ],
       [
         "Reports need source context",
-        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and third-party shared access."
+        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and shared access."
       ],
       [
         "Shared-account privacy matters",
@@ -681,7 +681,7 @@ export const batchThreeEditorial = {
       ],
       [
         "AI detection is not proof of authorship",
-        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and third-party shared access."
+        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and shared access."
       ],
       [
         "Institutional permissions and privacy",
@@ -747,7 +747,7 @@ export const batchThreeEditorial = {
       ],
       [
         "Original voice matters",
-        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and third-party shared access."
+        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and shared access."
       ],
       [
         "Workspace access differences",
@@ -813,7 +813,7 @@ export const batchThreeEditorial = {
       ],
       [
         "Different formats require different briefs",
-        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and third-party shared access."
+        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and shared access."
       ],
       [
         "Generation limits can vary",
@@ -879,7 +879,7 @@ export const batchThreeEditorial = {
       ],
       [
         "Align copy with page intent",
-        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and third-party shared access."
+        "Use a controlled workflow with short examples first. Features and saved work may differ between individual and shared access."
       ],
       [
         "Confirm live access to SmartCopy tools",
@@ -968,181 +968,181 @@ export const batchThreeDeepDive = {
   "prowritingaid": [
     [
       "Grammar checking versus style review",
-      "Review spelling, punctuation and grammatical suggestions in context. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Review spelling, punctuation and grammatical suggestions in context. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Repeated phrasing and sentence rhythm",
-      "Spot repeated words, lengthy sentences and readability issues. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Spot repeated words, lengthy sentences and readability issues. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Long-form editing workflow",
-      "Work through chapters or extended documents in manageable sections. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Work through chapters or extended documents in manageable sections. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Working with supported editors",
-      "Check which editor and browser integrations are available with your access. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Check which editor and browser integrations are available with your access. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ]
   ],
   "peppertype": [
     [
       "Short-form copy templates",
-      "Create starting points for brief promotions and headlines. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Create starting points for brief promotions and headlines. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Social media variations",
-      "Draft social posts around an audience and campaign goal. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Draft social posts around an audience and campaign goal. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Campaign email drafting",
-      "Explore subject lines and concise email messages. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Explore subject lines and concise email messages. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Editing and reviewing AI output",
-      "Organise draft variations before editorial review. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Organise draft variations before editorial review. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ]
   ],
   "closerscopy": [
     [
       "Persuasive structures and copy frameworks",
-      "Build a draft around customer needs and a clear offer. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Build a draft around customer needs and a clear offer. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Product and campaign landing pages",
-      "Structure headline, benefits and action sections. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Structure headline, benefits and action sections. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Email funnel planning",
-      "Plan follow-up messages across a campaign. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Plan follow-up messages across a campaign. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Shared-account limits and editorial review",
-      "Revise unclear claims and weak calls to action. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Revise unclear claims and weak calls to action. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ]
   ],
   "wordtune": [
     [
       "Rewriting rather than synonym swapping",
-      "Compare alternative phrasings without changing the idea. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Compare alternative phrasings without changing the idea. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Tone and context",
-      "Explore casual or formal variations when supported. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Explore casual or formal variations when supported. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Shorten and expand controls",
-      "Refine the amount of detail in a passage. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Refine the amount of detail in a passage. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Working through existing documents",
-      "Check browser or document workflow availability. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Check browser or document workflow availability. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ]
   ],
   "spinrewriter": [
     [
       "Sentence-level rewriting",
-      "Prepare alternative phrasings for an existing passage. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Prepare alternative phrasings for an existing passage. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Bulk rewriting tradeoffs",
-      "Review changes across sentence-level structures. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Review changes across sentence-level structures. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Originality and citations",
-      "Edit longer drafts for clarity after rewriting. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Edit longer drafts for clarity after rewriting. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Editorial QA before publication",
-      "Verify facts, intent and proper attribution. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Verify facts, intent and proper attribution. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ]
   ],
   "quetext": [
     [
       "Understanding highlighted matches",
-      "Review possible overlaps with other text sources. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Review possible overlaps with other text sources. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Evaluating quotation and paraphrase",
-      "Inspect highlighted passages and compare their context. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Inspect highlighted passages and compare their context. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Academic and editorial review",
-      "Decide whether a quotation or borrowed idea needs attribution. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Decide whether a quotation or borrowed idea needs attribution. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Document privacy and report access",
-      "Correct accidental overlap before submitting or publishing. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Correct accidental overlap before submitting or publishing. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ]
   ],
   "turnitin": [
     [
       "Similarity-score interpretation",
-      "Review highlighted overlap alongside the original sources. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Review highlighted overlap alongside the original sources. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Matching sources and citation context",
-      "Inspect reported matches before drawing conclusions. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Inspect reported matches before drawing conclusions. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "AI-writing indicators and limitations",
-      "Check the permitted draft or document workflow. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Check the permitted draft or document workflow. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Privacy and permitted access arrangements",
-      "Use reports to improve quotation, citation and attribution. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Use reports to improve quotation, citation and attribution. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ]
   ],
   "jenni-ai": [
     [
       "Context-aware draft suggestions",
-      "Plan article or essay sections before drafting. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Plan article or essay sections before drafting. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Academic-style organisation",
-      "Use generated text as an editable starting point. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Use generated text as an editable starting point. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Rewriting and reducing repetition",
-      "Keep track of sources and verify every citation. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Keep track of sources and verify every citation. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Source verification and editing",
-      "Improve clarity, transitions and unnecessary repetition. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Improve clarity, transitions and unnecessary repetition. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ]
   ],
   "copymatic-ai": [
     [
       "Long-form AI article drafting",
-      "Prepare outlines and early article sections. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Prepare outlines and early article sections. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Ecommerce and promotional templates",
-      "Develop ad, email and campaign ideas. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Develop ad, email and campaign ideas. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Article rewriting workflow",
-      "Draft copy from verified product features. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Draft copy from verified product features. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Human review for search content",
-      "Revise existing paragraphs while keeping their meaning. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Revise existing paragraphs while keeping their meaning. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ]
   ],
   "smartcopy": [
     [
       "Template-based marketing copy",
-      "Start with copy formats for common business tasks. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Start with copy formats for common business tasks. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Landing-page messaging and conversion",
-      "Draft headings and benefits around an actual offer. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Draft headings and benefits around an actual offer. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Campaign email writing",
-      "Plan clear promotional and follow-up messages. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Plan clear promotional and follow-up messages. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ],
     [
       "Copy review and product availability",
-      "Compare hooks and edit calls to action. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. Third-party group access may not have the same entitlements as an individual subscription."
+      "Compare hooks and edit calls to action. This workflow is useful when approached with a clear brief and an editorial review process. Start with a small test so you can identify which settings are actually available. Where material is generated, rewritten or checked for similarity, examine the surrounding context and verify any claims, citations and permissions. external group access may not have the same entitlements as an individual subscription."
     ]
   ]
 };
