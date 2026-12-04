@@ -10,7 +10,7 @@ import {batchOneProfiles} from '../lib/product-batch-one.js';
 import {batchOneEditorial,batchOneIncluded} from '../lib/product-batch-one-editorial.js';
 import {batchOneDeepDive} from '../lib/product-batch-one-deep.js';
 import {batchTwoProfiles,batchTwoEditorial,batchTwoIncluded,batchTwoDeepDive} from '../lib/product-batch-two.js';
-import {batchTwoZipDetailedTopics} from '../lib/product-batch-two-zip-detail.js';
+import {batchTwoAdditionalDetails} from '../lib/product-batch-two-expanded.js';
 import {batchOneAdditionalDetails} from '../lib/product-batch-one-expanded.js';
 import {batchThreeAdditionalDetails} from '../lib/product-batch-three-expanded.js';
 import {batchFourAdditionalDetails} from '../lib/product-batch-four-expanded.js';
@@ -58,7 +58,7 @@ const editorial=batchFiveNotes?{
 }:baseEditorial;
 const included=batchFiveIncludedVerified[entry.slug] || (batchFiveProfiles[entry.slug]?batchFiveProfiles[entry.slug].features.map(f=>f[1]):batchFourIncludedAudited[entry.slug]||batchOneIncluded[entry.slug]||batchTwoIncluded[entry.slug]||batchThreeIncluded[entry.slug]||batchFourIncluded[entry.slug]||batchFiveIncluded[entry.slug]);
 const mainDeepDive=batchFiveAuditedDeepDive[entry.slug]||auditedGuide||batchFourAuditedDeepDive[entry.slug]||batchOneDeepDive[entry.slug]||batchTwoDeepDive[entry.slug]||batchThreeDeepDive[entry.slug]||batchFourDeepDive[entry.slug]||batchFiveDeepDive[entry.slug];
-const deepDive=[...mainDeepDive,...(batchFourExtraTopics[entry.slug]||[]),...(batchFourLegacyRetained[entry.slug]||[]),...(batchFiveExtraSections[entry.slug]||[]),...(batchFiveMissingReferenceSections[entry.slug]||[]),...(batchTwoZipDetailedTopics[entry.slug]||[]),...(batchOneAdditionalDetails[entry.slug]||[]),...(batchThreeAdditionalDetails[entry.slug]||[]),...(batchFourAdditionalDetails[entry.slug]||[]),...(batchFiveAdditionalDetails[entry.slug]||[])];
+const deepDive=[...mainDeepDive,...(batchFourExtraTopics[entry.slug]||[]),...(batchFourLegacyRetained[entry.slug]||[]),...(batchFiveExtraSections[entry.slug]||[]),...(batchFiveMissingReferenceSections[entry.slug]||[]),...(batchTwoAdditionalDetails[entry.slug]||[]),...(batchOneAdditionalDetails[entry.slug]||[]),...(batchThreeAdditionalDetails[entry.slug]||[]),...(batchFourAdditionalDetails[entry.slug]||[]),...(batchFiveAdditionalDetails[entry.slug]||[])];
 if(!profile||!editorial)throw new Error('Product-specific editorial material is missing');
 const deepDiveIcons=deepDive.reduce((chosen,[heading],i)=>{
   const icon=productCardIcon(entry.slug,heading,i,chosen,true);
