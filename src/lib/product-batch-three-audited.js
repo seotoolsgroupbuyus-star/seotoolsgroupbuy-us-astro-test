@@ -14,7 +14,7 @@ export const batchThreeAuditedDeepDive = {
     ],
     [
       "Supported integrations and shared access",
-      "ProWritingAid can be used in different writing environments depending on the plan and product version. Ask which editor or browser integration works with this specific account. Do not assume that a third-party group-buy login grants access to every desktop integration or private workspace feature."
+      "ProWritingAid can be used in different writing environments depending on the plan and product version. Ask which editor or browser integration works with this specific account. Do not assume that a independently provided group buy login grants access to every desktop integration or private workspace feature."
     ]
   ],
   "peppertype": [
@@ -176,7 +176,7 @@ export const batchThreeAuditedDeepDive = {
     ],
     [
       "Checking current SmartCopy availability",
-      "Older descriptions may describe SmartCopy differently from its current offering. Verify the live feature set, billing arrangements and actual login method before treating any named template or automation feature as included in a third-party group-buy account."
+      "Older descriptions may describe SmartCopy differently from its current offering. Verify the live feature set, billing arrangements and actual login method before treating any named template or automation feature as included in a independently provided group buy account."
     ]
   ]
 };
@@ -185,7 +185,7 @@ export const batchThreeAuditedFaqAnswers = {
   "prowritingaid": [
     "Yes. It is commonly used for longer manuscripts and reports, but supported document size and integration options depend on the account. Edit in passes and verify that formatting survives the workflow.",
     "No. Style reports highlight patterns such as repetition and readability; the writer or editor must decide whether a proposed change suits the audience and intended voice.",
-    "Not necessarily. Desktop, browser and supported writing-app integrations may differ between subscriptions and third-party access. Confirm your required editor before purchasing."
+    "Not necessarily. Desktop, browser and supported writing-app integrations may differ between subscriptions and shared access. Confirm your required editor before purchasing."
   ],
   "peppertype": [
     "Its archived workflows emphasize short marketing copy, including captions and headline ideas. Confirm whether these formats remain available in the offered account.",
@@ -215,7 +215,7 @@ export const batchThreeAuditedFaqAnswers = {
   "turnitin": [
     "No. AI-writing indicators are not conclusive evidence of authorship and should never be treated as a guaranteed verdict. Follow the institution's academic-integrity process.",
     "Do not assume the upload will be private or excluded from a repository. First verify permissions, repository settings and retention for the specific authorized workflow.",
-    "No. Institutional roles, integrations and permissions may not be available to a third-party shared account. Verify authorization and access scope before using it."
+    "No. Institutional roles, integrations and permissions may not be available to a shared account. Verify authorization and access scope before using it."
   ],
   "jenni-ai": [
     "Yes. It can help plan and extend longer drafts, but the writer must supply the research direction and independently review the output.",
@@ -225,7 +225,7 @@ export const batchThreeAuditedFaqAnswers = {
   "copymatic-ai": [
     "It supports article-oriented drafting workflows, but generated drafts need factual research, original examples and editing before publication.",
     "No. AI-generated text can contain wrong facts, weak reasoning and generic language. Editorial review remains essential.",
-    "No. Generation allowances depend on the current subscription and the third-party access arrangement. Verify the exact quotas."
+    "No. Generation allowances depend on the current subscription and the shared access arrangement. Verify the exact quotas."
   ],
   "smartcopy": [
     "Archived SmartCopy materials focus on conversion-oriented copy and landing-page messaging. Confirm that the relevant templates remain available in the current offered product.",
