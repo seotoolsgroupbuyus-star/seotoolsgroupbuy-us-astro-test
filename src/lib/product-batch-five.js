@@ -293,7 +293,7 @@ export const batchFiveEditorial={
       ],
       [
         "Can I upload private client data?",
-        "Verify shared-session privacy and account controls first. Avoid confidential material if access terms are unclear."
+        "Verify shared account session privacy and account controls first. Avoid confidential material if access terms are unclear."
       ],
       [
         "How do I order Ubersuggest?",
@@ -363,7 +363,7 @@ export const batchFiveEditorial={
       ],
       [
         "Can I upload private client data?",
-        "Verify shared-session privacy and account controls first. Avoid confidential material if access terms are unclear."
+        "Verify shared account session privacy and account controls first. Avoid confidential material if access terms are unclear."
       ],
       [
         "How do I order NeuronWriter?",
@@ -433,7 +433,7 @@ export const batchFiveEditorial={
       ],
       [
         "Can I upload private client data?",
-        "Verify shared-session privacy and account controls first. Avoid confidential material if access terms are unclear."
+        "Verify shared account session privacy and account controls first. Avoid confidential material if access terms are unclear."
       ],
       [
         "How do I order Mangools?",
@@ -503,7 +503,7 @@ export const batchFiveEditorial={
       ],
       [
         "Can I upload private client data?",
-        "Verify shared-session privacy and account controls first. Avoid confidential material if access terms are unclear."
+        "Verify shared account session privacy and account controls first. Avoid confidential material if access terms are unclear."
       ],
       [
         "How do I order SEOptimer?",
@@ -573,7 +573,7 @@ export const batchFiveEditorial={
       ],
       [
         "Can I upload private client data?",
-        "Verify shared-session privacy and account controls first. Avoid confidential material if access terms are unclear."
+        "Verify shared account session privacy and account controls first. Avoid confidential material if access terms are unclear."
       ],
       [
         "How do I order SEOScout?",
@@ -643,7 +643,7 @@ export const batchFiveEditorial={
       ],
       [
         "Can I upload private client data?",
-        "Verify shared-session privacy and account controls first. Avoid confidential material if access terms are unclear."
+        "Verify shared account session privacy and account controls first. Avoid confidential material if access terms are unclear."
       ],
       [
         "How do I order WooRank?",
@@ -713,7 +713,7 @@ export const batchFiveEditorial={
       ],
       [
         "Can I upload private client data?",
-        "Verify shared-session privacy and account controls first. Avoid confidential material if access terms are unclear."
+        "Verify shared account session privacy and account controls first. Avoid confidential material if access terms are unclear."
       ],
       [
         "How do I order KeywordTool.io?",
@@ -783,7 +783,7 @@ export const batchFiveEditorial={
       ],
       [
         "Can I upload private client data?",
-        "Verify shared-session privacy and account controls first. Avoid confidential material if access terms are unclear."
+        "Verify shared account session privacy and account controls first. Avoid confidential material if access terms are unclear."
       ],
       [
         "How do I order SE Ranking?",
@@ -853,7 +853,7 @@ export const batchFiveEditorial={
       ],
       [
         "Can I upload private client data?",
-        "Verify shared-session privacy and account controls first. Avoid confidential material if access terms are unclear."
+        "Verify shared account session privacy and account controls first. Avoid confidential material if access terms are unclear."
       ],
       [
         "How do I order Seobility?",
@@ -867,7 +867,7 @@ export const batchFiveEditorial={
       ],
       [
         "Understand limits before relying on reports",
-        "Direct vendor subscription and a third-party account can differ in crawl quotas, projects and exports."
+        "Direct vendor subscription and a shared account can differ in crawl quotas, projects and exports."
       ]
     ]
   },
