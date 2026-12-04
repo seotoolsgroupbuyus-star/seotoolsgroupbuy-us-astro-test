@@ -25,7 +25,7 @@ const trailingDivider = /(?:\s*<hr\b[^>]*\/?>\s*)+$/gi;
 
 export function unifyRichTextFaqs(html) {
   const source=String(html??'');
-  if(!/faq|frequently asked/i.test(source))return source;
+  if(!/faq|frequently asked|group buy questions|product questions|tool questions|service questions|access questions/i.test(source))return source;
   const headings=[...source.matchAll(headingRe)];
   const sections=headings.filter(match=>faqTitle(plain(match[0])) && !isQuestion(match[0]));
   if(!sections.length)return source;
