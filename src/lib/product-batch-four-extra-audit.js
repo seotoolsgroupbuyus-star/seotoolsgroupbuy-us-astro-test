@@ -31,8 +31,8 @@ export const batchFourExtraTopics = {
   ],
   "chatgpt": [
     [
-      "Direct personal plan versus third-party shared account",
-      "Different ChatGPT plans and usage limits are controlled by the official provider; shared third-party access is a separate arrangement. Do not promise a model, memory, file upload or privacy entitlement without verifying the actual login and terms."
+      "Direct personal plan versus shared account",
+      "Different ChatGPT plans and usage limits are controlled by the official provider; shared shared access is a separate arrangement. Do not promise a model, memory, file upload or privacy entitlement without verifying the actual login and terms."
     ],
     [
       "Research and verification workflow",
@@ -76,7 +76,7 @@ export const batchFourExtraTopics = {
     ],
     [
       "Search, audience and market benchmarking",
-      "Some Similarweb subscriptions provide richer market and audience modules than others. Use comparable sites, periods and geographies, and state clearly when traffic figures are third-party estimates."
+      "Some Similarweb subscriptions provide richer market and audience modules than others. Use comparable sites, periods and geographies, and state clearly when traffic figures are external estimates."
     ]
   ],
   "buzzsumo": [
