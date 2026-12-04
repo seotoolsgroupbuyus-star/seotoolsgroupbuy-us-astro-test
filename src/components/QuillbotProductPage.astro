@@ -1,0 +1,157 @@
+---
+import QuillbotProductHero from './QuillbotProductHero.astro';
+import RelatedProducts from './RelatedProducts.astro';
+import {formatProductPrice} from '../lib/catalog.js';
+import {url} from '../lib/content.js';
+const {entry,buy,category,pricing,related=[],posts=[],products=[]}=Astro.props;
+const price=formatProductPrice(pricing.current);
+const oldPrice=pricing.onSale?formatProductPrice(pricing.regular):null;
+const navigation=[
+  ['qb-overview','Overview'],['qb-features','Features'],['qb-included','What’s inside'],
+  ['qb-audience','For whom'],['qb-workflow','How to use'],['qb-limits','Good to know'],
+  ['qb-access','Get access'],['qb-comparison','Comparison'],['qb-packs','Plans'],
+  ['qb-provider','Why choose us'],['qb-alternatives','Alternatives'],['qb-guides','Guides'],
+  ['qb-faq','FAQs'],['qb-related','Related tools']
+];
+const features=[
+  {icon:'✍',name:'Paraphrasing',copy:'Explore alternative sentence structures and wording while reviewing the meaning of the original text.'},
+  {icon:'✓',name:'Grammar checking',copy:'Review punctuation, spelling and grammatical suggestions before finalising a draft.'},
+  {icon:'≡',name:'Summarising',copy:'Turn lengthy passages into shorter notes to identify key points and plan further writing.'},
+  {icon:'❝',name:'Citation support',copy:'Organise references using the citation tools available in the account interface.'},
+  {icon:'Aa',name:'Writing modes',copy:'Choose a rewriting style that better suits the tone, clarity or flow of a passage.'},
+  {icon:'⇄',name:'Translation and editing',copy:'Explore multilingual and revision workflows where the active plan supports them.'}
+];
+const inclusions=[
+  {name:'Paraphraser',detail:'Rewrite a passage and compare suggested vocabulary and sentence structures.'},
+  {name:'Grammar Checker',detail:'Spot writing errors and review corrections in context.'},
+  {name:'Summarizer',detail:'Prepare shorter versions of long reading material.'},
+  {name:'Citation Generator',detail:'Format references and check them against your required citation style.'}
+];
+const audiences=[
+  {name:'Students',copy:'Improve readability in notes and assignments while keeping your own interpretation and citations.'},
+  {name:'Content writers',copy:'Refine drafts, vary sentence flow and shorten lengthy explanations.'},
+  {name:'Freelancers',copy:'Review client copy for clarity, consistency and grammar before submission.'},
+  {name:'Researchers',copy:'Summarise reading material and organise citations for further checking.'}
+];
+const workflow=[
+  {name:'Add your draft',copy:'Paste a passage or enter text you want to review. Remove sensitive information before using shared access.'},
+  {name:'Choose a writing mode',copy:'Start with Standard or Fluency; explore other modes only if they are available in your account.'},
+  {name:'Review the suggestions',copy:'Compare wording, sentence structure and the intended meaning rather than accepting every change automatically.'},
+  {name:'Edit and verify',copy:'Check facts, citations and originality independently before sharing or publishing the final version.'}
+];
+const limits=[
+  {name:'Access and features',copy:'Shared access may differ from an individual subscription. Confirm the included modes, limits and integrations before ordering.'},
+  {name:'Plagiarism checks',copy:'Paraphrasing does not guarantee originality or a particular plagiarism-detection result. Attribute material correctly.'},
+  {name:'Privacy',copy:'Do not submit confidential documents, passwords or private client information without confirming how the account handles data.'},
+  {name:'Account interruptions',copy:'If access stops working, check your browser and contact the account provider through the order support route.'}
+];
+const steps=[
+  {name:'Check the listing',copy:'Review the current QuillBot price, available writing tools and access conditions.'},
+  {name:'Place your order',copy:'Select Order Now to continue to the existing purchase or support route.'},
+  {name:'Follow access instructions',copy:'Use the activation guidance supplied with your order; the steps depend on the account arrangement.'}
+];
+const providerReasons=[
+  {name:'Clear starting price',copy:'The current individual listing shows the entry price before you proceed.'},
+  {name:'A direct order route',copy:'The purchase button takes you to the existing checkout or contact flow.'},
+  {name:'Product-specific guidance',copy:'Review which writing workflows matter to you, including relevant limitations, before choosing access.'}
+];
+const faq=[
+  {q:'What is QuillBot group buy access?',a:'It is a third-party shared-access arrangement for using QuillBot writing features instead of purchasing an individual subscription directly. The precise permissions depend on the offered account.'},
+  {q:'Can QuillBot help me paraphrase an article?',a:'The paraphraser can suggest alternative wording and sentence structures. Always check that the rewritten text preserves the intended meaning and retains necessary citations.'},
+  {q:'Which paraphrasing modes are available?',a:'QuillBot provides writing modes such as Standard and Fluency. Additional styles and their availability can depend on the account tier and current product settings.'},
+  {q:'Can it check grammar and summarise text?',a:'QuillBot provides grammar and summarisation tools. Confirm which features and limits are included with the access offered here.'},
+  {q:'Will paraphrased text pass plagiarism detection?',a:'No particular outcome can be guaranteed. Rewording does not replace proper attribution, original analysis or independent checks.'},
+  {q:'What happens if access stops working?',a:'Try reloading the supported browser and review the access instructions. If the issue continues, use the support route associated with your order.'},
+  {q:'Should I upload confidential files?',a:'Avoid confidential, personal or client-sensitive documents through shared access unless the privacy and account handling arrangements have been verified.'},
+  {q:'How do I buy QuillBot access?',a:'Use the Order Now button, review the applicable purchase terms and follow the activation instructions provided after your order is processed.'}
+];
+const alternatives=['grammarly','wordai','prowritingaid','writesonic'].map(slug=>products.find(p=>p.slug===slug&&p.status!=='draft')).filter(Boolean);
+const guideSlugs=['step-by-step-guide-joining-a-group-buy-for-seo-tools','are-group-buy-seo-tools-safe','group-buy-vs-standard-subscriptions-for-seo-tools-which-is-right-for-you'];
+const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
+---
+<article class="stgb-product-detail qb-page">
+  <QuillbotProductHero entry={entry} price={price} oldPrice={oldPrice} buy={buy} category={category}/>
+  <nav class="qb-jump" aria-label="On this product page">
+    <div class="stgb-container qb-jump__inner">
+      <span class="qb-jump__label">Explore QuillBot</span>
+      <div class="qb-jump__links">{navigation.map(([anchor,label])=><a href={'#'+anchor}>{label}</a>)}</div>
+      {buy&&<a href={buy} class="qb-jump__buy" rel="noopener noreferrer" target="_blank">Order Now</a>}
+    </div>
+  </nav>
+  <div class="stgb-container qb-page__body">
+    <section class="qb-section qb-facts" aria-label="Product quick facts">
+      <div class="qb-fact"><span>Category</span><strong>Writing tools</strong></div>
+      <div class="qb-fact"><span>Starting price</span><strong>{price} / month</strong></div>
+      <div class="qb-fact"><span>Access type</span><strong>Third-party group buy</strong></div>
+      <div class="qb-fact"><span>Core use</span><strong>Writing and editing</strong></div>
+    </section>
+    <section id="qb-overview" class="qb-section qb-section--split">
+      <div class="qb-section__heading"><span class="qb-kicker">01 · The overview</span><h2>What is QuillBot Group Buy?</h2><p>One practical writing workspace, with a lower-cost shared-access option.</p></div>
+      <div class="qb-surface qb-prose">
+        <p>QuillBot is an AI-assisted writing platform for rephrasing text, checking grammar and making long passages easier to summarise. It helps writers explore different ways to express an idea, improve clarity and make revisions without rewriting every sentence manually.</p>
+        <p>A QuillBot group buy is a third-party way to access the platform through a shared subscription arrangement. It is different from holding your own official personal account, so the available features, privacy arrangements and usage conditions should be confirmed before purchase.</p>
+      </div>
+    </section>
+    <section id="qb-features" class="qb-section">
+      <div class="qb-section__heading"><span class="qb-kicker">02 · Capabilities</span><h2>QuillBot writing features</h2><p>From a first draft to a clearer final version, each feature has a different job.</p></div>
+      <div class="qb-card-grid qb-card-grid--three">{features.map(f=><article class="qb-feature"><span class="qb-feature__icon" aria-hidden="true">{f.icon}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+    </section>
+    <section id="qb-included" class="qb-section qb-section--soft">
+      <div class="qb-section__heading"><span class="qb-kicker">03 · Writing workspace</span><h2>What’s inside QuillBot?</h2><p>Explore the main tools and confirm which are enabled in your access.</p></div>
+      <div class="qb-included">{inclusions.map((f,i)=><div class="qb-included__item"><div class="qb-included__number">{String(i+1).padStart(2,'0')}</div><div><h3>{f.name}</h3><p>{f.detail}</p></div><span aria-hidden="true">↗</span></div>)}</div>
+      <p class="qb-note">Availability can vary by account. This overview describes QuillBot tools, not a guarantee that every premium function is included.</p>
+    </section>
+    <section id="qb-audience" class="qb-section">
+      <div class="qb-section__heading"><span class="qb-kicker">04 · Made for your workflow</span><h2>Who can benefit from QuillBot?</h2></div>
+      <div class="qb-card-grid qb-card-grid--four">{audiences.map((f,i)=><article class="qb-small-card"><span class="qb-small-card__number">{String(i+1).padStart(2,'0')}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+    </section>
+    <section id="qb-workflow" class="qb-section qb-section--split">
+      <div class="qb-section__heading"><span class="qb-kicker">05 · Practical walkthrough</span><h2>How to use QuillBot effectively</h2><p>Use the suggestions to improve your writing without losing control of your meaning.</p><div class="qb-tip"><strong>Writing tip</strong><p>Start with a short passage and check its meaning before revising an entire document.</p></div></div>
+      <div class="qb-workflow">{workflow.map((f,i)=><article class="qb-workflow__step"><span>{String(i+1).padStart(2,'0')}</span><div><h3>{f.name}</h3><p>{f.copy}</p></div></article>)}</div>
+    </section>
+    <section id="qb-limits" class="qb-section">
+      <div class="qb-section__heading"><span class="qb-kicker">06 · Before you buy</span><h2>Good to know: limits and responsible use</h2><p>Clear expectations matter as much as the features.</p></div>
+      <div class="qb-card-grid qb-card-grid--two">{limits.map(f=><article class="qb-limit"><span aria-hidden="true">i</span><div><h3>{f.name}</h3><p>{f.copy}</p></div></article>)}</div>
+    </section>
+    <section id="qb-access" class="qb-section qb-section--soft">
+      <div class="qb-section__heading"><span class="qb-kicker">07 · Access</span><h2>How to buy QuillBot Group Buy</h2><p>Three clear steps from product selection to setup.</p></div>
+      <div class="qb-card-grid qb-card-grid--three">{steps.map((f,i)=><article class="qb-step"><span>{String(i+1).padStart(2,'0')}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+      {buy&&<a class="qb-inline-link" href={buy} target="_blank" rel="noopener noreferrer">Continue to order <span aria-hidden="true">↗</span></a>}
+    </section>
+    <section id="qb-comparison" class="qb-section">
+      <div class="qb-section__heading"><span class="qb-kicker">08 · Compare access</span><h2>QuillBot direct subscription vs group buy</h2><p>Choose based on control, features and data handling—not price alone.</p></div>
+      <div class="qb-table-wrap"><table class="qb-table"><thead><tr><th scope="col">Consideration</th><th scope="col">Official individual subscription</th><th scope="col">Group buy listing</th></tr></thead><tbody>
+        <tr><th scope="row">Account arrangement</th><td>Purchased directly for an individual user</td><td>Third-party shared-access arrangement</td></tr>
+        <tr><th scope="row">Feature availability</th><td>Depends on the official plan selected</td><td>Depends on the supplied account and access terms</td></tr>
+        <tr><th scope="row">Privacy and saved work</th><td>Governed by the provider’s own account controls</td><td>Verify shared-session and data-handling conditions</td></tr>
+        <tr><th scope="row">Price</th><td>Check QuillBot’s current official pricing</td><td>From <strong>{price} / month</strong> on this listing</td></tr>
+        <tr><th scope="row">Support</th><td>Official product support</td><td>Order and access support through the seller</td></tr>
+      </tbody></table></div>
+    </section>
+    <section id="qb-packs" class="qb-section qb-section--split">
+      <div class="qb-section__heading"><span class="qb-kicker">09 · Choose what fits</span><h2>Single-tool access or a broader toolkit?</h2><p>Compare the type of workflow you need before selecting any package.</p></div>
+      <div class="qb-card-grid qb-card-grid--two">
+        <article class="qb-choice"><span class="qb-choice__tag">Focused writing</span><h3>QuillBot only</h3><p>Suitable when paraphrasing, grammar support and summarising are the main requirements.</p><strong>Best for one writing workflow</strong>{buy&&<a href={buy} target="_blank" rel="noopener noreferrer">View current offer ↗</a>}</article>
+        <article class="qb-choice"><span class="qb-choice__tag">Multiple workflows</span><h3>Explore all available plans</h3><p>If you also need SEO research, design or other writing tools, compare available packages and confirm whether QuillBot is included.</p><strong>Best when several tools are required</strong><a href="/pricing/">Explore plans ↗</a></article>
+      </div>
+    </section>
+    <section id="qb-provider" class="qb-section">
+      <div class="qb-section__heading"><span class="qb-kicker">10 · Purchase with clarity</span><h2>Why choose this QuillBot listing?</h2><p>Understand what you are ordering before you commit.</p></div>
+      <div class="qb-card-grid qb-card-grid--three">{providerReasons.map((f,i)=><article class="qb-feature"><span class="qb-feature__icon" aria-hidden="true">{['$','↗','✓'][i]}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+    </section>
+    <section id="qb-alternatives" class="qb-section qb-section--soft">
+      <div class="qb-section__heading"><span class="qb-kicker">11 · Explore alternatives</span><h2>Other writing tools worth comparing</h2><p>Different writing tools emphasise different tasks. Check each listing for its current feature set.</p></div>
+      <div class="qb-card-grid qb-card-grid--four">{alternatives.map(p=><a class="qb-tool" href={url(p.slug)}>{p.featuredImage&&<img src={p.featuredImage} alt="" width="56" height="56" loading="lazy" decoding="async"/>}<h3>{p.title}</h3><span>Explore tool <span aria-hidden="true">↗</span></span></a>)}</div>
+    </section>
+    <section id="qb-guides" class="qb-section">
+      <div class="qb-section__heading"><span class="qb-kicker">12 · Helpful reading</span><h2>Guides to choosing shared software access</h2></div>
+      <div class="qb-card-grid qb-card-grid--three">{guides.map((p,i)=><a class="qb-guide" href={url(p.slug)}><span>Guide {String(i+1).padStart(2,'0')}</span><h3>{p.title}</h3><span class="qb-guide__arrow" aria-hidden="true">↗</span></a>)}</div>
+    </section>
+    <section id="qb-faq" class="qb-section">
+      <div class="qb-section__heading"><span class="qb-kicker">13 · Common questions</span><h2>QuillBot Group Buy FAQs</h2><p>Direct answers about features, access, writing quality and privacy.</p></div>
+      <div class="qb-faq">{faq.map(f=><details class="qb-faq__item"><summary>{f.q}<span aria-hidden="true"></span></summary><div><p>{f.a}</p></div></details>)}</div>
+    </section>
+  </div>
+  <section id="qb-related" class="qb-section qb-related"><RelatedProducts products={related}/></section>
+  <section class="qb-final"><div class="stgb-container qb-final__inner"><div><span class="qb-kicker">Ready when you are</span><h2>Make your next draft easier to refine.</h2><p>Check the current shared-access conditions, then choose the QuillBot offer that fits your writing needs.</p></div><div class="qb-final__actions"><strong>{price} <small>/ month</small></strong>{buy&&<a href={buy} target="_blank" rel="noopener noreferrer">Order QuillBot <span aria-hidden="true">↗</span></a>}</div></div></section>
+</article>
