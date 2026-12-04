@@ -1,0 +1,90 @@
+/* Homepage FAQ visual language for FAQ sections on content/product/blog/landing pages.
+   The dedicated FAQ page does not load this stylesheet. */
+.stgb-unified-faq{
+ --faq-ink:#10233e;--faq-muted:#536277;--faq-line:#d7e7e5;
+ --faq-brand:#0d9488;--faq-soft:#e4f6f3;--faq-open:#9bd9d2;
+ display:grid!important;gap:10px!important;max-width:100%!important;
+ margin:22px 0 34px!important;padding:0!important;
+}
+.stgb-unified-faq .stgb-unified-faq__item{
+ display:block!important;min-width:0;margin:0!important;padding:0!important;
+ background:#fff!important;border:1px solid var(--faq-line)!important;
+ border-radius:14px!important;overflow:hidden!important;box-shadow:none!important;
+}
+.stgb-unified-faq .stgb-unified-faq__item[open]{
+ border-color:var(--faq-open)!important;
+ box-shadow:0 6px 14px rgba(16,35,62,.07)!important;
+}
+.stgb-unified-faq .stgb-unified-faq__summary{
+ display:flex!important;align-items:center!important;justify-content:space-between!important;
+ gap:16px;min-height:60px;padding:14px 18px!important;
+ border:0!important;list-style:none!important;cursor:pointer!important;
+ background:transparent!important;color:var(--faq-ink)!important;
+ font:650 16px/1.4 Inter,Arial,sans-serif!important;
+ text-align:left!important;
+}
+.stgb-unified-faq .stgb-unified-faq__summary::-webkit-details-marker{display:none!important}
+.stgb-unified-faq .stgb-unified-faq__summary::marker{content:''}
+.stgb-unified-faq .stgb-unified-faq__summary::after{
+ content:'+'!important;display:flex!important;align-items:center;justify-content:center;
+ width:28px;height:28px;flex:0 0 28px;border-radius:50%;
+ background:var(--faq-soft);color:var(--faq-brand);
+ font:400 22px/1 Arial,sans-serif!important;
+}
+.stgb-unified-faq .stgb-unified-faq__item[open]>.stgb-unified-faq__summary::after{content:'−'!important}
+.stgb-unified-faq .stgb-unified-faq__summary:hover,
+.stgb-unified-faq .stgb-unified-faq__item[open]>.stgb-unified-faq__summary{color:var(--faq-brand)!important}
+.stgb-unified-faq .stgb-unified-faq__summary .stgb-unified-faq__question,
+.stgb-unified-faq .stgb-unified-faq__summary :is(h2,h3,h4,h5,p){
+ display:block!important;min-width:0!important;max-width:100%!important;
+ padding:0!important;margin:0!important;border:0!important;background:none!important;
+ color:inherit!important;font:inherit!important;line-height:inherit!important;
+ letter-spacing:normal!important;text-align:left!important;
+}
+.stgb-unified-faq .stgb-unified-faq__answer{
+ padding:0 18px 18px!important;border:0!important;display:block;
+ color:var(--faq-muted)!important;font-size:15px;line-height:1.7;
+ background:transparent!important;max-width:100%;overflow-wrap:anywhere;
+}
+.stgb-unified-faq .stgb-unified-faq__answer :is(p,ul,ol,table){margin-top:.65em}
+.stgb-unified-faq .stgb-unified-faq__answer :first-child{margin-top:0}
+.stgb-unified-faq .stgb-unified-faq__answer :last-child{margin-bottom:0}
+.stgb-unified-faq .stgb-unified-faq__answer :is(img,video,iframe){max-width:100%;height:auto}
+.stgb-unified-faq .stgb-unified-faq__answer a{color:#0b827a}
+.stgb-unified-faq .stgb-unified-faq__summary:focus-visible{outline:2px solid var(--faq-brand);outline-offset:-3px}
+/* Special landing pages have their own functioning accordions: only reskin them. */
+.ahrefs-section--faq .ahrefs-faq{display:grid!important;gap:10px!important}
+.ahrefs-section--faq .ahrefs-faq__item,
+.semrush-faq .semrush-faq__list>details{
+ border:1px solid #d7e7e5!important;border-radius:14px!important;
+ background:#fff!important;box-shadow:none!important;overflow:hidden!important;margin:0!important;
+}
+.ahrefs-section--faq .ahrefs-faq__item.is-open,
+.semrush-faq .semrush-faq__list>details[open]{border-color:#9bd9d2!important;box-shadow:0 6px 14px rgba(16,35,62,.07)!important}
+.ahrefs-section--faq .ahrefs-faq__toggle,
+.semrush-faq .semrush-faq__list>details>summary{
+ display:flex!important;align-items:center!important;justify-content:space-between!important;
+ gap:16px!important;width:100%!important;min-height:60px!important;padding:14px 18px!important;
+ background:#fff!important;color:#10233e!important;border:0!important;
+ font:650 16px/1.4 Inter,Arial,sans-serif!important;text-align:left!important;
+}
+.ahrefs-section--faq .ahrefs-faq__toggle:hover,
+.semrush-faq .semrush-faq__list>details>summary:hover{color:#0d9488!important}
+.ahrefs-section--faq .ahrefs-faq__toggle::after,
+.semrush-faq .semrush-faq__list>details>summary::after{
+ content:'+'!important;display:flex!important;align-items:center;justify-content:center;
+ width:28px!important;height:28px!important;flex:0 0 28px;
+ border-radius:50%;background:#e4f6f3;color:#0d9488;
+ font:400 22px/1 Arial,sans-serif!important;
+}
+.ahrefs-section--faq .ahrefs-faq__item.is-open .ahrefs-faq__toggle::after,
+.semrush-faq .semrush-faq__list>details[open]>summary::after{content:'−'!important}
+.ahrefs-section--faq .ahrefs-faq__chevron,
+.semrush-faq .semrush-faq__q-mark{display:none!important}
+.ahrefs-section--faq .ahrefs-faq__panel,
+.semrush-faq .semrush-faq__answer{background:#fff!important;color:#536277!important}
+@media(max-width:600px){
+ .stgb-unified-faq .stgb-unified-faq__summary{padding:14px 15px!important;font-size:15px!important}
+ .stgb-unified-faq .stgb-unified-faq__answer{padding:0 15px 17px!important;font-size:14px}
+ .ahrefs-section--faq .ahrefs-faq__toggle,.semrush-faq .semrush-faq__list>details>summary{padding:14px 15px!important;font-size:15px!important}
+}
