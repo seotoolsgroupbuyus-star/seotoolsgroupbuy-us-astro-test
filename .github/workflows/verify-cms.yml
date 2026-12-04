@@ -30,7 +30,7 @@ jobs:
           node --input-type=module <<'JS'
           import fs from 'node:fs';
           const edit=(p,fn)=>{const v=JSON.parse(fs.readFileSync(p,'utf8'));fn(v);fs.writeFileSync(p,JSON.stringify(v,null,2)+'\n')};
-          edit('content/site.json',v=>{v.brand='CMS BRAND OUTPUT CHECK';v.joinText='CMS JOIN OUTPUT CHECK';v.footerDescription='CMS FOOTER OUTPUT CHECK';v.nav[0].label='CMS NAV OUTPUT CHECK'});
+          edit('content/site.json',v=>{v.brand='CMS BRAND OUTPUT CHECK';v.joinUrl='https://example.com/cms-join-check';v.footerDescription='CMS FOOTER OUTPUT CHECK';v.nav[0].label='CMS NAV OUTPUT CHECK'});
           edit('content/products/ahrefs.json',v=>{v.title='CMS AHREFS PRODUCT CHECK';v.seoTitle='CMS AHREFS SEO CHECK'});
           JS
       - name: Install dependencies
@@ -44,7 +44,7 @@ jobs:
           import assert from 'node:assert/strict';
           const home=fs.readFileSync('dist/index.html','utf8');
           const product=fs.readFileSync('dist/ahrefs/index.html','utf8');
-          for(const label of ['CMS BRAND OUTPUT CHECK','CMS JOIN OUTPUT CHECK','CMS FOOTER OUTPUT CHECK','CMS NAV OUTPUT CHECK'])assert.ok(home.includes(label),'CMS site setting did not render: '+label);
+          for(const label of ['CMS BRAND OUTPUT CHECK','https://example.com/cms-join-check','CMS FOOTER OUTPUT CHECK','CMS NAV OUTPUT CHECK'])assert.ok(home.includes(label),'CMS site setting did not render: '+label);
           assert.ok(product.includes('CMS AHREFS PRODUCT CHECK'),'CMS product title did not render');
           assert.ok(product.includes('CMS AHREFS SEO CHECK'),'CMS SEO title did not render');
           console.log('PASS: site navigation, branding, footer, product text and SEO react to CMS edits.');
