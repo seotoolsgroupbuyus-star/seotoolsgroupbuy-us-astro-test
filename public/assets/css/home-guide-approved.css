@@ -194,3 +194,25 @@ body.home .us6-guide .us6-guide-rail a:focus-visible{
 @media(prefers-reduced-motion:reduce){
   body.home .us6-guide .us6-guide-nav a{transition:none}
 }
+
+
+/* One accessible guide navigation: vertical desktop rail and horizontal mobile chips. */
+@media(max-width:1023px){
+ .us6-guide-nav{
+  display:block;position:relative;top:auto;margin:0 0 28px;padding:0;
+  background:transparent;border:0;border-radius:0;box-shadow:none;
+ }
+ .us6-guide-nav p{display:none}
+ .us6-guide-nav ol{
+  display:flex;gap:8px;overflow-x:auto;max-width:100%;
+  padding:4px 0;list-style:none;scrollbar-width:none;
+ }
+ .us6-guide-nav ol::-webkit-scrollbar{display:none}
+ .us6-guide-nav a{
+  display:inline-flex;align-items:center;min-height:40px;padding:0 14px;
+  border-radius:100px;border:1px solid var(--us6-line);
+  background:var(--us6-surface);color:var(--us6-text);
+  font-size:13px;font-weight:650;white-space:nowrap;
+ }
+ .us6-guide-nav a:before{display:none}
+}
