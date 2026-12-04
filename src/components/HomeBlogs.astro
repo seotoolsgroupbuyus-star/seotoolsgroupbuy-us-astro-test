@@ -2,7 +2,16 @@
 import {load,url} from '../lib/content.js';
 import {postCategoryName} from '../lib/catalog.js';
 import {plainExcerpt} from '../lib/excerpt-text.js';
-const posts=[...load('posts')].sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,4);
+// Feature useful, recently updated buyer guides rather than relying only on old import dates.
+const editorialTopics = [
+  'how-seotoolsgroupbuy-us-works',
+  'step-by-step-guide-joining-a-group-buy-for-seo-tools',
+  'group-buy-vs-standard-subscriptions-for-seo-tools-which-is-right-for-you',
+  'the-best-seo-tools-to-use-with-group-buy-services',
+];
+const eligible=[...load('posts')].filter(p=>!/(?:19|20)\d{2}/.test(String(p.title||'')) || !/(?:19|20)\d{2}/.test(String(p.title||'').match(/(?:19|20)\d{2}/)?.[0]||'') || Number(String(p.title).match(/(?:19|20)\d{2}/)?.[0])>=new Date().getFullYear());
+const featured=editorialTopics.map(slug=>eligible.find(p=>p.slug===slug)).filter(Boolean);
+const posts=[...featured,...eligible.filter(p=>!featured.includes(p)).sort((a,b)=>String(b.modifiedDate||b.date||'').localeCompare(String(a.modifiedDate||a.date||'')))].slice(0,4);
 const strip=plainExcerpt;
 ---
 {posts.length>0&&<div class="stgb-blogs__grid">
