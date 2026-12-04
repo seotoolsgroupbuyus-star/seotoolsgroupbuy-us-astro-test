@@ -1,9 +1,24 @@
 ---
 const {title='SEO Tools Group Buy',description='Affordable access to premium digital marketing tools',canonical='/',image='',type='page',structuredData=[]}=Astro.props;
-// Homepage loads only scripts that actually have DOM targets. Other routes keep their existing set.
-const sharedScripts=['theme.js','chatbox.js','faq-accordion.js','scroll-reveal.js','pricing-flip.js','home-pricing-layout.js','home-guide-approved.js','blog-archive.js','static-marketplace.js','home-catalog.js','product-detail.js','ahrefs-landing.js','semrush-landing.js'];
-const homeScripts=new Set(['theme.js','chatbox.js','faq-accordion.js','home-guide-approved.js','home-catalog.js']);
-const scripts=type==='home'?sharedScripts.filter(script=>homeScripts.has(script)):sharedScripts;
+// Load only the relevant page scripts: keep universal chat and legacy behavior
+// intact, without shipping homepage/landing/catalog code to unrelated pages.
+const requestPath=Astro.url.pathname;
+const coreScripts=['theme.js','chatbox.js','faq-accordion.js'];
+const isMarketplace=['/shop/','/tools/','/single-tools-list/'].includes(requestPath);
+const isBlogArchive=requestPath.startsWith('/category/') || requestPath==='/blog/';
+const isPricingPage=requestPath==='/pricing-plans/' || requestPath==='/pricing/';
+const scripts=type==='home'
+ ? [...coreScripts,'home-guide-approved.js','home-catalog.js']
+ : [
+   ...coreScripts,
+   'scroll-reveal.js',
+   ...(isPricingPage ? ['pricing-flip.js'] : []),
+   ...(isBlogArchive ? ['blog-archive.js'] : []),
+   ...(isMarketplace ? ['static-marketplace.js'] : []),
+   ...(type==='product' ? ['product-detail.js'] : []),
+   ...(type==='landing' && requestPath.includes('ahrefs') ? ['ahrefs-landing.js'] : []),
+   ...(type==='landing' && requestPath.includes('semrush') ? ['semrush-landing.js'] : [])
+ ];
 import originalSeo from '../../migration/seo-xml-baseline.json';
 import siteSettings from '../../content/site.json';
 import ExactHomeHeader from '../components/ExactHomeHeader.astro';
