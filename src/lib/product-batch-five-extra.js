@@ -42,7 +42,7 @@ export const batchFiveExtraSections={
   "seoscout": [
     [
       "SEOScout feature availability",
-      "Some competitor descriptions of SEOScout appear unrelated or outdated, so the active product interface is the source for available tools. Do not promise a trial, unlimited use or specialized module without confirmation."
+      "Some older descriptions of SEOScout appear unrelated or outdated, so the active product interface should determine available tools. Do not promise a trial, unlimited use or specialized module without confirmation."
     ],
     [
       "Using keyword research for existing pages",
