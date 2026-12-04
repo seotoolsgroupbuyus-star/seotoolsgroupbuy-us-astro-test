@@ -19,7 +19,7 @@ export const batchFourFaqQuestions = {
   ],
   "chatgpt": [
     "What can ChatGPT help me do?",
-    "Is a third-party group buy an official private ChatGPT subscription?",
+    "Is a group buy an official private ChatGPT subscription?",
     "Which ChatGPT models and tools will be available?",
     "Is it safe to enter private data into shared access?"
   ],
@@ -94,7 +94,7 @@ export const batchFourUniqueInsights = {
   "chatgpt": [
     [
       "Never promise specific account entitlements",
-      "Models, tool quotas and personal-account features differ; check the offered third-party access."
+      "Models, tool quotas and personal-account features differ; check the offered shared access."
     ],
     [
       "Test code and verify sourced claims",
