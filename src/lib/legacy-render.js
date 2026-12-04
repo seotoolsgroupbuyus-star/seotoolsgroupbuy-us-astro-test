@@ -42,3 +42,25 @@ export function productLogoData(name) {
   const color=FALLBACK_COLORS[crc32(String(name??'').toLowerCase())%FALLBACK_COLORS.length];
   return {initials,color};
 }
+
+/** Display consecutive customer-review screenshots as a responsive gallery.
+ * Only groups existing image + zoom-link pairs; leaves all copy and URLs intact. */
+export function layoutReviewScreenshots(html) {
+  const src=String(html??'');
+  const pair=/<img\b[^>]*\balt=["'][^"']*(?:review|WhatsApp)[^"']*["'][^>]*>\s*<p>\s*<a\b[^>]*>\s*Click to zoom\s*<\/a>\s*<\/p>/gi;
+  const pairs=[...src.matchAll(pair)];
+  if(pairs.length<2)return src;
+  // Only combine immediately adjacent matches; ordinary product images remain untouched.
+  let result='',cursor=0,i=0;
+  while(i<pairs.length){
+    let j=i+1;
+    while(j<pairs.length && /^\s*$/.test(src.slice(pairs[j-1].index+pairs[j-1][0].length,pairs[j].index)))j++;
+    if(j-i<2){i++;continue}
+    const begin=pairs[i].index,end=pairs[j-1].index+pairs[j-1][0].length;
+    result+=src.slice(cursor,begin)+'<div class="stgb-review-gallery">';
+    for(let k=i;k<j;k++)result+='<div class="stgb-review-gallery__item">'+pairs[k][0]+'</div>';
+    result+='</div>';
+    cursor=end;i=j;
+  }
+  return result+src.slice(cursor);
+}
