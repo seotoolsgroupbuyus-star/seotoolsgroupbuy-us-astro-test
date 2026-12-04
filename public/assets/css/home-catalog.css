@@ -43,3 +43,14 @@ body.home .us-s2-bottom{border-top-color:#d0eadb}
 body.home .us-s2-more-button{background:#fff;border-color:#09a15a;color:#005327}
 body.home .us-s2-more-button:hover{background:#d8f9e9;border-color:#008548;color:#005327}
 body.home .us-s2-empty{color:#34405c}
+
+/* Light-touch plan finder, shown only when the visitor searches for a specific tool. */
+body.home .us-s2-plan-finder:not([hidden]){
+ display:flex;align-items:center;justify-content:space-between;gap:16px;
+ margin:12px 0 18px;padding:13px 17px;
+ border:1px solid #c9e8d8;border-radius:12px;background:#edf9f2;
+ color:#073c31;font-size:14px;line-height:1.55;
+}
+body.home .us-s2-plan-finder a{color:#087e55;font-weight:750;white-space:nowrap;text-decoration:none}
+body.home .us-s2-plan-finder a:hover{text-decoration:underline}
+@media(max-width:680px){body.home .us-s2-plan-finder:not([hidden]){flex-wrap:wrap}}
