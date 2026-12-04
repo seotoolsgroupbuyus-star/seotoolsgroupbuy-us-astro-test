@@ -590,3 +590,19 @@
  content:'';display:block;flex:0 0 8px;width:8px;height:8px;
  border-radius:50%;background:#0b995f;
 }
+
+/* Description audit: safe text wrapping and legacy builder containment. */
+.stgb-product-detail .stgb-product-detail__content-html{
+ box-sizing:border-box;max-width:100%;min-width:0;
+}
+.stgb-product-detail .stgb-product-detail__content-html :is(p,li,h2,h3,h4,h5,h6,blockquote){
+ max-width:100%;white-space:normal;overflow-wrap:break-word;
+}
+.stgb-product-detail .stgb-product-detail__content-html :is(.et_pb_module,.et_pb_tab_content,.et_pb_all_tabs,.et_pb_row,.e-con,.e-con-inner,.elementor-widget-container){
+ box-sizing:border-box;min-width:0;max-width:100%;
+}
+.stgb-product-detail .stgb-product-detail__content-html h6{
+ font-size:clamp(1rem,1.2vw,1.1rem);
+ font-weight:750;line-height:1.45;
+ margin:1.4em 0 .65em;color:#173b2b;
+}
