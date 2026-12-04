@@ -64,7 +64,7 @@ export const batchFiveMissingReferenceSections = {
   "ubersuggest": [
     [
       "Comparing Ubersuggest with Ahrefs, Semrush and Moz",
-      "Competitor reference pages discuss these tools side by side. Ubersuggest is often considered for practical keyword and site research, while Ahrefs, Semrush and Moz have separate strengths and data coverage. Compare the actual backlink, audit and tracking features you need, not archived retail prices or unsupported savings claims."
+      "These tools are often compared side by side. Ubersuggest is often considered for practical keyword and site research, while Ahrefs, Semrush and Moz have separate strengths and data coverage. Compare the actual backlink, audit and tracking features you need, not archived retail prices or unsupported savings claims."
     ],
     [
       "How to use Ubersuggest keyword ideas in content briefs",
@@ -94,7 +94,7 @@ export const batchFiveMissingReferenceSections = {
   "seoptimer": [
     [
       "Backlink checks and embeddable audit options",
-      "Some SEOptimer reference pages describe backlink research, monitoring and embeddable audit tools alongside website crawling. These are distinct account functions. Check whether the exact shared-access seat includes them before adding them to a client deliverable."
+      "SEOptimer has been described as offering backlink research, monitoring and embeddable audit tools alongside website crawling. These are distinct account functions. Check whether the exact shared-access seat includes them before adding them to a client deliverable."
     ],
     [
       "White-label reporting for agencies",
@@ -103,8 +103,8 @@ export const batchFiveMissingReferenceSections = {
   ],
   "seoscout": [
     [
-      "Why older SEOScout competitor descriptions need verification",
-      "Some archived reference pages describe product features inconsistently, including unrelated commodity-price tracking. These should not appear as SEOScout benefits. Use a verified interface to establish which SEO content and keyword functions are actually available."
+      "Why older SEOScout feature descriptions need verification",
+      "Some outdated product descriptions are inconsistent and even include unrelated commodity-price tracking. These should not appear as SEOScout benefits. Use a verified interface to establish which SEO content and keyword functions are actually available."
     ],
     [
       "Editing an existing page using topic suggestions",
