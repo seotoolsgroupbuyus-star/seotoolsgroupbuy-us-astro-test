@@ -1,4 +1,15 @@
 export const featureIconSets={
+  'article-builder':['tzt-layout','tzt-text','tzt-search','tzt-check'],
+  'texta-ai':['tzt-pen','tzt-search','tzt-link','tzt-chart'],
+  'gamma-ai':['tzt-layout','tzt-palette','tzt-layers','tzt-download'],
+  chatgpt:['tzt-filetext','tzt-sparkles','tzt-type','tzt-chart'],
+  serpstat:['tzt-search','tzt-eye','tzt-link','tzt-gauge'],
+  spyfu:['tzt-eye','tzt-chart','tzt-search','tzt-users'],
+  majestic:['tzt-shield','tzt-trending','tzt-layers','tzt-link'],
+  similarweb:['tzt-chart','tzt-layers','tzt-eye','tzt-globe'],
+  buzzsumo:['tzt-search','tzt-trending','tzt-users','tzt-link'],
+  answerthepublic:['tzt-chat','tzt-layers','tzt-filetext','tzt-image'],
+
   'jasper-ai':['tzt-target','tzt-mail','tzt-filetext','tzt-users'],
   'rytr-me':['tzt-chat','tzt-mail','tzt-card','tzt-type'],
   wordhero:['tzt-filetext','tzt-chat','tzt-mail','tzt-card'],
