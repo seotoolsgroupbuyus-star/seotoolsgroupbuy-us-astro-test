@@ -181,3 +181,27 @@
 #tzt-page #tzt-hero .tzt-card-divider{margin:16px 0}
 @media(max-width:800px){#tzt-page #tzt-hero .w{padding-top:26px;padding-bottom:32px}}
 @media(max-width:520px){#tzt-page #tzt-hero .tzt-hero-identity{gap:10px}#tzt-page #tzt-hero .tzt-hero-identity-logo{width:34px;height:34px}#tzt-page #tzt-hero .tzt-hero-card{padding:20px}}
+
+/* Product hero uses the site's green identity. */
+#tzt-page #tzt-hero{background:radial-gradient(760px 380px at 88% 0%,rgba(45,193,126,.22),transparent 65%),linear-gradient(135deg,#063a29 0%,#07543a 57%,#087449 100%)}
+#tzt-page #tzt-hero::before{background-image:radial-gradient(rgba(255,255,255,.085) 1px,transparent 1px)}
+#tzt-page #tzt-hero .bc b,#tzt-page #tzt-hero .bc a:hover{color:#9ae9bd}
+#tzt-page #tzt-hero .eyebrow{color:#baf4d3;border-color:rgba(153,238,187,.34);background:rgba(39,174,106,.18)}
+#tzt-page #tzt-hero .eyebrow::before{background:#47d68b}
+#tzt-page #tzt-hero .tzt-hero-price{background:linear-gradient(110deg,#d6ffe5,#8fe5b5 58%,#49d78d);color:transparent;background-clip:text;-webkit-background-clip:text}
+#tzt-page #tzt-hero .sub{color:#e0f4e8}
+#tzt-page #tzt-hero .tzt-hero-actions .btn,#tzt-page #tzt-hero .tzt-card-button{background:linear-gradient(135deg,#07955e,#087c50);color:#fff!important;box-shadow:0 9px 24px rgba(2,87,52,.2)}
+#tzt-page #tzt-hero .tzt-hero-actions .btn:hover,#tzt-page #tzt-hero .tzt-card-button:hover{background:linear-gradient(135deg,#078053,#056a44);box-shadow:0 12px 28px rgba(2,87,52,.3)}
+#tzt-page #tzt-hero .tzt-hero-actions .btn-g{border-color:rgba(205,246,221,.55);color:#fff!important}
+#tzt-page #tzt-hero .tzt-hero-actions .btn-g:hover{background:rgba(255,255,255,.13);border-color:#b0f1cd}
+#tzt-page #tzt-hero .trust svg{color:#90eab7}
+#tzt-page #tzt-hero .tzt-hero-card{box-shadow:0 25px 65px rgba(1,40,26,.26)}
+#tzt-page #tzt-hero .tzt-hero-card::before{background:radial-gradient(closest-side,rgba(62,201,128,.29),transparent)}
+#tzt-page #tzt-hero .tzt-card-kicker{color:#26865e}
+#tzt-page #tzt-hero .tzt-card-name{color:#064c32}
+#tzt-page #tzt-hero .tzt-card-amount{color:#07583a}
+#tzt-page #tzt-hero .tzt-hero-identity{gap:17px;margin-bottom:16px}
+#tzt-page #tzt-hero .tzt-hero-identity-logo{width:86px;height:86px;object-fit:contain;padding:7px;background:#fff;border:2px solid rgba(195,249,216,.78);border-radius:20px;box-shadow:0 12px 28px rgba(0,0,0,.18)}
+#tzt-page #tzt-hero .tzt-card-product{gap:17px}
+#tzt-page #tzt-hero .tzt-card-product img{width:94px;height:94px;padding:6px;object-fit:contain;border:1px solid #cfeedd;border-radius:17px;background:#f2fbf6}
+@media(max-width:520px){#tzt-page #tzt-hero .tzt-hero-identity-logo{width:68px;height:68px;border-radius:16px}#tzt-page #tzt-hero .tzt-card-product img{width:78px;height:78px}#tzt-page #tzt-hero .tzt-hero-identity{gap:13px}}
