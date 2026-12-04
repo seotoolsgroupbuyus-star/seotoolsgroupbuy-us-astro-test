@@ -3,7 +3,7 @@ export const featureIconSets={
   bramework:['tzt-search','tzt-gauge','tzt-filetext','tzt-layout'],
   copygenius:['tzt-card','tzt-mail','tzt-sparkles','tzt-pen'],
   'hyperwrite-ai':['tzt-pen','tzt-type','tzt-mail','tzt-refresh'],
-  inkforall:['tzt-filetext','tzt-gauge','tzt-type','tzt-check'],
+  topicmojo:['tzt-search','tzt-chat','tzt-trending','tzt-users'],
   'katteb-ai':['tzt-filetext','tzt-shield','tzt-check','tzt-globe'],
   nichess:['tzt-search','tzt-card','tzt-filetext','tzt-chat'],
   smodin:['tzt-refresh','tzt-search','tzt-text','tzt-book'],
