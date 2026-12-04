@@ -43,13 +43,14 @@ const rules=[
   [/content|copy|writing|text/, 'tzt-type']
 ];
 const safeFallback=['tzt-pen','tzt-filetext','tzt-target','tzt-search','tzt-chart','tzt-layers','tzt-type','tzt-sparkles'];
-export function productCardIcon(slug,heading,index=0,used=[]){
+export function productCardIcon(slug,heading,index=0,used=[],preferHeading=false){
   const set=featureIconSets[slug]||[];
   const exact=set[index];
-  if(exact&&!used.includes(exact))return exact;
+  if(exact&&!preferHeading&&!used.includes(exact))return exact;
   const title=String(heading||'').toLowerCase();
   const match=rules.find(([pattern,icon])=>pattern.test(title)&&!used.includes(icon));
   if(match)return match[1];
+  if(exact&&!used.includes(exact))return exact;
   return [...set,...safeFallback].find(icon=>!used.includes(icon))||'tzt-filetext';
 }
 export function productAudienceIcon(heading,index=0){
