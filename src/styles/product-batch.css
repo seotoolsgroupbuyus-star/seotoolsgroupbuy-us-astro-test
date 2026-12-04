@@ -18,3 +18,13 @@
 .batch-product-page .qb-home-benefit-card{min-height:260px}
 .batch-product-page .qb-home-benefit-card--featured{min-height:260px}
 @media(max-width:720px){.batch-product-page #bp-access .qb-home-steps{grid-template-columns:1fr}.batch-product-page #bp-access .qb-home-step,.batch-product-page #bp-access .qb-home-step:not(:first-child){min-height:0;padding:22px 0 24px 20px;border-left:1px solid #dcebe0}.batch-product-page #bp-access .qb-home-step-number{font-size:62px;margin-bottom:13px}.batch-product-page #bp-access{padding:26px 18px}.batch-product-page .qb-home-benefit-card--featured .qb-home-benefit-content{max-width:77%}}
+/* Detailed feature sections from the product-specific reference research. */
+.batch-product-page .batch-deep-dive__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:19px}
+.batch-product-page .batch-deep-dive__article{display:flex;gap:17px;align-items:flex-start;padding:27px;background:#fff;border:1px solid #d8e9dd;border-radius:21px;box-shadow:0 10px 29px rgba(5,86,52,.06);transition:border-color .2s,box-shadow .2s,transform .2s}
+.batch-product-page .batch-deep-dive__article:hover{border-color:#9bcfae;box-shadow:0 16px 36px rgba(5,86,52,.11);transform:translateY(-2px)}
+.batch-product-page .batch-deep-dive__article h3{font-size:19px;letter-spacing:-.025em;line-height:1.32;margin:0 0 10px;color:#173d2b}
+.batch-product-page .batch-deep-dive__article p{font-size:14px;line-height:1.78;color:#566e5e;margin:0}
+.batch-product-page .batch-deep-dive__icon{width:49px;height:49px;min-width:49px;display:grid;place-items:center;border-radius:14px;background:#e9f7ed;color:#06794c;border:1px solid #c9e9d6}
+.batch-product-page .batch-deep-dive__icon svg{width:24px;height:24px;fill:none}
+@media(max-width:760px){.batch-product-page .batch-deep-dive__grid{grid-template-columns:1fr}.batch-product-page .batch-deep-dive__article{padding:21px;gap:14px}.batch-product-page .batch-deep-dive__article h3{font-size:18px}.batch-product-page .batch-deep-dive__article p{font-size:13px}.batch-product-page .batch-deep-dive__icon{width:42px;height:42px;min-width:42px}}
+@media(prefers-reduced-motion:reduce){.batch-product-page .batch-deep-dive__article{transition:none!important;transform:none!important}}
