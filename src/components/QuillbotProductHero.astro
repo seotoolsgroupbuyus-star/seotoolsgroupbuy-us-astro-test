@@ -5,41 +5,47 @@ const whatsapp='https://wa.me/447845432224?text=Hi%2C%20I%20have%20a%20question%
 ---
 <div id="tzt-page">
   <svg aria-hidden="true" width="0" height="0" class="tzt-symbols">
-    <symbol id="tzt-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
-    <symbol id="tzt-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4L19 6"/></symbol>
+    <symbol id="tzt-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="tzt-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4L19 6"/></symbol>
     <symbol id="tzt-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></symbol>
     <symbol id="tzt-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5V6l7-3z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="tzt-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-8 8H5l1.7-2.8A8 8 0 1 1 20 11.5z"/></symbol>
   </svg>
   <section id="tzt-hero" aria-labelledby="tzt-product-heading">
     <div class="w">
-      <div class="bc"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/shop/">Group Buy Tools</a><span aria-hidden="true">/</span><b>{entry.title}</b></div>
+      <nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/shop/">Group Buy Tools</a><span aria-hidden="true">/</span><b>{entry.title}</b></nav>
       <div class="hg">
         <div class="tzt-hero-copy">
-          <div class="tzt-hero-identity"><span class="eyebrow">{category}</span></div>
+          <div class="tzt-hero-badges"><span class="eyebrow">{category}</span><span class="tzt-access-pill"><svg aria-hidden="true"><use href="#tzt-check"/></svg> Shared access</span></div>
           <h1 id="tzt-product-heading">{entry.title}</h1>
-          <div class="tzt-hero-price">{price}<span>/month</span></div>
-          <p class="sub">Paraphrase, check grammar and summarise text with QuillBot. A practical writing assistant for students, creators and professionals.</p>
+          <p class="tzt-hero-tagline">Rewrite smarter. Write with clarity.</p>
+          <p class="sub">Use QuillBot to explore better phrasing, check grammar and summarise longer text. A practical writing assistant for students, content creators and professionals.</p>
+          <div class="tzt-hero-price"><span>Starts at</span><strong>{price}</strong><span>/month</span></div>
           <div class="tzt-hero-actions">
             {buy&&<a class="btn" href={buy} target="_blank" rel="noopener noreferrer">Get QuillBot Access <svg aria-hidden="true"><use href="#tzt-arrow"/></svg></a>}
-            <a class="btn-g" href={whatsapp} target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+            <a class="btn-g" href={whatsapp} target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#tzt-message"/></svg> Ask on WhatsApp</a>
           </div>
-          <div class="trust" aria-label="Writing features">
-            <span><svg aria-hidden="true"><use href="#tzt-check"/></svg>Paraphrasing</span>
-            <span><svg aria-hidden="true"><use href="#tzt-zap"/></svg>Grammar checking</span>
-            <span><svg aria-hidden="true"><use href="#tzt-shield"/></svg>Summarising</span>
-          </div>
+          <ul class="trust" aria-label="QuillBot writing capabilities">
+            <li><svg aria-hidden="true"><use href="#tzt-check"/></svg>Paraphrasing</li>
+            <li><svg aria-hidden="true"><use href="#tzt-check"/></svg>Grammar checking</li>
+            <li><svg aria-hidden="true"><use href="#tzt-check"/></svg>Summarising</li>
+          </ul>
         </div>
-        <div class="pc tzt-hero-card">
+        <aside class="pc tzt-hero-card" aria-label="QuillBot purchase summary">
           <div class="tzt-card-product">
-            {entry.featuredImage&&<img src={entry.featuredImage} alt={entry.featuredAlt||entry.title} width="94" height="94" loading="eager" decoding="async"/>}
-            <div><div class="tzt-card-kicker">WRITING ASSISTANT</div><div class="tzt-card-name">QuillBot Group Buy</div></div>
+            {entry.featuredImage&&<img src={entry.featuredImage} alt={entry.featuredAlt||entry.title} width="112" height="112" loading="eager" decoding="async"/>}
+            <div><div class="tzt-card-kicker">WRITING &amp; EDITING</div><div class="tzt-card-name">{entry.title}</div><div class="tzt-card-type">Individual tool listing</div></div>
           </div>
           <div class="tzt-card-divider"></div>
-          <div class="tzt-card-caption">Starting at</div>
-          <div class="tzt-card-amount">{price}<span>/ month</span></div>
-          <p class="tzt-card-summary">Third-party shared-access listing. Check available tools and account conditions before ordering.</p>
-          {buy&&<a class="btn tzt-card-button" href={buy} target="_blank" rel="noopener noreferrer">Order Now <svg aria-hidden="true"><use href="#tzt-arrow"/></svg></a>}
-        </div>
+          <div class="tzt-card-pricebox"><span class="tzt-card-caption">Starting from</span><div class="tzt-card-amount">{price}<span>/ month</span></div></div>
+          <div class="tzt-card-facts">
+            <div><span>Category</span><strong>Writing Tools</strong></div>
+            <div><span>Access</span><strong>Third-party group buy</strong></div>
+            <div><span>Writing tools</span><strong>Paraphrase · Grammar · Summary</strong></div>
+          </div>
+          {buy&&<a class="btn tzt-card-button" href={buy} target="_blank" rel="noopener noreferrer">Order QuillBot <svg aria-hidden="true"><use href="#tzt-arrow"/></svg></a>}
+          <p class="tzt-card-summary">Review the available features and account conditions before ordering.</p>
+        </aside>
       </div>
     </div>
   </section>

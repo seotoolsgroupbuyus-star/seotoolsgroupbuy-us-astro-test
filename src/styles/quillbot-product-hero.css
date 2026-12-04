@@ -205,3 +205,48 @@
 #tzt-page #tzt-hero .tzt-card-product{gap:17px}
 #tzt-page #tzt-hero .tzt-card-product img{width:94px;height:94px;padding:6px;object-fit:contain;border:1px solid #cfeedd;border-radius:17px;background:#f2fbf6}
 @media(max-width:520px){#tzt-page #tzt-hero .tzt-hero-identity-logo{width:68px;height:68px;border-radius:16px}#tzt-page #tzt-hero .tzt-card-product img{width:78px;height:78px}#tzt-page #tzt-hero .tzt-hero-identity{gap:13px}}
+
+#tzt-page #tzt-hero{background:radial-gradient(630px 360px at 95% 4%,rgba(54,221,137,.20),transparent 70%),linear-gradient(136deg,#053b28 0%,#075239 54%,#08764a 100%);isolation:isolate}
+#tzt-page #tzt-hero .w{padding-top:30px;padding-bottom:52px}
+#tzt-page #tzt-hero .hg{grid-template-columns:minmax(0,1.07fr) minmax(340px,.93fr);gap:clamp(32px,5vw,65px);align-items:center}
+#tzt-page #tzt-hero .bc{margin-bottom:28px}
+#tzt-page #tzt-hero .tzt-hero-badges{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-bottom:19px}
+#tzt-page #tzt-hero .tzt-hero-badges .eyebrow{margin:0}
+#tzt-page #tzt-hero .tzt-access-pill{display:inline-flex;align-items:center;gap:6px;border-radius:40px;background:rgba(227,255,236,.11);border:1px solid rgba(209,255,222,.27);padding:8px 12px;font-size:11px;font-weight:750;color:#d4ffe2;line-height:1.1}
+#tzt-page #tzt-hero .tzt-access-pill svg{width:13px;height:13px;color:#a2f1bb}
+#tzt-page #tzt-hero h1{max-width:620px;font-size:clamp(2.55rem,4.5vw,4rem);letter-spacing:-.055em;line-height:1.08;margin:0 0 11px;color:#fff}
+#tzt-page #tzt-hero .tzt-hero-tagline{font-size:clamp(17px,1.7vw,21px);font-weight:780;color:#b6f6cd;line-height:1.35;margin:0 0 16px;letter-spacing:-.02em}
+#tzt-page #tzt-hero .sub{font-size:15px;line-height:1.73;color:#e2f3e9;max-width:580px;margin:0 0 20px}
+#tzt-page #tzt-hero .tzt-hero-price{display:flex;align-items:baseline;gap:8px;width:auto;margin:0 0 22px;background:none;color:#fff;letter-spacing:0}
+#tzt-page #tzt-hero .tzt-hero-price>span:first-child{font-size:12px;color:#b7e6cb;font-weight:700}
+#tzt-page #tzt-hero .tzt-hero-price strong{font-size:34px;color:#b8f7cf;line-height:1;font-weight:850;letter-spacing:-.04em}
+#tzt-page #tzt-hero .tzt-hero-price>span:last-child{font-size:13px;color:#caeeda;font-weight:650}
+#tzt-page #tzt-hero .tzt-hero-actions{gap:12px}
+#tzt-page #tzt-hero .tzt-hero-actions .btn{background:#fff;color:#075b3b!important;box-shadow:0 12px 27px rgba(0,35,20,.18);font-size:14px;font-weight:800}
+#tzt-page #tzt-hero .tzt-hero-actions .btn:hover{background:#e5ffef;box-shadow:0 16px 30px rgba(0,35,20,.24)}
+#tzt-page #tzt-hero .tzt-hero-actions .btn-g{display:inline-flex;gap:9px;color:#eafff0!important;font-size:14px;font-weight:720;border-color:rgba(206,255,224,.42)}
+#tzt-page #tzt-hero .tzt-hero-actions .btn-g svg{width:17px;height:17px}
+#tzt-page #tzt-hero .trust{display:flex;flex-wrap:wrap;gap:10px 16px;margin:26px 0 0;padding:17px 0 0;border-top:1px solid rgba(224,255,231,.18);list-style:none}
+#tzt-page #tzt-hero .trust li{display:flex;align-items:center;gap:7px;color:#def7e8;font-size:12px;font-weight:675;white-space:nowrap}
+#tzt-page #tzt-hero .trust svg{width:16px;height:16px;color:#7fe5ad}
+#tzt-page #tzt-hero .pc.tzt-hero-card{padding:29px;background:#fff;border:1px solid #e0efe5;border-radius:23px;box-shadow:0 28px 66px rgba(2,34,23,.25);width:100%;max-width:455px;justify-self:end}
+#tzt-page #tzt-hero .tzt-card-product{display:flex;align-items:center;gap:18px}
+#tzt-page #tzt-hero .tzt-card-product img{width:112px;height:112px;padding:7px;object-fit:contain;flex:0 0 112px;border-radius:20px;border:1px solid #c5e7d2;background:#f0fbf4}
+#tzt-page #tzt-hero .tzt-card-kicker{font-size:10px;color:#138b53;letter-spacing:.12em;font-weight:850;margin:0 0 6px}
+#tzt-page #tzt-hero .tzt-card-name{font-size:19px;color:#0d432c;line-height:1.25;font-weight:800}
+#tzt-page #tzt-hero .tzt-card-type{font-size:12px;color:#718579;margin-top:7px}
+#tzt-page #tzt-hero .tzt-card-divider{height:1px;background:#e7efe9;margin:23px 0 21px}
+#tzt-page #tzt-hero .tzt-card-pricebox{background:#f3faf5;border:1px solid #e0efe4;border-radius:14px;padding:17px 18px;margin-bottom:14px}
+#tzt-page #tzt-hero .tzt-card-caption{font-size:12px;color:#57735f;font-weight:750}
+#tzt-page #tzt-hero .tzt-card-amount{font-size:41px;color:#0a6942;font-weight:850;line-height:1.15;letter-spacing:-.05em;margin:5px 0 0}
+#tzt-page #tzt-hero .tzt-card-amount span{font-size:13px;color:#657d6d;letter-spacing:0;font-weight:650}
+#tzt-page #tzt-hero .tzt-card-facts{display:grid;gap:0;margin-bottom:20px}
+#tzt-page #tzt-hero .tzt-card-facts>div{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;padding:10px 0;border-bottom:1px solid #ecf2ed;font-size:12px;line-height:1.45}
+#tzt-page #tzt-hero .tzt-card-facts>div>span{color:#677e6c;flex:0 0 auto}
+#tzt-page #tzt-hero .tzt-card-facts>div>strong{text-align:right;max-width:66%;color:#244d36;font-weight:750}
+#tzt-page #tzt-hero .tzt-card-button{display:flex;width:100%;min-height:49px;background:linear-gradient(135deg,#0a995f,#08774a);box-shadow:0 8px 22px rgba(4,111,65,.2);font-size:14px}
+#tzt-page #tzt-hero .tzt-card-button:hover{background:linear-gradient(135deg,#078453,#056b42)}
+#tzt-page #tzt-hero .tzt-card-summary{font-size:11px;color:#6f8274;line-height:1.55;text-align:center;margin:13px 0 0}
+@media(max-width:980px){#tzt-page #tzt-hero .hg{grid-template-columns:minmax(0,1fr) minmax(300px,.9fr);gap:22px}#tzt-page #tzt-hero .tzt-card-product img{width:96px;height:96px;flex-basis:96px}}
+@media(max-width:800px){#tzt-page #tzt-hero .hg{grid-template-columns:1fr;gap:27px}#tzt-page #tzt-hero .pc.tzt-hero-card{max-width:540px;justify-self:stretch}#tzt-page #tzt-hero .w{padding-top:28px;padding-bottom:36px}}
+@media(max-width:520px){#tzt-page #tzt-hero .w{padding-left:18px;padding-right:18px}#tzt-page #tzt-hero h1{font-size:clamp(2.2rem,9vw,3rem)}#tzt-page #tzt-hero .tzt-hero-price strong{font-size:30px}#tzt-page #tzt-hero .tzt-hero-actions .btn,#tzt-page #tzt-hero .tzt-hero-actions .btn-g{width:100%}#tzt-page #tzt-hero .pc.tzt-hero-card{padding:20px}#tzt-page #tzt-hero .tzt-card-product img{width:90px;height:90px;flex-basis:90px}#tzt-page #tzt-hero .tzt-card-name{font-size:16px}#tzt-page #tzt-hero .trust{gap:10px 13px}#tzt-page #tzt-hero .trust li{font-size:11px}}
