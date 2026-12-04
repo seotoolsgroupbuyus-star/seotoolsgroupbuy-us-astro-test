@@ -191,30 +191,6 @@ export const batchFiveProfiles={
       ]
     ]
   },
-  "seoprofiler": {
-    "name": "SEOprofiler",
-    "tagline": "SEO campaigns, backlinks and rankings",
-    "usage": "SEO campaigns, backlinks and rankings",
-    "description": "SEOprofiler has been described as a suite for keyword planning, rank checks, website audits and backlink review. Confirm the product's current availability.",
-    "features": [
-      [
-        "Keyword targeting",
-        "Review candidate searches and competition."
-      ],
-      [
-        "Rank reporting",
-        "Track selected terms where the feature is supported."
-      ],
-      [
-        "Site audit",
-        "Find on-page or crawl issues for follow-up."
-      ],
-      [
-        "Backlink review",
-        "Assess referring sites and relevant link opportunities."
-      ]
-    ]
-  },
   "seobility": {
     "name": "Seobility",
     "tagline": "Website crawling and SEO monitoring",
@@ -236,6 +212,30 @@ export const batchFiveProfiles={
       [
         "Backlink research",
         "Inspect links and referring pages where included."
+      ]
+    ]
+  },
+  "seositecheckup": {
+    "name": "SEO Site Checkup",
+    "tagline": "Website SEO checks and audit reports",
+    "usage": "On-page and technical website diagnostics",
+    "description": "SEO Site Checkup provides website-review and audit-style workflows for identifying on-page and technical issues. The included checks and report limits depend on the offered account.",
+    "features": [
+      [
+        "Website checks",
+        "Review metadata, on-page SEO and important site diagnostics."
+      ],
+      [
+        "Technical SEO",
+        "Inspect crawl, indexing and performance-related findings."
+      ],
+      [
+        "Audit reporting",
+        "Organize confirmed issues into useful fix recommendations."
+      ],
+      [
+        "Site monitoring",
+        "Confirm whether ongoing checks and exports are included."
       ]
     ]
   }
@@ -801,76 +801,6 @@ export const batchFiveEditorial={
       ]
     ]
   },
-  "seoprofiler": {
-    "audiences": [
-      [
-        "SEO campaign managers",
-        "Use SEOprofiler to turn research into a plan that serves a clear audience."
-      ],
-      [
-        "Freelancers",
-        "Evaluate the relevant rank reporting workflow and validate source data."
-      ],
-      [
-        "Small businesses",
-        "Compare options and prepare actionable findings before working at scale."
-      ],
-      [
-        "Agency analysts",
-        "Review actual account permissions and verify the results before sharing client work."
-      ]
-    ],
-    "workflow": [
-      [
-        "Confirm available tools and login method",
-        "Set one clear project objective and choose a relevant domain or topic."
-      ],
-      [
-        "Choose a target domain and keyword plan",
-        "Use the feature provided by this account for a small, representative test."
-      ],
-      [
-        "Review audit, ranking and link reports",
-        "Compare reports or suggestions with the live site and original sources."
-      ],
-      [
-        "Prepare changes and recheck results",
-        "Record the improvements, then check their effect using actual site or campaign data."
-      ]
-    ],
-    "faq": [
-      [
-        "What does SEOprofiler help with?",
-        "SEOprofiler has been described as a suite for keyword planning, rank checks, website audits and backlink review. Confirm the product's current availability."
-      ],
-      [
-        "Which SEOprofiler features are included?",
-        "Account features, credits and exports can differ from the official subscription. Check the actual login permissions before paying."
-      ],
-      [
-        "Can SEOprofiler guarantee better rankings?",
-        "No. Research scores, generated text and rank estimates are not promises of search performance."
-      ],
-      [
-        "Can I upload private client data?",
-        "Verify shared-session privacy and account controls first. Avoid confidential material if access terms are unclear."
-      ],
-      [
-        "How do I order SEOprofiler?",
-        "Check the listing price, use the provided access or ordering link and follow the account instructions."
-      ]
-    ],
-    "insights": [
-      [
-        "Use SEOprofiler for a focused question",
-        "Archived SEOprofiler descriptions may not reflect a currently supported product offering."
-      ],
-      [
-        "Understand limits before relying on reports",
-        "Do not market discontinued or unavailable features as a working shared-access entitlement."
-      ]
-    ]
-  },
   "seobility": {
     "audiences": [
       [
@@ -940,6 +870,76 @@ export const batchFiveEditorial={
         "Direct vendor subscription and a third-party account can differ in crawl quotas, projects and exports."
       ]
     ]
+  },
+  "seositecheckup": {
+    "audiences": [
+      [
+        "Site owners",
+        "Find important crawl, metadata and page problems before spending time on minor SEO scores."
+      ],
+      [
+        "Freelance SEOs",
+        "Turn verified issues into a prioritized client checklist."
+      ],
+      [
+        "Web developers",
+        "Reproduce affected URL and mobile performance problems before editing code."
+      ],
+      [
+        "Digital agencies",
+        "Document audits with evidence and retest changes when the account allows."
+      ]
+    ],
+    "workflow": [
+      [
+        "Choose the correct site",
+        "Enter the domain or URL and set an appropriate scope for the available check."
+      ],
+      [
+        "Run a review",
+        "Check which technical and on-page areas were actually scanned."
+      ],
+      [
+        "Verify important warnings",
+        "Open affected URLs and compare findings with live page output."
+      ],
+      [
+        "Fix and confirm",
+        "Address high-impact issues, retest and document the results."
+      ]
+    ],
+    "faq": [
+      [
+        "What does SEO Site Checkup check?",
+        "The platform provides on-page and technical SEO review workflows; check which modules are available in the supplied account."
+      ],
+      [
+        "Does it automatically repair errors?",
+        "No. Audit findings must be verified and implemented by the site owner or developer."
+      ],
+      [
+        "Can I use it for client reports?",
+        "Confirm which report exports and project features are included in the account."
+      ],
+      [
+        "Will a higher site score guarantee traffic?",
+        "No. An audit score is a diagnostic indicator, not a Google ranking prediction."
+      ],
+      [
+        "What is different about group buy access?",
+        "Features, limits, private project history and exports may differ from a direct account."
+      ]
+    ],
+    "insights": [
+      [
+        "A site audit is not a substitute for a crawl",
+        "Confirm how much of the website was reviewed before treating warnings as site-wide."
+      ],
+      [
+        "Prioritize issues by real impact",
+        "Broken links, indexing and important page access deserve attention before cosmetic score changes."
+      ]
+    ]
   }
 };
 export const batchFiveIncluded={
@@ -991,17 +991,17 @@ export const batchFiveIncluded={
     "Investigate technical SEO and crawl issues. Check access and restrictions before relying on the result.",
     "Review referring links and changes in link profiles. Check access and restrictions before relying on the result."
   ],
-  "seoprofiler": [
-    "Review candidate searches and competition. Check access and restrictions before relying on the result.",
-    "Track selected terms where the feature is supported. Check access and restrictions before relying on the result.",
-    "Find on-page or crawl issues for follow-up. Check access and restrictions before relying on the result.",
-    "Assess referring sites and relevant link opportunities. Check access and restrictions before relying on the result."
-  ],
   "seobility": [
     "Find indexing, internal link and page-quality issues. Check access and restrictions before relying on the result.",
     "Review metadata, content signals and structure. Check access and restrictions before relying on the result.",
     "Check the tracked terms and available region settings. Check access and restrictions before relying on the result.",
     "Inspect links and referring pages where included. Check access and restrictions before relying on the result."
+  ],
+  "seositecheckup": [
+    "Review metadata, on-page SEO and important site diagnostics.",
+    "Inspect crawl, indexing and performance-related findings.",
+    "Organize confirmed issues into useful fix recommendations.",
+    "Confirm whether ongoing checks and exports are included."
   ]
 };
 export const batchFiveDeepDive={
@@ -1181,28 +1181,6 @@ export const batchFiveDeepDive={
       "Monitor positions by target search market. Start with the precise topic or domain you need to examine, then review the corresponding source pages and the report's date, location and limitations. Keep only findings that support a useful decision, and check whether the relevant module is included in the supplied account."
     ]
   ],
-  "seoprofiler": [
-    [
-      "Keyword selection and difficulty",
-      "Review candidate searches and competition. Start with the precise topic or domain you need to examine, then review the corresponding source pages and the report's date, location and limitations. Keep only findings that support a useful decision, and check whether the relevant module is included in the supplied account."
-    ],
-    [
-      "Campaign rank monitoring",
-      "Track selected terms where the feature is supported. Start with the precise topic or domain you need to examine, then review the corresponding source pages and the report's date, location and limitations. Keep only findings that support a useful decision, and check whether the relevant module is included in the supplied account."
-    ],
-    [
-      "Technical site diagnostics",
-      "Find on-page or crawl issues for follow-up. Start with the precise topic or domain you need to examine, then review the corresponding source pages and the report's date, location and limitations. Keep only findings that support a useful decision, and check whether the relevant module is included in the supplied account."
-    ],
-    [
-      "Backlink and competitor analysis",
-      "Assess referring sites and relevant link opportunities. Start with the precise topic or domain you need to examine, then review the corresponding source pages and the report's date, location and limitations. Keep only findings that support a useful decision, and check whether the relevant module is included in the supplied account."
-    ],
-    [
-      "Availability, accounts and exports",
-      "Review candidate searches and competition. Start with the precise topic or domain you need to examine, then review the corresponding source pages and the report's date, location and limitations. Keep only findings that support a useful decision, and check whether the relevant module is included in the supplied account."
-    ]
-  ],
   "seobility": [
     [
       "Crawl depth and technical SEO checks",
@@ -1223,6 +1201,28 @@ export const batchFiveDeepDive={
     [
       "Project, crawl and export limits",
       "Find indexing, internal link and page-quality issues. Start with the precise topic or domain you need to examine, then review the corresponding source pages and the report's date, location and limitations. Keep only findings that support a useful decision, and check whether the relevant module is included in the supplied account."
+    ]
+  ],
+  "seositecheckup": [
+    [
+      "On-page meta and page structure",
+      "Review visible title tags, headings, descriptions and relevant page content. Resolve problems that prevent readers and search engines understanding the page."
+    ],
+    [
+      "Technical SEO findings",
+      "Check crawl accessibility, redirects, broken URLs and canonical logic before accepting an audit recommendation. An automated tool may not capture every site-specific exception."
+    ],
+    [
+      "Mobile and performance indicators",
+      "Compare findings with actual mobile page tests and user interactions. A single audit score cannot replace field measurements."
+    ],
+    [
+      "Reports and client review",
+      "A useful audit includes the affected page, confirmed problem, priority and exact corrective step. Check whether exports are enabled before promising a PDF report."
+    ],
+    [
+      "Account quotas and privacy",
+      "Confirm how many sites can be checked, which tests are available and whether client URLs or results remain visible to others using the shared account."
     ]
   ]
 };
