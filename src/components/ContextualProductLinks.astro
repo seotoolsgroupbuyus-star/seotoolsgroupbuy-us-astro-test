@@ -4,6 +4,9 @@ import {productCategories,productCategoryName,relatedProducts} from '../lib/cata
 const {entry,products=[],posts=[]}=Astro.props;
 const category=productCategoryName(entry);
 const slugs=new Set(productCategories(entry));
+const tabForCategory=[['amazon','amazon'],['design','design'],['graphic','design'],['ai','ai'],['content','content'],['writing','content'],['seo','seo'],['keyword','seo'],['backlink','seo']];
+const mappedTab=tabForCategory.find(([needle])=>[...slugs].some(slug=>slug.includes(needle)))?.[1];
+const browseHref=mappedTab?'/shop/?tab='+mappedTab:'/shop/';
 const alternatives=relatedProducts(entry,products,3);
 const guideTerms={
  'seo':['seo','keyword','backlink','rank','search engine'],
@@ -36,7 +39,7 @@ const guides=posts.filter(p=>{
     <div>
       <h3>Browse tools</h3>
       <p>Explore more {category==='SEO TOOLS'?'SEO and digital tools':category.toLowerCase()} in our catalog.</p>
-      <a href="/shop/">Browse available tools</a>
+      <a href={browseHref}>Browse available tools</a>
     </div>
     <div>
       <h3>Compare available plans</h3>
