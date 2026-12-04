@@ -72,6 +72,7 @@ const faq=[
 const alternatives=['grammarly','wordai','prowritingaid','writesonic'].map(slug=>products.find(p=>p.slug===slug&&p.status!=='draft')).filter(Boolean);
 const guideSlugs=['step-by-step-guide-joining-a-group-buy-for-seo-tools','are-group-buy-seo-tools-safe','group-buy-vs-standard-subscriptions-for-seo-tools-which-is-right-for-you'];
 const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
+import {batchOneZipParityExtra} from '../lib/product-batch-one-zip-parity.js';
 ---
 <article class="stgb-product-detail qb-page">
   <QuillbotProductHero entry={entry} price={price} oldPrice={oldPrice} buy={buy} category={category}/>
@@ -151,6 +152,10 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
     <section id="qb-guides" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">Helpful reading</span><h2>Guides to choosing shared software access</h2></div>
       <div class="qb-card-grid qb-card-grid--three">{guides.map((p,i)=><a class="qb-guide dv-card" href={url(p.slug)}><span>Guide {String(i+1).padStart(2,'0')}</span><h3>{p.title}</h3><span class="qb-guide__arrow" aria-hidden="true">↗</span></a>)}</div>
+    </section>
+    <section id="qb-feature-details" class="qb-section batch-deep-dive">
+      <div class="qb-section__heading"><span class="qb-kicker">Writing features</span><h2>QuillBot features explained with examples</h2><p>Learn how paraphrasing, summaries and citation checks fit into a careful editing workflow.</p></div>
+      <div class="batch-deep-dive__grid">{batchOneZipParityExtra.quillbot.map(([heading,copy],i)=><article class="batch-deep-dive__article"><span class="batch-deep-dive__icon" aria-hidden="true"><svg><use href={['#tzt-pen','#tzt-filetext','#tzt-check','#tzt-layers'][i%4]}/></svg></span><div><h3>{heading}</h3><p>{copy}</p></div></article>)}</div>
     </section>
     <section id="qb-faq" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">Common questions</span><h2>QuillBot Group Buy FAQs</h2><p>Direct answers about features, access, writing quality and privacy.</p></div>
