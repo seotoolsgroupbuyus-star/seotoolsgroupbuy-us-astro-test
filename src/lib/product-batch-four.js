@@ -75,7 +75,7 @@ export const batchFourProfiles={
     "name": "ChatGPT",
     "tagline": "Use AI assistance across writing, analysis and coding.",
     "usage": "AI conversation and productivity",
-    "description": "ChatGPT is an AI assistant for drafting, explaining, planning and programming tasks. Third-party group access must not be represented as an official private subscription.",
+    "description": "ChatGPT is an AI assistant for drafting, explaining, planning and programming tasks. external group access must not be represented as an official private subscription.",
     "features": [
       [
         "Writing assistance",
@@ -123,7 +123,7 @@ export const batchFourProfiles={
     "name": "SpyFu",
     "tagline": "Explore competitors' SEO and paid-search history.",
     "usage": "Competitor keyword and PPC research",
-    "description": "SpyFu focuses on competitor keywords, organic visibility and paid advertising research, using third-party estimates.",
+    "description": "SpyFu focuses on competitor keywords, organic visibility and paid advertising research, using external estimates.",
     "features": [
       [
         "SEO overlap",
@@ -147,7 +147,7 @@ export const batchFourProfiles={
     "name": "Majestic",
     "tagline": "Understand link profiles with specialist SEO metrics.",
     "usage": "Backlink intelligence",
-    "description": "Majestic emphasizes backlink indexes and metrics such as Trust Flow and Citation Flow; these are third-party measures, not Google ranking scores.",
+    "description": "Majestic emphasizes backlink indexes and metrics such as Trust Flow and Citation Flow; these are external measures, not Google ranking scores.",
     "features": [
       [
         "Trust Flow",
@@ -271,7 +271,7 @@ export const batchFourEditorial={
       ],
       [
         "Check each assembled passage",
-        "Review any generated text or third-party estimates against source data and the intended audience."
+        "Review any generated text or external estimates against source data and the intended audience."
       ],
       [
         "Add original information and publish",
@@ -289,13 +289,13 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A third-party group-buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
       [
         "What is Article Builder group buy access?",
-        "It is third-party shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
+        "It is shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
       ],
       [
         "Which Article Builder tools are included?",
@@ -303,7 +303,7 @@ export const batchFourEditorial={
       ],
       [
         "Can I rely on Article Builder results without checking?",
-        "No. Verify generated claims or third-party estimates, review the context and apply editorial judgment before acting or publishing."
+        "No. Verify generated claims or external estimates, review the context and apply editorial judgment before acting or publishing."
       ],
       [
         "Can I upload private documents to Article Builder?",
@@ -341,7 +341,7 @@ export const batchFourEditorial={
       ],
       [
         "Review the available data",
-        "Review any generated text or third-party estimates against source data and the intended audience."
+        "Review any generated text or external estimates against source data and the intended audience."
       ],
       [
         "Turn findings into a verified action plan",
@@ -359,13 +359,13 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A third-party group-buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
       [
         "What is Texta AI group buy access?",
-        "It is third-party shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
+        "It is shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
       ],
       [
         "Which Texta AI tools are included?",
@@ -373,7 +373,7 @@ export const batchFourEditorial={
       ],
       [
         "Can I rely on Texta AI results without checking?",
-        "No. Verify generated claims or third-party estimates, review the context and apply editorial judgment before acting or publishing."
+        "No. Verify generated claims or external estimates, review the context and apply editorial judgment before acting or publishing."
       ],
       [
         "Can I upload private documents to Texta AI?",
@@ -411,7 +411,7 @@ export const batchFourEditorial={
       ],
       [
         "Verify text and visuals",
-        "Review any generated text or third-party estimates against source data and the intended audience."
+        "Review any generated text or external estimates against source data and the intended audience."
       ],
       [
         "Polish layout and export",
@@ -429,13 +429,13 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A third-party group-buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
       [
         "What is Gamma AI group buy access?",
-        "It is third-party shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
+        "It is shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
       ],
       [
         "Which Gamma AI tools are included?",
@@ -443,7 +443,7 @@ export const batchFourEditorial={
       ],
       [
         "Can I rely on Gamma AI results without checking?",
-        "No. Verify generated claims or third-party estimates, review the context and apply editorial judgment before acting or publishing."
+        "No. Verify generated claims or external estimates, review the context and apply editorial judgment before acting or publishing."
       ],
       [
         "Can I upload private documents to Gamma AI?",
@@ -481,7 +481,7 @@ export const batchFourEditorial={
       ],
       [
         "Inspect the response",
-        "Review any generated text or third-party estimates against source data and the intended audience."
+        "Review any generated text or external estimates against source data and the intended audience."
       ],
       [
         "Validate and refine",
@@ -499,13 +499,13 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A third-party group-buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
       [
         "What is ChatGPT group buy access?",
-        "It is third-party shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
+        "It is shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
       ],
       [
         "Which ChatGPT tools are included?",
@@ -513,7 +513,7 @@ export const batchFourEditorial={
       ],
       [
         "Can I rely on ChatGPT results without checking?",
-        "No. Verify generated claims or third-party estimates, review the context and apply editorial judgment before acting or publishing."
+        "No. Verify generated claims or external estimates, review the context and apply editorial judgment before acting or publishing."
       ],
       [
         "Can I upload private documents to ChatGPT?",
@@ -551,7 +551,7 @@ export const batchFourEditorial={
       ],
       [
         "Inspect technical and link findings",
-        "Review any generated text or third-party estimates against source data and the intended audience."
+        "Review any generated text or external estimates against source data and the intended audience."
       ],
       [
         "Prioritize the next fix",
@@ -569,13 +569,13 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A third-party group-buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
       [
         "What is Serpstat group buy access?",
-        "It is third-party shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
+        "It is shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
       ],
       [
         "Which Serpstat tools are included?",
@@ -583,7 +583,7 @@ export const batchFourEditorial={
       ],
       [
         "Can I rely on Serpstat results without checking?",
-        "No. Verify generated claims or third-party estimates, review the context and apply editorial judgment before acting or publishing."
+        "No. Verify generated claims or external estimates, review the context and apply editorial judgment before acting or publishing."
       ],
       [
         "Can I upload private documents to Serpstat?",
@@ -621,7 +621,7 @@ export const batchFourEditorial={
       ],
       [
         "Prioritize promising opportunities",
-        "Review any generated text or third-party estimates against source data and the intended audience."
+        "Review any generated text or external estimates against source data and the intended audience."
       ],
       [
         "Validate ideas with your own data",
@@ -639,13 +639,13 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A third-party group-buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
       [
         "What is SpyFu group buy access?",
-        "It is third-party shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
+        "It is shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
       ],
       [
         "Which SpyFu tools are included?",
@@ -653,7 +653,7 @@ export const batchFourEditorial={
       ],
       [
         "Can I rely on SpyFu results without checking?",
-        "No. Verify generated claims or third-party estimates, review the context and apply editorial judgment before acting or publishing."
+        "No. Verify generated claims or external estimates, review the context and apply editorial judgment before acting or publishing."
       ],
       [
         "Can I upload private documents to SpyFu?",
@@ -691,7 +691,7 @@ export const batchFourEditorial={
       ],
       [
         "Inspect link context",
-        "Review any generated text or third-party estimates against source data and the intended audience."
+        "Review any generated text or external estimates against source data and the intended audience."
       ],
       [
         "Prepare a defensible audit",
@@ -709,13 +709,13 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A third-party group-buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
       [
         "What is Majestic group buy access?",
-        "It is third-party shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
+        "It is shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
       ],
       [
         "Which Majestic tools are included?",
@@ -723,7 +723,7 @@ export const batchFourEditorial={
       ],
       [
         "Can I rely on Majestic results without checking?",
-        "No. Verify generated claims or third-party estimates, review the context and apply editorial judgment before acting or publishing."
+        "No. Verify generated claims or external estimates, review the context and apply editorial judgment before acting or publishing."
       ],
       [
         "Can I upload private documents to Majestic?",
@@ -761,7 +761,7 @@ export const batchFourEditorial={
       ],
       [
         "Compare channel patterns",
-        "Review any generated text or third-party estimates against source data and the intended audience."
+        "Review any generated text or external estimates against source data and the intended audience."
       ],
       [
         "Check conclusions against direct metrics",
@@ -779,13 +779,13 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A third-party group-buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
       [
         "What is Similarweb group buy access?",
-        "It is third-party shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
+        "It is shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
       ],
       [
         "Which Similarweb tools are included?",
@@ -793,7 +793,7 @@ export const batchFourEditorial={
       ],
       [
         "Can I rely on Similarweb results without checking?",
-        "No. Verify generated claims or third-party estimates, review the context and apply editorial judgment before acting or publishing."
+        "No. Verify generated claims or external estimates, review the context and apply editorial judgment before acting or publishing."
       ],
       [
         "Can I upload private documents to Similarweb?",
@@ -831,7 +831,7 @@ export const batchFourEditorial={
       ],
       [
         "Check author and link context",
-        "Review any generated text or third-party estimates against source data and the intended audience."
+        "Review any generated text or external estimates against source data and the intended audience."
       ],
       [
         "Create an original content brief",
@@ -849,13 +849,13 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A third-party group-buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
       [
         "What is BuzzSumo group buy access?",
-        "It is third-party shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
+        "It is shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
       ],
       [
         "Which BuzzSumo tools are included?",
@@ -863,7 +863,7 @@ export const batchFourEditorial={
       ],
       [
         "Can I rely on BuzzSumo results without checking?",
-        "No. Verify generated claims or third-party estimates, review the context and apply editorial judgment before acting or publishing."
+        "No. Verify generated claims or external estimates, review the context and apply editorial judgment before acting or publishing."
       ],
       [
         "Can I upload private documents to BuzzSumo?",
@@ -901,7 +901,7 @@ export const batchFourEditorial={
       ],
       [
         "Cluster overlapping intent",
-        "Review any generated text or third-party estimates against source data and the intended audience."
+        "Review any generated text or external estimates against source data and the intended audience."
       ],
       [
         "Build a useful content outline",
@@ -919,13 +919,13 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A third-party group-buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
       [
         "What is AnswerThePublic group buy access?",
-        "It is third-party shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
+        "It is shared access to an account or supported interface. It is not the same as a direct personal subscription with the software provider."
       ],
       [
         "Which AnswerThePublic tools are included?",
@@ -933,7 +933,7 @@ export const batchFourEditorial={
       ],
       [
         "Can I rely on AnswerThePublic results without checking?",
-        "No. Verify generated claims or third-party estimates, review the context and apply editorial judgment before acting or publishing."
+        "No. Verify generated claims or external estimates, review the context and apply editorial judgment before acting or publishing."
       ],
       [
         "Can I upload private documents to AnswerThePublic?",
@@ -1008,181 +1008,181 @@ export const batchFourDeepDive={
   "article-builder": [
     [
       "Templates and content quality",
-      "Set up an article outline for a defined topic. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Set up an article outline for a defined topic. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Sentence libraries versus original expertise",
-      "Review assembled passages for relevance and originality. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Review assembled passages for relevance and originality. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Multi-site publishing risks",
-      "Keep the article aligned with one reader question. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Keep the article aligned with one reader question. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Account and export settings",
-      "Verify links, facts and readability before release. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Verify links, facts and readability before release. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ]
   ],
   "texta-ai": [
     [
       "AI writing versus AI visibility",
-      "Prepare a first draft only if writing modules are included. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Prepare a first draft only if writing modules are included. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Prompt monitoring and interpretation",
-      "Explore questions users may ask AI systems where supported. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Explore questions users may ask AI systems where supported. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Citation analysis and source checks",
-      "Review cited pages only when that module is enabled. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Review cited pages only when that module is enabled. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Account limits and product version",
-      "Organize findings from supported dashboards or exports. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Organize findings from supported dashboards or exports. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ]
   ],
   "gamma-ai": [
     [
       "Prompt-to-presentation workflow",
-      "Turn a structured brief into an initial slide deck. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Turn a structured brief into an initial slide deck. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Editing layouts and visual hierarchy",
-      "Adjust slide structure, cards and visual hierarchy. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Adjust slide structure, cards and visual hierarchy. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Brand consistency and media",
-      "Organize a narrative for a defined audience. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Organize a narrative for a defined audience. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Export permissions and sharing",
-      "Verify supported presentation or PDF exports. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Verify supported presentation or PDF exports. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ]
   ],
   "chatgpt": [
     [
       "First drafts and editorial review",
-      "Draft and revise text with editorial checks. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Draft and revise text with editorial checks. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Brainstorming and research judgment",
-      "Compare ideas and outline projects. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Compare ideas and outline projects. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Code assistance and testing",
-      "Explain and debug code while testing changes. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Explain and debug code while testing changes. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Privacy, models and account permissions",
-      "Explore structured questions and verify outputs. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Explore structured questions and verify outputs. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ]
   ],
   "serpstat": [
     [
       "Keyword selection and difficulty",
-      "Compare query opportunities and search intent. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Compare query opportunities and search intent. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Competitive domain comparison",
-      "Identify competing domains and keyword overlaps. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Identify competing domains and keyword overlaps. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Backlink quality and context",
-      "Inspect referring pages and link context. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Inspect referring pages and link context. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Technical audit prioritization",
-      "Review crawl findings and prioritize fixes. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Review crawl findings and prioritize fixes. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ]
   ],
   "spyfu": [
     [
       "Organic competitor keywords",
-      "Compare competitors' organic keywords. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Compare competitors' organic keywords. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "PPC research and ad history",
-      "Review historical paid-search messages and trends. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Review historical paid-search messages and trends. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Keyword gaps and landing pages",
-      "Identify topics and landing-page ideas. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Identify topics and landing-page ideas. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Prospecting and data limitations",
-      "Explore useful domain or lead research options. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Explore useful domain or lead research options. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ]
   ],
   "majestic": [
     [
       "Trust Flow versus Citation Flow",
-      "Interpret link quality signals cautiously. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Interpret link quality signals cautiously. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Fresh and Historic link indexes",
-      "Review link volume alongside relevance and context. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Review link volume alongside relevance and context. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Topical context and link relevance",
-      "Compare recent links with longer-term patterns. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Compare recent links with longer-term patterns. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Competitor mapping and audits",
-      "Assess where and how backlinks appear. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Assess where and how backlinks appear. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ]
   ],
   "similarweb": [
     [
       "Traffic estimates and limitations",
-      "Compare scale and direction, not exact visitor totals. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Compare scale and direction, not exact visitor totals. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Channel mix and referral research",
-      "Explore search, direct and referral traffic patterns. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Explore search, direct and referral traffic patterns. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Market and audience benchmarking",
-      "Compare relevant sites in one market. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Compare relevant sites in one market. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Data access by subscription",
-      "Use available geography and engagement signals carefully. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Use available geography and engagement signals carefully. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ]
   ],
   "buzzsumo": [
     [
       "Topic engagement versus search demand",
-      "Study topics people engage with. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Study topics people engage with. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Trend discovery and relevance",
-      "Compare timely conversations and publishing opportunities. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Compare timely conversations and publishing opportunities. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Influencer and author evaluation",
-      "Locate relevant authors and creators. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Locate relevant authors and creators. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Backlink insights and topic gaps",
-      "Explore links to popular pieces where available. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Explore links to popular pieces where available. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ]
   ],
   "answerthepublic": [
     [
       "Audience intent beyond one keyword",
-      "Explore who, what, why and how queries. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Explore who, what, why and how queries. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Question clusters and FAQ planning",
-      "Group related questions around shared intent. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Group related questions around shared intent. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Video and social topic discovery",
-      "Turn audience questions into useful content formats. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Turn audience questions into useful content formats. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ],
     [
       "Visual research and plan limits",
-      "Check which diagrams and exports are enabled. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared-access offer."
+      "Check which diagrams and exports are enabled. In practice, start with a clearly defined research question and test the available controls. Compare the result with context from the source material, identify where it is only an estimate or generated suggestion, and avoid treating one tool score as conclusive. Check the current account's permissions before promising this feature in a shared access offer."
     ]
   ]
 };
