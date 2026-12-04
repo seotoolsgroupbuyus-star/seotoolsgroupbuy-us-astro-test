@@ -23,6 +23,8 @@ const sourceMarkup=fixInternalLinks(applyHomeEditor(page?.content||'<h1>SEO Tool
 const heroEndMarker='</section><!-- /STGB:SECTION:hero -->';
 const heroEndAt=sourceMarkup.indexOf(heroEndMarker);
 const heroSource=heroEndAt>=0?sourceMarkup.slice(0,heroEndAt+heroEndMarker.length):'';
+const cmsHeroHeading=heroSource.match(/<h1 class="s1-hero__title">([^<]+)<\/h1>/)?.[1]?.trim() || 'SEO Tools Group Buy Access to 90+ Tools';
+const cmsHeroExploreHref=heroSource.match(/class="s1-hero__btn s1-hero__btn--outline" href="([^"]+)"/)?.[1] || '/shop/';
 // Keep hero focused on the heading, one supporting paragraph and its CTAs.
 // Move the two extra approved explanations to the existing informational guide.
 const additionalHeroCopy=[]; // These explanations are already covered by the existing Group Buy guide and purchase checklist.
@@ -89,7 +91,7 @@ const afterWork=afterCategories.slice(workInsertAt+categoriesEnd.length);
 const after=pos<0?'':catalogMarkup.slice(pos+shortcode.length);
 ---
 <SiteLayout title={page?.seoTitle||'SEO Tools Group Buy'} description={page?.seoDescription||page?.excerpt||'Affordable access to premium digital marketing tools'} image={page?.featuredImage||''} type="home">
-  <ExactHomeHero />
+  <ExactHomeHero heading={cmsHeroHeading} exploreHref={cmsHeroExploreHref} />
   <Fragment set:html={beforeNewPricing} />
   <HomePricingV5 />
   <HomeHowItWorksV4 />
