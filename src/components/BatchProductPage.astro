@@ -17,6 +17,7 @@ import {batchFourAdditionalDetails} from '../lib/product-batch-four-expanded.js'
 import {batchFiveAdditionalDetails} from '../lib/product-batch-five-expanded.js';
 import {batchFourProfiles,batchFourEditorial,batchFourIncluded,batchFourDeepDive} from '../lib/product-batch-four.js';
 import {batchFiveProfiles,batchFiveEditorial,batchFiveIncluded,batchFiveDeepDive} from '../lib/product-batch-five.js';
+import {batchSixProfiles,batchSixEditorial,batchSixDeepDive} from '../lib/product-batch-six.js';
 import {batchFiveAuditedDeepDive} from '../lib/product-batch-five-audited.js';
 import {batchFiveAuditedEditorial} from '../lib/product-batch-five-editorial.js';
 import {batchFiveExtraSections} from '../lib/product-batch-five-extra.js';
@@ -33,8 +34,8 @@ import {batchThreeAuditedDeepDive,batchThreeAuditedFaqAnswers,batchThreeAuditedA
 import {formatProductPrice} from '../lib/catalog.js';
 import {url} from '../lib/content.js';
 const {entry,buy,category,pricing,related=[],posts=[]}=Astro.props;
-const profile=batchOneProfiles[entry.slug]||batchTwoProfiles[entry.slug]||batchThreeProfiles[entry.slug]||batchFourProfiles[entry.slug]||batchFiveProfiles[entry.slug];
-const baseEditorial=batchOneEditorial[entry.slug]||batchTwoEditorial[entry.slug]||batchThreeEditorial[entry.slug]||batchFourEditorial[entry.slug]||batchFiveEditorial[entry.slug];
+const profile=batchOneProfiles[entry.slug]||batchTwoProfiles[entry.slug]||batchThreeProfiles[entry.slug]||batchFourProfiles[entry.slug]||batchFiveProfiles[entry.slug]||batchSixProfiles[entry.slug];
+const baseEditorial=batchOneEditorial[entry.slug]||batchTwoEditorial[entry.slug]||batchThreeEditorial[entry.slug]||batchFourEditorial[entry.slug]||batchFiveEditorial[entry.slug]||batchSixEditorial[entry.slug];
 const auditedGuide=batchThreeAuditedDeepDive[entry.slug];
 const batchFourNotes=batchFourAuditedEditorial[entry.slug];
 const batchFiveNotes=batchFiveAuditedEditorial[entry.slug];
@@ -56,8 +57,8 @@ const editorial=batchFiveNotes?{
   audiences:baseEditorial.audiences.map(([heading,copy],i)=>[heading,batchThreeAuditedAudienceCopy[entry.slug]?.[i]||copy]),
   workflow:baseEditorial.workflow.map(([heading,copy],i)=>[heading,batchThreeAuditedWorkflowCopy[entry.slug]?.[i]||copy])
 }:baseEditorial;
-const included=batchFiveIncludedVerified[entry.slug] || (batchFiveProfiles[entry.slug]?batchFiveProfiles[entry.slug].features.map(f=>f[1]):batchFourIncludedAudited[entry.slug]||batchOneIncluded[entry.slug]||batchTwoIncluded[entry.slug]||batchThreeIncluded[entry.slug]||batchFourIncluded[entry.slug]||batchFiveIncluded[entry.slug]);
-const mainDeepDive=batchFiveAuditedDeepDive[entry.slug]||auditedGuide||batchFourAuditedDeepDive[entry.slug]||batchOneDeepDive[entry.slug]||batchTwoDeepDive[entry.slug]||batchThreeDeepDive[entry.slug]||batchFourDeepDive[entry.slug]||batchFiveDeepDive[entry.slug];
+const included=(batchSixProfiles[entry.slug]?.features.map(x=>x[1])) || batchFiveIncludedVerified[entry.slug] || (batchFiveProfiles[entry.slug]?batchFiveProfiles[entry.slug].features.map(f=>f[1]):batchFourIncludedAudited[entry.slug]||batchOneIncluded[entry.slug]||batchTwoIncluded[entry.slug]||batchThreeIncluded[entry.slug]||batchFourIncluded[entry.slug]||batchFiveIncluded[entry.slug]);
+const mainDeepDive=batchFiveAuditedDeepDive[entry.slug]||auditedGuide||batchFourAuditedDeepDive[entry.slug]||batchOneDeepDive[entry.slug]||batchTwoDeepDive[entry.slug]||batchThreeDeepDive[entry.slug]||batchFourDeepDive[entry.slug]||batchFiveDeepDive[entry.slug]||batchSixDeepDive[entry.slug];
 const deepDive=[...mainDeepDive,...(batchFourExtraTopics[entry.slug]||[]),...(batchFourLegacyRetained[entry.slug]||[]),...(batchFiveExtraSections[entry.slug]||[]),...(batchFiveMissingReferenceSections[entry.slug]||[]),...(batchTwoAdditionalDetails[entry.slug]||[]),...(batchOneAdditionalDetails[entry.slug]||[]),...(batchThreeAdditionalDetails[entry.slug]||[]),...(batchFourAdditionalDetails[entry.slug]||[]),...(batchFiveAdditionalDetails[entry.slug]||[])];
 if(!profile||!editorial)throw new Error('Product-specific editorial material is missing');
 const deepDiveIcons=deepDive.reduce((chosen,[heading],i)=>{
