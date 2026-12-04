@@ -1,32 +1,34 @@
 ---
-const {entry, price, oldPrice, buy, category}=Astro.props;
+const {entry,price,oldPrice,buy,category}=Astro.props;
 ---
 <section class="qb-hero" aria-labelledby="qb-product-title">
   <div class="stgb-container qb-hero__inner">
     <div class="qb-hero__copy">
-      <div class="qb-hero__eyebrow"><span class="qb-hero__eyebrow-dot" aria-hidden="true"></span>{category} <span aria-hidden="true">/</span> Writing assistant</div>
+      <div class="qb-hero__breadcrumb"><a href="/">Home</a><span>/</span><a href="/shop/">Tools</a><span>/</span><strong>QuillBot</strong></div>
+      <div class="qb-hero__eyebrow">{category} · Group Buy</div>
       <h1 id="qb-product-title">{entry.title}</h1>
-      <p class="qb-hero__lead">Rewrite and refine your writing with paraphrasing, grammar checks, and concise summaries. Explore QuillBot for coursework, articles, and everyday editing.</p>
-      <div class="qb-hero__tags" aria-label="Writing capabilities">
-        <span>Paraphrasing</span><span>Grammar checking</span><span>Summarizing</span>
+      <p class="qb-hero__lead">Edit with more clarity using QuillBot’s paraphrasing, grammar-checking and summarising tools. Explore shared access for writing, coursework and content editing.</p>
+      <div class="qb-hero__actions">
+        {buy&&<a class="qb-hero__button" href={buy} target="_blank" rel="noopener noreferrer">{entry.buttonText||'Order Now'} <span aria-hidden="true">↗</span></a>}
+        <a class="qb-hero__secondary" href="/contact/">Ask a question</a>
       </div>
-      <div class="qb-hero__purchase">
-        <div class="qb-hero__price">
-          <span class="qb-hero__price-label">Starting at</span>
-          <div class="qb-hero__amount"><strong>{price}</strong><span>/ month</span>{oldPrice&&<del>{oldPrice}</del>}</div>
-        </div>
-        {buy&&<a class="qb-hero__button" href={buy} target="_blank" rel="noopener noreferrer">{entry.buttonText||'Order Now'}<span aria-hidden="true">↗</span></a>}
+      <div class="qb-hero__trust">
+        <span><span aria-hidden="true">✓</span> Writing &amp; editing tools</span>
+        <span><span aria-hidden="true">✓</span> Listed from {price} / month</span>
+        <span><span aria-hidden="true">✓</span> Access details before checkout</span>
       </div>
-      <p class="qb-hero__note">Shared-access purchase. Check available features and account conditions before ordering.</p>
     </div>
-    <div class="qb-hero__visual">
-      <div class="qb-hero__visual-glow" aria-hidden="true"></div>
-      <div class="qb-hero__logo-panel">
-        {entry.featuredImage ? <img src={entry.featuredImage} alt={entry.featuredAlt||entry.title} width="232" height="232" loading="eager" decoding="async" fetchpriority="high" /> : <span class="qb-hero__fallback">Q</span>}
-        <div class="qb-hero__logo-caption"><span class="qb-hero__logo-caption-dot" aria-hidden="true"></span>Writing &amp; editing</div>
+    <aside class="qb-hero__price-card" aria-label="QuillBot offer">
+      <div class="qb-hero__price-head">
+        {entry.featuredImage&&<img src={entry.featuredImage} alt="" width="64" height="64" loading="eager" decoding="async"/>}
+        <div><span>WRITING TOOL ACCESS</span><strong>QuillBot Group Buy</strong></div>
       </div>
-      <div class="qb-hero__feature-chip qb-hero__feature-chip--top"><span class="qb-hero__chip-symbol" aria-hidden="true">✦</span> Make every word count</div>
-      <div class="qb-hero__feature-chip qb-hero__feature-chip--bottom"><span class="qb-hero__chip-symbol" aria-hidden="true">✓</span> Write with clarity</div>
-    </div>
+      <div class="qb-hero__price-row"><span>Category</span><strong>Writing tools</strong></div>
+      <div class="qb-hero__price-row"><span>Access type</span><strong>Shared / third-party</strong></div>
+      <div class="qb-hero__price-row"><span>Billing</span><strong>From 1 month</strong></div>
+      <div class="qb-hero__price-total"><span>Starting price</span><div><strong>{price}</strong><small>/ month</small></div>{oldPrice&&<span class="qb-hero__price-old">Listed regular price <del>{oldPrice}</del></span>}</div>
+      {buy&&<a href={buy} class="qb-hero__price-button" target="_blank" rel="noopener noreferrer">Get QuillBot access <span aria-hidden="true">↗</span></a>}
+      <p>Confirm account features, support and access conditions before purchasing.</p>
+    </aside>
   </div>
 </section>

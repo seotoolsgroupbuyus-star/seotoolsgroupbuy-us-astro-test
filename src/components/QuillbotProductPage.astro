@@ -94,7 +94,7 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
     </section>
     <section id="qb-features" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">02 · Capabilities</span><h2>QuillBot writing features</h2><p>From a first draft to a clearer final version, each feature has a different job.</p></div>
-      <div class="qb-card-grid qb-card-grid--three">{features.map(f=><article class="qb-feature"><span class="qb-feature__icon" aria-hidden="true">{f.icon}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+      <div class="qb-card-grid qb-card-grid--three qb-reference-features">{features.map(f=><article class="qb-feature"><span class="qb-feature__icon" aria-hidden="true">{f.icon}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
     </section>
     <section id="qb-included" class="qb-section qb-section--soft">
       <div class="qb-section__heading"><span class="qb-kicker">03 · Writing workspace</span><h2>What’s inside QuillBot?</h2><p>Explore the main tools and confirm which are enabled in your access.</p></div>
@@ -115,7 +115,7 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
     </section>
     <section id="qb-access" class="qb-section qb-section--soft">
       <div class="qb-section__heading"><span class="qb-kicker">07 · Access</span><h2>How to buy QuillBot Group Buy</h2><p>Three clear steps from product selection to setup.</p></div>
-      <div class="qb-card-grid qb-card-grid--three">{steps.map((f,i)=><article class="qb-step"><span>{String(i+1).padStart(2,'0')}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+      <div class="qb-card-grid qb-card-grid--three qb-reference-steps">{steps.map((f,i)=><article class="qb-step"><span>{String(i+1).padStart(2,'0')}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
       {buy&&<a class="qb-inline-link" href={buy} target="_blank" rel="noopener noreferrer">Continue to order <span aria-hidden="true">↗</span></a>}
     </section>
     <section id="qb-comparison" class="qb-section">
@@ -137,7 +137,7 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
     </section>
     <section id="qb-provider" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">10 · Purchase with clarity</span><h2>Why choose this QuillBot listing?</h2><p>Understand what you are ordering before you commit.</p></div>
-      <div class="qb-card-grid qb-card-grid--three">{providerReasons.map((f,i)=><article class="qb-feature"><span class="qb-feature__icon" aria-hidden="true">{['$','↗','✓'][i]}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+      <div class="qb-card-grid qb-card-grid--three qb-reference-benefits">{providerReasons.map((f,i)=><article class="qb-feature"><span class="qb-feature__icon" aria-hidden="true">{['$','↗','✓'][i]}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
     </section>
     <section id="qb-alternatives" class="qb-section qb-section--soft">
       <div class="qb-section__heading"><span class="qb-kicker">11 · Explore alternatives</span><h2>Other writing tools worth comparing</h2><p>Different writing tools emphasise different tasks. Check each listing for its current feature set.</p></div>
