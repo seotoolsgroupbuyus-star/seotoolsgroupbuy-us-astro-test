@@ -64,3 +64,29 @@ export function layoutReviewScreenshots(html) {
   }
   return result+src.slice(cursor);
 }
+
+/** Convert existing short-description list items into Ahrefs-style hero rows.
+ * CMS HTML is not modified. Only existing terms/values are shown, and non-list
+ * copy stays in its original place. Unstructured items get a single full-width
+ * cell rather than an invented label or promise. */
+export function productHeroShortDescription(html) {
+  const src=String(html??'');
+  if (!/<(?:ul|ol)\b/i.test(src)) return src;
+  const escapeHtml=v=>String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  return src.replace(/<(ul|ol)\b[^>]*>([\s\S]*?)<\/\1>/gi,(whole,tag,inner)=>{
+    // Leave nested or rich interactive lists intact.
+    if(/<(?:ul|ol|img|iframe|table|a)\b/i.test(inner))return whole;
+    const items=[...inner.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)];
+    if(!items.length)return whole;
+    const rows=items.map((item)=>{
+      const original=textOnly(item[1]);
+      if(!original)return '';
+      const parts=original.match(/^(.{1,65}?)\s*(?:[–—:]|\s-\s)\s*(.+)$/);
+      if(parts){
+        return '<div class="stgb-hero-facts__row"><span class="stgb-hero-facts__label">'+escapeHtml(parts[1])+'</span><span class="stgb-hero-facts__value">'+escapeHtml(parts[2])+'</span></div>';
+      }
+      return '<div class="stgb-hero-facts__row stgb-hero-facts__row--single"><span class="stgb-hero-facts__value">'+escapeHtml(original)+'</span></div>';
+    }).join('');
+    return rows?'<div class="stgb-hero-facts">'+rows+'</div>':whole;
+  });
+}
