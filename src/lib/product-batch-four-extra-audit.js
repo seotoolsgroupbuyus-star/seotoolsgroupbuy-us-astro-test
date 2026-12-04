@@ -12,7 +12,7 @@ export const batchFourExtraTopics = {
   "texta-ai": [
     [
       "AI visibility tracking versus content writing",
-      "Competitor ZIP pages describe two different Texta AI offerings. Visibility monitoring measures responses to selected prompts, whereas article generation produces drafts. Do not assume access to one automatically includes the other; verify the precise product version."
+      "Texta AI has been described in two different product contexts. Visibility monitoring measures responses to selected prompts, whereas article generation produces drafts. Do not assume access to one automatically includes the other; verify the precise product version."
     ],
     [
       "Competitor visibility and prompt-monitoring limits",
@@ -52,7 +52,7 @@ export const batchFourExtraTopics = {
   "spyfu": [
     [
       "Kombat keyword overlap workflow",
-      "Some SpyFu reference pages call out Kombat for comparing competing domains' keywords. Use overlaps to find potential gaps, then check search intent and your own ability to offer a useful page."
+      "SpyFu's Kombat feature is used to compare competing domains' keywords. Use overlaps to find potential gaps, then check search intent and your own ability to offer a useful page."
     ],
     [
       "Historical ad research and outreach lists",
@@ -82,7 +82,7 @@ export const batchFourExtraTopics = {
   "buzzsumo": [
     [
       "Content Analyzer, Trending Feeds and Question research",
-      "Competitor pages describe Content Analyzer, trend monitoring and question-oriented research. These workflows answer different questions, from past engagement to current conversations and reader information needs; confirm which modules are available."
+      "BuzzSumo has been described as offering Content Analyzer, trend monitoring and question-oriented research. These workflows answer different questions, from past engagement to current conversations and reader information needs; confirm which modules are available."
     ],
     [
       "Brand monitoring and influencer discovery",
