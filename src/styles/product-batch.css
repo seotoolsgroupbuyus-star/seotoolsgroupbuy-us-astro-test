@@ -28,3 +28,17 @@
 .batch-product-page .batch-deep-dive__icon svg{width:24px;height:24px;fill:none}
 @media(max-width:760px){.batch-product-page .batch-deep-dive__grid{grid-template-columns:1fr}.batch-product-page .batch-deep-dive__article{padding:21px;gap:14px}.batch-product-page .batch-deep-dive__article h3{font-size:18px}.batch-product-page .batch-deep-dive__article p{font-size:13px}.batch-product-page .batch-deep-dive__icon{width:42px;height:42px;min-width:42px}}
 @media(prefers-reduced-motion:reduce){.batch-product-page .batch-deep-dive__article{transition:none!important;transform:none!important}}
+
+/* Match the approved QuillBot section hierarchy on all batch product routes. */
+.batch-product-page #bp-features,.batch-product-page #bp-audience{padding-block:70px}
+.batch-product-page #bp-features>.qb-section__heading,.batch-product-page #bp-audience>.qb-section__heading{text-align:center;max-width:850px;margin:0 auto 39px}
+.batch-product-page #bp-features>.qb-section__heading h2,.batch-product-page #bp-audience>.qb-section__heading h2{font-size:clamp(32px,4vw,52px);font-weight:850;letter-spacing:-.05em;line-height:1.1;color:#05293a}
+.batch-product-page #bp-features>.qb-section__heading>p{text-align:center;margin-inline:auto;max-width:650px}
+.batch-product-page #bp-features .qb-kicker,.batch-product-page #bp-audience .qb-kicker{display:inline-flex;background:#e2f8eb;color:#007746;border:1px solid #cbefda;border-radius:999px;padding:8px 14px;font-weight:850;font-size:11px;letter-spacing:.06em}
+.batch-product-page #bp-access{background:#fcfdfb;border:1px solid #e2ebe5;border-radius:16px}
+.batch-product-page #bp-access>.qb-section__heading{display:flex;align-items:end;justify-content:space-between;gap:25px;max-width:none;margin-bottom:28px;padding-bottom:26px;border-bottom:1px solid #d7e4dc}
+.batch-product-page #bp-access>.qb-section__heading h2{font-size:clamp(30px,4.4vw,52px);line-height:1.05;letter-spacing:-.05em;color:#0b3022}
+.batch-product-page #bp-access>.qb-section__heading>p{max-width:260px;font-size:13px;line-height:1.7}
+.batch-product-page #bp-access .qb-home-step:nth-child(2) .qb-home-step-number{color:#c8e7d3}
+.batch-product-page #bp-access .qb-home-step:nth-child(3) .qb-home-step-number{color:#a5d9b9}
+@media(max-width:720px){.batch-product-page #bp-features,.batch-product-page #bp-audience{padding-block:36px}.batch-product-page #bp-access>.qb-section__heading{display:block}.batch-product-page #bp-access>.qb-section__heading>p{max-width:none;margin-top:10px}}
