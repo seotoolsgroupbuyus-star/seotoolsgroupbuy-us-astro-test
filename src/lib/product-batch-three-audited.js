@@ -358,3 +358,106 @@ export const batchThreeAuditedWorkflowCopy = {
     "Choose one consistent call to action and remove exaggerated or repetitive claims."
   ]
 };
+
+export const batchThreeAuditedInsights = {
+  "prowritingaid": [
+    [
+      "Review reports in passes",
+      "Start with the most disruptive issue rather than trying to implement every style recommendation in one edit."
+    ],
+    [
+      "Keep the author's voice",
+      "Dialogue, quotations and specialist terminology sometimes need a deliberate exception to general style suggestions."
+    ]
+  ],
+  "peppertype": [
+    [
+      "Start from verified product facts",
+      "Include the price, audience and real use case in the brief; do not ask the tool to invent proof or promotional claims."
+    ],
+    [
+      "Check the current tool version",
+      "The older Peppertype references may describe templates or limits that no longer match the offered access."
+    ]
+  ],
+  "closerscopy": [
+    [
+      "Match framework to buyer intent",
+      "An awareness-stage email and a purchase-ready product page need different levels of detail and urgency."
+    ],
+    [
+      "Use evidence instead of hype",
+      "Performance claims, testimonials and scarcity statements should come from the business, not from generated drafts."
+    ]
+  ],
+  "wordtune": [
+    [
+      "Compare rather than accept",
+      "A fluent rephrase may weaken an important qualification or change what the sentence claims."
+    ],
+    [
+      "Tone depends on context",
+      "Review the intended recipient and document purpose before using formal or casual suggestions."
+    ]
+  ],
+  "spinrewriter": [
+    [
+      "Rewriting is not research",
+      "A reshuffled article cannot substitute for independently verified facts or first-hand insight."
+    ],
+    [
+      "Use a quality gate",
+      "Review grammar, attribution and factual meaning before publishing any rewritten version."
+    ]
+  ],
+  "quetext": [
+    [
+      "Inspect the matches",
+      "A percentage alone does not explain whether overlapping text is properly quoted or cited."
+    ],
+    [
+      "Protect unpublished work",
+      "Confirm shared-account history and retention rules before processing sensitive documents."
+    ]
+  ],
+  "turnitin": [
+    [
+      "Interpret reports in context",
+      "A report is evidence for review, not an automatic academic misconduct verdict."
+    ],
+    [
+      "Confirm repository settings",
+      "A repeat submission can be affected by where and how earlier documents were stored."
+    ]
+  ],
+  "jenni-ai": [
+    [
+      "Build from real sources",
+      "Use verified notes and accessible publications rather than treating generated citations as evidence."
+    ],
+    [
+      "Keep control of the argument",
+      "AI continuation should support the outline you designed, not determine your conclusions."
+    ]
+  ],
+  "copymatic-ai": [
+    [
+      "Use the right format",
+      "Product descriptions, emails and long-form articles require different inputs and different levels of review."
+    ],
+    [
+      "Add distinct value",
+      "Original examples and accurate comparisons matter more than generating a high volume of similar pages."
+    ]
+  ],
+  "smartcopy": [
+    [
+      "Keep the offer consistent",
+      "A click-through landing page should match the exact promise made in its accompanying advertisement."
+    ],
+    [
+      "Confirm current functionality",
+      "Archived templates from SmartCopy or Unbounce are not proof of the modules available in a shared account today."
+    ]
+  ]
+};
