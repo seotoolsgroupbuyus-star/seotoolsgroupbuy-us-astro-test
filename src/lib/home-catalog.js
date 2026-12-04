@@ -75,7 +75,7 @@ function priceFor(href,products){
 }
 // Match tool names against the actual six CMS plan lists (no invented inclusions).
 function planToolKey(value){
- return String(value||'').toLowerCase().replace(/\$/g,'s').replace(/0/g,'o')
+ return String(value||'').toLowerCase().replace(/\$/g,'s').replace(/([a-z])0(?=[a-z])/g,'$1o')
   .replace(/[^a-z0-9]/g,'').replace('ahreefs','ahrefs')
   .replace('semrsh','semrush').replace('grammrly','grammarly').replace('serpstate','serpstat');
 }
