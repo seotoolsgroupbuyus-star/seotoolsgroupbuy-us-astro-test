@@ -13,10 +13,12 @@
   const pageSize=20;
   let shown=pageSize;
   const allowed=tabs.map(t=>t.dataset.staticTab);
-  const query=new URLSearchParams(location.search).get('tab');
+  const queryParams=new URLSearchParams(location.search);
+  const query=queryParams.get('tab');
+  const querySearch=String(queryParams.get('search')||'').trim().toLowerCase();
   let active=allowed.includes(query)?query:'all';
   function render(){
-    const filtered=cards.filter(c=>active==='all'||c.dataset.tab===active);
+    const filtered=cards.filter(c=>(active==='all'||c.dataset.tab===active)&&(!querySearch||c.textContent.toLowerCase().includes(querySearch)||c.dataset.tab===querySearch));
     const visible=filtered.slice(0,shown);
     grid.replaceChildren(...visible);
     tabs.forEach(a=>{
