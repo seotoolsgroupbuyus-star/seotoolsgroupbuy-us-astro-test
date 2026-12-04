@@ -79,16 +79,6 @@ export const batchFiveExtraSections={
       "A change in monitored rank positions is one signal. Combine it with impressions, clicks, conversions and site changes rather than attributing business growth to a score alone."
     ]
   ],
-  "seoprofiler": [
-    [
-      "Keyword and ranking campaigns",
-      "Older SEOprofiler material focuses on campaign-oriented keyword, competitor and technical monitoring. Confirm that present-day features and data sources remain available."
-    ],
-    [
-      "Checking the service before purchasing",
-      "Archived reference pages alone are insufficient to confirm a product is currently operational. Verify working access and supported functions through the actual order route."
-    ]
-  ],
   "seobility": [
     [
       "Site crawl and page hierarchy",
@@ -97,6 +87,16 @@ export const batchFiveExtraSections={
     [
       "Seobility compared with specialist SEO tools",
       "An audit platform offers broad site diagnostics, while individual keyword or backlink tools may provide deeper research in their areas. Choose based on the question you need answered and the modules provided."
+    ]
+  ],
+  "seositecheckup": [
+    [
+      "Using website audits to plan improvements",
+      "Focus first on errors that affect discovery and critical visitor journeys. Technical checks, page titles and internal links should be verified on the actual URLs before editing the site."
+    ],
+    [
+      "Interpreting audit scores and reporting",
+      "An SEO score summarizes a vendor's checklist, not a Google ranking prediction. Record the underlying issues, actions and results in an understandable client report."
     ]
   ]
 };
