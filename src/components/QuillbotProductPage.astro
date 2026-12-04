@@ -1,6 +1,7 @@
 ---
 import QuillbotProductHero from './QuillbotProductHero.astro';
 import '../styles/quillbot-product-page.css';
+import '../styles/quillbot-home-style.css';
 import RelatedProducts from './RelatedProducts.astro';
 import {formatProductPrice} from '../lib/catalog.js';
 import {url} from '../lib/content.js';
@@ -105,7 +106,7 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
     </section>
     <section id="qb-features" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">Capabilities</span><h2>QuillBot writing features</h2><p>From a first draft to a clearer final version, each feature has a different job.</p></div>
-      <div class="qb-card-grid qb-card-grid--three qb-section-features g3">{features.map(f=><article class="qb-feature card"><span class="qb-feature__icon ib" aria-hidden="true"><svg><use href={"#"+f.icon}/></svg></span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+      <div class="qb-home-benefits-grid">{features.map((f,i)=><article class:list={["qb-home-benefit-card",i===0&&"qb-home-benefit-card--featured"]}><div class="qb-home-benefit-content"><span class="qb-home-symbol"><svg aria-hidden="true"><use href={"#"+f.icon}/></svg></span><h3>{f.name}</h3><p>{f.copy}</p></div><div class="qb-home-art" aria-hidden="true"><span class="qb-home-orbit"></span><span class="qb-home-art-card"><svg><use href={"#"+f.icon}/></svg></span></div></article>)}</div>
     </section>
     <section id="qb-included" class="qb-section qb-section--soft">
       <div class="qb-section__heading"><span class="qb-kicker">Writing workspace</span><h2>What’s inside QuillBot?</h2><p>Explore the main tools and confirm which are enabled in your access.</p></div>
@@ -114,7 +115,7 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
     </section>
     <section id="qb-audience" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">Made for your workflow</span><h2>Who can benefit from QuillBot?</h2></div>
-      <div class="qb-card-grid qb-card-grid--four g4">{audiences.map((f,i)=><article class="qb-small-card card"><span class="qb-feature__icon ib" aria-hidden="true"><svg><use href={["#tzt-mail","#tzt-card","#tzt-chat","#tzt-key"][i]}/></svg></span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+      <div class="qb-home-audience-grid">{audiences.map((f,i)=><article class="qb-home-audience-card"><div class="qb-home-audience-content"><span class="qb-home-symbol"><svg aria-hidden="true"><use href={["#tzt-mail","#tzt-card","#tzt-chat","#tzt-key"][i]}/></svg></span><h3>{f.name}</h3><p>{f.copy}</p></div><span class="qb-home-audience-decoration" aria-hidden="true"><svg><use href={["#tzt-mail","#tzt-card","#tzt-chat","#tzt-key"][i]}/></svg></span></article>)}</div>
     </section>
     <section id="qb-workflow" class="qb-section qb-section--split">
       <div class="qb-section__heading"><span class="qb-kicker">Practical walkthrough</span><h2>How to use QuillBot effectively</h2><p>Use the suggestions to improve your writing without losing control of your meaning.</p><div class="qb-tip"><strong>Writing tip</strong><p>Start with a short passage and check its meaning before revising an entire document.</p></div></div>
@@ -126,7 +127,7 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
     </section>
     <section id="qb-access" class="qb-section qb-section--soft">
       <div class="qb-section__heading"><span class="qb-kicker">Access</span><h2>How to buy QuillBot Group Buy</h2><p>Three clear steps from product selection to setup.</p></div>
-      <div class="qb-card-grid qb-card-grid--three qb-section-steps g3">{steps.map((f,i)=><article class="qb-step card step"><span class="stn">{i+1}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+      <div class="qb-home-steps">{steps.map((f,i)=><article class="qb-home-step"><div class="qb-home-step-number" aria-hidden="true">{String(i+1).padStart(2,'0')}</div><div class="qb-home-step-row"><div class="qb-home-step-icon"><svg aria-hidden="true"><use href={["#tzt-key","#tzt-card","#tzt-check"][i]}/></svg></div><span class="qb-home-step-tag">{["DISCOVER","ORDER","GET STARTED"][i]}</span></div><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
       {buy&&<a class="qb-inline-link" href={buy} target="_blank" rel="noopener noreferrer">Continue to order <span aria-hidden="true">↗</span></a>}
     </section>
     <section id="qb-comparison" class="qb-section">

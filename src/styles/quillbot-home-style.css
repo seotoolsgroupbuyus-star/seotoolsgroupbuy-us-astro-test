@@ -1,0 +1,65 @@
+/* Homepage visual language for QuillBot content sections. */
+.qb-page{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.qb-page #qb-features,.qb-page #qb-audience{padding-block:70px}
+.qb-page #qb-features .qb-section__heading,.qb-page #qb-audience .qb-section__heading{text-align:center;max-width:850px;margin:0 auto 39px}
+.qb-page #qb-features .qb-section__heading h2,.qb-page #qb-audience .qb-section__heading h2{font-size:clamp(34px,4vw,52px);font-weight:850;letter-spacing:-.05em;line-height:1.1;color:#05293a}
+.qb-page #qb-features .qb-section__heading>p{text-align:center;margin-inline:auto;max-width:650px}
+.qb-page #qb-features .qb-kicker,.qb-page #qb-audience .qb-kicker{display:inline-flex;background:#e2f8eb;color:#007746;border:1px solid #cbefda;border-radius:999px;padding:8px 14px;font-weight:850;font-size:11px;letter-spacing:.06em}
+.qb-page .qb-home-benefits-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:19px}
+.qb-page .qb-home-benefit-card{grid-column:span 4;position:relative;isolation:isolate;min-width:0;overflow:hidden;background:#fff;border:1px solid #d3eddf;border-radius:26px;min-height:288px;box-shadow:0 12px 40px #004b2412;transition:transform .28s cubic-bezier(.2,.8,.2,1),border-color .28s,box-shadow .28s}
+.qb-page .qb-home-benefit-card--featured{grid-column:span 8;background:linear-gradient(128deg,#e8fff1,#c9f2dc)}
+.qb-page .qb-home-benefit-card:hover{transform:translateY(-6px);border-color:#8cddb3;box-shadow:0 25px 55px #015e3223}
+.qb-page .qb-home-benefit-content{position:relative;z-index:2;padding:30px 27px;max-width:78%}
+.qb-page .qb-home-benefit-card--featured .qb-home-benefit-content{max-width:59%;padding:36px}
+.qb-page .qb-home-benefit-content h3{font-size:clamp(20px,2vw,26px);line-height:1.19;font-weight:820;letter-spacing:-.04em;color:#083b2a;margin:0 0 12px}
+.qb-page .qb-home-benefit-card--featured h3{font-size:clamp(25px,2.7vw,31px)}
+.qb-page .qb-home-benefit-content p{font-size:13px;line-height:1.67;color:#58716a;margin:0;max-width:380px}
+.qb-page .qb-home-symbol{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#e3f9eb;border:1px solid #c9eed7;color:#00864c;margin-bottom:19px}
+.qb-page .qb-home-symbol svg{width:24px;height:24px;fill:none}
+.qb-page .qb-home-art{position:absolute;right:8px;bottom:0;width:128px;height:134px;pointer-events:none;transition:transform .3s}
+.qb-page .qb-home-benefit-card--featured .qb-home-art{right:20px;bottom:28px;width:206px;height:206px}
+.qb-page .qb-home-orbit{position:absolute;inset:3px;border-radius:50%;background:linear-gradient(140deg,#edfff4,#b1efd1);border:1px solid #bbe7ce;box-shadow:inset -9px -12px 17px #53bd8730,0 12px 28px #13885018}
+.qb-page .qb-home-orbit:after{content:"";position:absolute;inset:11px;border:1px dashed #36b77f75;border-radius:50%}
+.qb-page .qb-home-art-card{position:absolute;inset:17%;display:grid;place-items:center;border-radius:24%;transform:rotate(-8deg);background:linear-gradient(150deg,#fff,#e0f9eb);border:1px solid #b6e7cb;box-shadow:0 18px 38px #046c3d33}
+.qb-page .qb-home-art-card svg{width:55%;height:55%;color:#098e54;fill:none}
+.qb-page .qb-home-benefit-card:hover .qb-home-art{transform:translateY(-8px)}
+.qb-page .qb-home-benefit-card:nth-child(3n+2){background:linear-gradient(130deg,#f9fffc,#effaf4)}
+.qb-page .qb-home-benefit-card:nth-child(3n+3){background:linear-gradient(130deg,#fff,#f4faf7)}
+.qb-page .qb-home-audience-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.qb-page .qb-home-audience-card{min-width:0;position:relative;overflow:hidden;isolation:isolate;min-height:224px;border-radius:24px;border:1px solid #d3ebdc;box-shadow:0 9px 29px #05563411;background:linear-gradient(125deg,#f6fff9,#e0f7e8);transition:transform .28s cubic-bezier(.2,.7,.2,1),box-shadow .28s,border-color .28s}
+.qb-page .qb-home-audience-card:first-child{background:linear-gradient(125deg,#006b45,#03442f 63%,#033b31);color:white;border-color:#087c55}
+.qb-page .qb-home-audience-card:nth-child(3){background:linear-gradient(120deg,#e8f9ee,#f8fffa)}
+.qb-page .qb-home-audience-card:hover{transform:translateY(-4px);border-color:#7dcfa2;box-shadow:0 19px 42px #036e3b27}
+.qb-page .qb-home-audience-content{padding:27px 29px;position:relative;z-index:2;max-width:73%}
+.qb-page .qb-home-audience-content h3{font-size:clamp(21px,2.1vw,27px);line-height:1.14;letter-spacing:-.045em;font-weight:825;color:#06462f;margin:12px 0 8px}
+.qb-page .qb-home-audience-content p{font-size:13px;line-height:1.6;color:#527966;margin:0}
+.qb-page .qb-home-audience-card:first-child h3{color:#fff}
+.qb-page .qb-home-audience-card:first-child p{color:#b8f3d5}
+.qb-page .qb-home-audience-decoration{position:absolute;right:26px;bottom:18px;width:124px;height:124px;display:grid;place-items:center;border-radius:50%;background:#a9e8c652;border:1px dashed #46bd8b82;transform:rotate(-12deg)}
+.qb-page .qb-home-audience-decoration svg{width:70px;height:70px;fill:none;stroke:currentColor;color:#008d53;background:#fff;border:1px solid #d3f0de;box-shadow:0 10px 22px #003f281f;border-radius:17px;padding:13px;transition:transform .3s}
+.qb-page .qb-home-audience-card:first-child .qb-home-audience-decoration svg{color:#006b45}
+.qb-page .qb-home-audience-card:hover .qb-home-audience-decoration svg{transform:translateY(-5px) rotate(9deg)}
+.qb-page #qb-access{padding:45px 28px 35px;background:#fcfdfb;border:1px solid #e2ebe5;border-radius:16px}
+.qb-page #qb-access .qb-section__heading{display:flex;align-items:end;justify-content:space-between;gap:25px;max-width:none;margin-bottom:28px;padding-bottom:26px;border-bottom:1px solid #d7e4dc}
+.qb-page #qb-access .qb-section__heading h2{font-size:clamp(32px,4.4vw,52px);line-height:1.05;letter-spacing:-.05em;color:#0b3022}
+.qb-page #qb-access .qb-section__heading>p{max-width:260px;font-size:13px;line-height:1.7}
+.qb-page #qb-access .qb-section-steps.qb-home-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:0;overflow:visible}
+.qb-page #qb-access .qb-home-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.qb-page #qb-access .qb-home-step{position:relative;min-height:285px;padding:29px 24px 22px 0;background:transparent}
+.qb-page #qb-access .qb-home-step:not(:first-child){padding-left:24px;border-left:1px solid #e0eae3}
+.qb-page #qb-access .qb-home-step:before{content:"";position:absolute;left:0;top:-5px;width:11px;height:11px;border:3px solid #0b9d5b;border-radius:50%;background:#fff}
+.qb-page #qb-access .qb-home-step:not(:first-child):before{left:24px}
+.qb-page #qb-access .qb-home-step-number{font-size:clamp(68px,8vw,103px);line-height:.88;letter-spacing:-.075em;color:#e1eee6;font-weight:850;margin-bottom:24px}
+.qb-page #qb-access .qb-home-step:nth-child(2) .qb-home-step-number{color:#c8e7d3}
+.qb-page #qb-access .qb-home-step:nth-child(3) .qb-home-step-number{color:#a5d9b9}
+.qb-page #qb-access .qb-home-step-row{display:flex;align-items:center;gap:9px;margin-bottom:12px}
+.qb-page #qb-access .qb-home-step-icon{width:34px;height:34px;display:grid;place-items:center;color:#098b52;background:#eaf7ef;border-radius:9px}
+.qb-page #qb-access .qb-home-step-icon svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+.qb-page #qb-access .qb-home-step-tag{font-size:10px;letter-spacing:1.2px;font-weight:800;color:#14965a}
+.qb-page #qb-access .qb-home-step h3{font-size:21px;font-weight:830;letter-spacing:-.035em;line-height:1.2;margin:0 0 10px;color:#14342a}
+.qb-page #qb-access .qb-home-step p{font-size:12.5px;line-height:1.7;color:#718276;margin:0;max-width:260px}
+.qb-page #qb-access .qb-inline-link{margin-top:8px;background:#083d2e;color:#c5f6d8!important;font-size:12px;padding:14px 20px;border-radius:9px}
+@media(max-width:1050px){.qb-page .qb-home-benefits-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.qb-page .qb-home-benefit-card{grid-column:span 3}.qb-page .qb-home-benefit-card--featured{grid-column:span 6}.qb-page .qb-home-benefit-card--featured .qb-home-benefit-content{max-width:64%}}
+@media(max-width:710px){.qb-page #qb-features,.qb-page #qb-audience{padding-block:45px}.qb-page .qb-home-benefits-grid,.qb-page .qb-home-audience-grid{display:grid;grid-template-columns:1fr;gap:15px}.qb-page .qb-home-benefit-card,.qb-page .qb-home-benefit-card--featured{grid-column:auto;min-height:275px}.qb-page .qb-home-benefit-card--featured{min-height:330px}.qb-page .qb-home-benefit-content{max-width:75%;padding:24px 22px}.qb-page .qb-home-benefit-card--featured .qb-home-benefit-content{max-width:75%;padding:26px 23px}.qb-page .qb-home-art{right:4px;bottom:6px;width:105px;height:105px}.qb-page .qb-home-benefit-card--featured .qb-home-art{right:10px;bottom:12px;width:145px;height:145px}.qb-page .qb-home-audience-card{min-height:220px}.qb-page .qb-home-audience-content{max-width:72%;padding:23px}.qb-page .qb-home-audience-decoration{width:95px;height:95px;right:14px;bottom:15px}.qb-page .qb-home-audience-decoration svg{width:57px;height:57px}.qb-page #qb-access{padding:28px 16px}.qb-page #qb-access .qb-section__heading{display:block}.qb-page #qb-access .qb-section__heading>p{max-width:100%;margin-top:12px}.qb-page #qb-access .qb-home-steps{grid-template-columns:1fr;padding-left:13px}.qb-page #qb-access .qb-home-step,.qb-page #qb-access .qb-home-step:not(:first-child){min-height:0;padding:23px 0 25px 29px;border-left:1px solid #d9e8df}.qb-page #qb-access .qb-home-step:before,.qb-page #qb-access .qb-home-step:not(:first-child):before{left:-6px}.qb-page #qb-access .qb-home-step-number{font-size:64px;letter-spacing:-.045em;margin-bottom:13px}.qb-page #qb-access .qb-home-step p{max-width:100%}}
+@media(max-width:385px){.qb-page .qb-home-benefit-content,.qb-page .qb-home-benefit-card--featured .qb-home-benefit-content{max-width:83%}.qb-page .qb-home-audience-content{max-width:79%}.qb-page .qb-home-art{opacity:.7}.qb-page .qb-home-audience-decoration{opacity:.7}}
+@media(prefers-reduced-motion:reduce){.qb-page .qb-home-benefit-card,.qb-page .qb-home-art,.qb-page .qb-home-audience-card,.qb-page .qb-home-audience-decoration svg{transition:none!important;transform:none!important}}
