@@ -9,7 +9,7 @@ import RelatedProducts from '../components/RelatedProducts.astro';
 import ContextualProductLinks from '../components/ContextualProductLinks.astro';
 import labels from '../lib/site-default-copy.json';
 import {productPrice,formatProductPrice,productCategoryName,relatedProducts} from '../lib/catalog.js';
-import {prepareEditorContentHeadings,productLogoData,layoutReviewScreenshots,productHeroShortDescription} from '../lib/legacy-render.js';
+import {prepareEditorContentHeadings,productLogoData,layoutReviewScreenshots,productHeroShortDescription,removeEmptyMediaPlaceholders} from '../lib/legacy-render.js';
 import {all,load,url} from '../lib/content.js';
 import {fixInternalLinks,purchaseLink} from '../lib/route-fixes.js';
 import {repairLinkedProductImages} from '../lib/repair-media.js';
@@ -36,7 +36,7 @@ const isRetiredProduct=isProduct&&(entry.slug==='alexa'||entry.stockStatus==='ou
 const related=isProduct?relatedProducts(entry,products,4):[];
 const breadcrumbData=breadcrumbSchemaForEntry(entry);
 const structuredData=[...seoSchemaForEntry(entry,products),...(breadcrumbData?[breadcrumbData]:[])];
-const descriptionHtml=isProduct?layoutReviewScreenshots(prepareEditorContentHeadings(entry.title,entry.content)):entry.content;
+const descriptionHtml=isProduct?removeEmptyMediaPlaceholders(layoutReviewScreenshots(prepareEditorContentHeadings(entry.title,entry.content))):entry.content;
 const logoData=productLogoData(entry.title);
 // Keep original WooCommerce product layout until the editor explicitly opts in.
 const special=Boolean(entry.enableCustomLanding)&&['ahrefs','semrush'].includes(entry.slug);
