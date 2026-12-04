@@ -10,7 +10,7 @@ import {batchOneProfiles} from '../lib/product-batch-one.js';
 import {batchOneEditorial,batchOneIncluded} from '../lib/product-batch-one-editorial.js';
 import {batchOneDeepDive} from '../lib/product-batch-one-deep.js';
 import {batchThreeProfiles,batchThreeEditorial,batchThreeIncluded,batchThreeDeepDive} from '../lib/product-batch-three.js';
-import {batchThreeAuditedDeepDive,batchThreeAuditedFaqAnswers,batchThreeAuditedAudienceCopy,batchThreeAuditedWorkflowCopy} from '../lib/product-batch-three-audited.js';
+import {batchThreeAuditedDeepDive,batchThreeAuditedFaqAnswers,batchThreeAuditedAudienceCopy,batchThreeAuditedWorkflowCopy,batchThreeAuditedInsights} from '../lib/product-batch-three-audited.js';
 import {formatProductPrice} from '../lib/catalog.js';
 import {url} from '../lib/content.js';
 const {entry,buy,category,pricing,related=[],posts=[]}=Astro.props;
@@ -19,7 +19,7 @@ const baseEditorial=batchOneEditorial[entry.slug]||batchThreeEditorial[entry.slu
 const auditedGuide=batchThreeAuditedDeepDive[entry.slug];
 const editorial=auditedGuide?{
   ...baseEditorial,
-  insights:auditedGuide.slice(0,3),
+  insights:batchThreeAuditedInsights[entry.slug]||baseEditorial.insights,
   faq:baseEditorial.faq.map(([question,answer],i)=>[question,batchThreeAuditedFaqAnswers[entry.slug]?.[i]||answer]),
   audiences:baseEditorial.audiences.map(([heading,copy],i)=>[heading,batchThreeAuditedAudienceCopy[entry.slug]?.[i]||copy]),
   workflow:baseEditorial.workflow.map(([heading,copy],i)=>[heading,batchThreeAuditedWorkflowCopy[entry.slug]?.[i]||copy])
