@@ -24,10 +24,7 @@ const heroEndAt=sourceMarkup.indexOf(heroEndMarker);
 const heroSource=heroEndAt>=0?sourceMarkup.slice(0,heroEndAt+heroEndMarker.length):'';
 // Keep hero focused on the heading, one supporting paragraph and its CTAs.
 // Move the two extra approved explanations to the existing informational guide.
-const additionalHeroCopy=[
-  'SEOToolsGroupBuy.us helps you explore tools for backlink analysis, competitor research, content creation, e-commerce research, and digital marketing. Compare the available plans and included applications to find an option suited to your projects.',
-  'Looking for an easier way to compare group buy SEO tools? Before ordering, review the features you need, the available account types, and the total price.'
-];
+const additionalHeroCopy=[]; // These explanations are already covered by the existing Group Buy guide and purchase checklist.
 let updatedHero=heroSource.replace(/<p class="s1-hero__text">[\s\S]*?<\/p>/,'');
 if(heroSource.includes('<div class="s1-hero__cta">')){
   updatedHero=updatedHero.replace('Get Started – $4.99/mo','Review Plans').replace('>Get Started</span>','>Review Plans</span>').replace('href="/#tools"','href="/#pricing-plans"');
