@@ -1,0 +1,90 @@
+/* Shared emerald / mint / white / deep-navy palette across the site.
+   Color-only overrides: keep existing components, copy, routes, and scroll behavior. */
+:root{
+  --stgb-primary:#078956;
+  --stgb-secondary:#0aa66e;
+  --stgb-accent:#087d52;
+  --stgb-teal:#078956;
+  --stgb-teal-dark:#076b48;
+  --stgb-theme-emerald:#087e55;
+  --stgb-theme-emerald-dark:#073c31;
+  --stgb-theme-mint:#e5f8ed;
+  --stgb-theme-surface:#f2faf5;
+  --stgb-theme-ink:#102c3f;
+  --stgb-theme-muted:#536977;
+  --stgb-theme-border:#d8eee2;
+}
+body{color:var(--stgb-theme-ink)}
+::selection{background:#b9efd2;color:#103c30}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#0b8e5c,#59c995)}
+.stgb-btn--teal,.stgb-btn--orange,.stgb-btn--emerald{
+  background:linear-gradient(110deg,#087e55,#0cad71);
+  color:#fff;
+  box-shadow:0 8px 20px rgba(5,107,67,.18);
+}
+.stgb-btn--teal:hover,.stgb-btn--orange:hover,.stgb-btn--emerald:hover{background:linear-gradient(110deg,#066e49,#0a925f);box-shadow:0 12px 26px rgba(5,107,67,.23)}
+.prose-rich h2,.prose-rich h3{color:var(--stgb-theme-ink)}
+.prose-rich a,.stgb-semantic-breadcrumb a{color:#087e55;border-bottom-color:#afe4c8}
+.prose-rich li::marker{color:#07945e}
+.stgb-product-price,.stgb-product-hero__price,.stgb-shop-card__price{color:#087e55}
+
+/* Header and footer use the same brand family without moving navigation. */
+.stgb-header{background:rgba(255,255,255,.97)}
+.stgb-header.is-scrolled{border-bottom-color:#cde8d9;box-shadow:0 8px 24px rgba(6,72,44,.09)}
+.stgb-header__topbar{background:linear-gradient(105deg,#073c31,#087e55 62%,#0eaa70)}
+.stgb-header__menu-link.is-active{color:#087e55;background:#e5f8ed}
+.stgb-header__menu-link:hover{color:#087e55}
+.stgb-footer{background:#092e2b;color:#fff}
+.stgb-footer__heading{color:#fff}
+.stgb-footer__contact a,.stgb-footer__col a:hover,.stgb-footer__bottom-links a:hover{color:#a1eac3}
+
+/* Home: adjust palette while preserving all approved section layouts. */
+body.home .stgb-home-main .s1-hero{background:radial-gradient(ellipse 66% 60% at 50% 40%,#fff 0%,#f1fbf5 70%,#e0f5e9 100%)}
+body.home .s1-hero__grid{background-image:linear-gradient(90deg,rgba(7,126,85,.11) 1px,transparent 1px),linear-gradient(rgba(7,126,85,.11) 1px,transparent 1px)}
+body.home .stgb-features,body.home .stgb-categories,body.home #pricing-plans.s3-pricing,body.home .stgb-blogs,body.home .s5-faq{background:#f2faf5}
+body.home .dv-work{--dv-accent:#087e55;--dv-secondary:#f2faf5;--dv-rule:#d8eee2;--dv-ink:#102c3f;--dv-muted:#536977}
+body.home .stgb-features__eyebrow,body.home .stgb-categories__icon{background:#e5f8ed;color:#087e55}
+body.home .stgb-features__card,body.home .stgb-categories__card{border-color:#d8eee2}
+body.home .stgb-features__card:hover,body.home .stgb-categories__card:hover{border-color:#8bd1a9}
+body.home .stgb-blogs__label,body.home .stgb-blogs__view-all{color:#087e55}
+body.home .stgb-blogs__label-bar{background:#087e55}
+body.home .s5-faq{--bg:#f2faf5;--ink:#102c3f;--ink-2:#536977;--brand:#087e55;--brand-soft:#e5f8ed;--brand-line:#b8e4ce;--line:#d8eee2}
+body.home .s6-support{background:linear-gradient(115deg,#073c31,#087e55 64%,#0a9362);border-color:#087e55}
+body.home .s6-support__links .s6-support__primary{color:#07583f}
+
+/* Shop, tools, and product listings. Do not modify brand artwork or card geometry. */
+.stgb-tools-list-hero{background:linear-gradient(100deg,#e9f9f0,#fff 65%);border-color:#ccebd9}
+.stgb-tools-list-hero__eyebrow{color:#087e55}
+.stgb-tools-list-hero__title{color:#102c3f}
+.stgb-tools-list-tab.is-active{color:#087e55;border-color:#087e55}
+.stgb-product-detail__hero{background:linear-gradient(110deg,#fff 25%,#f2faf5);border-bottom-color:#d8eee2}
+.stgb-product-detail__category{color:#087e55}
+.stgb-product-detail__title{color:#102c3f}
+.stgb-rich-shell{border-color:#d8eee2;box-shadow:0 10px 28px rgba(11,84,51,.06)}
+.stgb-rich-shell::before{background:linear-gradient(90deg,#087e55,#48cf96,#def9e9)}
+.stgb-rich-shell::after{background:radial-gradient(circle at top,#0ba76c,transparent 60%)}
+.stgb-shop-card__link,.stgb-static-card{border-color:#d8eee2}
+.stgb-shop-card__link:hover,.stgb-static-card:hover{border-color:#8bd1a9}
+.stgb-shop-card__title,.stgb-static-card h2{color:#102c3f}
+.stgb-related-card__badge{background:#087e55;color:#fff}
+
+/* Editorial and landing pages. Keep all semantic and warning callouts intact. */
+.stgb-page-bg--pricing,.stgb-page-bg--contact,.stgb-page-bg--dmca,.stgb-page-bg--privacy,.stgb-page-bg--refund,.stgb-page-bg--terms,.stgb-page-bg--default{
+  background:linear-gradient(135deg,#f2faf5 0%,#fff 51%,#eaf9f1 100%);
+}
+.stgb-page-bg--faq{background:#092e2b}
+.stgb-page-hero-bg{background:linear-gradient(120deg,#073c31,#087e55)}
+.stgb-page-hero-blob--1{background:#41c991}
+.stgb-page-hero-blob--2{background:#84e8b3}
+.stgb-page-badge{border-color:#bfe9d2}
+.stgb-blog-archive-main{background:linear-gradient(135deg,#f2faf5,#fff 55%,#eaf9f1)}
+.stgb-blog-archive-hero__bg{background:linear-gradient(120deg,#073c31,#087e55,#0aa76c)}
+.stgb-post-card,.stgb-sidebar-box{border-color:#d8eee2;background:#fff}
+.stgb-sidebar-box h3,.stgb-post-card__body h2{color:#102c3f}
+.stgb-post-card__cat,.stgb-post-card__more{color:#087e55}
+.stgb-post-card:hover{box-shadow:0 12px 28px rgba(8,78,52,.10)}
+
+/* Preserve legibility on keyboard focus across the updated palette. */
+a:focus-visible,button:focus-visible,summary:focus-visible,[role="button"]:focus-visible{
+  outline-color:#0a9c65;
+}
