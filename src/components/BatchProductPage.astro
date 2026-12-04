@@ -18,6 +18,7 @@ import {batchFiveAdditionalDetails} from '../lib/product-batch-five-expanded.js'
 import {batchFourProfiles,batchFourEditorial,batchFourIncluded,batchFourDeepDive} from '../lib/product-batch-four.js';
 import {batchFiveProfiles,batchFiveEditorial,batchFiveIncluded,batchFiveDeepDive} from '../lib/product-batch-five.js';
 import {batchSixProfiles,batchSixEditorial,batchSixDeepDive} from '../lib/product-batch-six.js';
+import {batchSixAuditedEditorial} from '../lib/product-batch-six-audited.js';
 import {batchFiveAuditedDeepDive} from '../lib/product-batch-five-audited.js';
 import {batchFiveAuditedEditorial} from '../lib/product-batch-five-editorial.js';
 import {batchFiveExtraSections} from '../lib/product-batch-five-extra.js';
@@ -39,7 +40,13 @@ const baseEditorial=batchOneEditorial[entry.slug]||batchTwoEditorial[entry.slug]
 const auditedGuide=batchThreeAuditedDeepDive[entry.slug];
 const batchFourNotes=batchFourAuditedEditorial[entry.slug];
 const batchFiveNotes=batchFiveAuditedEditorial[entry.slug];
-const editorial=batchFiveNotes?{
+const batchSixNotes=batchSixAuditedEditorial[entry.slug];
+const editorial=batchSixNotes?{
+  ...baseEditorial,
+  audiences:baseEditorial.audiences.map(([heading,copy],i)=>[heading,batchSixNotes.audience[i]||copy]),
+  workflow:baseEditorial.workflow.map(([heading,copy],i)=>[heading,batchSixNotes.workflow[i]||copy]),
+  insights:batchSixNotes.insights,
+}:batchFiveNotes?{
   ...baseEditorial,
   audiences:baseEditorial.audiences.map(([heading,copy],i)=>[heading,batchFiveNotes.audience[i]||copy]),
   workflow:baseEditorial.workflow.map(([heading,copy],i)=>[heading,batchFiveNotes.workflow[i]||copy]),
