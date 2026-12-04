@@ -169,7 +169,7 @@ export const batchTwoEditorial={
       ],
       [
         "Keep confidential client work separate",
-        "Before uploading private briefs, confirm how the third-party shared account stores and exposes workspace history."
+        "Before uploading private briefs, confirm how the shared account stores and exposes workspace history."
       ]
     ],
     "faq": [
@@ -463,7 +463,7 @@ export const batchTwoEditorial={
       ],
       [
         "Does a content score guarantee a rank?",
-        "No. Metrics are third-party estimates and not guarantees."
+        "No. Metrics are external estimates and not guarantees."
       ],
       [
         "Are there research limits?",
@@ -534,7 +534,7 @@ export const batchTwoDeepDive={
     ],
     [
       "Tone and language settings",
-      "A tone setting changes how a message is expressed, not whether its claims are true. Check the options supported by the actual group-buy account."
+      "A tone setting changes how a message is expressed, not whether its claims are true. Check the options supported by the actual group buy account."
     ],
     [
       "Allowance, saved copy and privacy",
@@ -556,7 +556,7 @@ export const batchTwoDeepDive={
     ],
     [
       "Reviewing available account features",
-      "Do not confuse a third-party access offer with every premium feature of the official product. Confirm templates, allowances and login method."
+      "Do not confuse a shared access offer with every premium feature of the official product. Confirm templates, allowances and login method."
     ]
   ],
   "article-forge": [
