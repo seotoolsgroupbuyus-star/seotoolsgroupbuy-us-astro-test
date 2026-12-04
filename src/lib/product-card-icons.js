@@ -1,4 +1,15 @@
 export const featureIconSets={
+  'aiseo-ai':['tzt-filetext','tzt-refresh','tzt-type','tzt-search'],
+  bramework:['tzt-search','tzt-gauge','tzt-filetext','tzt-layout'],
+  copygenius:['tzt-card','tzt-mail','tzt-sparkles','tzt-pen'],
+  'hyperwrite-ai':['tzt-pen','tzt-type','tzt-mail','tzt-refresh'],
+  inkforall:['tzt-filetext','tzt-gauge','tzt-type','tzt-check'],
+  'katteb-ai':['tzt-filetext','tzt-shield','tzt-check','tzt-globe'],
+  nichess:['tzt-search','tzt-card','tzt-filetext','tzt-chat'],
+  smodin:['tzt-refresh','tzt-search','tzt-text','tzt-book'],
+  stealthwriterai:['tzt-refresh','tzt-gauge','tzt-type','tzt-eye'],
+  hixai:['tzt-sparkles','tzt-refresh','tzt-layout','tzt-check'],
+
   ubersuggest:['tzt-search','tzt-eye','tzt-gauge','tzt-trending'],
   neuronwriter:['tzt-search','tzt-filetext','tzt-layers','tzt-sparkles'],
   mangools:['tzt-search','tzt-eye','tzt-trending','tzt-link'],
