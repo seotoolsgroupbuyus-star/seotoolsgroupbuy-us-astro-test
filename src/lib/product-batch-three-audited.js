@@ -233,3 +233,128 @@ export const batchThreeAuditedFaqAnswers = {
     "No. Features have changed across products and plans. Confirm the supported templates, limits and login method for this offer."
   ]
 };
+
+export const batchThreeAuditedAudienceCopy = {
+  "prowritingaid": [
+    "Authors can review chapter pacing and repetitive phrasing while keeping character voices intact.",
+    "Editors can use reports to locate issues, then make the final language decisions themselves.",
+    "Students can revise academic drafts for clarity without rewriting evidence or quoted sources.",
+    "Business writers can check proposals and long reports for tone, readability and consistency."
+  ],
+  "peppertype": [
+    "Social marketers can generate campaign hooks and captions tied to a specific audience.",
+    "Small businesses can draft short product updates and promotional messages from real offer details.",
+    "Content teams can organize headline ideas before editing and approval.",
+    "Freelancers can prepare different copy directions for a client brief."
+  ],
+  "closerscopy": [
+    "Copywriters can explore sales-framework structures while supplying genuine customer proof.",
+    "Marketing teams can keep emails, landing pages and offers aligned across a campaign.",
+    "Store owners can draft benefit-focused product and sales-page messages without inventing outcomes.",
+    "Agencies can prototype different funnel messages before selecting and testing a final direction."
+  ],
+  "wordtune": [
+    "Students can improve awkward passages while preserving their original argument and citations.",
+    "Professionals can adjust email tone without changing promises or facts.",
+    "Writers can compare alternate wordings when a paragraph feels repetitive.",
+    "Editors can shorten dense sentences without discarding important qualifiers."
+  ],
+  "spinrewriter": [
+    "Blog editors can test revisions for clarity rather than producing interchangeable pages.",
+    "Content teams can review proposed text variations against source material and brand style.",
+    "Publishers can apply a manual quality gate before reusing rewritten passages.",
+    "Freelancers can improve sentence flow while keeping quotes and cited research intact."
+  ],
+  "quetext": [
+    "Editors can investigate overlap in manuscripts and verify attribution.",
+    "Students can understand source matches before submitting coursework.",
+    "Researchers can inspect possible duplication in abstracts and research notes.",
+    "Agencies can review externally supplied drafts with appropriate permission and data safeguards."
+  ],
+  "turnitin": [
+    "Students should confirm authorized submission access and their institution's policy before checking work.",
+    "Educators can interpret matched text in context rather than relying on one percentage.",
+    "Academic editors can check citation and quotation issues with the author's permission.",
+    "Researchers should verify repository settings before uploading unpublished manuscripts."
+  ],
+  "jenni-ai": [
+    "Students can structure long drafts around their own reading notes and arguments.",
+    "Researchers can organize ideas but must verify every source suggested by the tool.",
+    "Blog writers can plan a multi-section article without publishing unedited AI text.",
+    "Editors can focus on transitions, repetition and logical order within long manuscripts."
+  ],
+  "copymatic-ai": [
+    "Content writers can draft topic outlines and then add independently researched insights.",
+    "Store owners can write product descriptions based only on verified specifications.",
+    "Marketers can create different messages for ads, email and landing pages.",
+    "Agencies can produce a first draft for a brief and then apply client-specific editing."
+  ],
+  "smartcopy": [
+    "Landing page builders can explore headline and benefit variations aligned with a real offer.",
+    "Marketers can test campaign hooks without claiming unsupported results.",
+    "Business owners can draft clear descriptions of customer problems and product benefits.",
+    "Freelancers can compare several calls to action before finalizing a client page."
+  ]
+};
+export const batchThreeAuditedWorkflowCopy = {
+  "prowritingaid": [
+    "Import a passage or a short chapter you are authorized to edit; decide whether the first pass is for grammar or style.",
+    "Read the grammar report, then review style signals such as repetition, pacing and readability.",
+    "Resolve one pattern at a time; keep intentional wording when a suggestion conflicts with tone or meaning.",
+    "Read the edited chapter as a whole and verify its references, formatting and narrative consistency."
+  ],
+  "peppertype": [
+    "Describe the offer, the channel and one target audience in a short campaign brief.",
+    "Choose an available short-copy format, such as a caption or email opening, and test a small output.",
+    "Compare alternative hooks for clarity, specificity and whether each claim is supported.",
+    "Rewrite the selected version in the brand's voice and check campaign links before publishing."
+  ],
+  "closerscopy": [
+    "Write down the buyer problem, the product's evidence-backed benefit and the desired action.",
+    "Try a framework appropriate to the message, rather than assuming every structure fits every buyer.",
+    "Develop distinct copy for the landing page, offer message and follow-up email.",
+    "Remove fabricated proof, inspect the flow from headline to CTA and proofread the final funnel."
+  ],
+  "wordtune": [
+    "Select a sentence whose current wording is confusing or overly long.",
+    "Compare alternative phrasings, including tone choices only if supported by the account.",
+    "Keep the rewrite that retains important numbers, terminology and qualifications.",
+    "Read the whole paragraph aloud to ensure the revised sentence still fits the argument."
+  ],
+  "spinrewriter": [
+    "Begin with a passage whose original wording and rights to use are clear.",
+    "Generate a limited set of variations using the available rewriting controls.",
+    "Check each version for changes in facts, intent, references and unnatural phrasing.",
+    "Apply editorial changes and proper attribution before using the passage on a live page."
+  ],
+  "quetext": [
+    "Choose a document that may legally and safely be submitted to the available scanner.",
+    "Review the source matches and highlight context rather than relying on the overall score.",
+    "Inspect any quoted passage, bibliography or repeated expression and correct missing attribution.",
+    "Export or retain a permitted report if the offered account supports it; avoid leaving sensitive files in shared history."
+  ],
+  "turnitin": [
+    "Verify that the submission route is authorized and understand repository settings first.",
+    "Submit only permitted material and note the report type and available exclusions.",
+    "Review highlighted text together with its original sources and correct citations.",
+    "Follow institutional policy for revisions and any academic integrity concerns; do not interpret AI scores as proof."
+  ],
+  "jenni-ai": [
+    "Build an outline from actual research questions and verified reading notes.",
+    "Draft one section at a time and keep the tool's suggestions anchored to your source material.",
+    "Check quotations, statistics and proposed citations directly against the publications.",
+    "Revise structure and transitions, then remove unsupported generated details before sharing."
+  ],
+  "copymatic-ai": [
+    "Specify the audience, article purpose and factual claims available to the writer.",
+    "Generate an outline or template draft suited to the planned page type.",
+    "Add original examples and check each proposed fact, link and product specification.",
+    "Edit the result for helpfulness, source attribution and search intent before publishing."
+  ],
+  "smartcopy": [
+    "State the offer, customer problem and the conversion goal for the landing page.",
+    "Draft concise headline and benefit variants using the templates actually available.",
+    "Compare messages against verified customer evidence and the rest of the page.",
+    "Choose one consistent call to action and remove exaggerated or repetitive claims."
+  ]
+};
