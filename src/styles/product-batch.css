@@ -1,0 +1,20 @@
+.batch-product-page .qb-home-benefit-card--featured{min-height:288px}
+.batch-product-page .qb-home-benefit-content{max-width:75%}
+.batch-product-page .qb-home-benefit-card--featured .qb-home-benefit-content{max-width:62%}
+.batch-product-page .qb-guide p{font-size:13px;line-height:1.8;color:#526a5d;margin:0}
+.batch-product-page .batch-related-guides{margin-top:25px}
+.batch-product-page #bp-access .qb-home-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:0}
+.batch-product-page #bp-access .qb-home-step{position:relative;padding:29px 24px 25px 0;min-height:275px}
+.batch-product-page #bp-access .qb-home-step:not(:first-child){border-left:1px solid #e0eae3;padding-left:24px}
+.batch-product-page #bp-access .qb-home-step-number{font-size:90px;line-height:.9;font-weight:850;color:#dcefe3;margin-bottom:24px}
+.batch-product-page #bp-access .qb-home-step-row{display:flex;align-items:center;gap:10px;margin-bottom:13px}
+.batch-product-page #bp-access .qb-home-step-icon{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#e9f7ef;color:#087c4c}
+.batch-product-page #bp-access .qb-home-step-icon svg{width:20px;height:20px;fill:none}
+.batch-product-page #bp-access .qb-home-step-tag{color:#078a55;font-size:11px;letter-spacing:.09em;font-weight:850}
+.batch-product-page #bp-access .qb-home-step h3{font-size:20px;color:#153d2b;margin:0 0 10px}
+.batch-product-page #bp-access .qb-home-step p{font-size:13px;color:#597160;line-height:1.7;margin:0}
+.batch-product-page #bp-access{padding:45px 32px}
+.batch-product-page .qb-home-benefit-card .qb-home-art{pointer-events:none}
+.batch-product-page .qb-home-benefit-card{min-height:260px}
+.batch-product-page .qb-home-benefit-card--featured{min-height:260px}
+@media(max-width:720px){.batch-product-page #bp-access .qb-home-steps{grid-template-columns:1fr}.batch-product-page #bp-access .qb-home-step,.batch-product-page #bp-access .qb-home-step:not(:first-child){min-height:0;padding:22px 0 24px 20px;border-left:1px solid #dcebe0}.batch-product-page #bp-access .qb-home-step-number{font-size:62px;margin-bottom:13px}.batch-product-page #bp-access{padding:26px 18px}.batch-product-page .qb-home-benefit-card--featured .qb-home-benefit-content{max-width:77%}}
