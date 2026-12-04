@@ -90,7 +90,7 @@ export const batchFiveAuditedDeepDive={
   "seoscout": [
     [
       "Current feature set versus archived listings",
-      "References about SEOScout vary substantially in accuracy and product description. Confirm the current login, interface and supported research modules before trusting an old feature list."
+      "Descriptions of SEOScout vary substantially in accuracy and reported functionality. Confirm the current login, interface and supported research modules before trusting an old feature list."
     ],
     [
       "Topic and content opportunity analysis",
