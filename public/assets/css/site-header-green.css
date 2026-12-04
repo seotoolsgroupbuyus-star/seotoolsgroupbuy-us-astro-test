@@ -32,3 +32,25 @@
 @media(max-width:1150px){.eh-site-header{gap:8px;padding:0 17px}.eh-site-header .eh-brand{flex-basis:214px!important;width:214px!important;max-width:214px}.eh-site-header .eh-brand img{max-width:204px;height:58px}.eh-site-header .eh-nav>a,.eh-site-header .eh-dropdown summary{font-size:12px;padding:11px 7px}.eh-site-header .eh-account{min-width:69px;height:43px;font-size:12px;padding:0 9px}}
 @media(max-width:900px){.eh-site-header{height:74px;justify-content:space-between;padding:0 14px}.eh-site-header .eh-brand{flex-basis:194px!important;width:194px!important;max-width:194px;height:62px!important;padding:5px}.eh-site-header .eh-brand img{max-width:184px;height:55px}.eh-site-header .eh-nav{display:none}.eh-site-header .eh-mobile-nav{display:block}.eh-site-header .eh-header-right{gap:6px}.eh-site-header .eh-account{min-width:68px;height:41px;font-size:12px;padding:0 9px}}
 @media(max-width:490px){.eh-site-header{gap:5px;padding:0 9px}.eh-site-header .eh-brand{flex:0 1 43%!important;width:43%!important;max-width:43%;min-width:0!important;padding:3px}.eh-site-header .eh-brand img{width:100%;max-width:100%;height:43px}.eh-site-header .eh-account{min-width:54px;height:36px;font-size:10px;padding:0 6px}.eh-site-header .eh-mobile-nav summary{width:34px;height:36px}.eh-site-header .eh-header-right{gap:4px}}
+
+/* Keep the real shared header visible while the document scrolls.
+   Reserve its exact height in the page flow so no hero or page heading is covered. */
+body > #page { padding-top: 99px; }
+body > #page > .eh-site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 10050;
+  flex-shrink: 0;
+}
+@media (max-width: 900px) {
+  body > #page { padding-top: 74px; }
+  body > #page > .eh-site-header { height: 74px; }
+}
+/* When navigating to section anchors, account for the fixed header. */
+html { scroll-padding-top: 108px; }
+@media (max-width: 900px) {
+  html { scroll-padding-top: 82px; }
+}
