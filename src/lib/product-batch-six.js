@@ -95,30 +95,6 @@ export const batchSixProfiles={
       ]
     ]
   },
-  "inkforall": {
-    "name": "INK For All",
-    "tagline": "Writing, readability and SEO content editing",
-    "usage": "Writing, readability and SEO content editing",
-    "description": "INK For All combines writing assistance with readability and search-oriented content review. The current availability and account modules should be verified.",
-    "features": [
-      [
-        "AI writing",
-        "Draft content using a research-backed brief."
-      ],
-      [
-        "SEO writing analysis",
-        "Check topic relevance and editorial coverage."
-      ],
-      [
-        "Readability editing",
-        "Clarify difficult passages for the target audience."
-      ],
-      [
-        "Content improvement",
-        "Revise weak sections and remove duplication."
-      ]
-    ]
-  },
   "katteb-ai": {
     "name": "Katteb AI",
     "tagline": "Article writing with factual and source review",
@@ -236,6 +212,30 @@ export const batchSixProfiles={
       [
         "Editing support",
         "Improve structure, tone and readability."
+      ]
+    ]
+  },
+  "topicmojo": {
+    "name": "TopicMojo",
+    "tagline": "Question research, topic models and audience listening",
+    "usage": "Search questions and content topic discovery",
+    "description": "TopicMojo helps investigate questions and topics people search for or discuss across supported platforms. Current research and monitoring limits depend on the account.",
+    "features": [
+      [
+        "Topic Model",
+        "Explore related questions and topic relationships."
+      ],
+      [
+        "Question Finder",
+        "Identify real audience questions worth answering."
+      ],
+      [
+        "Search Listener",
+        "Monitor changes around selected searches when available."
+      ],
+      [
+        "Social Model",
+        "Compare audience discussions across supported platforms."
       ]
     ]
   }
@@ -518,76 +518,6 @@ export const batchSixEditorial={
       [
         "Do all advanced features come with the offered plan?",
         "Confirm the specific tools and limits before purchase."
-      ]
-    ]
-  },
-  "inkforall": {
-    "audiences": [
-      [
-        "Blog editors",
-        "Use INK For All for ai writing when that function helps your real project. Verify the result before sharing it."
-      ],
-      [
-        "Content marketers",
-        "Build a brief from actual audience questions and edit the output for clarity and source accuracy."
-      ],
-      [
-        "SEO writers",
-        "Use the relevant tool for a focused deliverable rather than assuming every premium module is included."
-      ],
-      [
-        "Small business owners",
-        "Check supported features, usage allowances and saved account history before starting client work."
-      ]
-    ],
-    "workflow": [
-      [
-        "Identify the page goal and search intent",
-        "Set a clear task and collect accurate information before working in the account."
-      ],
-      [
-        "Draft a structured answer using reliable information",
-        "Check the available settings with a short, non-sensitive example."
-      ],
-      [
-        "Review readability and SEO feedback",
-        "Review any suggested text against source facts and intended meaning."
-      ],
-      [
-        "Add original detail, validate and publish",
-        "Read the final result and correct unsupported claims before using it."
-      ]
-    ],
-    "insights": [
-      [
-        "INK For All outputs need review",
-        "A generated result is a starting point. Verify factual claims, accuracy and permissions before publication."
-      ],
-      [
-        "Know what the account includes",
-        "Check current credits, supported modules and saved-project privacy rather than assuming official plan benefits."
-      ]
-    ],
-    "faq": [
-      [
-        "What is INK For All used for?",
-        "It is associated with writing improvement and SEO content editing."
-      ],
-      [
-        "Can it help improve readability?",
-        "Readability and clarity review are among its described workflows."
-      ],
-      [
-        "Will its SEO score guarantee rankings?",
-        "No. Such scores are directional writing feedback."
-      ],
-      [
-        "Are AI drafting features included?",
-        "Check the specific account and current product availability."
-      ],
-      [
-        "Does it replace human research?",
-        "No. Every important fact and source needs verification."
       ]
     ]
   },
@@ -940,6 +870,76 @@ export const batchSixEditorial={
         "Verify data handling and shared account visibility first."
       ]
     ]
+  },
+  "topicmojo": {
+    "audiences": [
+      [
+        "SEO writers",
+        "Group related search questions into guides that solve a clear reader need."
+      ],
+      [
+        "Video creators",
+        "Explore audience questions that could become tutorials or explainers."
+      ],
+      [
+        "Social marketers",
+        "Study conversations on relevant platforms before developing campaigns."
+      ],
+      [
+        "Content strategists",
+        "Plan topic clusters without creating duplicate keyword pages."
+      ]
+    ],
+    "workflow": [
+      [
+        "Choose a clear seed topic",
+        "Start with a topic linked to your customers and content goals."
+      ],
+      [
+        "Use a topic or question report",
+        "Review questions and modifiers by distinct intent."
+      ],
+      [
+        "Inspect listening and social data",
+        "Confirm the platform, region and report freshness."
+      ],
+      [
+        "Build an editorial plan",
+        "Group similar questions and prepare original, source-backed answers."
+      ]
+    ],
+    "insights": [
+      [
+        "Questions are ideas, not traffic guarantees",
+        "Autocomplete and social questions need relevance and demand checks."
+      ],
+      [
+        "Check subscription modules",
+        "Monitoring, exports and research credits can differ across plans."
+      ]
+    ],
+    "faq": [
+      [
+        "What is TopicMojo mainly used for?",
+        "It helps investigate topics, audience questions and social search ideas."
+      ],
+      [
+        "Does TopicMojo offer Question Finder?",
+        "Question Finder is part of its described research workflow, subject to current access."
+      ],
+      [
+        "What does Search Listener do?",
+        "It can help monitor selected searches when the module is enabled."
+      ],
+      [
+        "Can I export a topic report?",
+        "Verify the offered account's export and branding features."
+      ],
+      [
+        "Will every question bring search traffic?",
+        "No. Investigate intent and demand before planning a page."
+      ]
+    ]
   }
 };
 export const batchSixDeepDive={
@@ -1045,32 +1045,6 @@ export const batchSixDeepDive={
     [
       "HyperWrite versus specialized SEO editors",
       "A general writing assistant can help compose messages, while an SEO-specific editor may provide search-result and topic research. Choose the tool based on the task, not a generic AI label."
-    ]
-  ],
-  "inkforall": [
-    [
-      "Content that saves editing time",
-      "A writing assistant may accelerate outlines or first drafts, but it should not dictate the message. Build from accurate information and remove filler before publishing."
-    ],
-    [
-      "Improving writing skills and clarity",
-      "Readability suggestions can highlight dense sentences, weak transitions and repetition. Review them selectively, since technical audiences sometimes need precise terminology and detailed explanations."
-    ],
-    [
-      "Making an article useful to readers",
-      "Content value comes from answering a concrete question with trustworthy information. Search optimization supports discoverability but cannot replace expertise, evidence or original examples."
-    ],
-    [
-      "SEO optimization as editorial feedback",
-      "Keyword and topic suggestions can point to missing concepts. Include only those that belong in the explanation; repeating terms to improve a score can reduce quality."
-    ],
-    [
-      "Revising an older blog post",
-      "Inspect the existing content, verify outdated facts and review the current search intent. Update weak sections and internal links before generating extra paragraphs."
-    ],
-    [
-      "Availability of INK modules",
-      "Some historical listings refer to product features or pricing that may have changed. Confirm the actual editor, account access and export options before ordering."
     ]
   ],
   "katteb-ai": [
@@ -1213,6 +1187,32 @@ export const batchSixDeepDive={
     [
       "Shared account and privacy checks",
       "Check who can see projects, whether personal settings persist and what usage caps apply. Do not upload private customer files to a shared session without permission."
+    ]
+  ],
+  "topicmojo": [
+    [
+      "Topic Model and connected questions",
+      "A Topic Model can help expand a seed subject into related questions and content directions. Begin with a real audience need, then examine whether the suggested topics are relevant rather than adding them all to one article."
+    ],
+    [
+      "Question Finder for editorial briefs",
+      "Group what, why, how and comparison questions according to the intent behind them. Several variations may belong in one comprehensive guide, while materially different questions need separate answers."
+    ],
+    [
+      "Search Listener and fresh queries",
+      "A monitoring workflow can surface new search language around a subject. Confirm the date, geographic settings and account access before treating changes as a permanent trend."
+    ],
+    [
+      "Social Model and channel differences",
+      "Discussion on Reddit, YouTube, Instagram or other platforms may reflect different goals from a web search. Check source context and distinguish curiosity from real purchase intent."
+    ],
+    [
+      "Topic research and SEO workflow",
+      "Start from the reader problem, research related questions, verify source material, design a logical outline and then publish an original explanation with suitable internal links. More keywords do not automatically mean more topical expertise."
+    ],
+    [
+      "Current TopicMojo account limits",
+      "The official site describes distinct research, question and listening tools. Check quotas, supported channels, exports, branding and whether the shared account includes advanced monitoring before buying."
     ]
   ]
 };
