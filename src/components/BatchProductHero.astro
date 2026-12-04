@@ -2,6 +2,7 @@
 import '../styles/quillbot-product-hero.css';
 const {entry,price,buy,category,profile}=Astro.props;
 const name=profile.name;
+const contactOnly=/\/contact\/?(?:[?#]|$)/i.test(buy||'');
 const needsVerifiedLogo=(entry.slug==='prowritingaid' && /SEOPTIMER-13-10\.jpg/i.test(entry.featuredImage||'')) || (entry.slug==='serpstat' && /Heading-1-6\.jpg/i.test(entry.featuredImage||''));
 const whatsapp='https://wa.me/447845432224?text='+encodeURIComponent('Hi, I have a question about '+name+' group buy');
 ---
@@ -17,7 +18,7 @@ const whatsapp='https://wa.me/447845432224?text='+encodeURIComponent('Hi, I have
           <p class="sub">{profile.description}</p>
           <div class="tzt-hero-price"><span>Starts at</span><strong>{price}</strong><span>/month</span></div>
           <div class="tzt-hero-actions">
-            {buy&&<a class="btn" href={buy} target="_blank" rel="noopener noreferrer">Get {name} Access <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>}
+            {buy&&<a class="btn" href={buy} target="_blank" rel="noopener noreferrer">{contactOnly?'Ask about '+name+' Access':'Get '+name+' Access'} <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>}
             <a class="btn-g" href={whatsapp} target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
           </div>
           <ul class="trust" aria-label="Main tool capabilities">{profile.features.slice(0,3).map(f=><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l4 4L19 6"/></svg>{f[0]}</li>)}</ul>
@@ -33,7 +34,7 @@ const whatsapp='https://wa.me/447845432224?text='+encodeURIComponent('Hi, I have
             <div><span>Access</span><strong>Third-party group buy</strong></div>
             <div><span>Primary use</span><strong>{profile.usage}</strong></div>
           </div>
-          {buy&&<a class="btn tzt-card-button" href={buy} target="_blank" rel="noopener noreferrer">Order {name} <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>}
+          {buy&&<a class="btn tzt-card-button" href={buy} target="_blank" rel="noopener noreferrer">{contactOnly?'Ask about '+name:'Order '+name} <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>}
           <p class="tzt-card-summary">Review the available features and account conditions before ordering.</p>
         </aside>
       </div>
