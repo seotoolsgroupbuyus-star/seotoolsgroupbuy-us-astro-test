@@ -38,7 +38,7 @@ export const batchFiveZipParityExtra={
     ],
     [
       "A backlink and domain review using LinkMiner",
-      "Inspect referring pages for topic relevance and natural editorial placement. Use SiteProfiler for context about the domain, but do not treat third-party link authority metrics as proof of traffic or quality."
+      "Inspect referring pages for topic relevance and natural editorial placement. Use SiteProfiler for context about the domain, but do not treat external link authority metrics as proof of traffic or quality."
     ]
   ],
   "seoptimer": [
