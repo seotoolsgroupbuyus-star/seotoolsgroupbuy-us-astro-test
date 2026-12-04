@@ -47,16 +47,16 @@ export const batchFiveRelatedSlugs={
     "woorank",
     "seobility"
   ],
-  "seoprofiler": [
-    "seobility",
-    "seoptimer",
-    "seranking",
-    "ubersuggest"
-  ],
   "seobility": [
     "seoptimer",
     "woorank",
     "seranking",
     "seoscout"
+  ],
+  "seositecheckup": [
+    "seoptimer",
+    "woorank",
+    "seobility",
+    "seranking"
   ]
 };
