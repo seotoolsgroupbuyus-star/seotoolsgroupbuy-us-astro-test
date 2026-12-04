@@ -51,7 +51,7 @@ console.log(`Minified ${processed} static CSS/JS files: ${originalBytes} -> ${mi
 // Bundle the existing stylesheets in their exact original cascade order.
 // All individual source and dist CSS files remain available unchanged.
 const cssDir = new URL('../dist/assets/css/', import.meta.url);
-if (styles.length !== 31 || new Set(styles).size !== styles.length) {
+if (styles.length !== 32 || new Set(styles).size !== styles.length) {
   throw new Error('Unexpected stylesheet manifest; refusing to change production layout.');
 }
 const chunks = [];
