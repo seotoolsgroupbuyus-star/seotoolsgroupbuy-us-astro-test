@@ -18,7 +18,7 @@ export const batchFiveAuditedEditorial={
       "Plan a focused editorial calendar from related keywords and audience questions.",
       "Use audit findings to prioritize useful improvements on a small business site.",
       "Compare keyword, domain and link research before preparing client recommendations.",
-      "Study competitor pages without duplicating their structure or unsupported claims."
+      "Study relevant search results without duplicating another page's structure or unsupported claims."
     ],
     "workflow": [
       "Start with a business-relevant keyword or URL and choose the intended market.",
