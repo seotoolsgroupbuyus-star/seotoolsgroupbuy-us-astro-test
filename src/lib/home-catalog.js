@@ -73,6 +73,27 @@ function priceFor(href,products){
  if(!valid(offer))return null;
  return {price:String.fromCharCode(36)+Number(offer).toFixed(2).replace(/\.00$/,'')};
 }
+// Match tool names against the actual six CMS plan lists (no invented inclusions).
+function planToolKey(value){
+ return String(value||'').toLowerCase().replace(/\$/g,'s').replace(/0/g,'o')
+  .replace(/[^a-z0-9]/g,'').replace('ahreefs','ahrefs')
+  .replace('semrsh','semrush').replace('grammrly','grammarly').replace('serpstate','serpstat');
+}
+function availablePlans(markup){
+ const a=markup.indexOf('<!-- STGB:SECTION:pricing -->');
+ const b=markup.indexOf('<!-- /STGB:SECTION:pricing -->',a);
+ if(a<0||b<0)return [];
+ return markup.slice(a,b).split('<div class="s3-pricing__card-wrap">').slice(1).map(chunk=>({
+  name:chunk.match(/class="s3-pricing__name"[^>]*>([^<]*)/)?.[1]||'',
+  tools:[...chunk.matchAll(/class="s3-pricing__card-back-tool"[^>]*>[\s\S]*?<\/svg>([^<]*)/g)].map(m=>planToolKey(m[1]))
+ })).filter(p=>p.name&&p.tools.length);
+}
+function plansForProduct(name,href,plans){
+ const slug=String(href||'').split('?')[0].replace(/^\/+|\/+$/g,'').replace(/-group-buy$/,'');
+ const key=planToolKey(slug||name);
+ if(key.length<3)return [];
+ return plans.filter(p=>p.tools.some(tool=>tool===key||tool.startsWith(key)||(tool.length>=4&&key.startsWith(tool)))).map(p=>p.name);
+}
 export function upgradeCatalog(sourceMarkup,products=[]){
  const start=sourceMarkup.indexOf('<section class="s2-tools" id="tools">');
  if(start<0)return sourceMarkup;
@@ -82,16 +103,18 @@ export function upgradeCatalog(sourceMarkup,products=[]){
  const h=raw.match(/<h2 class="s2-tools__title">([\s\S]*?)<\/h2>/);
  const p=raw.match(/<p class="s2-tools__sub">([\s\S]*?)<\/p>/);
  const all=[...raw.matchAll(/<a href="([^"]+)" class="s2-tools__card">([\s\S]*?)<\/a>/g)];
+ const actualPlans=availablePlans(sourceMarkup);
  const cards=all.map((m,i)=>{
     const n=m[2].match(/<span class="s2-tools__name">([\s\S]*?)<\/span>/);
     if(!n)return "";
     const name=n[1].replace(/<[^>]*>/g,"").trim(),href=m[1],cat=classify(name,href),img=logo(name,href);
+    const listedPlans=plansForProduct(name,href,actualPlans);
     const pricing=priceFor(href,products);
     const priceBlock=pricing?encode(pricing.price):'See price';
     // Keep the tool name in the title only. A decorative symbol avoids
     // duplicate-looking labels such as "Mid Midjourney" when no logo is available.
     const visual=img?'<img src="'+encode(img)+'" alt="" loading="lazy">':'<span class="us-s2-wordmark" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m9 12 2 2 4-4"/></svg></span>';
-    return '<a class="us-s2-card" data-name="'+encode(name.toLowerCase())+'" data-cat="'+encode(cat)+'" href="'+encode(canonicalHomeProductLinks[href]||href)+'"><div class="us-s2-identity"><span class="us-s2-logo">'+visual+'</span><span class="us-s2-info"><span class="us-s2-tool-name">'+encode(name)+'</span><span class="us-s2-tool-cat">'+encode(cat)+' Tools</span></span></div><div class="us-s2-price-row"><span class="us-s2-lock" aria-hidden="true">◈</span><strong>Premium Access</strong><small class="us-s2-price-side">' + priceBlock + '</small></div><span class="us-s2-tool-cta">Explore Tool <span aria-hidden="true"> ↗</span></span></a>';
+    return '<a class="us-s2-card" data-name="'+encode(name.toLowerCase())+'" data-cat="'+encode(cat)+'" data-plans="'+encode(JSON.stringify(listedPlans))+'" href="'+encode(canonicalHomeProductLinks[href]||href)+'"><div class="us-s2-identity"><span class="us-s2-logo">'+visual+'</span><span class="us-s2-info"><span class="us-s2-tool-name">'+encode(name)+'</span><span class="us-s2-tool-cat">'+encode(cat)+' Tools</span></span></div><div class="us-s2-price-row"><span class="us-s2-lock" aria-hidden="true">◈</span><strong>Premium Access</strong><small class="us-s2-price-side">' + priceBlock + '</small></div><span class="us-s2-tool-cta">Explore Tool <span aria-hidden="true"> ↗</span></span></a>';
  });
  if(cards.filter(Boolean).length!==36)return sourceMarkup; // never silently lose product links
  const more=raw.match(/<a href="([^"]+)" class="s2-tools__card s2-tools__card--cta">([\s\S]*?)<\/a>/);
@@ -100,6 +123,6 @@ export function upgradeCatalog(sourceMarkup,products=[]){
  const toolIntro=(p?.[1]||'').replace('<strong data-start="1425" data-end="1437">Firstly,</strong> get easy, affordable, and reliable access to 90+ tools in one subscription.','Get affordable and reliable access to 90+ tools in one subscription.');
  const tabs=["All Tools","SEO","AI","Design","Writing","Amazon","Video","Learning","Entertainment"];
  const tabsHtml=tabs.map((s,i)=>'<button type="button" class="'+(i===0?'active':'')+'" data-filter="'+encode(s)+'" aria-pressed="'+(i===0?'true':'false')+'">'+(i===0?'✦ ':'')+encode(s)+'</button>').join("");
- const html='<section class="us-s2-store" id="tools" aria-label="Tools catalogue"><div class="us-s2-card-shell"><form class="us-s2-search-form" role="search"><label class="us-s2-search"><svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input id="us-s2-search" type="search" placeholder="Search premium tools..." aria-label="Search premium tools" autocomplete="off"/><span class="us-s2-kbd" aria-hidden="true">⌕</span></label></form><div class="us-s2-tabs" role="group" aria-label="Tool categories">'+tabsHtml+'</div><div class="us-s2-count"><span id="us-s2-count">36 tools</span><a href="'+encode(moreHref)+'">'+encode(moreText)+'</a></div><div class="us-s2-results">'+cards.join("")+'</div><p class="us-s2-empty" hidden>No tools found.</p><div class="us-s2-bottom"><div class="us-s2-bottom-copy"><div class="us-s2-heading"><h2>'+ (h?.[1]||"") +'</h2><p>'+toolIntro+'</p></div></div><div class="us-s2-more"><button class="us-s2-more-button" type="button">Load More (16 more tools)</button></div></div></div></section>';
+ const html='<section class="us-s2-store" id="tools" aria-label="Tools catalogue"><div class="us-s2-card-shell"><form class="us-s2-search-form" role="search"><label class="us-s2-search"><svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input id="us-s2-search" type="search" placeholder="Search premium tools..." aria-label="Search premium tools" autocomplete="off"/><span class="us-s2-kbd" aria-hidden="true">⌕</span></label></form><div class="us-s2-tabs" role="group" aria-label="Tool categories">'+tabsHtml+'</div><div class="us-s2-count"><span id="us-s2-count">36 tools</span><a href="'+encode(moreHref)+'">'+encode(moreText)+'</a></div><div class="us-s2-plan-finder" hidden aria-live="polite"><span class="us-s2-plan-finder__text"></span><a href="#pricing-plans">View plan details ↗</a></div><div class="us-s2-results">'+cards.join("")+'</div><p class="us-s2-empty" hidden>No tools found.</p><div class="us-s2-bottom"><div class="us-s2-bottom-copy"><div class="us-s2-heading"><h2>'+ (h?.[1]||"") +'</h2><p>'+toolIntro+'</p></div></div><div class="us-s2-more"><button class="us-s2-more-button" type="button">Load More (16 more tools)</button></div></div></div></section>';
  return sourceMarkup.slice(0,start)+html+sourceMarkup.slice(end+10);
 }
