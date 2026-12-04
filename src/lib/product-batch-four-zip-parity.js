@@ -58,7 +58,7 @@ export const batchFourZipParityExtra = {
   "serpstat": [
     [
       "Competitor domains and keyword overlap",
-      "Compare sites serving a similar audience to identify subjects or phrases you have not covered. Review the actual search results and competing pages; third-party metrics alone cannot establish which topic you should target."
+      "Compare sites serving a similar audience to identify subjects or phrases you have not covered. Review the actual search results and competing pages; external metrics alone cannot establish which topic you should target."
     ],
     [
       "Rank tracking and PPC research",
