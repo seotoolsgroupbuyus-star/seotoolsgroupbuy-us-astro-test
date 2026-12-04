@@ -2,7 +2,7 @@
 import '../styles/quillbot-product-hero.css';
 const {entry,price,buy,category,profile}=Astro.props;
 const name=profile.name;
-const needsVerifiedLogo=['prowritingaid','peppertype','turnitin','quetext'].includes(entry.slug) && /(?:SEOPTIMER-|Heading-5-)/i.test(entry.featuredImage||'');
+const needsVerifiedLogo=entry.slug==='prowritingaid' && /SEOPTIMER-13-10\.jpg/i.test(entry.featuredImage||'');
 const whatsapp='https://wa.me/447845432224?text='+encodeURIComponent('Hi, I have a question about '+name+' group buy');
 ---
 <div id="tzt-page">
