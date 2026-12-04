@@ -289,7 +289,7 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A group buy account provided by an independent seller may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
@@ -359,7 +359,7 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A group buy account provided by an independent seller may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
@@ -429,7 +429,7 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A group buy account provided by an independent seller may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
@@ -499,7 +499,7 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A group buy account provided by an independent seller may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
@@ -569,7 +569,7 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A group buy account provided by an independent seller may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
@@ -639,7 +639,7 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A group buy account provided by an independent seller may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
@@ -709,7 +709,7 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A group buy account provided by an independent seller may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
@@ -779,7 +779,7 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A group buy account provided by an independent seller may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
@@ -849,7 +849,7 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A group buy account provided by an independent seller may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
@@ -919,7 +919,7 @@ export const batchFourEditorial={
       ],
       [
         "Shared access is different",
-        "A independently provided group buy account may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
+        "A group buy account provided by an independent seller may have fewer features, shared history and different privacy protections from a direct individual subscription. Confirm conditions before using private client files."
       ]
     ],
     "faq": [
