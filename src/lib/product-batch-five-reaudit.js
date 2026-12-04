@@ -159,6 +159,14 @@ export const batchFiveMissingReferenceSections = {
     [
       "Making the audit useful for a client",
       "Document the exact page, confirmed problem, priority and corrective action. Pair a site review with real browser and analytics evidence when needed. Verify whether reports and recurring checks are included before promising them."
+    ],
+    [
+      "AI search visibility and content analysis",
+      "SEO Site Checkup's current official website describes additional workflows for monitoring AI brand mentions and citations, content interpretation, and domain-wide SEO analysis. These are separate from a basic on-page audit. Verify whether the offered third-party account includes the specific dashboard and supported AI services before promising them."
+    ],
+    [
+      "Domain-level monitoring and visual analysis",
+      "The vendor also describes monitoring by page group and analysis of a site's visual experience. Use these modules only where they are present in the account and check any scoring suggestions against real mobile experience and actual site data."
     ]
   ]
 };
