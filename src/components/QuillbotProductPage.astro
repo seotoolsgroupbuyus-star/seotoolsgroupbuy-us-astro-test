@@ -15,7 +15,7 @@ const navigation=[
   ['qb-audience','For whom'],['qb-workflow','How to use'],['qb-limits','Good to know'],
   ['qb-access','Get access'],['qb-comparison','Comparison'],['qb-packs','Plans'],
   ['qb-provider','Why choose us'],['qb-alternatives','Alternatives'],['qb-guides','Guides'],
-  ['qb-faq','FAQs'],['qb-related','Related tools']
+  ['qb-feature-details','Feature details'],['qb-faq','FAQs'],['qb-related','Related tools']
 ];
 const features=[
   {icon:'tzt-refresh',name:'Paraphrasing',copy:'Explore alternative sentence structures and wording while reviewing the meaning of the original text.'},
@@ -165,3 +165,13 @@ import {batchOneZipParityExtra} from '../lib/product-batch-one-zip-parity.js';
   <section id="qb-related" class="qb-section qb-related"><RelatedProducts products={related}/></section>
   <section class="qb-final"><div class="stgb-container qb-final__inner"><div><span class="qb-kicker">Ready when you are</span><h2>Make your next draft easier to refine.</h2><p>Check the current shared access conditions, then choose the QuillBot offer that fits your writing needs.</p></div><div class="qb-final__actions"><strong>{price} <small>/ month</small></strong>{buy&&<a href={buy} target="_blank" rel="noopener noreferrer">Order QuillBot <span aria-hidden="true">↗</span></a>}</div></div></section>
 </article>
+
+<style>
+#qb-feature-details .batch-deep-dive__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:19px}
+#qb-feature-details .batch-deep-dive__article{display:flex;align-items:flex-start;gap:17px;padding:27px;background:#fff;border:1px solid #d8e9dd;border-radius:21px;box-shadow:0 10px 29px rgba(5,86,52,.06)}
+#qb-feature-details .batch-deep-dive__article h3{font-size:19px;line-height:1.3;margin:0 0 10px;color:#173d2b}
+#qb-feature-details .batch-deep-dive__article p{font-size:14px;line-height:1.78;color:#566e5e;margin:0}
+#qb-feature-details .batch-deep-dive__icon{width:49px;height:49px;flex-shrink:0;display:grid;place-items:center;background:#e9f7ed;color:#06794c;border:1px solid #c9e9d6;border-radius:14px}
+#qb-feature-details .batch-deep-dive__icon svg{width:24px;height:24px;fill:none}
+@media(max-width:760px){#qb-feature-details .batch-deep-dive__grid{grid-template-columns:1fr}#qb-feature-details .batch-deep-dive__article{padding:21px;gap:14px}}
+</style>
