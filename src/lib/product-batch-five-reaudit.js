@@ -94,7 +94,7 @@ export const batchFiveMissingReferenceSections = {
   "seoptimer": [
     [
       "Backlink checks and embeddable audit options",
-      "SEOptimer has been described as offering backlink research, monitoring and embeddable audit tools alongside website crawling. These are distinct account functions. Check whether the exact shared-access seat includes them before adding them to a client deliverable."
+      "SEOptimer has been described as offering backlink research, monitoring and embeddable audit tools alongside website crawling. These are distinct account functions. Check whether the exact shared access seat includes them before adding them to a client deliverable."
     ],
     [
       "White-label reporting for agencies",
@@ -162,7 +162,7 @@ export const batchFiveMissingReferenceSections = {
     ],
     [
       "AI search visibility and content analysis",
-      "SEO Site Checkup's current official website describes additional workflows for monitoring AI brand mentions and citations, content interpretation, and domain-wide SEO analysis. These are separate from a basic on-page audit. Verify whether the offered third-party account includes the specific dashboard and supported AI services before promising them."
+      "SEO Site Checkup's current official website describes additional workflows for monitoring AI brand mentions and citations, content interpretation, and domain-wide SEO analysis. These are separate from a basic on-page audit. Verify whether the offered shared account includes the specific dashboard and supported AI services before promising them."
     ],
     [
       "Domain-level monitoring and visual analysis",
