@@ -95,30 +95,6 @@ export const batchSixAuditedEditorial = {
       ]
     ]
   },
-  "inkforall": {
-    "audience": [
-      "Blog editors can remove repetition and make explanations easier to follow.",
-      "Content marketers can revise outdated articles based on relevant questions.",
-      "SEO writers can review topic coverage without stuffing suggested terms.",
-      "Business owners can simplify descriptions for customers unfamiliar with specialist language."
-    ],
-    "workflow": [
-      "Identify a weak draft or a specific topic to improve.",
-      "Review available writing and readability suggestions.",
-      "Check whether suggested SEO concepts add value to the explanation.",
-      "Revise the page and verify its facts, clarity and internal links."
-    ],
-    "insights": [
-      [
-        "Readability is audience dependent",
-        "Specialist readers may need precise technical language even when it is complex."
-      ],
-      [
-        "A content score is guidance",
-        "It cannot replace source verification or useful subject expertise."
-      ]
-    ]
-  },
   "katteb-ai": {
     "audience": [
       "Research writers can prepare sections around a set of verified publications.",
@@ -236,6 +212,30 @@ export const batchSixAuditedEditorial = {
       [
         "Keep account data safe",
         "Verify saved history and permission settings before using confidential materials."
+      ]
+    ]
+  },
+  "topicmojo": {
+    "audience": [
+      "SEO writers can organize real reader questions into focused topic clusters.",
+      "Video creators can use audience questions as prompts for practical tutorials.",
+      "Social marketers can identify discussion themes on relevant channels and validate them.",
+      "Content strategists can connect topic models with their site's existing content."
+    ],
+    "workflow": [
+      "Choose one seed subject connected to the target audience.",
+      "Review Topic Model and Question Finder for genuinely different intents.",
+      "Check Search Listener and Social Model signals for date, platform and relevance.",
+      "Build a brief with sources and clear sections without duplicating other pages."
+    ],
+    "insights": [
+      [
+        "Search questions require editorial judgment",
+        "Questions are ideas to investigate, not guaranteed opportunities for traffic."
+      ],
+      [
+        "Verify channel and credit limits",
+        "Available listening, export and social research functions depend on the account."
       ]
     ]
   }
