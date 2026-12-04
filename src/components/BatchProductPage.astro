@@ -12,6 +12,8 @@ import {batchOneDeepDive} from '../lib/product-batch-one-deep.js';
 import {batchTwoProfiles,batchTwoEditorial,batchTwoIncluded,batchTwoDeepDive} from '../lib/product-batch-two.js';
 import {batchFourProfiles,batchFourEditorial,batchFourIncluded,batchFourDeepDive} from '../lib/product-batch-four.js';
 import {batchFiveProfiles,batchFiveEditorial,batchFiveIncluded,batchFiveDeepDive} from '../lib/product-batch-five.js';
+import {batchFiveAuditedDeepDive} from '../lib/product-batch-five-audited.js';
+import {batchFiveAuditedEditorial} from '../lib/product-batch-five-editorial.js';
 import {batchFourAuditedDeepDive} from '../lib/product-batch-four-audited.js';
 import {batchFourAuditedEditorial} from '../lib/product-batch-four-editorial.js';
 import {batchFourIncludedAudited} from '../lib/product-batch-four-included-audit.js';
@@ -27,7 +29,13 @@ const profile=batchOneProfiles[entry.slug]||batchTwoProfiles[entry.slug]||batchT
 const baseEditorial=batchOneEditorial[entry.slug]||batchTwoEditorial[entry.slug]||batchThreeEditorial[entry.slug]||batchFourEditorial[entry.slug]||batchFiveEditorial[entry.slug];
 const auditedGuide=batchThreeAuditedDeepDive[entry.slug];
 const batchFourNotes=batchFourAuditedEditorial[entry.slug];
-const editorial=batchFourNotes?{
+const batchFiveNotes=batchFiveAuditedEditorial[entry.slug];
+const editorial=batchFiveNotes?{
+  ...baseEditorial,
+  audiences:baseEditorial.audiences.map(([heading,copy],i)=>[heading,batchFiveNotes.audience[i]||copy]),
+  workflow:baseEditorial.workflow.map(([heading,copy],i)=>[heading,batchFiveNotes.workflow[i]||copy]),
+  faq:batchFiveNotes.faqQuestions.map((q,i)=>[q,batchFiveNotes.faqAnswers[i]]),
+}:batchFourNotes?{
   ...baseEditorial,
   audiences:baseEditorial.audiences.map(([heading,copy],i)=>[heading,batchFourNotes.audiences[i]||copy]),
   workflow:baseEditorial.workflow.map(([heading,copy],i)=>[heading,batchFourNotes.workflow[i]||copy]),
@@ -40,8 +48,8 @@ const editorial=batchFourNotes?{
   audiences:baseEditorial.audiences.map(([heading,copy],i)=>[heading,batchThreeAuditedAudienceCopy[entry.slug]?.[i]||copy]),
   workflow:baseEditorial.workflow.map(([heading,copy],i)=>[heading,batchThreeAuditedWorkflowCopy[entry.slug]?.[i]||copy])
 }:baseEditorial;
-const included=batchFourIncludedAudited[entry.slug]||batchOneIncluded[entry.slug]||batchTwoIncluded[entry.slug]||batchThreeIncluded[entry.slug]||batchFourIncluded[entry.slug]||batchFiveIncluded[entry.slug];
-const mainDeepDive=auditedGuide||batchFourAuditedDeepDive[entry.slug]||batchOneDeepDive[entry.slug]||batchTwoDeepDive[entry.slug]||batchThreeDeepDive[entry.slug]||batchFourDeepDive[entry.slug]||batchFiveDeepDive[entry.slug];
+const included=batchFiveProfiles[entry.slug]?batchFiveProfiles[entry.slug].features.map(f=>f[1]):batchFourIncludedAudited[entry.slug]||batchOneIncluded[entry.slug]||batchTwoIncluded[entry.slug]||batchThreeIncluded[entry.slug]||batchFourIncluded[entry.slug]||batchFiveIncluded[entry.slug];
+const mainDeepDive=batchFiveAuditedDeepDive[entry.slug]||auditedGuide||batchFourAuditedDeepDive[entry.slug]||batchOneDeepDive[entry.slug]||batchTwoDeepDive[entry.slug]||batchThreeDeepDive[entry.slug]||batchFourDeepDive[entry.slug]||batchFiveDeepDive[entry.slug];
 const deepDive=[...mainDeepDive,...(batchFourExtraTopics[entry.slug]||[]),...(batchFourLegacyRetained[entry.slug]||[])];
 if(!profile||!editorial)throw new Error('Product-specific editorial material is missing');
 const deepDiveIcons=deepDive.reduce((chosen,[heading],i)=>{
