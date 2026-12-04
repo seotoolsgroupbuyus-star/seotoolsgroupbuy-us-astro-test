@@ -23,12 +23,6 @@ export const batchSixRelatedSlugs={
     "quillbot",
     "wordhero"
   ],
-  "inkforall": [
-    "neuronwriter",
-    "frase",
-    "surfer-seo",
-    "bramework"
-  ],
   "katteb-ai": [
     "writesonic",
     "article-forge",
@@ -58,5 +52,11 @@ export const batchSixRelatedSlugs={
     "copyai",
     "writesonic",
     "jasper-ai"
+  ],
+  "topicmojo": [
+    "answerthepublic",
+    "writerzen",
+    "keywordtool-io",
+    "exploding-topics"
   ]
 };
