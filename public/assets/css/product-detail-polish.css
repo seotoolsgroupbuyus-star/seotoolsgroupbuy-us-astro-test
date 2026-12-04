@@ -326,3 +326,47 @@
  .stgb-product-detail .stgb-product-detail__logo-img{max-height:135px!important}
  .stgb-product-detail .stgb-product-detail__title{font-size:clamp(27px,7vw,34px)}
 }
+
+/* Catalog-wide list marker normalization.
+   Apply to every CMS product description, not only imported .list-none lists.
+   Preserve existing list text, nesting and ordered-list numbering. */
+.stgb-product-detail .stgb-product-detail__content-html ul {
+ list-style-type:disc!important;
+ list-style-position:outside!important;
+ padding-inline-start:clamp(24px,2em,34px)!important;
+ margin-inline-start:0!important;
+}
+.stgb-product-detail .stgb-product-detail__content-html ol {
+ list-style-type:decimal!important;
+ list-style-position:outside!important;
+ padding-inline-start:clamp(24px,2em,34px)!important;
+ margin-inline-start:0!important;
+}
+.stgb-product-detail .stgb-product-detail__content-html :is(ul,ol) > li{
+ display:list-item!important;
+ list-style-position:outside!important;
+ position:static!important;
+ padding-inline-start:5px!important;
+ margin-inline-start:0!important;
+ text-indent:0!important;
+}
+.stgb-product-detail .stgb-product-detail__content-html :is(ul,ol) > li::before{
+ content:none!important;
+ display:none!important;
+ background:none!important;
+}
+.stgb-product-detail .stgb-product-detail__content-html :is(ul,ol) > li::marker{
+ color:#628677;
+ font-size:.92em;
+}
+.stgb-product-detail .stgb-product-detail__content-html ol > li{
+ list-style-type:decimal!important;
+}
+.stgb-product-detail .stgb-product-detail__content-html ul > li{
+ list-style-type:disc!important;
+}
+@media(max-width:767px){
+ .stgb-product-detail .stgb-product-detail__content-html :is(ul,ol){
+  padding-inline-start:26px!important;
+ }
+}
