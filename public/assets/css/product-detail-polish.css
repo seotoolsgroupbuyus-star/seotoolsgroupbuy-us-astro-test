@@ -1,0 +1,29 @@
+/* Shared standard-product visual polish. Visual styling only; source content and special landing templates unchanged. */
+.stgb-product-detail .stgb-product-detail__hero{background:linear-gradient(135deg,#f5fbf8 0%,#ffffff 68%);border-bottom:1px solid #e4eee9}
+.stgb-product-detail .stgb-product-detail__hero-grid{align-items:center;gap:clamp(20px,3vw,46px)}
+.stgb-product-detail .stgb-product-detail__logo-box{background:#fff;border:1px solid #e2ebe7;border-radius:20px;box-shadow:0 12px 32px rgba(22,75,53,.07);overflow:hidden}
+.stgb-product-detail .stgb-product-detail__logo-img{object-fit:contain!important;object-position:center!important;max-width:100%;height:auto}
+.stgb-product-detail .stgb-product-detail__intro{min-width:0}
+.stgb-product-detail .stgb-product-detail__title{overflow-wrap:break-word;text-wrap:balance;line-height:1.2}
+.stgb-product-detail .stgb-product-detail__short{line-height:1.65}
+.stgb-product-detail .stgb-product-detail__hero-buy,
+.stgb-product-detail .stgb-product-detail__sidebar-buy{min-height:48px;display:inline-flex;align-items:center;justify-content:center}
+.stgb-product-detail .stgb-rich-shell{border:1px solid #e4ede8;border-radius:18px;background:#fff;box-shadow:0 8px 28px rgba(15,55,39,.04)}
+.stgb-product-detail .stgb-product-detail__content-html{line-height:1.76;overflow-wrap:anywhere}
+.stgb-product-detail .stgb-product-detail__content-html h2{scroll-margin-top:100px;line-height:1.3;margin-top:2em;margin-bottom:.75em;text-wrap:pretty}
+.stgb-product-detail .stgb-product-detail__content-html h3{scroll-margin-top:100px;line-height:1.4;margin-top:1.5em}
+.stgb-product-detail .stgb-product-detail__content-html :is(p,ul,ol){margin-bottom:1.1em}
+.stgb-product-detail .stgb-product-detail__content-html li{margin-bottom:.4em}
+.stgb-product-detail .stgb-product-detail__content-html :is(table){display:block;width:100%;max-width:100%;overflow-x:auto;border-collapse:collapse;-webkit-overflow-scrolling:touch}
+.stgb-product-detail .stgb-product-detail__content-html :is(th,td){padding:12px 14px;border:1px solid #e1eae5;vertical-align:top}
+.stgb-product-detail .stgb-product-detail__content-html th{background:#f0f8f4;font-weight:700}
+.stgb-product-detail .stgb-product-detail__content-html img{max-width:100%;height:auto}
+.stgb-product-detail .stgb-product-detail__sidebar{border-radius:16px}
+@media(max-width:767px){
+ .stgb-product-detail .stgb-product-detail__hero-grid{gap:18px}
+ .stgb-product-detail .stgb-product-detail__title{font-size:clamp(1.6rem,6vw,2.2rem)}
+ .stgb-product-detail .stgb-product-detail__logo-box{max-width:280px;margin-inline:auto}
+ .stgb-product-detail .stgb-product-detail__content-html{line-height:1.68}
+ .stgb-product-detail .stgb-product-detail__content-html :is(th,td){padding:9px 10px}
+ .stgb-product-detail .stgb-rich-shell{box-shadow:none}
+}
