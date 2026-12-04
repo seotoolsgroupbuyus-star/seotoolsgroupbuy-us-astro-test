@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - 'content/**'
+      - 'src/**'
       - scripts/phase2-internal-link-audit.mjs
       - .github/workflows/phase2-internal-link-audit.yml
 permissions:
