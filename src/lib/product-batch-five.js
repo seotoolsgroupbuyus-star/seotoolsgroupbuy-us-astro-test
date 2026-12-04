@@ -583,7 +583,7 @@ export const batchFiveEditorial={
     "insights": [
       [
         "Use SEOScout for a focused question",
-        "Some archived competitor pages use inconsistent descriptions. Verify actual features instead of copying them."
+        "Older product descriptions can be inconsistent. Verify actual features instead of copying them."
       ],
       [
         "Understand limits before relying on reports",
@@ -797,7 +797,7 @@ export const batchFiveEditorial={
       ],
       [
         "Understand limits before relying on reports",
-        "The supported project count and data credits depend on the exact tier, not an old competitor listing."
+        "The supported project count and data credits depend on the exact tier, not an outdated product listing."
       ]
     ]
   },
