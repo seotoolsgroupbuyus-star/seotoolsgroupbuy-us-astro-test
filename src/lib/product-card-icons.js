@@ -7,7 +7,7 @@ export const featureIconSets={
   woorank:['tzt-gauge','tzt-filetext','tzt-search','tzt-trending'],
   'keywordtool-io':['tzt-search','tzt-globe','tzt-chat','tzt-chart'],
   seranking:['tzt-trending','tzt-eye','tzt-search','tzt-link'],
-  seoprofiler:['tzt-search','tzt-trending','tzt-gauge','tzt-link'],
+  seositecheckup:['tzt-gauge','tzt-shield','tzt-filetext','tzt-eye'],
   seobility:['tzt-search','tzt-filetext','tzt-trending','tzt-link'],
 
   'article-builder':['tzt-layout','tzt-text','tzt-search','tzt-check'],
