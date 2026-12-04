@@ -9,9 +9,9 @@ export const batchFiveAuditedEditorial={
     ],
     "faqAnswers": [
       "Yes, keyword suggestions and related questions can help build a topic brief. Validate intent and search-result competition before writing.",
-      "No. Competitor traffic and visibility data are third-party estimates, not private analytics.",
+      "No. Competitor traffic and visibility data are external estimates, not private analytics.",
       "Ubersuggest offers SEO-audit and rank-monitoring workflows. Confirm which reports and tracked keywords are enabled in this account.",
-      "A third-party shared account may have different quotas, saved projects and privacy controls. Confirm the specific access offered.",
+      "A shared account may have different quotas, saved projects and privacy controls. Confirm the specific access offered.",
       "No. Tool recommendations need careful implementation and cannot guarantee positions or traffic."
     ],
     "audience": [
@@ -67,7 +67,7 @@ export const batchFiveAuditedEditorial={
       "Mangools is associated with KWFinder, SERPChecker, SERPWatcher, LinkMiner and SiteProfiler. Verify which are available.",
       "KWFinder is a keyword research application in the larger Mangools suite.",
       "SERPWatcher supports keyword-position monitoring, subject to project, keyword and location limits.",
-      "Backlink metrics depend on third-party indexes and can differ from other tools.",
+      "Backlink metrics depend on external indexes and can differ from other tools.",
       "Do not assume that every app or quota is included. Confirm access before ordering."
     ],
     "audience": [
@@ -257,7 +257,7 @@ export const batchFiveAuditedEditorial={
       "Will it fix website problems automatically?",
       "Can I export audit reports for clients?",
       "Does an audit score guarantee Google rankings?",
-      "What restrictions apply to group-buy access?"
+      "What restrictions apply to group buy access?"
     ],
     "faqAnswers": [
       "It provides technical and on-page SEO review reports, subject to the available subscription features.",
