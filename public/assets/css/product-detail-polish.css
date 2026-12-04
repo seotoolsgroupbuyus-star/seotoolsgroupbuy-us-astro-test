@@ -275,3 +275,54 @@
    padding-left:25px!important;
  }
 }
+
+/* Fix oversized hero image panel visible on Ahrefs. The previous align-self:stretch
+   and height:100% made the logo card as tall as the entire details column. */
+.stgb-product-detail .stgb-product-detail__hero-grid{
+ grid-template-columns:minmax(215px, .68fr) minmax(0,1.6fr);
+ gap:clamp(20px,2.6vw,36px);
+ align-items:start;
+}
+.stgb-product-detail .stgb-product-detail__media{
+ align-self:start!important;
+ height:auto!important;
+ min-height:0!important;
+}
+.stgb-product-detail .stgb-product-detail__logo-box{
+ height:auto!important;
+ min-height:235px!important;
+ max-height:275px!important;
+ align-self:start!important;
+ padding:20px!important;
+}
+.stgb-product-detail .stgb-product-detail__logo-img{
+ width:auto!important;
+ height:auto!important;
+ max-width:100%!important;
+ max-height:175px!important;
+ object-fit:contain!important;
+}
+.stgb-product-detail .stgb-product-detail__title{
+ font-size:clamp(27px,2.65vw,37px);
+ line-height:1.18;
+ letter-spacing:-.025em;
+ margin-bottom:18px;
+}
+.stgb-product-detail .stgb-product-detail__short > div > div[style*="display: flex"]{
+ padding:10px 14px!important;
+}
+@media(min-width:768px) and (max-width:991px){
+ .stgb-product-detail .stgb-product-detail__hero-grid{
+  grid-template-columns:minmax(190px,.74fr) minmax(0,1.35fr);
+ }
+ .stgb-product-detail .stgb-product-detail__logo-box{min-height:205px!important;max-height:240px!important}
+ .stgb-product-detail .stgb-product-detail__logo-img{max-height:155px!important}
+}
+@media(max-width:767px){
+ .stgb-product-detail .stgb-product-detail__hero-grid{grid-template-columns:minmax(0,1fr);gap:17px}
+ .stgb-product-detail .stgb-product-detail__logo-box{
+  min-height:175px!important;max-height:205px!important;
+ }
+ .stgb-product-detail .stgb-product-detail__logo-img{max-height:135px!important}
+ .stgb-product-detail .stgb-product-detail__title{font-size:clamp(27px,7vw,34px)}
+}
