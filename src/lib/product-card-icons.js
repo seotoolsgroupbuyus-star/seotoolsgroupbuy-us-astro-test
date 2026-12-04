@@ -1,4 +1,15 @@
 export const featureIconSets={
+  ubersuggest:['tzt-search','tzt-eye','tzt-gauge','tzt-trending'],
+  neuronwriter:['tzt-search','tzt-filetext','tzt-layers','tzt-sparkles'],
+  mangools:['tzt-search','tzt-eye','tzt-trending','tzt-link'],
+  seoptimer:['tzt-shield','tzt-search','tzt-filetext','tzt-chart'],
+  seoscout:['tzt-search','tzt-filetext','tzt-target','tzt-pen'],
+  woorank:['tzt-gauge','tzt-filetext','tzt-search','tzt-trending'],
+  'keywordtool-io':['tzt-search','tzt-globe','tzt-chat','tzt-chart'],
+  seranking:['tzt-trending','tzt-eye','tzt-search','tzt-link'],
+  seoprofiler:['tzt-search','tzt-trending','tzt-gauge','tzt-link'],
+  seobility:['tzt-search','tzt-filetext','tzt-trending','tzt-link'],
+
   'article-builder':['tzt-layout','tzt-text','tzt-search','tzt-check'],
   'texta-ai':['tzt-pen','tzt-search','tzt-link','tzt-chart'],
   'gamma-ai':['tzt-layout','tzt-palette','tzt-layers','tzt-download'],
