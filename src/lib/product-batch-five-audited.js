@@ -6,7 +6,7 @@ export const batchFiveAuditedDeepDive={
     ],
     [
       "Keyword difficulty and organic competition",
-      "The difficulty and volume figures are third-party estimates. Review top-ranking pages, search-result features and your own site's authority before deciding whether a topic is realistic."
+      "The difficulty and volume figures are external estimates. Review top-ranking pages, search-result features and your own site's authority before deciding whether a topic is realistic."
     ],
     [
       "Domain overview and competing pages",
@@ -18,7 +18,7 @@ export const batchFiveAuditedDeepDive={
     ],
     [
       "Backlinks and rank tracking",
-      "Link estimates show only part of a domain's profile. Confirm the available tracking locations, keyword quotas and backlink reports in the specific group-buy account."
+      "Link estimates show only part of a domain's profile. Confirm the available tracking locations, keyword quotas and backlink reports in the specific group buy account."
     ]
   ],
   "neuronwriter": [
@@ -62,7 +62,7 @@ export const batchFiveAuditedDeepDive={
     ],
     [
       "SiteProfiler domain snapshot",
-      "Use domain and link metrics as comparison indicators. Keep the Mangools app names distinct and verify which modules the group-buy account provides."
+      "Use domain and link metrics as comparison indicators. Keep the Mangools app names distinct and verify which modules the group buy account provides."
     ]
   ],
   "seoptimer": [
@@ -172,7 +172,7 @@ export const batchFiveAuditedDeepDive={
     ],
     [
       "Reports, projects and account credits",
-      "Project limits, user seats, rank-check cadence and exports may vary. Confirm features in this specific third-party access arrangement."
+      "Project limits, user seats, rank-check cadence and exports may vary. Confirm features in this specific shared access arrangement."
     ]
   ],
   "seobility": [
@@ -190,7 +190,7 @@ export const batchFiveAuditedDeepDive={
     ],
     [
       "Backlink analysis and context",
-      "Analyze referring domains, visible link placement and topical relevance. Third-party link counts are estimates with varying index coverage."
+      "Analyze referring domains, visible link placement and topical relevance. external link counts are estimates with varying index coverage."
     ],
     [
       "Technical fixes and monitoring",
