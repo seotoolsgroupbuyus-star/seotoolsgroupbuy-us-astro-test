@@ -261,10 +261,9 @@
 #tzt-page #tzt-hero .tzt-card-product--logo img{filter:drop-shadow(0 6px 12px rgba(6,110,53,.11))}
 @media(prefers-reduced-motion:reduce){#tzt-page #tzt-hero .pc.tzt-hero-card{transition:none!important;transform:none!important}}
 
-/* QuillBot logo presentation: natural aspect ratio and a clean, uncluttered stage. */
-#tzt-page #tzt-hero .pc.tzt-hero-card{padding:clamp(21px,2.6vw,29px)}
-#tzt-page #tzt-hero .tzt-card-product.tzt-card-product--logo{display:flex;align-items:center;justify-content:center;width:100%;height:188px;min-height:0;padding:22px 24px;border:1px solid #e1ebe4;border-radius:17px;background:#fff;box-shadow:inset 0 0 0 1px #f8faf8}
-#tzt-page #tzt-hero .tzt-card-product.tzt-card-product--logo img{display:block;width:100%;max-width:292px;height:100%;max-height:144px;min-width:0;min-height:0;flex:0 1 auto;object-fit:contain;object-position:center;margin:auto;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;filter:none}
-#tzt-page #tzt-hero .tzt-card-divider{margin-top:21px;margin-bottom:20px}
-@media(max-width:980px){#tzt-page #tzt-hero .tzt-card-product.tzt-card-product--logo{height:165px;padding:18px 20px}#tzt-page #tzt-hero .tzt-card-product.tzt-card-product--logo img{height:100%;max-height:128px;max-width:250px;width:100%;flex:0 1 auto}}
-@media(max-width:520px){#tzt-page #tzt-hero .tzt-card-product.tzt-card-product--logo{height:150px;padding:16px}#tzt-page #tzt-hero .tzt-card-product.tzt-card-product--logo img{width:100%;height:100%;max-height:116px;max-width:245px;flex:0 1 auto}}
+/* Compact logo area: keep the image visible without making the card taller. */
+#tzt-page #tzt-hero .pc.tzt-hero-card{padding:clamp(19px,2.4vw,25px)}
+#tzt-page #tzt-hero .tzt-card-product.tzt-card-product--logo{display:flex;align-items:center;justify-content:center;width:100%;height:auto;min-height:0;padding:3px 4px;border:0;border-radius:0;background:transparent;box-shadow:none}
+#tzt-page #tzt-hero .tzt-card-product.tzt-card-product--logo img{display:block;width:auto;max-width:100%;height:auto;max-height:96px;min-width:0;min-height:0;flex:0 1 auto;object-fit:contain;object-position:center;margin:auto;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;filter:none}
+#tzt-page #tzt-hero .tzt-card-divider{margin-top:13px;margin-bottom:15px}
+@media(max-width:520px){#tzt-page #tzt-hero .tzt-card-product.tzt-card-product--logo{height:auto;padding:2px}#tzt-page #tzt-hero .tzt-card-product.tzt-card-product--logo img{width:auto;height:auto;max-width:100%;max-height:82px;flex:0 1 auto}}
