@@ -1,4 +1,10 @@
 export const featureIconSets={
+  'jasper-ai':['tzt-target','tzt-mail','tzt-filetext','tzt-users'],
+  'rytr-me':['tzt-chat','tzt-mail','tzt-card','tzt-type'],
+  wordhero:['tzt-filetext','tzt-chat','tzt-mail','tzt-card'],
+  'article-forge':['tzt-filetext','tzt-layout','tzt-check','tzt-download'],
+  writerzen:['tzt-search','tzt-layers','tzt-list','tzt-gauge'],
+
   prowritingaid:['tzt-check','tzt-text','tzt-book','tzt-layout'],
   peppertype:['tzt-type','tzt-chat','tzt-mail','tzt-list'],
   closerscopy:['tzt-target','tzt-layout','tzt-mail','tzt-chart'],
@@ -21,11 +27,7 @@ export const featureIconSets={
   kwfinder:['tzt-search','tzt-target','tzt-gauge','tzt-chart'],
   moz:['tzt-search','tzt-gauge','tzt-link','tzt-trending'],
   quillbot:['tzt-refresh','tzt-check','tzt-text','tzt-book','tzt-wand','tzt-globe'],
-  'jasper-ai':['tzt-pen','tzt-chat','tzt-mail','tzt-target'],
-  'rytr-me':['tzt-pen','tzt-mail','tzt-filetext','tzt-sparkles'],
-  wordhero:['tzt-filetext','tzt-chat','tzt-mail','tzt-target'],
-  'article-forge':['tzt-filetext','tzt-wand','tzt-search','tzt-check'],
-  writerzen:['tzt-search','tzt-layers','tzt-list','tzt-pen']
+
 };
 const rules=[
   [/grammar|punctuation|proofread|spelling|correction/, 'tzt-check'],
