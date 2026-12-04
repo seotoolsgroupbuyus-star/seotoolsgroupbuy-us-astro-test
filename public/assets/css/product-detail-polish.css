@@ -129,3 +129,32 @@
  .stgb-product-detail .stgb-product-detail__content-html h3{margin-top:1.35em}
  .stgb-product-detail .stgb-product-detail__content-html :is(ul,ol){padding-left:1.25em}
 }
+
+/* Content-area width and edge spacing refinement, scoped below the hero. */
+@media(min-width:992px){
+ .stgb-product-detail .stgb-product-detail__body > .stgb-container{
+   width:calc(100% - 48px);
+   max-width:1420px;
+   margin-inline:auto;
+ }
+ .stgb-product-detail .stgb-product-detail__layout{
+   width:100%;max-width:none;
+   column-gap:clamp(20px,2vw,30px);
+ }
+ .stgb-product-detail .stgb-product-detail__main{min-width:0}
+ .stgb-product-detail .stgb-rich-shell__inner{
+   padding:clamp(18px,2vw,27px);
+ }
+}
+@media(min-width:768px) and (max-width:991px){
+ .stgb-product-detail .stgb-product-detail__body > .stgb-container{
+   width:calc(100% - 36px);max-width:none;margin-inline:auto;
+ }
+ .stgb-product-detail .stgb-rich-shell__inner{padding:20px}
+}
+@media(max-width:767px){
+ .stgb-product-detail .stgb-product-detail__body > .stgb-container{
+   width:calc(100% - 24px);max-width:none;margin-inline:auto;
+ }
+ .stgb-product-detail .stgb-rich-shell__inner{padding:17px 14px}
+}
