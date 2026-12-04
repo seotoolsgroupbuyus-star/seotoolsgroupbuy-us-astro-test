@@ -68,7 +68,7 @@ export const batchFourAuditedDeepDive={
     ],
     [
       "Group access, privacy and account differences",
-      "A shared third-party login is not an official personal ChatGPT subscription. Confirm which model and tool features are offered, how chat history is handled and whether the arrangement respects the provider's terms. Avoid confidential content in unverified shared accounts."
+      "A shared external login is not an official personal ChatGPT subscription. Confirm which model and tool features are offered, how chat history is handled and whether the arrangement respects the provider's terms. Avoid confidential content in unverified shared accounts."
     ]
   ],
   "serpstat": [
@@ -122,7 +122,7 @@ export const batchFourAuditedDeepDive={
     ],
     [
       "Competitor link-profile mapping",
-      "Compare referring domains, topical neighborhoods and link acquisition patterns across similar websites. Treat third-party link counts as estimates and verify important opportunities."
+      "Compare referring domains, topical neighborhoods and link acquisition patterns across similar websites. Treat external link counts as estimates and verify important opportunities."
     ]
   ],
   "similarweb": [
