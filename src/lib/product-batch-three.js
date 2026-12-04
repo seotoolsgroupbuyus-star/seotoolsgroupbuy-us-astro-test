@@ -1,5 +1,3 @@
-// Batch 3 profiles and unique product guidance derived from archived page topic coverage.
-// No competitor commercial claims are reused.
 export const batchThreeProfiles = {
   "prowritingaid": {
     "name": "ProWritingAid",
