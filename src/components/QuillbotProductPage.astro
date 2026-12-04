@@ -1,5 +1,7 @@
 ---
 import QuillbotProductHero from './QuillbotProductHero.astro';
+import ProductIconSprite from './ProductIconSprite.astro';
+import {productAudienceIcon} from '../lib/product-card-icons.js';
 import '../styles/quillbot-product-page.css';
 import '../styles/quillbot-home-style.css';
 import RelatedProducts from './RelatedProducts.astro';
@@ -16,11 +18,11 @@ const navigation=[
   ['qb-faq','FAQs'],['qb-related','Related tools']
 ];
 const features=[
-  {icon:'tzt-key',name:'Paraphrasing',copy:'Explore alternative sentence structures and wording while reviewing the meaning of the original text.'},
+  {icon:'tzt-refresh',name:'Paraphrasing',copy:'Explore alternative sentence structures and wording while reviewing the meaning of the original text.'},
   {icon:'tzt-check',name:'Grammar checking',copy:'Review punctuation, spelling and grammatical suggestions before finalising a draft.'},
-  {icon:'tzt-card',name:'Summarising',copy:'Turn lengthy passages into shorter notes to identify key points and plan further writing.'},
-  {icon:'tzt-mail',name:'Citation support',copy:'Organise references using the citation tools available in the account interface.'},
-  {icon:'tzt-zap',name:'Writing modes',copy:'Choose a rewriting style that better suits the tone, clarity or flow of a passage.'},
+  {icon:'tzt-text',name:'Summarising',copy:'Turn lengthy passages into shorter notes to identify key points and plan further writing.'},
+  {icon:'tzt-book',name:'Citation support',copy:'Organise references using the citation tools available in the account interface.'},
+  {icon:'tzt-wand',name:'Writing modes',copy:'Choose a rewriting style that better suits the tone, clarity or flow of a passage.'},
   {icon:'tzt-globe',name:'Translation and editing',copy:'Explore multilingual and revision workflows where the active plan supports them.'}
 ];
 const inclusions=[
@@ -73,16 +75,7 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
 ---
 <article class="stgb-product-detail qb-page">
   <QuillbotProductHero entry={entry} price={price} oldPrice={oldPrice} buy={buy} category={category}/>
-  <svg class="qb-icons" width="0" height="0" aria-hidden="true" focusable="false">
-    <symbol id="tzt-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9s-1.4 6.4-3.9 9c-2.5-2.6-3.9-5.7-3.9-9s1.4-6.4 3.9-9z"/></symbol>
-    <symbol id="tzt-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></symbol>
-    <symbol id="tzt-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></symbol>
-    <symbol id="tzt-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
-    <symbol id="tzt-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"><path d="M21 12a8 8 0 01-8 8H4l2.3-2.9A8 8 0 1121 12z"/></symbol>
-    <symbol id="tzt-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="14" r="4"/><path d="M11 11l8-8m-4 1l3 3m-6 0l3 3"/></symbol>
-    <symbol id="tzt-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
-    <symbol id="tzt-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"><path d="M6 9l6 6 6-6"/></symbol>
-  </svg>
+  <ProductIconSprite/>
   <nav class="qb-jump" aria-label="On this product page">
     <div class="stgb-container qb-jump__inner">
       <span class="qb-jump__label">Explore QuillBot</span>
@@ -115,7 +108,7 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
     </section>
     <section id="qb-audience" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">Made for your workflow</span><h2>Who can benefit from QuillBot?</h2></div>
-      <div class="qb-home-audience-grid">{audiences.map((f,i)=><article class="qb-home-audience-card"><div class="qb-home-audience-content"><span class="qb-home-symbol"><svg aria-hidden="true"><use href={["#tzt-mail","#tzt-card","#tzt-chat","#tzt-key"][i]}/></svg></span><h3>{f.name}</h3><p>{f.copy}</p></div><span class="qb-home-audience-decoration" aria-hidden="true"><svg><use href={["#tzt-mail","#tzt-card","#tzt-chat","#tzt-key"][i]}/></svg></span></article>)}</div>
+      <div class="qb-home-audience-grid">{audiences.map((f,i)=><article class="qb-home-audience-card"><div class="qb-home-audience-content"><span class="qb-home-symbol"><svg aria-hidden="true"><use href={'#'+productAudienceIcon(f.name,i)}/></svg></span><h3>{f.name}</h3><p>{f.copy}</p></div><span class="qb-home-audience-decoration" aria-hidden="true"><svg><use href={'#'+productAudienceIcon(f.name,i)}/></svg></span></article>)}</div>
     </section>
     <section id="qb-workflow" class="qb-section qb-section--split">
       <div class="qb-section__heading"><span class="qb-kicker">Practical walkthrough</span><h2>How to use QuillBot effectively</h2><p>Use the suggestions to improve your writing without losing control of your meaning.</p><div class="qb-tip"><strong>Writing tip</strong><p>Start with a short passage and check its meaning before revising an entire document.</p></div></div>
