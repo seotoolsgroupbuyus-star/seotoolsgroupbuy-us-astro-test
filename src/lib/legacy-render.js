@@ -62,7 +62,14 @@ export function layoutReviewScreenshots(html) {
     result+='</div>';
     cursor=end;i=j;
   }
-  return result+src.slice(cursor);
+  // The imported review carousel was flattened into static HTML. Remove only
+  // its orphaned control labels immediately around a generated screenshot gallery.
+  let rendered=result+src.slice(cursor);
+  rendered=rendered.replace(/<p>\s*Prev\s*Next\s*<\/p>(\s*<div class="stgb-review-gallery">)/gi,'$1');
+  rendered=rendered.replace(/(<\/div>\s*<p>\s*Join our WhatsApp group for daily updates and fast support\.\s*<\/p>)\s*<p>\s*Review\s*<\/p>\s*<p>\s*Close\s*<\/p>/gi,'$1');
+  rendered=rendered.replace(/(<\/div>)\s*<p>\s*(Join our WhatsApp group for daily updates and fast support\.)\s*<\/p>(?=\s*<h[1-6]\b)/gi,
+    '$1<div class="stgb-review-gallery__footer"><span>$2</span></div>');
+  return rendered;
 }
 
 /** Convert existing short-description list items into Ahrefs-style hero rows.
