@@ -175,28 +175,6 @@ export const batchFiveAuditedDeepDive={
       "Project limits, user seats, rank-check cadence and exports may vary. Confirm features in this specific third-party access arrangement."
     ]
   ],
-  "seoprofiler": [
-    [
-      "Keyword and competitor research",
-      "Review search terms in the context of an actual audience and the pages competing for them. Compare difficulty estimates with the visible results."
-    ],
-    [
-      "Campaign rank monitoring",
-      "If supported, monitor defined queries and locations consistently. Confirm that ranking reports are current and not merely old account screenshots."
-    ],
-    [
-      "Website audit and technical checks",
-      "Validate crawl findings, metadata warnings and page-health suggestions against the live site. Fix impactful accessibility and indexing issues first."
-    ],
-    [
-      "Backlink intelligence and reporting",
-      "Inspect relevant source pages and anchor context rather than focusing only on counts. Check whether client report exports and project options are actually available."
-    ],
-    [
-      "Verifying product availability",
-      "SEOprofiler has appeared in older archived listings. Do not assume the same service, data freshness or functionality is available today; request confirmation of the current interface."
-    ]
-  ],
   "seobility": [
     [
       "Website crawler and internal linking",
@@ -217,6 +195,28 @@ export const batchFiveAuditedDeepDive={
     [
       "Technical fixes and monitoring",
       "Create a prioritized checklist, re-crawl after changes and compare the result with Search Console and actual site experience where available."
+    ]
+  ],
+  "seositecheckup": [
+    [
+      "Reviewing titles and page structure",
+      "Check title tags, headings and the visible topic of the page together. An overly generic title or duplicate heading can be improved, but irrelevant keyword additions are not a useful fix."
+    ],
+    [
+      "Technical errors and crawl access",
+      "Confirm broken internal URLs, redirect chains, canonical targets and indexing restrictions on the live website before changing its configuration."
+    ],
+    [
+      "Mobile usability and performance",
+      "Review important pages on smaller screens and check independently measured loading and layout behavior. One automated grade may not describe real visitors' experience."
+    ],
+    [
+      "Issue reports and work priorities",
+      "Convert findings into tasks with URL, severity, proposed fix and verification instructions. Avoid delivering a list of scores without context."
+    ],
+    [
+      "Audit limits and shared account access",
+      "Check how many websites or page checks the offered account permits, whether reports can be exported and who can see saved project history."
     ]
   ]
 };
