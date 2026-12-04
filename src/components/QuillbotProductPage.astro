@@ -76,7 +76,7 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
     <div class="stgb-container qb-jump__inner">
       <span class="qb-jump__label">Explore QuillBot</span>
       <div class="qb-jump__links">{navigation.map(([anchor,label])=><a href={'#'+anchor}>{label}</a>)}</div>
-      {buy&&<a href={buy} class="qb-jump__buy" rel="noopener noreferrer" target="_blank">Order Now</a>}
+      
     </div>
   </nav>
   <div class="stgb-container qb-page__body">
