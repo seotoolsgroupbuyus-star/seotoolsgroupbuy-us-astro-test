@@ -67,6 +67,14 @@ body {
 .animate-fadeIn { animation: stgb-fadeIn .5s ease-out forwards; }
 
 .stgb-reveal { opacity: 0; transform: translateY(30px); transition: opacity .8s, transform .8s; }
+/* Homepage sections must never wait for an intersection event to become readable. */
+body.home .stgb-reveal, body.home .stgb-reveal-item,
+body.home .hm-reveal-pending, body.home .hm-reveal-visible {
+  opacity:1!important; visibility:visible!important;
+  transform:none!important; transition:none!important;
+  animation:none!important;
+}
+
 .stgb-reveal.is-visible { opacity: 1; transform: translateY(0); }
 .stgb-reveal-item { opacity: 0; transform: translateY(20px); transition: opacity .6s var(--delay,0ms), transform .6s var(--delay,0ms); }
 .stgb-reveal.is-visible .stgb-reveal-item { opacity: 1; transform: translateY(0); }
