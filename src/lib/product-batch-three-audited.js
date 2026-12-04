@@ -20,7 +20,7 @@ export const batchThreeAuditedDeepDive = {
   "peppertype": [
     [
       "Short-form marketing templates",
-      "Peppertype reference pages emphasize short marketing formats such as product angles, social captions and email ideas. Build a clear brief with the customer, the product facts and the intended action before generating text. Keep copy specific to the offer instead of repeating generic promotional phrases."
+      "Peppertype's writing workflows emphasize short marketing formats such as product angles, social captions and email ideas. Build a clear brief with the customer, the product facts and the intended action before generating text. Keep copy specific to the offer instead of repeating generic promotional phrases."
     ],
     [
       "Social media campaigns",
@@ -32,7 +32,7 @@ export const batchThreeAuditedDeepDive = {
     ],
     [
       "Current product availability and limits",
-      "Peppertype has appeared under different product and business arrangements over time. Archived competitor pages do not establish which version or feature set is available today. Confirm the actual access method, generation allowance and included templates with the seller before paying."
+      "Peppertype has appeared under different product and business arrangements over time. Past product descriptions do not establish which version or feature set is available today. Confirm the actual access method, generation allowance and included templates with the seller before paying."
     ]
   ],
   "closerscopy": [
@@ -42,7 +42,7 @@ export const batchThreeAuditedDeepDive = {
     ],
     [
       "Copywriting frameworks and templates",
-      "ClosersCopy reference pages emphasize a library of persuasive copywriting frameworks. A framework may help organize the problem, benefit, proof and call to action, but it does not supply verified customer evidence. Replace invented proof points with substantiated product details."
+      "ClosersCopy is associated with a library of persuasive copywriting frameworks. A framework may help organize the problem, benefit, proof and call to action, but it does not supply verified customer evidence. Replace invented proof points with substantiated product details."
     ],
     [
       "Landing pages and funnel messages",
@@ -50,7 +50,7 @@ export const batchThreeAuditedDeepDive = {
     ],
     [
       "SEO support and subscription differences",
-      "Some reference listings mention SEO-oriented writing utilities. Do not imply that those tools guarantee rankings or are all available in group access. Check content settings, account restrictions, saved projects and the current model limits before using the product for a large campaign."
+      "SEO-oriented writing utilities may be offered, depending on the account. Do not imply that those tools guarantee rankings or are all available in group access. Check content settings, account restrictions, saved projects and the current model limits before using the product for a large campaign."
     ]
   ],
   "wordtune": [
@@ -92,7 +92,7 @@ export const batchThreeAuditedDeepDive = {
   "quetext": [
     [
       "DeepSearch and similarity matches",
-      "Quetext reference pages highlight DeepSearch-style similarity detection. A flagged passage points to wording that may overlap with another source; it is not by itself a finding of misconduct. Compare the original sources, the context of the overlap and any existing attribution."
+      "Quetext is known for DeepSearch-style similarity detection. A flagged passage points to wording that may overlap with another source; it is not by itself a finding of misconduct. Compare the original sources, the context of the overlap and any existing attribution."
     ],
     [
       "Source exclusion and citations",
@@ -150,7 +150,7 @@ export const batchThreeAuditedDeepDive = {
     ],
     [
       "SEO-oriented content production",
-      "Reference listings mention SEO-related writing functions. Keyword suggestions can help guide topic coverage, but they cannot replace search intent analysis or guarantee rankings. Avoid publishing near-duplicate pages created solely by swapping terms."
+      "The product has been described as providing SEO-related writing functions. Keyword suggestions can help guide topic coverage, but they cannot replace search intent analysis or guarantee rankings. Avoid publishing near-duplicate pages created solely by swapping terms."
     ],
     [
       "Marketing and ecommerce templates",
@@ -176,7 +176,7 @@ export const batchThreeAuditedDeepDive = {
     ],
     [
       "Checking current SmartCopy availability",
-      "Archived pages may describe SmartCopy differently from its current offering. Verify the live feature set, billing arrangements and actual login method before treating any named template or automation feature as included in a third-party group-buy account."
+      "Older descriptions may describe SmartCopy differently from its current offering. Verify the live feature set, billing arrangements and actual login method before treating any named template or automation feature as included in a third-party group-buy account."
     ]
   ]
 };
@@ -189,7 +189,7 @@ export const batchThreeAuditedFaqAnswers = {
   ],
   "peppertype": [
     "Its archived workflows emphasize short marketing copy, including captions and headline ideas. Confirm whether these formats remain available in the offered account.",
-    "The reference pages include email-oriented writing templates. Use them for draft subject lines and campaign messages, then check the actual included tools and generation limits.",
+    "Product descriptions include email-oriented writing templates. Use them for draft subject lines and campaign messages, then check the actual included tools and generation limits.",
     "No assumption is safe. The product has had changes over time; check present-day access and supported templates before you place an order."
   ],
   "closerscopy": [
