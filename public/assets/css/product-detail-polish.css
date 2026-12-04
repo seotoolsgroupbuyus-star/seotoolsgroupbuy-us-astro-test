@@ -41,3 +41,40 @@
  .stgb-product-detail .stgb-product-detail__content-html :is(th,td){padding:9px 10px}
  .stgb-product-detail .stgb-rich-shell{box-shadow:none}
 }
+
+/* Sticky desktop purchase card: keep the existing price and CTA visible while
+   scrolling the product description. Restrict overrides to product detail pages. */
+@media (min-width: 992px) {
+ .stgb-product-detail .stgb-product-detail__body,
+ .stgb-product-detail .stgb-product-detail__body > .stgb-container,
+ .stgb-product-detail .stgb-product-detail__layout,
+ .stgb-product-detail .stgb-product-detail__aside {
+   overflow: visible !important;
+ }
+ .stgb-product-detail .stgb-product-detail__layout {
+   align-items: stretch;
+ }
+ .stgb-product-detail .stgb-product-detail__aside {
+   align-self: stretch;
+   height: auto;
+   min-height: 100%;
+ }
+ .stgb-product-detail .stgb-product-detail__sidebar {
+   position: -webkit-sticky !important;
+   position: sticky !important;
+   top: 24px;
+   align-self: start;
+   height: fit-content;
+   max-height: calc(100vh - 48px);
+   overflow-y: auto;
+   overscroll-behavior: contain;
+   z-index: 2;
+ }
+}
+@media (max-width: 991px) {
+ .stgb-product-detail .stgb-product-detail__sidebar {
+   position: static !important;
+   max-height: none;
+   overflow: visible;
+ }
+}
