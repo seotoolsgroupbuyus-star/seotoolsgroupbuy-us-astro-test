@@ -1,0 +1,64 @@
+// Semantic icons for the approved product-card layout.
+// Each product has distinct feature visuals; cards never rely on an index-only generic icon.
+export const featureIconSets={
+  grammarly:['tzt-check','tzt-text','tzt-chat','tzt-pen'],
+  wordai:['tzt-refresh','tzt-layers','tzt-filetext','tzt-shield'],
+  writesonic:['tzt-filetext','tzt-target','tzt-search','tzt-eye'],
+  copyai:['tzt-card','tzt-mail','tzt-target','tzt-chat'],
+  frase:['tzt-search','tzt-list','tzt-gauge','tzt-pen'],
+  'surfer-seo':['tzt-chart','tzt-search','tzt-layout','tzt-eye'],
+  canva:['tzt-layout','tzt-image','tzt-wand','tzt-resize'],
+  freepik:['tzt-pen','tzt-image','tzt-layers','tzt-sparkles'],
+  kwfinder:['tzt-search','tzt-target','tzt-gauge','tzt-chart'],
+  moz:['tzt-search','tzt-gauge','tzt-link','tzt-trending'],
+  quillbot:['tzt-refresh','tzt-check','tzt-text','tzt-book','tzt-wand','tzt-globe'],
+  'jasper-ai':['tzt-pen','tzt-chat','tzt-mail','tzt-target'],
+  'rytr-me':['tzt-pen','tzt-mail','tzt-filetext','tzt-sparkles'],
+  wordhero:['tzt-filetext','tzt-chat','tzt-mail','tzt-target'],
+  'article-forge':['tzt-filetext','tzt-wand','tzt-search','tzt-check'],
+  writerzen:['tzt-search','tzt-layers','tzt-list','tzt-pen']
+};
+const rules=[
+  [/grammar|punctuation|proofread|spelling|correction/, 'tzt-check'],
+  [/sentence rewrit|paraphras|rewrite|rephras/, 'tzt-refresh'],
+  [/paragraph|article|draft|blog|document/, 'tzt-filetext'],
+  [/tone|communicat|caption|social|chat/, 'tzt-chat'],
+  [/email|newsletter|outreach/, 'tzt-mail'],
+  [/design template|layout|slide|presentation/, 'tzt-layout'],
+  [/image|photo|illustration|visual|asset/, 'tzt-image'],
+  [/vector|graphic|draw/, 'tzt-pen'],
+  [/resize|format/, 'tzt-resize'],
+  [/background|remove|edit|enhanc/, 'tzt-wand'],
+  [/keyword|query|discover|research/, 'tzt-search'],
+  [/backlink|link profile|link research/, 'tzt-link'],
+  [/rank|track|trend|monitor/, 'tzt-trending'],
+  [/search volume|difficulty|competition|score/, 'tzt-gauge'],
+  [/analytics|report|performance|data/, 'tzt-chart'],
+  [/cluster|organis|group|category/, 'tzt-layers'],
+  [/outline|structure|brief|list/, 'tzt-list'],
+  [/seo|optimis|optimiz/, 'tzt-target'],
+  [/citation|source|reference|reading/, 'tzt-book'],
+  [/plagiarism|originality|privacy|secure/, 'tzt-shield'],
+  [/language|translation|global/, 'tzt-globe'],
+  [/content|copy|writing|text/, 'tzt-type']
+];
+const safeFallback=['tzt-pen','tzt-filetext','tzt-target','tzt-search','tzt-chart','tzt-layers','tzt-type','tzt-sparkles'];
+export function productCardIcon(slug,heading,index=0,used=[]){
+  const set=featureIconSets[slug]||[];
+  const exact=set[index];
+  if(exact&&!used.includes(exact))return exact;
+  const title=String(heading||'').toLowerCase();
+  const match=rules.find(([pattern,icon])=>pattern.test(title)&&!used.includes(icon));
+  if(match)return match[1];
+  return [...set,...safeFallback].find(icon=>!used.includes(icon))||'tzt-filetext';
+}
+export function productAudienceIcon(heading,index=0){
+  const s=String(heading||'').toLowerCase();
+  if(/student|learner|education/.test(s))return 'tzt-graduation';
+  if(/writer|author|editor|blogger|copywriter/.test(s))return 'tzt-pen';
+  if(/designer|creative|artist/.test(s))return 'tzt-palette';
+  if(/marketer|advertiser|agency|seo/.test(s))return 'tzt-target';
+  if(/research|analyst/.test(s))return 'tzt-search';
+  if(/business|founder|professional|freelancer/.test(s))return 'tzt-briefcase';
+  return ['tzt-users','tzt-briefcase','tzt-book','tzt-graduation'][index%4];
+}
