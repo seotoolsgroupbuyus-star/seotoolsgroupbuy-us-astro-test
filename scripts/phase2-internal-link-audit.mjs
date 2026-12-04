@@ -96,4 +96,6 @@ fs.mkdirSync(reportDir,{recursive:true});
 const output=path.join(reportDir,'phase2-step4-internal-link-graph.json');
 fs.writeFileSync(output,JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({output,scope:result.scope,summary:result.summary},null,2));
+console.log('BROKEN_LOCAL_ROUTES',JSON.stringify(result.possibleBrokenLocalRoutes.slice(0,30)));
+console.log('MISSING_RENDERED_PAGES',JSON.stringify(result.missingRenderedPages.slice(0,10)));
 if(data.some(x=>!x.rendered))process.exitCode=1;
