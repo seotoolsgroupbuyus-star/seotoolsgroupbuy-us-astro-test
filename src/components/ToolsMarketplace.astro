@@ -33,6 +33,23 @@ const tab=p=>{
 };
 const formatPrice=p=>String(p.salePrice||p.price||'').replace(/^\$/,'');
 ---
+
+<style is:global>
+  /* Shop category tabs: accessible contrast for the selected blue pill. */
+  .stgb-tools-list-page .stgb-tools-list-tabs .stgb-tools-list-tab.is-active,
+  .stgb-tools-list-page .stgb-tools-list-tabs .stgb-tools-list-tab.is-active:link,
+  .stgb-tools-list-page .stgb-tools-list-tabs .stgb-tools-list-tab.is-active:visited,
+  .stgb-tools-list-page .stgb-tools-list-tabs .stgb-tools-list-tab.is-active:hover,
+  .stgb-tools-list-page .stgb-tools-list-tabs .stgb-tools-list-tab.is-active:focus {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    text-shadow: none !important;
+  }
+  .stgb-tools-list-page .stgb-tools-list-tabs .stgb-tools-list-tab:focus-visible {
+    outline: 3px solid #0e9f6e;
+    outline-offset: 3px;
+  }
+</style>
 <div class="stgb-tools-list-page" data-static-marketplace>
  <div class="stgb-container stgb-tools-list-page__inner">
   <div class="stgb-tools-list-hero stgb-reveal"><div class="stgb-tools-list-hero__text"><p class="stgb-tools-list-hero__eyebrow">{labels.tools_eyebrow}</p><h1 class="stgb-tools-list-hero__title">{labels.tools_title}</h1><p class="stgb-tools-list-hero__desc">{labels.tools_desc}</p></div><div class="stgb-tools-list-stats"><div><strong>{labels.tools_stat1_value}</strong><span>{labels.tools_stat1_label}</span></div><div><strong>{labels.tools_stat2_value}</strong><span>{labels.tools_stat2_label}</span></div><div><strong>{labels.tools_stat3_value}</strong><span>{labels.tools_stat3_label}</span></div></div></div>
