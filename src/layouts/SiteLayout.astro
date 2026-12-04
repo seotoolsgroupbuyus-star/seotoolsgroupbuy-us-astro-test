@@ -1,6 +1,9 @@
 ---
 const {title='SEO Tools Group Buy',description='Affordable access to premium digital marketing tools',canonical='/',image='',type='page',structuredData=[]}=Astro.props;
-const scripts=['theme.js','chatbox.js','faq-accordion.js','scroll-reveal.js','pricing-flip.js','home-pricing-layout.js','home-guide-approved.js','blog-archive.js','static-marketplace.js','home-catalog.js','product-detail.js','ahrefs-landing.js','semrush-landing.js'];
+// Homepage loads only scripts that actually have DOM targets. Other routes keep their existing set.
+const sharedScripts=['theme.js','chatbox.js','faq-accordion.js','scroll-reveal.js','pricing-flip.js','home-pricing-layout.js','home-guide-approved.js','blog-archive.js','static-marketplace.js','home-catalog.js','product-detail.js','ahrefs-landing.js','semrush-landing.js'];
+const homeScripts=new Set(['theme.js','chatbox.js','faq-accordion.js','home-guide-approved.js','home-catalog.js']);
+const scripts=type==='home'?sharedScripts.filter(script=>homeScripts.has(script)):sharedScripts;
 import originalSeo from '../../migration/seo-xml-baseline.json';
 import siteSettings from '../../content/site.json';
 import ExactHomeHeader from '../components/ExactHomeHeader.astro';
