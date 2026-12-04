@@ -27,7 +27,7 @@ export const batchFourProfiles={
     "name": "Texta AI",
     "tagline": "Research content and AI search visibility with care.",
     "usage": "AI writing and visibility research",
-    "description": "Texta AI has been described both as a content-writing platform and in newer reference pages as an AI visibility research product. Confirm the exact product and available modules before buying.",
+    "description": "Texta AI has been described both as a content-writing platform and in newer product materials as an AI visibility research product. Confirm the exact product and available modules before buying.",
     "features": [
       [
         "Content drafting",
