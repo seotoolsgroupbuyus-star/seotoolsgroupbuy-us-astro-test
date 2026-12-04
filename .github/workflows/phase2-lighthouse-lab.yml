@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - 'src/**'
       - scripts/phase2-lighthouse-lab.mjs
       - .github/workflows/phase2-lighthouse-lab.yml
 permissions:
