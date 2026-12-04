@@ -11,6 +11,7 @@ import {batchOneEditorial,batchOneIncluded} from '../lib/product-batch-one-edito
 import {batchOneDeepDive} from '../lib/product-batch-one-deep.js';
 import {batchTwoProfiles,batchTwoEditorial,batchTwoIncluded,batchTwoDeepDive} from '../lib/product-batch-two.js';
 import {batchFourProfiles,batchFourEditorial,batchFourIncluded,batchFourDeepDive} from '../lib/product-batch-four.js';
+import {batchFourAuditedDeepDive} from '../lib/product-batch-four-audited.js';
 import {batchThreeProfiles,batchThreeEditorial,batchThreeIncluded,batchThreeDeepDive} from '../lib/product-batch-three.js';
 import {batchThreeAuditedDeepDive,batchThreeAuditedFaqAnswers,batchThreeAuditedAudienceCopy,batchThreeAuditedWorkflowCopy,batchThreeAuditedInsights} from '../lib/product-batch-three-audited.js';
 import {formatProductPrice} from '../lib/catalog.js';
@@ -27,7 +28,7 @@ const editorial=auditedGuide?{
   workflow:baseEditorial.workflow.map(([heading,copy],i)=>[heading,batchThreeAuditedWorkflowCopy[entry.slug]?.[i]||copy])
 }:baseEditorial;
 const included=batchOneIncluded[entry.slug]||batchTwoIncluded[entry.slug]||batchThreeIncluded[entry.slug]||batchFourIncluded[entry.slug];
-const deepDive=auditedGuide||batchOneDeepDive[entry.slug]||batchTwoDeepDive[entry.slug]||batchThreeDeepDive[entry.slug]||batchFourDeepDive[entry.slug];
+const deepDive=auditedGuide||batchFourAuditedDeepDive[entry.slug]||batchOneDeepDive[entry.slug]||batchTwoDeepDive[entry.slug]||batchThreeDeepDive[entry.slug]||batchFourDeepDive[entry.slug];
 if(!profile||!editorial)throw new Error('Product-specific editorial material is missing');
 const price=formatProductPrice(pricing.current);
 const guideSlugs=['step-by-step-guide-joining-a-group-buy-for-seo-tools','are-group-buy-seo-tools-safe','group-buy-vs-standard-subscriptions-for-seo-tools-which-is-right-for-you'];
