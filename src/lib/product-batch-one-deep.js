@@ -1,0 +1,64 @@
+// Product-specific expanded topics guided by archived tool page subject coverage.
+// Copy is written for this site; no competitor sales conditions are asserted.
+export const batchOneDeepDive={
+'grammarly':[
+['Grammar, punctuation and clarity','Grammarly can help identify grammar mistakes, inconsistent punctuation and sentences that take unnecessary effort to understand. These checks work best as a second editorial pass. Read the surrounding paragraph before accepting a correction, particularly where a sentence contains a name, quotation or specialised terminology.'],
+['Tone detection and style suggestions','An email to a customer and a university assignment need different levels of formality. Tone guidance can draw attention to language that sounds abrupt, vague or too casual. Use those suggestions to evaluate the intended audience rather than forcing every message to sound the same.'],
+['AI assistance and originality checks','Some Grammarly plans offer AI-related writing assistance and plagiarism-related functions. They are not interchangeable with ordinary grammar checks, and availability can differ by subscription. Verify whether the shared access includes those tools. AI-generated suggestions also require independent factual review and proper citation.'],
+['Browser and document workflows','Writing feedback may be offered through browser, desktop or supported document integrations. An individual subscription and a shared access arrangement may not provide identical installation or login methods. Confirm how access works before connecting external applications or uploading private documents.']
+],
+'wordai':[
+['Sentence rewriting and meaning preservation','WordAI is built around producing alternate expressions of an idea at sentence and paragraph level. A useful rewrite should preserve the factual meaning, relationships and intended emphasis of the source. Compare the output with the original instead of checking only whether the wording is different.'],
+['Adjustable creativity and multiple variations','Creativity controls and variation settings can help explore different writing styles. Higher variation can sometimes introduce awkward terms, distort technical explanations or change a claim. Test a short passage first and select the clearest result for your intended reader.'],
+['Bulk rewriting and HTML support','WordAI product materials describe bulk-related workflows and handling text with HTML markup. These can matter for editors working with several articles or structured content. Do not assume bulk jobs, downloads or HTML handling are enabled through a third-party account; ask about the account limits first.'],
+['Integrations and editorial quality checks','API or automation-oriented features may exist in official WordAI products, but shared access may restrict them. Regardless of the workflow, review grammar, source attribution, originality and factual accuracy. Automated rewriting is not a replacement for permission to reuse source material.']
+],
+'writesonic':[
+['Article creation and content planning','Start by identifying the question an article should answer. Use research and planning tools to prepare an outline, then build the first draft section by section. Add examples, citations and experience that automated text cannot verify independently.'],
+['Content optimisation and search intent','SEO-related writing features can help organise related concepts and revise topic coverage. A page still needs to match what the searcher wants. Adding more headings or keywords solely to satisfy a tool does not automatically make a page useful.'],
+['AI search visibility and GEO tools','Writesonic has described products for understanding how brands appear in AI-powered answers. These monitoring capabilities serve a different purpose from creating an article. Check the exact product family, account level and included features before assuming an AI visibility dashboard is part of the group buy.'],
+['Marketing copy and review process','Writing workflows may also support ads, emails and social posts. Provide accurate brand details, review every generated claim and avoid using fabricated statistics or testimonials. For a repeatable workflow, keep an editorial checklist for facts, links, tone and originality.']
+],
+'copyai':[
+['Product descriptions built on real specifications','For an online store, start with material, size, compatibility and benefits that can be verified. Copy.ai can help organise those details into readable product descriptions, but it should not invent measurements, certifications or guarantees.'],
+['Marketing emails and campaign variations','Prepare several subject lines and opening paragraphs for a defined audience. Compare clarity and relevance rather than automatically choosing the most dramatic version. Keep prices, availability and promotional terms consistent with the actual offer.'],
+['Social posts and advertising copy','A caption, ad headline and landing-page paragraph need different lengths and emphasis. Draft content for the specific channel and revise it to reflect the brand’s voice. Claims about results should be supported by real evidence.'],
+['Workflow availability and account limits','Copy.ai offers different capabilities across its product range and account arrangements. Team automation, integrations or advanced workflows may not be included with a shared login. Confirm the available functions and applicable limits before planning production around them.']
+],
+'frase':[
+['SERP research and competitor topic coverage','Frase is used to examine search results and identify questions, ideas and themes relevant to a topic. That research can inform your outline, but it should not lead to copying the wording or structure of competing pages without considering the reader’s needs.'],
+['Creating practical content briefs','A useful brief defines the target audience, search intent, main question, important subtopics and evidence requirements. Writers can use this as a checklist instead of chasing arbitrary word counts. Include examples or data only when they can be supported.'],
+['Question discovery and article refreshes','Questions from search research can reveal missing explanations in an existing article. Group overlapping questions together so the page remains organised. For an update, compare the existing content with the current search landscape before removing sections that still provide value.'],
+['Topic optimisation and AI drafting','Content optimisation helps identify gaps in a draft; AI assistance may help turn a brief into a starting document. Neither replaces human review. Check whether your access includes all relevant writing functions, and avoid forcing repeated keywords into otherwise natural paragraphs.']
+],
+'surfer-seo':[
+['Content Editor recommendations','Surfer SEO content tools can present guidance about related terms, topic coverage and content structure. Treat recommendations as supporting signals. The best draft still answers the searcher’s question clearly, with relevant examples and accurate information.'],
+['Keyword selection and natural coverage','Related words can help cover a topic comprehensively, but they should appear only where they make sense. Avoid repeating a phrase to satisfy a numeric target. Review what competing pages actually explain rather than copying their vocabulary mechanically.'],
+['Competitor analysis and content gaps','Reviewing top search results can help identify missing subtopics and different ways readers approach a query. Turn the findings into an original outline. A competing page’s structure is not proof that every heading belongs on your page.'],
+['Updates, quality checks and realistic expectations','When improving an older page, compare its purpose and existing strengths with newer search results. Check facts, links and readability after editing. A content score may help prioritise changes, but it cannot guarantee rankings or traffic.']
+],
+'canva':[
+['Templates, layouts and editable designs','Canva provides starting layouts for presentations, documents, promotional graphics and social posts. Choose a template that fits the message, then replace placeholder text and images. A consistent hierarchy of headings, supporting text and visual focus is more useful than filling every available space.'],
+['Premium graphics and stock elements','Creative libraries can include photos, icons, illustrations and video elements. Availability and download permissions may depend on the subscription. Before publishing client work, review the applicable asset licence and any attribution or redistribution restrictions.'],
+['Background removal, resizing and brand control','Canva’s advanced design tools may include image cutouts, changes between output formats and saved brand styles. These are plan-dependent. When resizing, check the design manually because text and focal points do not always remain balanced.'],
+['AI design features and team privacy','AI-assisted tools and team-oriented features can support drafts and collaborative projects where available. Shared access is not equivalent to having a private workspace. Confirm file storage, export options and privacy arrangements before working with confidential client assets.']
+],
+'freepik':[
+['Vectors, illustrations and photography','Freepik offers multiple visual formats for design projects. A vector may be ideal for scalable graphics, while photography or raster illustration may suit a website banner. Choose based on the final use, not solely on appearance in the preview.'],
+['Editable formats and software compatibility','Before downloading an asset, check whether your tools can open its file format. Some illustrations are available as editable vector files, while others are supplied as raster graphics. A file that looks correct in a preview might not contain separate editable layers.'],
+['AI tools, downloads and account restrictions','Freepik has expanded beyond stock resources into AI-related creative workflows. Those tools, credit allowances and download entitlements may be tied to particular plans. Confirm what is included in this shared account rather than assuming every premium feature is available.'],
+['Licensing and practical production workflow','For commercial work, check asset rights, required attribution and restrictions on standalone redistribution. Organise approved resources in a project folder, adjust them to suit the brief and keep the source information needed for licensing review.']
+],
+'kwfinder':[
+['Long-tail keyword discovery','KWFinder helps identify more specific search phrases related to a seed keyword. These phrases can reveal focused needs that broad keywords obscure. Compare each idea with the actual page you intend to build so the topic remains relevant.'],
+['Difficulty estimates and search volume','Keyword difficulty and search volume help compare opportunities, but both are estimates and cannot guarantee results. A lower difficulty number is not enough if the search intent does not match your service or article.'],
+['SERP and competitor inspection','Review the kinds of pages already ranking for a query: tutorials, service pages, product listings or comparison articles. This helps determine what a searcher expects. Use competing content to discover useful questions, not as text to duplicate.'],
+['Local research, clustering and follow-up','Where supported, location-related research can reveal changes in keyword demand between markets. Group closely related phrases into sensible topic clusters, publish pages with distinct purposes and revisit the results after indexing.']
+],
+'moz':[
+['Keyword Explorer and topic planning','Moz keyword research can support discovery and prioritisation of search topics. Start with the audience and page purpose, then compare search phrases for relevance and likely intent. A useful topic cluster should make navigation clearer rather than producing several near-duplicate pages.'],
+['Site audits and technical review','Website analysis can help identify issues worth investigating, such as crawlability, redirects or page organisation. Prioritise problems that materially affect users or search engines. A reported warning is not automatically evidence of a traffic problem.'],
+['Link Explorer and backlink context','Moz link analysis can help examine referring domains and competitor link patterns. Look at the relevance of the linking page and the reason a reference exists rather than focusing only on totals. Artificial link replication is not a substitute for useful content.'],
+['Domain Authority, Page Authority and reporting','DA and PA are Moz metrics intended for comparison. They are not Google’s own ranking scores and do not guarantee a position. Combine these indicators with real search performance, relevant keyword data and careful page-level evaluation.']
+]
+};
