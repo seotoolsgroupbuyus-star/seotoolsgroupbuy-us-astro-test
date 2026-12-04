@@ -59,3 +59,138 @@ body.home .stgb-home-main .us6-guide-main {
   scrollbar-width: none !important;
 }
 body.home .stgb-home-main .us6-guide-main::-webkit-scrollbar { display: none !important; }
+
+body.home .us6-guide{
+  --us6-surface:#fff;
+  --us6-line:#d8eee2;
+  --us6-ink:#102c3f;
+  --us6-muted:#536977;
+  --us6-text:#536977;
+  --us6-brand:#007d50;
+  --us6-soft:#e5f8ed;
+  background:linear-gradient(125deg,#f0faf5 0%,#f7fdfa 48%,#ebf9f2 100%);
+}
+body.home .us6-guide .us6-guide-shell{gap:clamp(24px,3.5vw,50px)}
+body.home .us6-guide .us6-guide-nav{
+  padding:0;
+  overflow:hidden;
+  border:1px solid #d6ebdf;
+  border-radius:18px;
+  box-shadow:0 8px 26px rgba(15,73,44,.075);
+  background:#fff;
+}
+body.home .us6-guide .us6-guide-nav>p{
+  margin:0;
+  padding:21px 19px;
+  background:linear-gradient(110deg,#087c53 0%,#00a46a 100%);
+  color:#fff;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.075em;
+}
+body.home .us6-guide .us6-guide-nav ol{padding:11px 9px 13px;gap:3px}
+body.home .us6-guide .us6-guide-nav a{
+  border-left:3px solid transparent;
+  border-radius:9px;
+  padding:11px 10px;
+  font-size:13px;
+  line-height:1.5;
+  color:#435d62;
+  transition:color .18s ease,background-color .18s ease,border-color .18s ease;
+}
+body.home .us6-guide .us6-guide-nav a:before{color:#7d9792;font-weight:750}
+body.home .us6-guide .us6-guide-nav a:hover{
+  background:#eef9f3;
+  color:#047c4e;
+}
+body.home .us6-guide .us6-guide-nav a[aria-current="true"]{
+  background:#e5f8ed;
+  color:#00774c;
+  border-left-color:#0ab575;
+  font-weight:800;
+}
+body.home .us6-guide .us6-guide-nav a[aria-current="true"]:before{color:#00774c}
+body.home .us6-guide .us6-guide-main>.us6-article{
+  background:#fff;
+  border:1px solid #d7ebdf;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(17,67,42,.07);
+  padding:clamp(24px,3vw,40px);
+  position:relative;
+}
+body.home .us6-guide .us6-guide-main>.us6-article:first-of-type{border-top:1px solid #d7ebdf}
+body.home .us6-guide.us6-tabs-ready .us6-guide-main>.us6-article{
+  border:1px solid #d7ebdf!important;
+  border-radius:20px;
+  padding:clamp(24px,3vw,40px)!important;
+  box-shadow:0 10px 30px rgba(17,67,42,.07);
+}
+body.home .us6-guide .us6-guide-main>.us6-article:before{
+  content:"";
+  display:block;
+  height:4px;
+  position:absolute;
+  top:0;left:0;right:0;
+  border-radius:20px 20px 0 0;
+  background:linear-gradient(90deg,#08ad70 0%,#58dfa9 66%,#defaea 100%);
+  pointer-events:none;
+}
+body.home .us6-guide .us6-heading{
+  color:#102c3f;
+  font-weight:800;
+  line-height:1.22;
+  letter-spacing:-.027em;
+  margin-bottom:19px;
+}
+body.home .us6-guide .us6-article h3{
+  color:#105340;
+  font-weight:750;
+  margin-top:28px;
+}
+body.home .us6-guide .s4-content__p,
+body.home .us6-guide .us6-article p{
+  color:#536977;
+  line-height:1.85;
+  margin-bottom:17px;
+}
+body.home .us6-guide .s4-content__ul,
+body.home .us6-guide .s4-content__ol{
+  color:#536977;
+  line-height:1.8;
+}
+body.home .us6-guide .s4-content__ul li,
+body.home .us6-guide .s4-content__ol li{color:#536977}
+body.home .us6-guide .us6-article a:not(.us6-guide-nav a){color:#078451;text-decoration-color:#79d7ac}
+body.home .us6-guide .us6-article a:hover{color:#045a3e}
+body.home .us6-guide .us6-article :focus-visible,
+body.home .us6-guide .us6-guide-nav a:focus-visible,
+body.home .us6-guide .us6-guide-rail a:focus-visible{
+  outline:2px solid #07a46a;
+  outline-offset:3px;
+}
+@media(max-width:1023px){
+  body.home .us6-guide .us6-guide-rail a{
+    border-color:#c9e7d6;
+    color:#335e52;
+    box-shadow:0 3px 12px rgba(17,67,42,.045);
+  }
+  body.home .us6-guide .us6-guide-rail a[aria-current="true"]{
+    background:#e5f8ed;
+    color:#00774c;
+    border-color:#0ab575;
+  }
+}
+@media(max-width:680px){
+  body.home .us6-guide .us6-guide-main>.us6-article,
+  body.home .us6-guide.us6-tabs-ready .us6-guide-main>.us6-article{
+    border-radius:16px;
+    padding:23px 19px!important;
+  }
+  body.home .us6-guide .us6-guide-main>.us6-article:before{border-radius:16px 16px 0 0}
+  body.home .us6-guide .us6-heading{font-size:27px;line-height:1.23}
+  body.home .us6-guide .s4-content__p,
+  body.home .us6-guide .us6-article p{font-size:16px;line-height:1.76}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home .us6-guide .us6-guide-nav a{transition:none}
+}
