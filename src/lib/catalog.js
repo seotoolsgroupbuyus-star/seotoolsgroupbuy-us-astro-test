@@ -30,22 +30,35 @@ export const postCategoryTags = p => [
   ...postCategories(p).flatMap(c=>[c.name,c.slug].filter(Boolean)),
   ...postTags(p)
 ].join(' ').toLowerCase();
-/** Match inc/template-tags.php: same primary category title ASC, any shared title ASC,
- * then remaining published products date DESC. Unlike WP, category term IDs are
- * unavailable in imported JSON, so first imported product_cat is the best mapping. */
+/** Select related products only where a specific tool family overlaps.
+ * Broad imported categories (e.g. seo-tools) are not enough to prove relevance.
+ * Never fall back to random newest products. */
+const toolFamilies={
+ keyword:/keyword|kwfinder|mangools|ubersuggest|long.?tail|serpstat|semrush|ahrefs|spyfu|serp|rank tracker/i,
+ backlink:/backlink|ahrefs|majestic|moz|semrush|link.?building|indexification/i,
+ writing:/grammarly|quillbot|wordai|copy\.?(?:ai)|writesonic|rytr|writer|writing|copyscape|quetext|frase|surfer/i,
+ design:/canva|freepik|envato|stock|vecteezy|placeit|graphic|design|depositphotos/i,
+ video:/video|pictory|invideo|filmora|motion array|storyblocks|vyond|capcut|tubebuddy|vidiq|youtube/i,
+ amazon:/amazon|jungle scout|helium|seller|ecomhunt|viral launch/i,
+ ai:/chatgpt|claude|perplexity|midjourney|leonardo|gemini|copilot|gamma|elevenlabs/i,
+ analytics:/similarweb|analytics|crazy egg|hotjar|semrush|spyfu|buzzsumo/i
+};
+const families=p=>{
+ const name=String(p?.slug||'').replace(/-/g,' ')+' '+String(p?.title||'').replace(/group buy[^|–-]*/gi,'');
+ return Object.keys(toolFamilies).filter(k=>toolFamilies[k].test(name));
+};
 export function relatedProducts(current,products,limit=4) {
-  const cs=productCategories(current);
-  const others=products.filter(p=>p.slug!==current.slug && p.slug && p.title && p.status==='publish' && p.stockStatus!=='outofstock');
-  const alphabetical=[...others].sort((a,b)=>a.title.localeCompare(b.title,'en',{sensitivity:'base'}));
-  const newest=[...others].sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
-  const selected=[];
-  for(const group of [
-    alphabetical.filter(p=>cs[0]&&productCategories(p).includes(cs[0])),
-    alphabetical.filter(p=>cs.some(c=>productCategories(p).includes(c))),
-    newest
-  ]) for(const p of group) {
-    if(selected.length>=limit)break;
-    if(!selected.some(x=>x.slug===p.slug))selected.push(p);
-  }
-  return selected;
+ const keys=families(current);
+ if(!keys.length)return [];
+ const currentCats=productCategories(current).filter(x=>!['seo-tools','all-tools','tools'].includes(x));
+ return products.filter(p=>p.slug!==current.slug&&p.slug&&p.title&&p.status==='publish'&&p.stockStatus!=='outofstock')
+  .map(p=>{
+   const overlap=families(p).filter(k=>keys.includes(k));
+   const specificCategories=productCategories(p).filter(x=>currentCats.includes(x));
+   const score=overlap.length*3+specificCategories.length*2;
+   return {p,score};
+  })
+  .filter(x=>x.score>=3)
+  .sort((a,b)=>b.score-a.score||a.p.title.localeCompare(b.p.title,'en',{sensitivity:'base'}))
+  .slice(0,limit).map(x=>x.p);
 }
