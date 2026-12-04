@@ -3,6 +3,7 @@ import labels from '../lib/site-default-copy.json';
 import PolicyPage from './PolicyPage.astro';
 import {parseYoastFaq} from '../lib/faq-parser.js';
 import {prepareEditorContentHeadings} from '../lib/legacy-render.js';
+import {unifyRichTextFaqs} from '../lib/unified-faq.js';
 import contactSettings from '../../content/settings/contact.json';
 import fallback from '../lib/faq-defaults.json';
 import {home} from '../lib/content.js';
@@ -11,7 +12,7 @@ const isPolicy=['dmca-policy','privacy-policy','refund-policy','terms-conditions
 const kind=entry.slug==='pricing-plans'?'pricing':entry.slug==='contact'?'contact':entry.slug==='frequently-asked-questions-faqs-for-an-seo-group-buy'?'faq':'default';
 const hero={pricing:{cls:'stgb-hero--violet',icon:'💎',badge:labels.pricing_badge,title:labels.pricing_title,subtitle:labels.pricing_subtitle},contact:{cls:'stgb-hero--emerald',icon:'💬',badge:labels.contact_badge,title:labels.contact_title,subtitle:labels.contact_subtitle},faq:{cls:'stgb-hero--faq',icon:'❓',badge:labels.faq_badge,title:entry.title,subtitle:labels.faq_subtitle}};
 const h=hero[kind];
-const normalizedContent=prepareEditorContentHeadings(entry.title,entry.content);
+const normalizedContent=kind==='faq'?prepareEditorContentHeadings(entry.title,entry.content):unifyRichTextFaqs(prepareEditorContentHeadings(entry.title,entry.content));
 const pricingHtml=normalizedContent||'';
 const urlWhatsApp='https://wa.me/447845432224';
 const urlMessenger='https://m.me/108606453898810';
