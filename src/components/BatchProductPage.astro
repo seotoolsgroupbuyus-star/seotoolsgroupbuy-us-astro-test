@@ -16,6 +16,7 @@ import {batchFourAuditedEditorial} from '../lib/product-batch-four-editorial.js'
 import {batchFourIncludedAudited} from '../lib/product-batch-four-included-audit.js';
 import {batchFourExtraTopics} from '../lib/product-batch-four-extra-audit.js';
 import {batchFourFaqQuestions,batchFourUniqueInsights} from '../lib/product-batch-four-qa-fix.js';
+import {batchFourLegacyRetained} from '../lib/product-batch-four-legacy-retained.js';
 import {batchThreeProfiles,batchThreeEditorial,batchThreeIncluded,batchThreeDeepDive} from '../lib/product-batch-three.js';
 import {batchThreeAuditedDeepDive,batchThreeAuditedFaqAnswers,batchThreeAuditedAudienceCopy,batchThreeAuditedWorkflowCopy,batchThreeAuditedInsights} from '../lib/product-batch-three-audited.js';
 import {formatProductPrice} from '../lib/catalog.js';
@@ -40,7 +41,7 @@ const editorial=batchFourNotes?{
 }:baseEditorial;
 const included=batchFourIncludedAudited[entry.slug]||batchOneIncluded[entry.slug]||batchTwoIncluded[entry.slug]||batchThreeIncluded[entry.slug]||batchFourIncluded[entry.slug];
 const mainDeepDive=auditedGuide||batchFourAuditedDeepDive[entry.slug]||batchOneDeepDive[entry.slug]||batchTwoDeepDive[entry.slug]||batchThreeDeepDive[entry.slug]||batchFourDeepDive[entry.slug];
-const deepDive=[...mainDeepDive,...(batchFourExtraTopics[entry.slug]||[])];
+const deepDive=[...mainDeepDive,...(batchFourExtraTopics[entry.slug]||[]),...(batchFourLegacyRetained[entry.slug]||[])];
 if(!profile||!editorial)throw new Error('Product-specific editorial material is missing');
 const deepDiveIcons=deepDive.reduce((chosen,[heading],i)=>{
   const icon=productCardIcon(entry.slug,heading,i,chosen,true);
