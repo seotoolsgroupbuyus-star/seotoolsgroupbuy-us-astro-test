@@ -74,9 +74,9 @@
 .qb-page .qb-tip{background:#fff1ea;border-left-color:#f86a50}.qb-page .qb-tip strong{color:#ba563f}
 .qb-page .qb-workflow__step{background:#fff;border-color:#eee6e3;border-radius:16px}.qb-page .qb-workflow__step>span{background:#fff0ed;color:#f36c54}
 .qb-page .qb-limit>span{background:#fff0ed;color:#df6b50}
-.qb-page .qb-reference-steps{padding-top:16px;gap:22px}.qb-page .qb-reference-steps .qb-step{position:relative;padding-top:35px;overflow:visible}
-.qb-page .qb-reference-steps .qb-step>span{position:absolute;top:-17px;left:24px;display:grid;place-items:center;width:43px;height:43px;background:linear-gradient(135deg,#ff9076,#f86a50);color:#fff;font-size:14px;border-radius:12px;box-shadow:0 8px 20px #f86a5055}
-.qb-page .qb-reference-benefits .qb-feature{padding:26px}
+.qb-page .qb-section-steps{padding-top:16px;gap:22px}.qb-page .qb-section-steps .qb-step{position:relative;padding-top:35px;overflow:visible}
+.qb-page .qb-section-steps .qb-step>span{position:absolute;top:-17px;left:24px;display:grid;place-items:center;width:43px;height:43px;background:linear-gradient(135deg,#ff9076,#f86a50);color:#fff;font-size:14px;border-radius:12px;box-shadow:0 8px 20px #f86a5055}
+.qb-page .qb-section-benefits .qb-feature{padding:26px}
 .qb-page .qb-inline-link{background:linear-gradient(135deg,#ff9076,#f86a50)}
 .qb-page .qb-table-wrap{border-color:#eee6e3;box-shadow:0 8px 28px rgba(26,40,77,.05)}
 .qb-page .qb-table thead th{background:#1a284d;color:#fff}
@@ -88,7 +88,7 @@
 .qb-page .qb-final{background:linear-gradient(120deg,#1a284d,#23365d)}.qb-page .qb-final .qb-kicker{color:#ffb19d}.qb-page .qb-final__actions a{background:#ff8b71;color:#1a284d}
 .qb-page .qb-jump{background:#fff;border-color:#eee6e3}.qb-page .qb-jump__links a:hover,.qb-page .qb-jump__links a:focus-visible{background:#fff0eb;color:#d75840}
 .qb-page .qb-jump__buy{background:#f86a50}
-@media(max-width:700px){.qb-page .qb-section{padding:38px 0}.qb-page .qb-section--soft{padding:22px 16px}.qb-page .qb-reference-steps{gap:28px}}
+@media(max-width:700px){.qb-page .qb-section{padding:38px 0}.qb-page .qb-section--soft{padding:22px 16px}.qb-page .qb-section-steps{gap:28px}}
 
 /* Product page section index: every link is visible without horizontal scrolling. */
 .qb-page .qb-jump{position:relative;top:auto;z-index:2;background:#fff;border-bottom:1px solid #dbe9df;backdrop-filter:none}
@@ -118,9 +118,9 @@
 .qb-page .qb-section .dvt-essentials .qb-included__item .dvt-check{width:19px;height:19px;flex:0 0 19px;color:#088f58;fill:none;margin-top:2px}
 .qb-page .qb-section .qb-workflow__step{background:#fff;border-color:#d6e9dd;display:flex;align-items:flex-start}
 .qb-page .qb-section .qb-workflow__step .stn{display:flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#10a566,#08784c);box-shadow:0 8px 20px rgba(16,138,81,.18);color:#fff;font-weight:800;font-size:13px}
-.qb-page .qb-section .qb-reference-steps{padding-top:20px;row-gap:32px}
-.qb-page .qb-section .qb-reference-steps .step{position:relative;padding-top:35px}
-.qb-page .qb-section .qb-reference-steps .step .stn{position:absolute;top:-18px;left:24px;display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#0fa66a,#077b4f);box-shadow:0 8px 20px rgba(14,139,82,.23);color:#fff;font-weight:800;font-size:15px}
+.qb-page .qb-section .qb-section-steps{padding-top:20px;row-gap:32px}
+.qb-page .qb-section .qb-section-steps .step{position:relative;padding-top:35px}
+.qb-page .qb-section .qb-section-steps .step .stn{position:absolute;top:-18px;left:24px;display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#0fa66a,#077b4f);box-shadow:0 8px 20px rgba(14,139,82,.23);color:#fff;font-weight:800;font-size:15px}
 .qb-page .qb-section .tw{overflow-x:auto;border:1px solid #d8e9df;border-radius:18px;background:#fff;box-shadow:0 10px 35px rgba(11,85,49,.055)}
 .qb-page .qb-section .tw .qb-table{width:100%;min-width:650px;border-collapse:collapse}
 .qb-page .qb-section .tw .qb-table thead th{background:linear-gradient(135deg,#09633f,#075536);color:#fff;font-weight:700;padding:15px 18px}
@@ -151,4 +151,4 @@
 .qb-page .qb-jump__links a{background:#f1faf5;border-color:#dceee3;color:#226348}
 @media(max-width:1050px){.qb-page .qb-section .g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){.qb-page .qb-section .g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:650px){.qb-page .qb-section .g3,.qb-page .qb-section .g4,.qb-page .qb-section .dvt-essentials{grid-template-columns:1fr}.qb-page .qb-section .card{padding:20px}.qb-page .qb-section .qb-reference-steps{gap:32px}}
+@media(max-width:650px){.qb-page .qb-section .g3,.qb-page .qb-section .g4,.qb-page .qb-section .dvt-essentials{grid-template-columns:1fr}.qb-page .qb-section .card{padding:20px}.qb-page .qb-section .qb-section-steps{gap:32px}}
