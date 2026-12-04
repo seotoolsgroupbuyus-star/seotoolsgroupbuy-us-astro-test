@@ -1,5 +1,3 @@
-// Semantic icons for the approved product-card layout.
-// Each product has distinct feature visuals; cards never rely on an index-only generic icon.
 export const featureIconSets={
   prowritingaid:['tzt-check','tzt-text','tzt-book','tzt-layout'],
   peppertype:['tzt-type','tzt-chat','tzt-mail','tzt-list'],
