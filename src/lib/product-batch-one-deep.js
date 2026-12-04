@@ -1,4 +1,3 @@
-// Product-specific expanded topics guided by archived tool page subject coverage.
 export const batchOneDeepDive={
 'grammarly':[
 ['Grammar, punctuation and clarity','Grammarly can help identify grammar mistakes, inconsistent punctuation and sentences that take unnecessary effort to understand. These checks work best as a second editorial pass. Read the surrounding paragraph before accepting a correction, particularly where a sentence contains a name, quotation or specialised terminology.'],
