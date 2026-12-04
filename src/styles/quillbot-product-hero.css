@@ -172,3 +172,12 @@
 @media(max-width:1024px){#tzt-page #tzt-hero .hg{grid-template-columns:minmax(0,1fr) minmax(290px,.83fr);gap:24px}}
 @media(max-width:800px){#tzt-page #tzt-hero .hg{grid-template-columns:1fr;gap:28px}#tzt-page #tzt-hero .tzt-hero-card{justify-self:stretch;max-width:none}#tzt-page #tzt-hero .w{padding-top:30px;padding-bottom:38px}}
 @media(max-width:520px){#tzt-page #tzt-hero .w{padding-left:18px;padding-right:18px}#tzt-page #tzt-hero h1{font-size:clamp(2rem,8.5vw,2.65rem);letter-spacing:-.8px}#tzt-page #tzt-hero .tzt-hero-price{font-size:2rem}#tzt-page #tzt-hero .tzt-hero-price span{font-size:14px}#tzt-page #tzt-hero .tzt-hero-actions .btn,#tzt-page #tzt-hero .tzt-hero-actions .btn-g{width:100%}#tzt-page #tzt-hero .trust{gap:11px 14px}#tzt-page #tzt-hero .trust span{font-size:11px}#tzt-page #tzt-hero .tzt-hero-card{padding:22px}}
+
+#tzt-page #tzt-hero .tzt-hero-identity{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+#tzt-page #tzt-hero .tzt-hero-identity-logo{display:block;flex:none;width:38px;height:38px;object-fit:contain;background:#fff;border-radius:11px;padding:4px;box-shadow:0 5px 18px rgba(0,0,0,.13)}
+#tzt-page #tzt-hero .tzt-hero-identity .eyebrow{margin-bottom:0}
+#tzt-page #tzt-hero .w{padding-top:32px;padding-bottom:42px}
+#tzt-page #tzt-hero .tzt-hero-card{padding:23px}
+#tzt-page #tzt-hero .tzt-card-divider{margin:16px 0}
+@media(max-width:800px){#tzt-page #tzt-hero .w{padding-top:26px;padding-bottom:32px}}
+@media(max-width:520px){#tzt-page #tzt-hero .tzt-hero-identity{gap:10px}#tzt-page #tzt-hero .tzt-hero-identity-logo{width:34px;height:34px}#tzt-page #tzt-hero .tzt-hero-card{padding:20px}}
