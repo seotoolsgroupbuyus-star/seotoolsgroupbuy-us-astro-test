@@ -54,3 +54,27 @@ html { scroll-padding-top: 108px; }
 @media (max-width: 900px) {
   html { scroll-padding-top: 82px; }
 }
+
+/* Compact fixed header: logo-led height, without changing the layout or navigation. */
+body > #page { padding-top: 74px; }
+body > #page > .eh-site-header { height: 74px; }
+.eh-site-header .eh-brand { height: 66px!important; padding: 0 5px; }
+.eh-site-header .eh-brand img { height: 66px; }
+html { scroll-padding-top: 82px; }
+@media (max-width: 1150px) and (min-width: 901px) {
+  .eh-site-header .eh-brand img { height: 58px; }
+}
+@media (max-width: 900px) {
+  body > #page { padding-top: 64px; }
+  body > #page > .eh-site-header { height: 64px; }
+  .eh-site-header .eh-brand { height: 56px!important; padding: 0 4px; }
+  .eh-site-header .eh-brand img { height: 52px; }
+  html { scroll-padding-top: 72px; }
+}
+@media (max-width: 490px) {
+  body > #page { padding-top: 54px; }
+  body > #page > .eh-site-header { height: 54px; }
+  .eh-site-header .eh-brand { height: 48px!important; padding: 0 3px; }
+  .eh-site-header .eh-brand img { height: 43px; }
+  html { scroll-padding-top: 62px; }
+}
