@@ -85,3 +85,26 @@ body.home .hm-reveal-visible {
   transform:none;
   transition:none;
 }
+
+/* Mobile-only paint optimization (desktop remains unchanged).
+   Avoid infinite gradient/shadow repaint work and remove above-fold reveal delays.
+   Do not gate any section behind intersection/scroll visibility. */
+@media (max-width:950px){
+ body.home .eh-copy .eh-eyebrow,
+ body.home .eh-copy h1,
+ body.home .eh-copy h2,
+ body.home .eh-copy>p,
+ body.home .eh-cta-row,
+ body.home .eh-tool-search,
+ body.home .eh-filter-pills,
+ body.home .eh-visual,
+ body.home .eh-site-hero .eh-visual,
+ body.home .eh-cta.eh-primary,
+ body.home .eh-benefits{
+   animation:none;
+ }
+ body.home .eh-copy .eh-eyebrow,
+ body.home .eh-benefits{background-size:100% 100%}
+ body.home .eh-cta.eh-primary{box-shadow:0 6px 18px rgba(0,135,76,.15)}
+ body.home .eh-site-hero .eh-visual{translate:none;filter:none}
+}
