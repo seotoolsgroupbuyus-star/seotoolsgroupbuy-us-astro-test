@@ -64,11 +64,11 @@ export function upgradeHomeGuide(markup){
  const headings=blocks.map(block=>block.match(/<h2 class="s4-content__h2">([\s\S]*?)<\/h2>/));
  if(headings.some(h=>!h))return markup;
  const linkItems=headings.map((h,i)=>'<li><a href="#us-guide-'+(i+1)+'"'+(i===0?' aria-current="true"':'')+'>'+h[1]+'</a></li>').join('');
- const railItems=headings.map((h,i)=>'<li><a href="#us-guide-'+(i+1)+'">'+h[1]+'</a></li>').join('');
+ // A single navigation serves desktop and mobile; duplicate link markup is unnecessary.
  const content=blocks.map((block,i)=>{
    const article=block.replace(/<h2 class="s4-content__h2">/, '<h2 class="s4-content__h2 us6-heading" id="us6-heading-'+(i+1)+'">');
    return '<section class="us6-article" id="us-guide-'+(i+1)+'" aria-labelledby="us6-heading-'+(i+1)+'">'+article+'</section>';
  }).join('');
- const guide='<section class="us6-guide section-alt" id="us-group-guide" aria-label="Group buy SEO tools guide"><div class="us6-container us6-guide-shell"><nav class="us6-guide-nav" aria-label="Group buy guide"><p>Group buy guide</p><ol>'+linkItems+'</ol></nav><div class="us6-guide-main"><nav class="us6-guide-rail" aria-label="Guide quick links"><ol>'+railItems+'</ol></nav>'+content+'</div></div></section>';
+ const guide='<section class="us6-guide section-alt" id="us-group-guide" aria-label="Group buy SEO tools guide"><div class="us6-container us6-guide-shell"><nav class="us6-guide-nav" aria-label="Group buy guide"><p>Group buy guide</p><ol>'+linkItems+'</ol></nav><div class="us6-guide-main">'+content+'</div></div></section>';
  return markup.slice(0,start)+guide+markup.slice(end+10);
 }
