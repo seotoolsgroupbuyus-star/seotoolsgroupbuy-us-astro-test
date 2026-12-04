@@ -247,3 +247,31 @@
  }
  .stgb-product-detail .stgb-product-detail__hero-buy{width:100%;max-width:100%}
 }
+
+/* Normalize migrated list markers without changing product content.
+   Old Tailwind arbitrary pseudo-element classes put tiny colored dots on the text. */
+.stgb-product-detail .stgb-product-detail__content-html :is(ul,ol).list-none{
+ list-style:disc outside!important;
+ padding-left:clamp(25px,2.1em,34px)!important;
+ margin-left:0!important;
+}
+.stgb-product-detail .stgb-product-detail__content-html ol.list-none{list-style:decimal outside!important}
+.stgb-product-detail .stgb-product-detail__content-html :is(ul,ol).list-none > li{
+ display:list-item!important;
+ list-style:inherit!important;
+ padding-left:4px!important;
+ position:static!important;
+}
+.stgb-product-detail .stgb-product-detail__content-html :is(ul,ol).list-none > li::before{
+ content:none!important;
+ display:none!important;
+}
+.stgb-product-detail .stgb-product-detail__content-html :is(ul,ol).list-none > li::marker{
+ color:#12895b;
+ font-size:.85em;
+}
+@media(max-width:767px){
+ .stgb-product-detail .stgb-product-detail__content-html :is(ul,ol).list-none{
+   padding-left:25px!important;
+ }
+}
