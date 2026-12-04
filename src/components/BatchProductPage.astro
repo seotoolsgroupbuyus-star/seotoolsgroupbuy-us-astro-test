@@ -15,6 +15,7 @@ import {batchFourAuditedDeepDive} from '../lib/product-batch-four-audited.js';
 import {batchFourAuditedEditorial} from '../lib/product-batch-four-editorial.js';
 import {batchFourIncludedAudited} from '../lib/product-batch-four-included-audit.js';
 import {batchFourExtraTopics} from '../lib/product-batch-four-extra-audit.js';
+import {batchFourFaqQuestions,batchFourUniqueInsights} from '../lib/product-batch-four-qa-fix.js';
 import {batchThreeProfiles,batchThreeEditorial,batchThreeIncluded,batchThreeDeepDive} from '../lib/product-batch-three.js';
 import {batchThreeAuditedDeepDive,batchThreeAuditedFaqAnswers,batchThreeAuditedAudienceCopy,batchThreeAuditedWorkflowCopy,batchThreeAuditedInsights} from '../lib/product-batch-three-audited.js';
 import {formatProductPrice} from '../lib/catalog.js';
@@ -28,7 +29,8 @@ const editorial=batchFourNotes?{
   ...baseEditorial,
   audiences:baseEditorial.audiences.map(([heading,copy],i)=>[heading,batchFourNotes.audiences[i]||copy]),
   workflow:baseEditorial.workflow.map(([heading,copy],i)=>[heading,batchFourNotes.workflow[i]||copy]),
-  faq:baseEditorial.faq.map(([question,answer],i)=>[question,batchFourNotes.faq[i]||answer])
+  faq:baseEditorial.faq.map(([question,answer],i)=>[batchFourFaqQuestions[entry.slug]?.[i]||question,batchFourNotes.faq[i]||answer]),
+  insights:batchFourUniqueInsights[entry.slug]||baseEditorial.insights
 }:auditedGuide?{
   ...baseEditorial,
   insights:batchThreeAuditedInsights[entry.slug]||baseEditorial.insights,
