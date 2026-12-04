@@ -12,6 +12,7 @@ import {batchOneDeepDive} from '../lib/product-batch-one-deep.js';
 import {batchTwoProfiles,batchTwoEditorial,batchTwoIncluded,batchTwoDeepDive} from '../lib/product-batch-two.js';
 import {batchFourProfiles,batchFourEditorial,batchFourIncluded,batchFourDeepDive} from '../lib/product-batch-four.js';
 import {batchFourAuditedDeepDive} from '../lib/product-batch-four-audited.js';
+import {batchFourAuditedEditorial} from '../lib/product-batch-four-editorial.js';
 import {batchThreeProfiles,batchThreeEditorial,batchThreeIncluded,batchThreeDeepDive} from '../lib/product-batch-three.js';
 import {batchThreeAuditedDeepDive,batchThreeAuditedFaqAnswers,batchThreeAuditedAudienceCopy,batchThreeAuditedWorkflowCopy,batchThreeAuditedInsights} from '../lib/product-batch-three-audited.js';
 import {formatProductPrice} from '../lib/catalog.js';
@@ -20,7 +21,13 @@ const {entry,buy,category,pricing,related=[],posts=[]}=Astro.props;
 const profile=batchOneProfiles[entry.slug]||batchTwoProfiles[entry.slug]||batchThreeProfiles[entry.slug]||batchFourProfiles[entry.slug];
 const baseEditorial=batchOneEditorial[entry.slug]||batchTwoEditorial[entry.slug]||batchThreeEditorial[entry.slug]||batchFourEditorial[entry.slug];
 const auditedGuide=batchThreeAuditedDeepDive[entry.slug];
-const editorial=auditedGuide?{
+const batchFourNotes=batchFourAuditedEditorial[entry.slug];
+const editorial=batchFourNotes?{
+  ...baseEditorial,
+  audiences:baseEditorial.audiences.map(([heading,copy],i)=>[heading,batchFourNotes.audiences[i]||copy]),
+  workflow:baseEditorial.workflow.map(([heading,copy],i)=>[heading,batchFourNotes.workflow[i]||copy]),
+  faq:baseEditorial.faq.map(([question,answer],i)=>[question,batchFourNotes.faq[i]||answer])
+}:auditedGuide?{
   ...baseEditorial,
   insights:batchThreeAuditedInsights[entry.slug]||baseEditorial.insights,
   faq:baseEditorial.faq.map(([question,answer],i)=>[question,batchThreeAuditedFaqAnswers[entry.slug]?.[i]||answer]),
