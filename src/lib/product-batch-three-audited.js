@@ -176,7 +176,7 @@ export const batchThreeAuditedDeepDive = {
     ],
     [
       "Checking current SmartCopy availability",
-      "Older descriptions may describe SmartCopy differently from its current offering. Verify the live feature set, billing arrangements and actual login method before treating any named template or automation feature as included in a independently provided group buy account."
+      "Older descriptions may describe SmartCopy differently from its current offering. Verify the live feature set, billing arrangements and actual login method before treating any named template or automation feature as included in a group buy account provided by an independent seller."
     ]
   ]
 };
