@@ -8,7 +8,7 @@ export const batchOneDeepDive={
 'wordai':[
 ['Sentence rewriting and meaning preservation','WordAI is built around producing alternate expressions of an idea at sentence and paragraph level. A useful rewrite should preserve the factual meaning, relationships and intended emphasis of the source. Compare the output with the original instead of checking only whether the wording is different.'],
 ['Adjustable creativity and multiple variations','Creativity controls and variation settings can help explore different writing styles. Higher variation can sometimes introduce awkward terms, distort technical explanations or change a claim. Test a short passage first and select the clearest result for your intended reader.'],
-['Bulk rewriting and HTML support','WordAI product materials describe bulk-related workflows and handling text with HTML markup. These can matter for editors working with several articles or structured content. Do not assume bulk jobs, downloads or HTML handling are enabled through a third-party account; ask about the account limits first.'],
+['Bulk rewriting and HTML support','WordAI product materials describe bulk-related workflows and handling text with HTML markup. These can matter for editors working with several articles or structured content. Do not assume bulk jobs, downloads or HTML handling are enabled through a shared account; ask about the account limits first.'],
 ['Integrations and editorial quality checks','API or automation-oriented features may exist in official WordAI products, but shared access may restrict them. Regardless of the workflow, review grammar, source attribution, originality and factual accuracy. Automated rewriting is not a replacement for permission to reuse source material.']
 ],
 'writesonic':[
