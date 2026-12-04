@@ -107,3 +107,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[role="button"]:focus
   transform: none !important;
   transition: none !important;
 }
+
+/* Keep the exact approved slim wordmark legible over the dark footer. */
+.stgb-footer__logo{display:inline-flex;align-items:center;background:#fff;border-radius:8px;padding:5px 8px;margin-bottom:12px}
+.stgb-footer__logo img{display:block;width:auto;max-width:220px;height:50px;margin:0;object-fit:contain}
