@@ -8,7 +8,13 @@ const plain = html => String(html??'')
   .replace(/<[^>]*>/g,' ').replace(/&nbsp;|&#160;/gi,' ')
   .replace(/&amp;/gi,'&').replace(/\s+/g,' ').trim();
 
-const faqTitle = text => /\b(?:faq(?:s)?|frequently asked questions)\b/i.test(text);
+// Newer CMS batches use "[Product] Group Buy Questions" as their FAQ heading.
+const faqTitle = text => {
+  const title=plain(text);
+  return /\b(?:faq(?:s)?|frequently asked questions)\b/i.test(title)
+    || /\bgroup buy questions(?:\s*(?:(?:and|&)\s*answers|answered))?\s*[:.!]?$/i.test(title)
+    || /\b(?:product|tool|service|access)\s+questions(?:\s*(?:(?:and|&)\s*answers|answered))?\s*[:.!]?$/i.test(title);
+};
 const isQuestion = text => {
   const candidate=plain(text).replace(/^\s*(?:Q\s*\d*\s*[.:)]|\d+\s*[.)])\s*/i,'').trim();
   return candidate.length>=8 && candidate.length<=180 && /\?\s*$/.test(candidate);
