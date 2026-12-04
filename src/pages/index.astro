@@ -3,6 +3,7 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 import HomeBlogs from '../components/HomeBlogs.astro';
 import ExactHomeHero from '../components/ExactHomeHero.astro';
 import HomePricingV5 from '../components/HomePricingV5.astro';
+import HomeHowItWorksV4 from '../components/HomeHowItWorksV4.astro';
 import HomeBenefitsV2 from '../components/HomeBenefitsV2.astro';
 import HomeCategoriesV2 from '../components/HomeCategoriesV2.astro';
 import {home,load} from '../lib/content.js';
@@ -91,6 +92,7 @@ const after=pos<0?'':catalogMarkup.slice(pos+shortcode.length);
   <ExactHomeHero />
   <Fragment set:html={beforeNewPricing} />
   <HomePricingV5 />
+  <HomeHowItWorksV4 />
   <Fragment set:html={beforeBenefits} />
   <HomeBenefitsV2 source={benefitsSource} />
   <Fragment set:html={beforeCategories} />
