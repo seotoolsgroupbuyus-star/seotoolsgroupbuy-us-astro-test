@@ -180,3 +180,56 @@ export const batchThreeAuditedDeepDive = {
     ]
   ]
 };
+
+export const batchThreeAuditedFaqAnswers = {
+  "prowritingaid": [
+    "Yes. It is commonly used for longer manuscripts and reports, but supported document size and integration options depend on the account. Edit in passes and verify that formatting survives the workflow.",
+    "No. Style reports highlight patterns such as repetition and readability; the writer or editor must decide whether a proposed change suits the audience and intended voice.",
+    "Not necessarily. Desktop, browser and supported writing-app integrations may differ between subscriptions and third-party access. Confirm your required editor before purchasing."
+  ],
+  "peppertype": [
+    "Its archived workflows emphasize short marketing copy, including captions and headline ideas. Confirm whether these formats remain available in the offered account.",
+    "The reference pages include email-oriented writing templates. Use them for draft subject lines and campaign messages, then check the actual included tools and generation limits.",
+    "No assumption is safe. The product has had changes over time; check present-day access and supported templates before you place an order."
+  ],
+  "closerscopy": [
+    "Yes. ClosersCopy is marketed around sales-oriented copy frameworks and persuasive writing workflows. Verify which models and frameworks are enabled for the supplied login.",
+    "It can help draft parts of a funnel, such as landing-page sections and follow-up emails. A coherent funnel still requires a real offer, valid customer evidence and manual editing.",
+    "No. Feature availability, writing limits and any model-specific allowances depend on the account. Verify the advertised access conditions."
+  ],
+  "wordtune": [
+    "Yes. Wordtune specializes in rephrasing existing sentences. The right rewrite keeps the original facts and qualifications intact.",
+    "Some Wordtune workflows offer concise rewrites or expanding text. The exact controls and allowances vary by product version and account.",
+    "Do not assume so. Shared access can differ from the official personal plan in writing features, integrations and saved content."
+  ],
+  "spinrewriter": [
+    "No. Rewritten text can still be inaccurate, unhelpful or too similar to its source. Search performance depends on much more than wording changes.",
+    "It can propose alternate versions, but factual meaning can drift. Review the source and rewrite side by side before publishing.",
+    "Yes. Rewriting does not replace attribution or originality checks, especially when a source contains quotations or distinctive research."
+  ],
+  "quetext": [
+    "No. Similarity tools flag matching language for human review. Direct quotation, references and common phrases can produce legitimate matches.",
+    "Do not assume sensitive files remain private within a shared login. Confirm retention, account visibility and applicable privacy policy before uploading unpublished work.",
+    "Some plans advertise reports or exports, but the offered shared account may differ. Check PDF or other export availability and word limits before ordering."
+  ],
+  "turnitin": [
+    "No. AI-writing indicators are not conclusive evidence of authorship and should never be treated as a guaranteed verdict. Follow the institution's academic-integrity process.",
+    "Do not assume the upload will be private or excluded from a repository. First verify permissions, repository settings and retention for the specific authorized workflow.",
+    "No. Institutional roles, integrations and permissions may not be available to a third-party shared account. Verify authorization and access scope before using it."
+  ],
+  "jenni-ai": [
+    "Yes. It can help plan and extend longer drafts, but the writer must supply the research direction and independently review the output.",
+    "No. Open each underlying source and verify that the reference exists and supports the claim before citing it.",
+    "Not necessarily. Writing allowances, document histories, export options and supported citation tools can differ by account."
+  ],
+  "copymatic-ai": [
+    "It supports article-oriented drafting workflows, but generated drafts need factual research, original examples and editing before publication.",
+    "No. AI-generated text can contain wrong facts, weak reasoning and generic language. Editorial review remains essential.",
+    "No. Generation allowances depend on the current subscription and the third-party access arrangement. Verify the exact quotas."
+  ],
+  "smartcopy": [
+    "Archived SmartCopy materials focus on conversion-oriented copy and landing-page messaging. Confirm that the relevant templates remain available in the current offered product.",
+    "It has been used for promotional copy drafts, including email ideas. Verify the exact toolset and account permissions before relying on it.",
+    "No. Features have changed across products and plans. Confirm the supported templates, limits and login method for this offer."
+  ]
+};
