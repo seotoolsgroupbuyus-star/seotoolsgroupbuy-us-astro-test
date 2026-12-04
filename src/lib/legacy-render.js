@@ -79,7 +79,18 @@ export function productHeroShortDescription(html) {
     const items=[...inner.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)];
     if(!items.length)return whole;
     const rows=items.map((item)=>{
-      const original=textOnly(item[1]);
+      // Decode HTML entities before splitting labels and values; escaping happens later.
+      // E.g. Canva's &#8211; must be a real en dash, not visible "&amp;#8211;".
+      const decoded=textOnly(item[1])
+        .replace(/&#(x[0-9a-f]+|[0-9]+);/gi,(_match,entity)=>{
+          const code=entity[0].toLowerCase()==='x'?parseInt(entity.slice(1),16):parseInt(entity,10);
+          return Number.isInteger(code)&&code>0&&code<=0x10ffff&&!(code>=0xd800&&code<=0xdfff)
+            ?String.fromCodePoint(code):_match;
+        })
+        .replace(/&(ndash|mdash|minus|nbsp|amp|quot|apos);/gi,(_match,name)=>({
+          ndash:'–',mdash:'—',minus:'−',nbsp:' ',amp:'&',quot:'"',apos:"'"
+        })[name.toLowerCase()]??_match);
+      const original=decoded.replace(/\s+/g,' ').trim();
       if(!original)return '';
       const parts=original.match(/^(.{1,65}?)\s*(?:[–—:]|\s-\s)\s*(.+)$/);
       if(parts){
