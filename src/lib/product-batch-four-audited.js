@@ -2,7 +2,7 @@ export const batchFourAuditedDeepDive={
   "article-builder": [
     [
       "Prewritten sentence libraries and structure",
-      "Article Builder reference pages describe prewritten sentence libraries assembled within templates. This approach can speed up a draft, but it risks generic passages and inconsistent context. Inspect every section for factual accuracy, transitions and duplicated language before publication."
+      "Article Builder uses prewritten sentence libraries assembled within templates. This approach can speed up a draft, but it risks generic passages and inconsistent context. Inspect every section for factual accuracy, transitions and duplicated language before publication."
     ],
     [
       "Control article length and keyword usage",
@@ -20,7 +20,7 @@ export const batchFourAuditedDeepDive={
   "texta-ai": [
     [
       "Confirm whether this is the writer or visibility product",
-      "Archived pages describe Texta AI as a writing tool, while newer references discuss AI search visibility, prompt monitoring and citations. These are materially different workflows. Verify the actual login interface before promising either feature set."
+      "Older Texta AI descriptions focus on writing, while more recent product materials discuss AI search visibility, prompt monitoring and citations. These are materially different workflows. Verify the actual login interface before promising either feature set."
     ],
     [
       "Prompt monitoring and AI search research",
