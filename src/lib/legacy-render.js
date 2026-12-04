@@ -46,7 +46,13 @@ export function productLogoData(name) {
 /** Display consecutive customer-review screenshots as a responsive gallery.
  * Only groups existing image + zoom-link pairs; leaves all copy and URLs intact. */
 export function layoutReviewScreenshots(html) {
-  const src=String(html??'');
+  // The legacy app subdomain no longer reliably serves these review PNGs.
+  // Identical named originals are committed under public/media/wp-uploads/.
+  // Rewrite only the five known Semrush review URLs (including zoom hrefs).
+  const src=String(html??'').replace(
+    /https:\/\/app\.seotoolsgroupbuy\.us\/wp-content\/uploads\/2026\/09\/semrush-review-([1-5])-2\.png/gi,
+    (_url,number)=>'/media/wp-uploads/2026/09/semrush-review-'+number+'-2.png'
+  );
   const pair=/<img\b[^>]*\balt=["'][^"']*(?:review|WhatsApp)[^"']*["'][^>]*>\s*<p>\s*<a\b[^>]*>\s*Click to zoom\s*<\/a>\s*<\/p>/gi;
   const pairs=[...src.matchAll(pair)];
   if(pairs.length<2)return src;
