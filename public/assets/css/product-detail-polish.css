@@ -14,7 +14,21 @@
 .stgb-product-detail .stgb-product-detail__content-html h3{scroll-margin-top:100px;line-height:1.4;margin-top:1.5em}
 .stgb-product-detail .stgb-product-detail__content-html :is(p,ul,ol){margin-bottom:1.1em}
 .stgb-product-detail .stgb-product-detail__content-html li{margin-bottom:.4em}
-.stgb-product-detail .stgb-product-detail__content-html :is(table){display:block;width:100%;max-width:100%;overflow-x:auto;border-collapse:collapse;-webkit-overflow-scrolling:touch}
+/* Keep the native table layout. display:block + an imported fixed table height caused clipped rows. */
+.stgb-product-detail .stgb-product-detail__content-html{min-width:0;overflow-x:auto;overflow-y:visible;-webkit-overflow-scrolling:touch}
+.stgb-product-detail .stgb-product-detail__content-html table{
+ display:table!important;box-sizing:border-box;
+ width:max-content!important;min-width:100%!important;max-width:none!important;
+ height:auto!important;max-height:none!important;
+ table-layout:auto!important;overflow:visible!important;
+ border-collapse:collapse;
+ margin:1.25rem 0;
+}
+.stgb-product-detail .stgb-product-detail__content-html table :is(thead,tbody,tfoot){height:auto!important;max-height:none!important;overflow:visible!important}
+.stgb-product-detail .stgb-product-detail__content-html table :is(tr,th,td){height:auto!important;max-height:none!important;overflow:visible!important}
+.stgb-product-detail .stgb-product-detail__content-html table :is(th,td){white-space:normal;word-break:normal;overflow-wrap:break-word;min-width:110px}
+.stgb-product-detail .stgb-product-detail__content-html table :is(th,td) p{margin:0}
+
 .stgb-product-detail .stgb-product-detail__content-html :is(th,td){padding:12px 14px;border:1px solid #e1eae5;vertical-align:top}
 .stgb-product-detail .stgb-product-detail__content-html th{background:#f0f8f4;font-weight:700}
 .stgb-product-detail .stgb-product-detail__content-html img{max-width:100%;height:auto}
