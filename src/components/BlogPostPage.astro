@@ -4,6 +4,7 @@ import {url,load} from '../lib/content.js';
 import authorSettings from '../../content/settings/blog-author.json';
 import {postCategoryName} from '../lib/catalog.js';
 import {prepareEditorContentHeadings} from '../lib/legacy-render.js';
+import {unifyRichTextFaqs} from '../lib/unified-faq.js';
 const {entry}=Astro.props;
 const formatDate=(raw)=>{const d=new Date(raw);return Number.isNaN(d.getTime())?'':new Intl.DateTimeFormat('en-US',{year:'numeric',month:'long',day:'numeric'}).format(d)};
 const dateLine=entry.modified&&entry.date&&String(entry.modified).slice(0,10)!==String(entry.date).slice(0,10)
@@ -14,7 +15,7 @@ const author=typeof entry.author==='string'&&entry.author.trim()?entry.author:en
 const jobTitle=entry.authorJobTitle||authorSettings.jobTitle;
 const organization=entry.authorOrganization||authorSettings.organization;
 const authorImage=entry.authorImage||authorSettings.image;
-const articleHtml=prepareEditorContentHeadings(entry.title,entry.content);
+const articleHtml=unifyRichTextFaqs(prepareEditorContentHeadings(entry.title,entry.content));
 const relatedGuides=load('posts').filter(p=>p.slug!==entry.slug).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,4);
 ---
 <article class="stgb-post-article">
