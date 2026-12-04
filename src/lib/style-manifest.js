@@ -30,5 +30,6 @@ export const styles = [
   "home-guide-approved.css",
   "home-latest-insights-preview.css",
   "home-faq-styles.css",
-  "home-support-approved.css"
+  "home-support-approved.css",
+  "site-emerald-theme.css"
 ];
