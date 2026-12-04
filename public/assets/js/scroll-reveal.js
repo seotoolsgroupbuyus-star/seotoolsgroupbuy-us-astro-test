@@ -3,6 +3,8 @@
  */
 (function () {
   'use strict';
+  // Homepage content renders immediately; no intersection-triggered hiding.
+  if (document.body && document.body.classList.contains('home')) return;
   if (!('IntersectionObserver' in window)) {
     document.querySelectorAll('.stgb-reveal').forEach(function (el) {
       el.classList.add('is-visible');
