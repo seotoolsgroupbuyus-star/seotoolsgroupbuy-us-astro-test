@@ -74,7 +74,7 @@ export const batchFourAuditedEditorial={
     ],
     "faq": [
       "ChatGPT supports conversational help with writing, coding and research planning; capabilities vary by account.",
-      "No. Third-party access is not an official private OpenAI subscription.",
+      "No. shared access is not an official private OpenAI subscription.",
       "Models and tools differ by plan and can change. Confirm the exact account features.",
       "Avoid sensitive information in shared accounts unless privacy and access rules are verified."
     ]
@@ -143,7 +143,7 @@ export const batchFourAuditedEditorial={
     "audiences": [
       "Compare competing sites with clear market and date boundaries.",
       "Use directional traffic estimates when exploring a new audience.",
-      "Prepare reports that distinguish third-party modeled data from first-party analytics.",
+      "Prepare reports that distinguish external modeled data from first-party analytics.",
       "Examine channel mixes and geography before drawing growth conclusions."
     ],
     "workflow": [
