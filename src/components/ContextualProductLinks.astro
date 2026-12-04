@@ -1,0 +1,67 @@
+---
+import {url} from '../lib/content.js';
+import {productCategories,productCategoryName,relatedProducts} from '../lib/catalog.js';
+const {entry,products=[],posts=[]}=Astro.props;
+const category=productCategoryName(entry);
+const slugs=new Set(productCategories(entry));
+const alternatives=relatedProducts(entry,products,3);
+const guideTerms={
+ 'seo':['seo','keyword','backlink','rank','search engine'],
+ 'writing':['writing','copywriting','content','grammar','plagiarism'],
+ 'design':['design','graphic','stock images','creative'],
+ 'video':['video','youtube','animation'],
+ 'amazon':['amazon','ecommerce','seller','product research'],
+ 'ai':['ai tools','artificial intelligence','ai writing'],
+};
+const title=String(entry.title||'').toLowerCase();
+const family=slugs.has('seo-tools')?'seo':Object.keys(guideTerms).find(key=>[key,...guideTerms[key]].some(term=>title.includes(term)||[...slugs].some(s=>s.includes(term.replace(/\s+/g,'-')))));
+const guides=posts.filter(p=>{
+ if(p.status!=='publish'||!p.slug||!p.title)return false;
+ const name=p.title.toLowerCase();
+ const tool=String(entry.slug||'').replace(/-group-buy$/,'').replace(/-/g,' ');
+ if(tool.length>=5&&name.includes(tool))return true;
+ // Generic how-to SEO articles are suitable for SEO-related tools, not for unrelated products.
+ if(family==='seo')return /seo tools|group buy for seo tools|free seo tools/.test(name);
+ if(family==='amazon')return /amazon|seller|ecommerce/.test(name);
+ if(family==='design')return /design|graphics|stock image/.test(name);
+ if(family==='video')return /video|youtube/.test(name);
+ if(family==='writing')return /writing|content writing|copywriting/.test(name);
+ if(family==='ai')return /ai tools|artificial intelligence/.test(name);
+ return false;
+}).slice(0,2);
+---
+<nav class="stgb-product-context" aria-label="More information about this tool">
+  <h2>Explore related resources</h2>
+  <div class="stgb-product-context__grid">
+    <div>
+      <h3>Browse tools</h3>
+      <p>Explore more {category==='SEO TOOLS'?'SEO and digital tools':category.toLowerCase()} in our catalog.</p>
+      <a href="/shop/">Browse available tools</a>
+    </div>
+    <div>
+      <h3>Compare available plans</h3>
+      <p>Review current plans and check which tools are included before choosing.</p>
+      <a href="/pricing-plans/">View pricing plans</a>
+    </div>
+    {alternatives.length>0&&<div>
+      <h3>Related tools</h3>
+      <ul>{alternatives.map(p=><li><a href={url(p.slug)}>{p.title}</a></li>)}</ul>
+    </div>}
+    {guides.length>0&&<div>
+      <h3>Helpful guides</h3>
+      <ul>{guides.map(p=><li><a href={url(p.slug)}>{p.title}</a></li>)}</ul>
+    </div>}
+  </div>
+</nav>
+<style>
+ .stgb-product-context{margin:24px 0 32px;padding:22px;border:1px solid #e0e9e6;border-radius:16px;background:#fbfefc}
+ .stgb-product-context h2{font-size:1.3rem;font-weight:750;line-height:1.3;margin:0 0 18px;color:#12382c}
+ .stgb-product-context__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+ .stgb-product-context h3{font-size:1rem;font-weight:700;color:#183c30;margin:0 0 8px}
+ .stgb-product-context p{margin:0 0 10px;color:#455e55;line-height:1.55}
+ .stgb-product-context ul{margin:0;padding-left:20px}
+ .stgb-product-context li{margin:0 0 8px}
+ .stgb-product-context a{color:#087b4b;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+ .stgb-product-context a:focus-visible{outline:2px solid #087b4b;outline-offset:3px}
+ @media(max-width:650px){.stgb-product-context{padding:16px;margin:18px 0 24px}.stgb-product-context__grid{grid-template-columns:1fr;gap:16px}}
+</style>
