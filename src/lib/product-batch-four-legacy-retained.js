@@ -8,7 +8,7 @@ export const batchFourLegacyRetained = {
   "texta-ai": [
     [
       "Before buying: verify the product interface",
-      "The older product description discusses AI article writing, while some competitor references describe GEO and visibility analysis. Ask for the specific account functions and example reports before selecting it for either workflow."
+      "The older product description discusses AI article writing, while newer descriptions discuss GEO and visibility analysis. Ask for the specific account functions and example reports before selecting it for either workflow."
     ]
   ],
   "gamma-ai": [
