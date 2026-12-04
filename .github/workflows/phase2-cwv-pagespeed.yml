@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - 'src/**'
+      - 'public/assets/**'
       - scripts/phase2-cwv-pagespeed.mjs
       - .github/workflows/phase2-cwv-pagespeed.yml
 permissions:
