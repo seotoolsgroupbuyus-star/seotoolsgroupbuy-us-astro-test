@@ -15,12 +15,12 @@ const navigation=[
   ['qb-faq','FAQs'],['qb-related','Related tools']
 ];
 const features=[
-  {icon:'✍',name:'Paraphrasing',copy:'Explore alternative sentence structures and wording while reviewing the meaning of the original text.'},
-  {icon:'✓',name:'Grammar checking',copy:'Review punctuation, spelling and grammatical suggestions before finalising a draft.'},
-  {icon:'≡',name:'Summarising',copy:'Turn lengthy passages into shorter notes to identify key points and plan further writing.'},
-  {icon:'❝',name:'Citation support',copy:'Organise references using the citation tools available in the account interface.'},
-  {icon:'Aa',name:'Writing modes',copy:'Choose a rewriting style that better suits the tone, clarity or flow of a passage.'},
-  {icon:'⇄',name:'Translation and editing',copy:'Explore multilingual and revision workflows where the active plan supports them.'}
+  {icon:'tzt-key',name:'Paraphrasing',copy:'Explore alternative sentence structures and wording while reviewing the meaning of the original text.'},
+  {icon:'tzt-check',name:'Grammar checking',copy:'Review punctuation, spelling and grammatical suggestions before finalising a draft.'},
+  {icon:'tzt-card',name:'Summarising',copy:'Turn lengthy passages into shorter notes to identify key points and plan further writing.'},
+  {icon:'tzt-mail',name:'Citation support',copy:'Organise references using the citation tools available in the account interface.'},
+  {icon:'tzt-zap',name:'Writing modes',copy:'Choose a rewriting style that better suits the tone, clarity or flow of a passage.'},
+  {icon:'tzt-globe',name:'Translation and editing',copy:'Explore multilingual and revision workflows where the active plan supports them.'}
 ];
 const inclusions=[
   {name:'Paraphraser',detail:'Rewrite a passage and compare suggested vocabulary and sentence structures.'},
@@ -72,6 +72,15 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
 ---
 <article class="stgb-product-detail qb-page">
   <QuillbotProductHero entry={entry} price={price} oldPrice={oldPrice} buy={buy} category={category}/>
+  <svg class="qb-icons" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="tzt-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9s-1.4 6.4-3.9 9c-2.5-2.6-3.9-5.7-3.9-9s1.4-6.4 3.9-9z"/></symbol>
+    <symbol id="tzt-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></symbol>
+    <symbol id="tzt-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+    <symbol id="tzt-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"><path d="M21 12a8 8 0 01-8 8H4l2.3-2.9A8 8 0 1121 12z"/></symbol>
+    <symbol id="tzt-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="14" r="4"/><path d="M11 11l8-8m-4 1l3 3m-6 0l3 3"/></symbol>
+    <symbol id="tzt-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+    <symbol id="tzt-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"><path d="M6 9l6 6 6-6"/></symbol>
+  </svg>
   <nav class="qb-jump" aria-label="On this product page">
     <div class="stgb-container qb-jump__inner">
       <span class="qb-jump__label">Explore QuillBot</span>
@@ -95,33 +104,33 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
     </section>
     <section id="qb-features" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">02 · Capabilities</span><h2>QuillBot writing features</h2><p>From a first draft to a clearer final version, each feature has a different job.</p></div>
-      <div class="qb-card-grid qb-card-grid--three qb-reference-features">{features.map(f=><article class="qb-feature"><span class="qb-feature__icon" aria-hidden="true">{f.icon}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+      <div class="qb-card-grid qb-card-grid--three qb-reference-features g3">{features.map(f=><article class="qb-feature card"><span class="qb-feature__icon ib" aria-hidden="true"><svg><use href={"#"+f.icon}/></svg></span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
     </section>
     <section id="qb-included" class="qb-section qb-section--soft">
       <div class="qb-section__heading"><span class="qb-kicker">03 · Writing workspace</span><h2>What’s inside QuillBot?</h2><p>Explore the main tools and confirm which are enabled in your access.</p></div>
-      <div class="qb-included">{inclusions.map((f,i)=><div class="qb-included__item"><div class="qb-included__number">{String(i+1).padStart(2,'0')}</div><div><h3>{f.name}</h3><p>{f.detail}</p></div><span aria-hidden="true">↗</span></div>)}</div>
+      <div class="qb-included dvt-essentials">{inclusions.map((f,i)=><div class="qb-included__item"><svg class="dvt-check" aria-hidden="true"><use href="#tzt-check"/></svg><div><h3>{f.name}</h3><p>{f.detail}</p></div></div>)}</div>
       <p class="qb-note">Availability can vary by account. This overview describes QuillBot tools, not a guarantee that every premium function is included.</p>
     </section>
     <section id="qb-audience" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">04 · Made for your workflow</span><h2>Who can benefit from QuillBot?</h2></div>
-      <div class="qb-card-grid qb-card-grid--four">{audiences.map((f,i)=><article class="qb-small-card"><span class="qb-small-card__number">{String(i+1).padStart(2,'0')}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+      <div class="qb-card-grid qb-card-grid--four g4">{audiences.map((f,i)=><article class="qb-small-card card"><span class="qb-feature__icon ib" aria-hidden="true"><svg><use href={["#tzt-mail","#tzt-card","#tzt-chat","#tzt-key"][i]}/></svg></span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
     </section>
     <section id="qb-workflow" class="qb-section qb-section--split">
       <div class="qb-section__heading"><span class="qb-kicker">05 · Practical walkthrough</span><h2>How to use QuillBot effectively</h2><p>Use the suggestions to improve your writing without losing control of your meaning.</p><div class="qb-tip"><strong>Writing tip</strong><p>Start with a short passage and check its meaning before revising an entire document.</p></div></div>
-      <div class="qb-workflow">{workflow.map((f,i)=><article class="qb-workflow__step"><span>{String(i+1).padStart(2,'0')}</span><div><h3>{f.name}</h3><p>{f.copy}</p></div></article>)}</div>
+      <div class="qb-workflow">{workflow.map((f,i)=><article class="qb-workflow__step"><span class="stn">{String(i+1).padStart(2,'0')}</span><div><h3>{f.name}</h3><p>{f.copy}</p></div></article>)}</div>
     </section>
     <section id="qb-limits" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">06 · Before you buy</span><h2>Good to know: limits and responsible use</h2><p>Clear expectations matter as much as the features.</p></div>
-      <div class="qb-card-grid qb-card-grid--two">{limits.map(f=><article class="qb-limit"><span aria-hidden="true">i</span><div><h3>{f.name}</h3><p>{f.copy}</p></div></article>)}</div>
+      <div class="qb-card-grid qb-card-grid--two">{limits.map((f,i)=><article class="qb-limit card"><span class="qb-feature__icon ib" aria-hidden="true"><svg><use href={["#tzt-lock","#tzt-shield","#tzt-key","#tzt-chat"][i]}/></svg></span><div><h3>{f.name}</h3><p>{f.copy}</p></div></article>)}</div>
     </section>
     <section id="qb-access" class="qb-section qb-section--soft">
       <div class="qb-section__heading"><span class="qb-kicker">07 · Access</span><h2>How to buy QuillBot Group Buy</h2><p>Three clear steps from product selection to setup.</p></div>
-      <div class="qb-card-grid qb-card-grid--three qb-reference-steps">{steps.map((f,i)=><article class="qb-step"><span>{String(i+1).padStart(2,'0')}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+      <div class="qb-card-grid qb-card-grid--three qb-reference-steps g3">{steps.map((f,i)=><article class="qb-step card step"><span class="stn">{i+1}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
       {buy&&<a class="qb-inline-link" href={buy} target="_blank" rel="noopener noreferrer">Continue to order <span aria-hidden="true">↗</span></a>}
     </section>
     <section id="qb-comparison" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">08 · Compare access</span><h2>QuillBot direct subscription vs group buy</h2><p>Choose based on control, features and data handling—not price alone.</p></div>
-      <div class="qb-table-wrap"><table class="qb-table"><thead><tr><th scope="col">Consideration</th><th scope="col">Official individual subscription</th><th scope="col">Group buy listing</th></tr></thead><tbody>
+      <div class="qb-table-wrap tw"><table class="qb-table"><thead><tr><th scope="col">Consideration</th><th scope="col">Official individual subscription</th><th scope="col">Group buy listing</th></tr></thead><tbody>
         <tr><th scope="row">Account arrangement</th><td>Purchased directly for an individual user</td><td>Third-party shared-access arrangement</td></tr>
         <tr><th scope="row">Feature availability</th><td>Depends on the official plan selected</td><td>Depends on the supplied account and access terms</td></tr>
         <tr><th scope="row">Privacy and saved work</th><td>Governed by the provider’s own account controls</td><td>Verify shared-session and data-handling conditions</td></tr>
@@ -138,19 +147,19 @@ const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
     </section>
     <section id="qb-provider" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">10 · Purchase with clarity</span><h2>Why choose this QuillBot listing?</h2><p>Understand what you are ordering before you commit.</p></div>
-      <div class="qb-card-grid qb-card-grid--three qb-reference-benefits">{providerReasons.map((f,i)=><article class="qb-feature"><span class="qb-feature__icon" aria-hidden="true">{['$','↗','✓'][i]}</span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
+      <div class="qb-card-grid qb-card-grid--three qb-reference-benefits g3">{providerReasons.map((f,i)=><article class="qb-feature card"><span class="qb-feature__icon ib" aria-hidden="true"><svg><use href={["#tzt-card","#tzt-chat","#tzt-shield"][i]}/></svg></span><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
     </section>
     <section id="qb-alternatives" class="qb-section qb-section--soft">
       <div class="qb-section__heading"><span class="qb-kicker">11 · Explore alternatives</span><h2>Other writing tools worth comparing</h2><p>Different writing tools emphasise different tasks. Check each listing for its current feature set.</p></div>
-      <div class="qb-card-grid qb-card-grid--four">{alternatives.map(p=><a class="qb-tool" href={url(p.slug)}>{p.featuredImage&&<img src={p.featuredImage} alt="" width="56" height="56" loading="lazy" decoding="async"/>}<h3>{p.title}</h3><span>Explore tool <span aria-hidden="true">↗</span></span></a>)}</div>
+      <div class="qb-card-grid qb-card-grid--four g4">{alternatives.map(p=><a class="qb-tool tzl-relcard" href={url(p.slug)}>{p.featuredImage&&<img src={p.featuredImage} alt="" width="56" height="56" loading="lazy" decoding="async"/>}<h3>{p.title}</h3><span>Explore tool <span aria-hidden="true">↗</span></span></a>)}</div>
     </section>
     <section id="qb-guides" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">12 · Helpful reading</span><h2>Guides to choosing shared software access</h2></div>
-      <div class="qb-card-grid qb-card-grid--three">{guides.map((p,i)=><a class="qb-guide" href={url(p.slug)}><span>Guide {String(i+1).padStart(2,'0')}</span><h3>{p.title}</h3><span class="qb-guide__arrow" aria-hidden="true">↗</span></a>)}</div>
+      <div class="qb-card-grid qb-card-grid--three">{guides.map((p,i)=><a class="qb-guide dv-card" href={url(p.slug)}><span>Guide {String(i+1).padStart(2,'0')}</span><h3>{p.title}</h3><span class="qb-guide__arrow" aria-hidden="true">↗</span></a>)}</div>
     </section>
     <section id="qb-faq" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">13 · Common questions</span><h2>QuillBot Group Buy FAQs</h2><p>Direct answers about features, access, writing quality and privacy.</p></div>
-      <div class="qb-faq">{faq.map(f=><details class="qb-faq__item"><summary>{f.q}<span aria-hidden="true"></span></summary><div><p>{f.a}</p></div></details>)}</div>
+      <div class="qb-faq">{faq.map(f=><details class="qb-faq__item"><summary>{f.q}<span class="tzl-chev" aria-hidden="true"><svg><use href="#tzt-chev"/></svg></span></summary><div><p>{f.a}</p></div></details>)}</div>
     </section>
   </div>
   <section id="qb-related" class="qb-section qb-related"><RelatedProducts products={related}/></section>
