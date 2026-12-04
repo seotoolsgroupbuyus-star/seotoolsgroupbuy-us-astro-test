@@ -19,6 +19,8 @@ const isQuestion = text => {
   const candidate=plain(text).replace(/^\s*(?:Q\s*\d*\s*[.:)]|\d+\s*[.)])\s*/i,'').trim();
   return candidate.length>=8 && candidate.length<=180 && /\?\s*$/.test(candidate);
 };
+const isFaqQuestionBlock = html => isQuestion(html) ||
+  (/^<p\b/i.test(html) && /<strong\b[^>]*>\s*<a\b[^>]*>[^<]{8,160}<\/a>\s*<\/strong>/i.test(html) && plain(html).length<=180);
 const blockRe = /<(h[2-5]|p)\b[^>]*>[\s\S]*?<\/\1>/gi;
 const headingRe = /<h([2-5])\b[^>]*>[\s\S]*?<\/h\1>/gi;
 const trailingDivider = /(?:\s*<hr\b[^>]*\/?>\s*)+$/gi;
@@ -44,7 +46,7 @@ export function unifyRichTextFaqs(html) {
     }
     const body=source.slice(bodyStart,end);
     const questions=[...body.matchAll(blockRe)]
-      .filter(match=>isQuestion(match[0]))
+      .filter(match=>isFaqQuestionBlock(match[0]))
       .filter(match=>/^<h/i.test(match[0])||(/^<p/i.test(match[0])&&plain(match[0]).length<=180));
     if(!questions.length)continue;
     // Only transform content that provides an actual answer after the question.
