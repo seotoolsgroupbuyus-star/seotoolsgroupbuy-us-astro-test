@@ -15,7 +15,7 @@
   const allowed=tabs.map(t=>t.dataset.staticTab);
   const queryParams=new URLSearchParams(location.search);
   const query=queryParams.get('tab');
-  const querySearch=String(queryParams.get('search')||'').trim().toLowerCase();
+  let querySearch=String(queryParams.get('search')||'').trim().toLowerCase();
   let active=allowed.includes(query)?query:'all';
   function render(){
     const filtered=cards.filter(c=>(active==='all'||c.dataset.tab===active)&&(!querySearch||c.textContent.toLowerCase().includes(querySearch)||c.dataset.tab===querySearch));
@@ -34,8 +34,10 @@
   tabs.forEach(a=>a.addEventListener('click',event=>{
     event.preventDefault();
     active=a.dataset.staticTab;
+    querySearch='';
     shown=pageSize;
     const next=new URL(location.href);
+    next.searchParams.delete('search');
     if(active==='all')next.searchParams.delete('tab');
     else next.searchParams.set('tab',active);
     history.replaceState(null,'',next.pathname+next.search+next.hash);
@@ -45,6 +47,7 @@
   window.addEventListener('popstate',()=>{
     const q=new URLSearchParams(location.search).get('tab');
     active=allowed.includes(q)?q:'all';
+    querySearch=String(new URLSearchParams(location.search).get('search')||'').trim().toLowerCase();
     shown=pageSize;
     render();
   });
