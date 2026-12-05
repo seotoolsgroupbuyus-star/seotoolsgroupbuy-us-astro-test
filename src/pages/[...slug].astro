@@ -10,6 +10,7 @@ import QuillbotProductPage from '../components/QuillbotProductPage.astro';
 import BatchProductPage from '../components/BatchProductPage.astro';
 import {batchOneProfiles} from '../lib/product-batch-one.js';
 import {b03Remaining} from '../lib/product-b03-remaining.js';
+import {b03Canva} from '../lib/product-b03-canva-priority.js';
 import {batchThreeProfiles} from '../lib/product-batch-three.js';
 import {batchTwoProfiles} from '../lib/product-batch-two.js';
 import {batchFourProfiles} from '../lib/product-batch-four.js';
@@ -88,7 +89,9 @@ const batchSeventeenUnverifiedMedia=new Set(['adobe-creative-cloud','claudeai','
 const prioritySixUnverifiedMedia=new Set(['ahrefs','quillbot','semrush-group-buy','tools','content-and-writing','graphic-stock']);
 const batchEighteenUnverifiedMedia=new Set(['screaming-frog-group-buy','gpl','creator-ai','rank-key-top-seo','pillbanana']);
 const schemaEntry=(batchNineUnverifiedMedia.has(entry.slug)||batchSeventeenUnverifiedMedia.has(entry.slug)||batchEighteenUnverifiedMedia.has(entry.slug)||prioritySixUnverifiedMedia.has(entry.slug))?{...entry,featuredImage:""}:entry;
-const structuredData=[...seoSchemaForEntry(schemaEntry,products),...(breadcrumbData?[breadcrumbData]:[])];
+const b03FaqSource=entry.slug==='canva'?b03Canva:b03Remaining[entry.slug];
+const b03FaqSchema=b03FaqSource?.editorial?.faq?.length?{'@context':'https://schema.org','@type':'FAQPage',mainEntity:b03FaqSource.editorial.faq.map(([question,answer])=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))}:null;
+const structuredData=[...seoSchemaForEntry(schemaEntry,products),...(breadcrumbData?[breadcrumbData]:[]),...(b03FaqSchema?[b03FaqSchema]:[])];
 
 const descriptionHtml=isProduct?unifyRichTextFaqs(removeEmptyMediaPlaceholders(layoutReviewScreenshots(prepareEditorContentHeadings(entry.title,entry.content)))):entry.content;
 const logoData=productLogoData(entry.title);
