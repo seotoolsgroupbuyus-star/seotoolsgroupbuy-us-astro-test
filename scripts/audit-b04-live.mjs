@@ -60,8 +60,8 @@ for(const slug of slugs){
    if(!data.text.includes(expectedGuide[slug]))fail.push('Missing updated source guide');
    if(data.overflow)fail.push('Horizontal overflow '+data.width+'/'+data.viewport);
    if(data.images.filter(x=>!x.loaded).length)fail.push('Broken images '+data.images.filter(x=>!x.loaded).map(x=>x.src).join(';'));
-   if(!data.heroLogo&&slug!=='jasper-ai')fail.push('No local hero logo');
-   if(slug==='jasper-ai'&&!data.heroLogo)data.logoFollowUp='Jasper source record includes a featured image but genuine local logo missing; manual brand QA pending';
+   if(!data.heroLogo)fail.push('No local hero logo');
+   if(slug==='jasper-ai'&&data.heroLogo!=='/assets/images/hero-logos/jasper-ai.png')fail.push('Jasper official wordmark not used');
    if(!data.seoSchemas.includes('Product'))fail.push('Missing Product schema');
    if(!data.seoSchemas.includes('BreadcrumbList'))fail.push('Missing BreadcrumbList schema');
    if(!data.seoSchemas.includes('FAQPage'))fail.push('Missing FAQPage schema');
