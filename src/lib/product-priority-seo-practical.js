@@ -99,4 +99,38 @@ export const prioritySeoPractical={
     ],
     note:"QuillBot's official product features and the modules enabled in this independently managed listing may differ. Confirm the modes and limits that matter before paying."
   },
+  "moz":{
+    terms:[
+      ["Listed starting price","Moz Pro access is listed from $5 per month. Review the final offer and its duration at checkout","Listed"],
+      ["Keyword Explorer","Discover related phrases and compare search demand, difficulty and intent","Research capability; check available reports"],
+      ["Link Explorer","Investigate linking domains, linking pages and patterns behind a site's backlink profile","Research capability; check available reports"],
+      ["Domain Authority and Page Authority","Moz comparison metrics for domains and pages. They are not Google ranking signals","Moz metrics"],
+      ["Site Crawl and on-page analysis","Moz Pro offers website checks and page optimisation tools; saved campaigns and crawl allowances can vary","Confirm before buying"],
+      ["Rank tracking and campaigns","Tracked keywords, locations and history may depend on project creation rights","Confirm before buying"],
+      ["Exports, API and team controls","The shared offer does not establish private campaigns, API permissions or unlimited exports","Not guaranteed"],
+      ["Access and data privacy","Shared access does not equal a personally licensed Moz account. Keep confidential client assets out of an unverified workspace","Managed access"],
+      ["Support and activation","Follow this site's checkout and delivered activation instructions rather than assuming another seller's login process","Confirm at checkout"]
+    ],
+    examples:[
+      ["Read Domain Authority without mistaking it for a Google score","Suppose your service website has a lower DA than a national publisher. Moz's metric compares link-profile signals; it does not mean the publisher is guaranteed to outrank your local service page. Inspect the competing URLs and their search intent before recommending a link campaign."],
+      ["Build a useful keyword shortlist from a seed phrase","For a dentist offering emergency appointments, begin with a service phrase in Keyword Explorer. Inspect related searches and their difficulty. Separate informational dental questions from urgent local booking intent. Keep a small shortlist matched to pages your site can genuinely support."],
+      ["Check a competitor's referring-domain quality","Enter a relevant competing domain in Link Explorer and look at the pages and sites that refer to it. Open the linking articles to understand their subject and placement. Exclude irrelevant directories and avoid treating a high authority number as a reason to copy a link."],
+      ["Use Spam Score as a prompt for review","A Moz Spam Score is a risk indicator, not proof that a particular backlink is harmful. Inspect the link's actual source and context before considering any removal request. Do not disavow links solely because of a metric."],
+      ["Turn crawl findings into a technical task list","If Site Crawl is enabled, review URLs flagged for inaccessible pages, redirect problems or duplicate titles. Test a representative sample in a browser and create a short issue list. Put errors that prevent important pages from being reached ahead of cosmetic warnings."],
+      ["Compare a landing page with search competitors","Take a service page that gets impressions but few clicks. Compare its search snippets and relevant queries with other pages answering the same intent. Where an on-page report is available, use its suggestions as hypotheses and rewrite only the missing explanations."],
+      ["Measure progress after a page update","Record the updated URL and publication date. Use Search Console to check impressions and clicks for its target queries. If Moz rank tracking is enabled, keep location and device settings consistent. Do not present a directional rank estimate as measured sales."]
+    ],
+    comparisons:[
+      ["Moz Pro","DA/PA metrics, backlink investigation, keyword research and possible site-crawl tools","Useful for a structured SEO review across links, content and site health"],
+      ["Ahrefs","Backlink profiles and organic page research","Useful when backlink sources and competing content are the central questions"],
+      ["Semrush","Keyword discovery, domain comparisons, marketing and advertising research","Consider when SEO and wider search-marketing research share one workflow"]
+    ],
+    access:[
+      ["Choose the actual task","Decide whether you need keyword research, backlink checks or a site audit. Confirm the corresponding Moz report is included before ordering."],
+      ["Use the existing order route","Open Order Now and check the displayed offer. After payment, follow the activation details from this site. Do not expect a private vendor account automatically."],
+      ["Begin with a small research query","Test a publicly available domain or a non-sensitive keyword first. Record useful URLs and findings outside the shared workspace."],
+      ["Resolve unavailable reports","If a Moz campaign or export is locked, note the feature name and error. Ask support about the current account allowance rather than buying a separate project inside a shared session."]
+    ],
+    note:"Moz Pro's official feature catalogue may contain tools not enabled in a managed group-buy account. Confirm campaign, crawl, export and tracking access for your specific task."
+  },
 };
