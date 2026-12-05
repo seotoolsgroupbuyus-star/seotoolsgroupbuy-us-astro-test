@@ -11,37 +11,27 @@
   "featuredAlt": "Creative Fabrica Group Buy",
   "categories": [
     {
-      "name": "Ai tools",
-      "slug": "ai-tools",
-      "domain": "product_cat"
-    },
-    {
       "name": "designing tools",
       "slug": "designing-tools",
-      "domain": "product_cat"
-    },
-    {
-      "name": "external",
-      "slug": "external",
-      "domain": "product_type"
-    },
-    {
-      "name": "Graphic Designing tools",
-      "slug": "graphic-designing-tools",
       "domain": "product_cat"
     },
     {
       "name": "Graphic Stock tools",
       "slug": "graphic-stock-tools",
       "domain": "product_cat"
+    },
+    {
+      "name": "external",
+      "slug": "external",
+      "domain": "product_type"
     }
   ],
-  "seoTitle": "Creative Fabrica Group Buy – Fonts and Design Assets",
-  "seoDescription": "Browse Creative Fabrica fonts, graphics and crafting resources. Check which downloads and commercial-use licenses apply to the offered access.",
+  "seoTitle": "Creative Fabrica Group Buy | Fonts and Craft Designs",
+  "seoDescription": "Explore Creative Fabrica fonts and creative resources from $5. Check exact premium access, project licenses and download limits.",
   "focusKeyword": "Creative Fabrica Group Buy",
-  "price": "4.99",
+  "price": "5",
   "regularPrice": "10",
-  "salePrice": "4.99",
+  "salePrice": "5",
   "shortDescription": "<ul>\n<li><span style=\"font-size: 80%\"><strong><span style=\"color: #50b848\">1 Month &#8211; <span style=\"color: #ed1c24\">$5 </span></span></strong></span></li>\n<li><span style=\"font-size: 80%\"><strong><span style=\"color: #50b848\">3 Months &#8211; <span style=\"color: #ed1c24\">$12 </span></span></strong></span></li>\n<li><span style=\"font-size: 80%\"><strong><span style=\"color: #50b848\"> 6 Months &#8211; <span style=\"color: #ed1c24\">$20 </span></span></strong></span></li>\n<li><span style=\"font-size: 80%\"><strong><span style=\"color: #50b848\">12 Months &#8211; <span style=\"color: #ed1c24\">$35</span></span></strong></span></li>\n</ul>\n<p><span style=\"font-size: 80%\">Get instant access. You can get a refund within 24 hours. Your data remains private. You do not need any extra software. Some tools may need simple extensions.</span></p>\n",
   "externalUrl": "https://seotoolsgroupbuy.us/contact/",
   "buttonText": "Order Now",
