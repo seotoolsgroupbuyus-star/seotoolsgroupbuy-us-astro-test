@@ -43,7 +43,7 @@ guides:[
 }
 ,
 'jungle-scout':{
-profile:{name:'Jungle Scout',tagline:'Evaluate Amazon opportunities using product and market research.',usage:'Amazon product research and keyword planning',description:'Jungle Scout offers Amazon-oriented product discovery, demand estimates, competitor tracking and keyword research. Use it to validate a business idea, not to predict guaranteed marketplace profits.',features:[
+profile:{name:'Jungle Scout',tagline:'Evaluate Amazon opportunities using product and market research.',usage:'Amazon product research and keyword planning',description:'Jungle Scout provides Amazon-oriented product discovery, demand estimates, competitor tracking and keyword research through its Catalyst seller platform. Cobalt is a separate enterprise research offering. Use estimated data to validate an idea, not to predict guaranteed marketplace profits.',features:[
 ['Product Database','Filter Amazon categories by estimated units sold, price and competitor signals to find potential product niches.'],
 ['Opportunity Finder','Explore keyword-level product opportunities and compare their demand and competition indicators.'],
 ['Product Tracker','Follow selected products over time to inspect estimated sales and pricing patterns rather than one-day snapshots.'],
@@ -131,7 +131,7 @@ profile:{name:'vidIQ',tagline:'Research YouTube topics and improve video packagi
 ['YouTube keyword research','Compare topic phrases by relevance and available demand or competition indicators before choosing a video angle.'],
 ['Competitor channel insights','Inspect comparable videos and channels to understand their audience, publishing patterns and packaging.'],
 ['Daily ideas and trend discovery','Review topic suggestions and filter out ideas that do not fit your own channel niche.'],
-['Title and SEO guidance','Test several descriptive titles, thumbnails and metadata options without treating a score as a guarantee of views.']]},
+['Title, SEO and AI Coach guidance','Check readable titles and thumbnail messages; use AI Coach for channel-aware suggestions if enabled, without treating its score as a view guarantee.']]},
 overview:'A vidIQ workflow begins with one audience and a video question, not a generic target for more views. Research competing YouTube videos, shortlist a relevant keyword, test title options and track the performance of the published video inside your own channel analytics. Premium research limits, AI credits and channel-linked permissions must be confirmed for this offer.',
 editorial:{
 audiences:[
@@ -154,7 +154,7 @@ faq:[
 included:[
 'Check access to YouTube keyword research and available competitor reports.',
 'Confirm whether daily idea generation, titles or AI writing modules are enabled.',
-'Ask whether browser extension use and any private channel integration are permitted.',
+'Ask whether AI Coach, browser extension use and any private channel integration are permitted.',
 'Verify research quotas, AI credits, saved history and current Boost-tier rights before relying on them.'],
 guides:[
 ['Selecting a YouTube topic with search intent','Start with a viewer question and search YouTube manually for comparable videos. Use available keyword insights to judge relevance instead of choosing the largest phrase.'],
@@ -165,7 +165,7 @@ guides:[
 ['Reviewing YouTube analytics after upload','Check your own YouTube Studio click-through, retention and audience sources. Adjust future topics or hooks based on observed data, not a guaranteed vidIQ score.'],
 ['Checking channel and browser permissions','If an extension or channel connection is offered, confirm that the environment permits your own account and that credentials are not visible to unrelated users.'],
 ['Choosing between managed and personal vidIQ','A direct account is better suited to private analytics, saved ideas, linked channels and predictable Boost or AI limits.']],
-b05Buy:{review:'Confirm whether keyword search, competitor insights, daily ideas, Boost tools and personal channel connections are actually supported.',after:'Test a public video topic or competitor channel without signing into your own Google account; check available reports and AI limits.'}
+b05Buy:{review:'Confirm whether keyword search, competitor insights, AI Coach, daily ideas, Boost tools and personal channel connections are actually supported.',after:'Test a public video topic or competitor channel without signing into your own Google account; check available reports and AI limits.'}
 }
 ,
 'midjourney':{
