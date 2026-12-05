@@ -425,3 +425,11 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 - **Priority B01–B06:** 30 products. **B07–B35:** 144 other records.
 - The first three records, QuillBot, Moz and Ubersuggest, retain their documented source audits and outstanding live visual items. KWFinder is the next active product and is in B01.
 - Suspected retired/redirect/duplicate variants remain flagged for verification; do not treat them as paid offerings without proof.
+
+## Mandatory new per-product tracker column: action-driven English copy (2026-12-05)
+
+Apply this new gate to **all 176 JSON records, including previously updated/redesigned pages**, without implying existing batches have already passed it. Record `Action-driven English: PASS / FAIL / PENDING` separately for **each slug**. Until an individual rendered-page line-by-line check and source-backed rewrite/readback passes, its new status is **PENDING**, regardless of prior source, copy or CI audits.
+
+For each product, compare actual rendered content and legacy HTML; flag generic claims, unsupported boasts, repetitive templated paragraphs and passive instructions; replace them with confirmed named features, inputs, actions, output interpretation, real steps, limits or decisions in natural English. Recheck semantic overlap across hero, features, included section, workflow, audiences, deep guides, buying, comparisons, examples, FAQs and CTA. Retain useful depth; don't repeat pricing/credits/access/policies across sections. Compare exact ZIP product HTML before introducing new content. Do **not** change approved price, checkout, duration, slug or design, or adopt competitor trials/quotas as our facts.
+
+Each one-by-one product report must record: `generic text before`, `specific English after`, `product/source evidence`, `duplicate facts cleaned`, `unverified claims excluded`, `CI`, `live desktop/mobile`, and `remaining blockers`. Batch completion requires all five individual gates and independent release/visual checks. References: `docs/product-page-master-audit-sop-2026-12-05.md` and `docs/action-driven-english-copy-audit-2026-12-05.md`.
