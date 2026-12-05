@@ -82,7 +82,7 @@ for(const product of products){
    if(d.heroPriceCount!==1||d.heroOrderCount!==1||d.duplicateCardPrice||d.duplicateCardOrder)fail.push('Duplicate hero price or Order Now action');
    if(d.buy!=='https://pay.seotoolsgroupbuy.us/')fail.push('Original public checkout route mismatch: '+d.buy);
    const expectedPrice=product.slug==='bigspy'?10:5;
-   if(!d.price.includes('
+   if(!d.price.includes('$'+expectedPrice))fail.push('Original price mismatch: '+d.price);
    if(d.overflow)fail.push('Horizontal overflow');
    if(d.broken.length)fail.push('Broken images '+d.broken.join(','));
    
