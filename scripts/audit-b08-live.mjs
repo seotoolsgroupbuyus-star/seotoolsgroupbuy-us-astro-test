@@ -7,6 +7,12 @@ const products=[
  {slug:'amztrackers',term:'Keyword rank monitoring',guide:'Choosing ranking keywords',tagline:'Follow Amazon keyword positions and investigate listing changes over time.',overview:'An Amazon seller can track a small list of terms'},
  {slug:'animoto',term:'Scene templates',guide:'Building a product teaser',tagline:'Build short videos from photos, clips and readable scene text.',overview:'A shop owner can assemble three product clips'}
 ];
+const expectedRelated={
+'ai-content-labs':['/aiseo-ai/','/copyai/','/writesonic/','/frase/'],
+'aiseo-ai':['/frase/','/writesonic/','/copyai/','/ai-content-labs/'],
+'amztrackers':['/helium-10/','/jungle-scout/','/selleramp/','/viral-launch/'],
+'animoto':['/invideo-io/','/pictory/','/capcut/','/motionarray/']
+};
 const sizes=[['mobile',375,812],['tablet',768,1024],['desktop',1440,900]];
 mkdirSync('reports/b08-live',{recursive:true});
 const browser=await chromium.launch({headless:true});
@@ -64,7 +70,7 @@ for(const product of products){
    if(d.guides!==8)fail.push('Guide count '+d.guides);
    if(d.faqs.length!==5||JSON.stringify(d.faqs)!==JSON.stringify(d.faqSchema))fail.push('FAQ count or JSON-LD mismatch');
    if(!d.schemaTypes.includes('Product')||!d.schemaTypes.includes('BreadcrumbList')||!d.schemaTypes.includes('FAQPage'))fail.push('Missing structured data');
-   if(d.related.length<4)fail.push('Related count '+d.related.length);
+   if(d.related.length!==4||JSON.stringify(d.related)!==JSON.stringify(expectedRelated[product.slug]))fail.push('Curated related tools mismatch: '+d.related.join(', '));
    if(d.heroPriceCount!==1||d.heroOrderCount!==1||d.duplicateCardPrice||d.duplicateCardOrder)fail.push('Duplicate hero price or Order Now action');
    if(d.buy!=='https://pay.seotoolsgroupbuy.us/')fail.push('Original public checkout route mismatch: '+d.buy);
    if(!/\$\s*5/.test(d.price))fail.push('Expected original $5: '+d.price);
