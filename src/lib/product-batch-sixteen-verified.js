@@ -218,7 +218,7 @@ export const batchSixteenExtraFaq={
     ],
     [
       "Does it include Facebook and YouTube research?",
-      "Those channels are described in the source material, subject to the actual available seat."
+      "Facebook, YouTube and native advertising are associated with SpyHero research, but the enabled channels and filters must be checked on the actual seat."
     ]
   ],
   "youai": [
