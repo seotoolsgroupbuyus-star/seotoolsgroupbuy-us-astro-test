@@ -76,20 +76,41 @@ These are **vendor capabilities**, NOT verified access rights for this independe
 | 2 | Actual matching source archive HTML research | 4/5 real matching archived product pages; **Creative Fabrica only short tag pages**, compensated by real owner CMS + vendor docs | PARTIAL for strict full-ZIP page requirement |
 | 3 | Valuable original source/JSON topics preserved | Individual topics matrix above, unsupported commercial claims excluded | PASS source with Creative Fabrica declared gap |
 | 4 | Original actionable prose, no source references/guarantees | Distinct B06 modules and verified official feature separation | PASS source |
-| 5 | Approved compact hero, full page coverage | Integrated renderer with overview/features/audience/workflow/limits/comparison/buying/plans/deep guides/related/FAQs | PASS source, live test required |
-| 6 | Distinct product-specific content, semantic dedup | Five different task flows, named capabilities, guide actions distinct from feature labels | PASS editorial judgement, exact duplicate browser gate pending |
+| 5 | Approved compact hero, full page coverage | Live five desktop/mobile screens plus section checks show hero, overview, features, audience, workflow, limits, comparison, buying, plans, eight guides, related, FAQs | PASS live |
+| 6 | Distinct product-specific content, semantic dedup | Five different task flows, named capabilities, action-first guide text; browser checks exact long repeated paragraphs and cross-product intros | PASS scoped editorial/live |
 | 7 | Vendor features current and active | First-party docs above checked; no retired product in these five | PASS vendor research |
 | 8 | Genuine local brand logos, inspected images | Four existing brand SVGs and new Motion Array official-profile PNG; five PNG previews visually inspected | PASS visible asset scope; don't misrepresent license entitlements |
-| 9 | Relevant SVG icons exist | Shared sprite and icon mapping; missing SVG IDs checked in browser | PENDING live |
-| 10 | Four relevant published/in-stock related tools each | JSON records checked; checkout resolver unchanged | PASS source; live links pending |
+| 9 | Relevant SVG icons exist | Browser verified no missing SVG IDs in any 375/768/1440 viewport | PASS live |
+| 10 | Four relevant published/in-stock related tools each | JSON records published/instock, 4 related cards per product and original checkout route verified in browser | PASS source/live |
 | 11 | Preserved original prices and no contradictory sales data | ElevenLabs $10, Gamma/Creative Fabrica/Storyblocks/Motion Array $5; no commercial JSON mutations | PASS source |
 | 12 | Readable original English, no long dashes in B06 modules | B06 module scan and section review | PASS targeted content |
-| 13 | SEO H1/H2/H3, canonical, schema, image and internal links | Route and data wired; full live browser validation required | PENDING live |
-| 14 | Five product-specific FAQs, privacy and commercial rights | Five independent questions per product and exact FAQ schema selection | PASS source; FAQ schema live check pending |
-| 15 | Five exact CMS/profile/editorial/guide routes | B06 chosen before old legacy content, 8 guides each | PASS source; live readback pending |
-| 16 | Assets/redirects/schema/source leak review | Five new social PNG; redirect unchanged; no public research notes | PASS source, live check pending |
-| 17 | Five CI checks: build, CMS, website, crawl, offline | Collect exact post-update SHA and success | PENDING final CI |
-| 18 | Live 375/768/1440 and buying route | Public browser run and owner payment confirmation distinct | PENDING live; no paid transaction conducted |
+| 13 | SEO H1/H2/H3, canonical, schema, image and internal links | All 15 views: one H1, unique H2, correct canonical, meta description, Product/Breadcrumb/FAQ JSON-LD, correct branded OG/schema PNG, 200 images, no broken anchors | PASS live |
+| 14 | Five product-specific FAQs, privacy and commercial rights | Five questions on each public page and exact FAQPage schema parity; Gamma old override fixed in shared renderer | PASS live |
+| 15 | Five exact CMS/profile/editorial/guide routes | All five production pages: four feature cards, eight distinct deep guides, five FAQs and four related links | PASS live |
+| 16 | Assets/redirects/schema/source leak review | Five actual 1200x630 branded PNGs rendered correctly in live OG/Product schemas, old unrelated images absent, correct local hero/shop marks | PASS live scope |
+| 17 | Five CI checks: build, CMS, website, crawl, offline | Commit `fc21ab209c0947c3454a5e9b70956d52dd500e7c` 5/5 GitHub checks SUCCESS | PASS CI |
+| 18 | Live 375/768/1440 and buying route | GitHub browser 15/15 PASS; five shop search cards PASS; each Order Now points to the unchanged `https://pay.seotoolsgroupbuy.us/` | PASS public route/live; paid transaction owner-confirmed, not independently repeated |
 | 19 | Action-driven English + semantic responsibility and before/after | Named concrete inputs, checks and outputs; examples table above; non-generic five product intros | PASS source, live check pending |
 
 **Never claim 19/19 fully independently verified:** Creative Fabrica's full matching archived product HTML is absent, and payment/activation is owner-confirmed, not independently purchased. Actual browser result belongs in a final subsequent section after the live run.
+
+
+## Verified final public production outcome
+
+- **Corrective fixes during first live audit:** Gamma's old page-level audited FAQ overrides accidentally replaced the new five editorial FAQs while FAQPage schema used the new questions. `BatchProductPage.astro` now privileges updated product editorial for all explicitly redesigned profiles. ElevenLabs was historically listed in `seo-schema.js`'s contact-only excluded-products set; it now renders appropriate `Product` markup for the active product page without touching its payment destination.
+- Initial Playwright attempt on source before CDN propagation failed from old media URLs, missing ElevenLabs Product schema and Gamma FAQ mismatch. These are documented findings, not described as success.
+- **GitHub source CI:** commit `fc21ab209c0947c3454a5e9b70956d52dd500e7c` completed **five out of five** GitHub Actions: Astro build, CMS, website verification, internal linking/crawl, offline readiness.
+- **Final successful live browser:** workflow run **47568433590**, second attempt job **145826545325**, **SUCCESS**. Production 375px/768px/1440px, 5 products = **15/15 views PASS**. Live /shop/ search found five correct branded local logo assets and meaningful product briefs **5/5 PASS**. **Zero detected errors** in strict QA.
+- **Correct artifact:** `b06-live-browser-audit` ID **15952744865**, created 2026-12-05 21:02:38 UTC, contains 15 full-page PNG screenshots plus `report.json`. Downloaded, inspected, and report says `passed:true`, `failures:[]`. The earlier failed artifact **15953122702** must NOT be labeled successful.
+- **Product-by-product verified from desktop readback:**
+  - ElevenLabs: 4 features, 8 guides, 5 FAQs matching schema, 4 related, **$10**, OG/Product preview `/assets/images/product-social/elevenlabs.png`, one H1.
+  - Gamma AI: 4/8/5/4, **$5**, five exact current FAQ labels match schema, current brand PNG and one H1.
+  - Creative Fabrica: 4/8/5/4, **$5**, brand PNG, license rights conditional.
+  - Storyblocks: 4/8/5/4, **$5**, correct stock brand/logo, asset license cautions.
+  - Motion Array: 4/8/5/4, **$5**, actual Motion Array social-profile mark, no old unrelated SEOPTIMER hero/OG image.
+- **Five mobile hero screenshots manually reviewed:** clean typography, correct $5/$10 prices, a single Order Now in primary hero, no horizontal overflow, no misplaced brand art and no unexpected duplicate pricing blocks.
+- **Public order-link parity:** all five product Order Now buttons target the existing **`https://pay.seotoolsgroupbuy.us/`**. Owner previously stated payment, tool login and activation work. No real charged payment was made in this audit; vendor seat quotas, project privacy and license rights are not independently confirmed.
+
+Final workflow: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47568433590
+
+**Final assessment:** All actionable B06 code, UI, metadata, FAQ, source/editorial, responsive and shop gates PASS. Strictly **18 / 19 have direct verified-or-user-confirmed coverage; checklist #2 remains PARTIAL** because the user's uploaded competitor archive does not include a complete Creative Fabrica product HTML page. That reference gap has been mitigated with the owner's original product CMS and current official vendor documentation, but must not be mislabeled as a full matching ZIP source. Paid checkout and vendor entitlements rely on the owner's confirmation, not on a new transaction.
