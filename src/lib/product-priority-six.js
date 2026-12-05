@@ -7,19 +7,19 @@ export const prioritySixProfiles={
     "features": [
       [
         "Site Explorer",
-        "Review a competitor's organic pages and referring domains."
+        "Use Site Explorer to examine competitor pages, referring domains and organic search visibility before choosing relevant opportunities for your own website."
       ],
       [
         "Backlink Checker",
-        "Examine backlinks and linking websites for a chosen domain."
+        "Inspect the websites linking to a competitor and review the surrounding context so outreach decisions are based on relevance rather than link counts."
       ],
       [
         "Keywords Explorer",
-        "Compare search demand, difficulty and relevant queries."
+        "Compare keyword ideas and estimated difficulty in Keywords Explorer, then group related queries around a page that matches the reader's purpose."
       ],
       [
         "Report Exports",
-        "Export supported reports within the listed daily credits."
+        "Save the reports available in the current account and record findings carefully so the listed daily credit allowance is not wasted on duplicate searches."
       ]
     ]
   },
@@ -31,19 +31,19 @@ export const prioritySixProfiles={
     "features": [
       [
         "Paraphraser",
-        "Compare alternative sentence structures and preserve the meaning."
+        "Try several rewriting modes on the same paragraph and compare meaning, tone and sentence flow before accepting wording that suits the intended reader."
       ],
       [
         "Grammar Checker",
-        "Review spelling, grammar and punctuation suggestions."
+        "Review grammar and punctuation suggestions in context, especially when the passage contains names, technical terms or phrases that must remain unchanged."
       ],
       [
         "Summarizer",
-        "Condense long reading material into useful notes."
+        "Condense lengthy reading material into useful notes, then check the original source for figures and exceptions that a short summary may omit."
       ],
       [
         "Citation Generator",
-        "Format sources and verify each reference manually."
+        "Format references with the available citation tools and verify publication details manually before including them in academic or professional writing."
       ]
     ]
   },
@@ -55,19 +55,19 @@ export const prioritySixProfiles={
     "features": [
       [
         "Keyword Magic Tool",
-        "Find related search terms and group them by user intent."
+        "Use Keyword Magic Tool to research connected search phrases and organise them by intent so each content page answers a genuine customer question."
       ],
       [
         "Organic Research",
-        "Inspect competing domains and their important ranking pages."
+        "Study competing domains and the pages receiving search visibility, then identify relevant information gaps that your own website can address."
       ],
       [
         "Site Audit",
-        "Review technical warnings and prioritise practical corrections."
+        "Review Site Audit findings and prioritise broken internal links, indexing warnings and server errors before investing time in minor cosmetic changes."
       ],
       [
         "Position Tracking",
-        "Monitor selected keywords if saved tracking projects are enabled."
+        "Monitor selected queries where tracking projects are enabled and compare observed movements with real impressions and clicks rather than assuming rankings guarantee traffic."
       ]
     ]
   },
@@ -79,19 +79,19 @@ export const prioritySixProfiles={
     "features": [
       [
         "SEO research",
-        "Browse tools for keywords, backlinks and technical audits."
+        "Compare software for keyword discovery, backlink research and technical SEO because each category answers a different question about website performance."
       ],
       [
         "AI writing",
-        "Compare drafting, paraphrasing and editing applications."
+        "Explore drafting, proofreading and paraphrasing applications and choose the one that supports the writing task you actually need to complete."
       ],
       [
         "Design resources",
-        "Find creative libraries and tools for visual content."
+        "Find stock media libraries and design editors suited to websites, presentations and social graphics while checking the commercial terms of downloaded resources."
       ],
       [
         "Marketing insights",
-        "Explore advertising and ecommerce research tools."
+        "Review marketing research and ecommerce applications by their actual data coverage and report limits instead of assuming every tool includes the same functions."
       ]
     ]
   },
@@ -103,19 +103,19 @@ export const prioritySixProfiles={
     "features": [
       [
         "Grammar review",
-        "Use editing tools to correct grammar and improve clarity."
+        "Use grammar tools to improve an existing draft by correcting unclear sentences, inconsistent punctuation and repeated wording without changing the writer's intent."
       ],
       [
         "Paraphrasing",
-        "Rewrite awkward passages while keeping the original meaning."
+        "Compare paraphrasing results on a sample passage and keep the original meaning while making the language clearer for the intended audience."
       ],
       [
         "AI drafting",
-        "Explore outlines and first drafts for relevant content."
+        "Create outlines and early drafts with writing assistants, then add accurate details and a deliberate editorial review before publishing anything."
       ],
       [
         "Research support",
-        "Organise notes and citations for careful verification."
+        "Organise source material and citation details before drafting so that important claims can be checked against genuine references."
       ]
     ]
   },
@@ -127,19 +127,19 @@ export const prioritySixProfiles={
     "features": [
       [
         "Stock photography",
-        "Find photographs suited to website and campaign briefs."
+        "Find photographs that suit the intended audience and layout, then check resolution and available space for captions or headings before downloading."
       ],
       [
         "Vector graphics",
-        "Use scalable artwork for layouts and digital assets."
+        "Choose scalable vector graphics for icons or marketing designs and confirm the file format can be edited in your preferred software."
       ],
       [
         "Illustrations",
-        "Choose visuals that explain concepts without custom photography."
+        "Use illustrations to explain ideas that photographs cannot show clearly, while keeping the artwork consistent with the wider brand presentation."
       ],
       [
         "Asset search",
-        "Narrow results by topic, style and available media type."
+        "Filter stock assets by topic, composition and style, then verify that the account permits the intended download and project usage."
       ]
     ]
   }
@@ -691,12 +691,12 @@ export const prioritySixDeepDive={
   ]
 };
 export const prioritySixOverview={
-  "ahrefs": "Ahrefs brings backlink research and organic search analysis into one toolset. Its Site Explorer helps examine referring domains and competitor pages. Keywords Explorer supports content planning and topic selection. This website lists $20 monthly access with 50 daily credits. Confirm which reports and project functions are available.",
-  "quillbot": "QuillBot is most useful as an editor for an existing draft. Its paraphrasing modes offer alternative wording while grammar suggestions help remove mistakes. Summarising and citation features can support research. Available mode limits and plagiarism tools may differ across account arrangements.",
-  "semrush-group-buy": "Semrush combines keyword ideas, organic competitor research and website audits. Keyword Magic helps find related searches. Organic Research shows how competing domains appear in search results. Site Audit highlights technical issues. The existing listing starts at $5 monthly, but the current plan and report limits must be verified.",
-  "tools": "This page helps visitors choose among SEO, AI, design and marketing software. It is a catalog guide rather than one universal subscription. Each application has different features, limits and account conditions. Select a named product or a clearly identified bundle before comparing prices.",
-  "content-and-writing": "Content and Writing is a category covering different types of software. Grammar checkers improve existing drafts. Paraphrasing tools suggest clearer wording while AI drafting applications generate first versions. Research aids help organise citations. No single subscription should be assumed to include every product shown in this category.",
-  "graphic-stock": "GraphicStock originally focused on stock imagery and became associated with the broader Storyblocks offering. Designers use stock photographs, vectors and illustrations to create websites and marketing material. The old brand name does not establish a separate active subscription. Check current asset access and licensing before ordering."
+  "ahrefs": "Ahrefs helps SEO professionals examine backlinks, competing websites and the search queries that bring visitors to particular pages. Site Explorer reveals organic pages and referring domains while Backlink Checker provides a closer view of individual links. Keywords Explorer supports topic planning by showing related searches and estimated difficulty. This website lists managed access for $20 per month with 50 daily credits. Research sessions should be planned because some reports consume credits. Rank Tracker and API access are excluded from the current listing, so buyers should verify the tools they need before ordering.",
+  "quillbot": "QuillBot is a writing assistant for refining text you have already drafted. Its paraphrasing modes provide alternative sentence structures while grammar suggestions help identify mistakes in spelling and punctuation. Summaries can make lengthy reading material easier to review and citation tools can support reference formatting. The writer still needs to check that revised sentences retain their intended meaning and that sources are cited correctly. Available modes, word limits and plagiarism checking differ by plan and access arrangement, so the current features should be confirmed before using the tool for important work.",
+  "semrush-group-buy": "Semrush combines keyword research, organic competitor analysis and website auditing in one workspace. Keyword Magic Tool helps identify connected search phrases and organise content opportunities. Domain Overview and Organic Research allow researchers to compare competing websites while Site Audit highlights technical issues worth investigating. Backlink Analytics and tracking can provide additional context when they are enabled for the account. This website lists group buy access starting at $5 per month. Report allowances, projects and exports can vary with managed access, so it is important to verify the exact functions before planning regular client work.",
+  "tools": "This page helps visitors compare software for SEO research, AI writing, design and marketing. A backlink tool answers a different question from a technical crawler, just as a stock image library serves a different purpose from a graphic editor. Begin with the task you need to complete, then review the named product pages and their actual usage limits. Some products may also appear in clearly defined bundles, but their presence in the catalog does not mean that one subscription includes every listed service. Use this page as a category guide rather than assuming it is an all access software plan.",
+  "content-and-writing": "Content and Writing brings together several categories of software rather than a single application. Grammar editors help improve existing drafts while paraphrasing tools offer alternative sentence structures for clarity and tone. AI writing tools can support outlines or early drafts and research applications can help organise topics and citations. Each tool has different limits, supported formats and account features. Choose a named product based on the writing task you need to complete rather than assuming a general category includes every premium platform. Final work still needs editorial checking and proper attribution.",
+  "graphic-stock": "GraphicStock was known for its stock image library and later became associated with the wider Storyblocks brand. Its historical collection centred on photographs, vector graphics and illustrations that could support websites, articles and marketing designs. A practical workflow starts with an image brief and checks dimensions, composition and the relevant file format before selecting an asset. The older GraphicStock name does not prove that a separate active subscription exists today. Buyers should check which present collections are available and confirm the exact download allowance and license before using media in client work."
 };
 export const prioritySixBuyingFacts={
   "ahrefs": {
