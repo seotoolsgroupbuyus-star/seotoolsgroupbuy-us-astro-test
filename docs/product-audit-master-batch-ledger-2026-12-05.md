@@ -175,13 +175,15 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B10: Remaining catalog (5 records)
 
+B10 source implementation covers all five products, five real local PNG brand assets and dedicated product-specific content. Editorial source check: 5/5 PASS. Exact current FAQ/guide and logo live deployment parity is being rechecked; do not yet claim the whole 19-point checklist passed. Original prices, slugs, saved checkout and activation implementation remain unchanged.
+
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
-| `bigspy` | Published-status check | Pending full re-audit | Pending |
-| `blaster-online` | Published-status check | Pending full re-audit | Pending |
-| `bramework` | Published-status check | Pending full re-audit | Pending |
-| `brandoverflow` | Published-status check | Pending full re-audit | Pending |
-| `buzzstream` | Published-status check | Pending full re-audit | Pending |
+| `bigspy` | Published | Updated: Ad networks, creative/offer research, $10 retained | Fresh strict live recheck pending |
+| `blaster-online` | Published | Updated: Legacy video suite and exact enabled apps | Fresh strict live recheck pending |
+| `bramework` | Published | Updated: Blog drafting, keyword research and SEO review | Fresh strict live recheck pending |
+| `brandoverflow` | Published | Updated: Conditional keyword/rank research and current access | Fresh strict live recheck pending |
+| `buzzstream` | Published | Updated: Digital PR outreach, CRM permissions and privacy | Fresh strict live recheck pending |
 
 ### B11: Remaining catalog (5 records)
 
