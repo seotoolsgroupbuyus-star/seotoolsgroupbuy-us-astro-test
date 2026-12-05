@@ -51,42 +51,17 @@ export const prioritySixExtendedGuides={
     ]
   ],
   "semrush-group-buy": [
-    [
-      "Starting with Keyword Magic",
-      "Choose a seed term, inspect related queries and group them by what a searcher wants. Do not generate one thin page per variation."
-    ],
-    [
-      "Competitor research workflow",
-      "Compare domains and the pages that receive organic visibility. Look for genuine topic gaps that serve your customers."
-    ],
-    [
-      "Prioritising Site Audit issues",
-      "Fix broken routes, redirect loops and important indexing problems before low impact cosmetic warnings. Verify findings in your own browser."
-    ],
-    [
-      "Group buy access limitations",
-      "Shared access can restrict projects, exports or keyword refreshes. Confirm current tool availability before planning a client deliverable."
-    ],
-    [
-      "Domain Overview",
-      "Use a domain summary for an initial comparison of visibility and broad keyword topics. Inspect individual reports before drawing conclusions."
-    ],
-    [
-      "Backlink Analytics",
-      "Review referring domains and contextual links. Assess relevance rather than claiming that more links always mean stronger search visibility."
-    ],
-    [
-      "Position Tracking projects",
-      "Confirm whether the current account allows saved keyword projects and selected search locations. A one-off ranking view is different from ongoing tracking."
-    ],
-    [
-      "Common beginner research mistakes",
-      "Avoid opening reports without a question, mixing search markets or treating estimated traffic as verified sales. Write down what each finding means."
-    ],
-    [
-      "SEO benefits and limitations",
-      "Shared access can support occasional research but may restrict exports and client work. Check current permissions before planning recurring agency reports."
-    ]
+    ["Use Domain Overview for the first comparison", "Enter a domain to see the broad search visibility picture, then move to specific pages and queries before drawing conclusions. A domain-wide total cannot explain why one important service page is underperforming."],
+    ["Find gaps with Keyword Gap", "Select your domain and a few genuine search competitors. Filter for relevant queries that competitors appear for but your site does not, then separate missed service topics from informational questions and branded terms that would not suit your business."],
+    ["Compare backlink opportunities with Backlink Gap", "Look for referring websites that link to several competitors but not yours. Open the linking pages and assess their editorial topic, audience and usefulness before considering outreach. A domain appearing in a report is not automatically an appropriate link prospect."],
+    ["Understand Backlink Analytics", "Compare referring domains, individual linking pages and link trends instead of counting raw backlinks alone. A sitewide footer link and an editorial reference serve very different purposes, so check the source pages and their context."],
+    ["Spot shifts with Organic Research history", "Compare a competitor's important query and page visibility over the available time window. Investigate newly published or substantially updated pages, while recognising that third-party traffic estimates are not measured conversions."],
+    ["Review keyword difficulty without chasing volume", "A popular broad phrase may be too general for a local service or specialised product. Examine the results page, business relevance and expected answer before picking a target; difficulty and volume are directional research signals, not guarantees."],
+    ["Check on-page ideas against real pages", "Where an on-page or content optimisation report is available, treat its suggestions as hypotheses. Read the search results and your existing copy to decide which missing examples, definitions or answers would materially improve the page."],
+    ["Investigate paid and organic competition separately", "Advertising Research can show visible paid-search competitors where enabled, but sponsored listings and organic rankings do not represent the same competitive picture. Keep CPC and ad observations separate from SEO estimates."],
+    ["Prepare a technical audit handoff", "Group affected URLs by problem type, reproduce representative cases and rank them by crawl impact and business importance. Record the expected behaviour so repairs can be independently checked after deployment."],
+    ["Select a realistic reporting cadence", "For recurring SEO work, choose a small set of pages and queries worth monitoring. Note the search location, device and dates, and distinguish actual Search Console clicks from estimated competitor visibility."],
+    ["Choose between managed and individual access", "A personal subscription is more appropriate when you need private projects, account-owned history, integrations or predictable team collaboration. Occasional independent research may require less persistent workspace access; examine actual permissions before committing client work."]
   ],
   "tools": [
     [
