@@ -31,14 +31,14 @@
       "domain": "product_cat"
     },
     {
-      "name": "external",
-      "slug": "external",
-      "domain": "product_type"
-    },
-    {
       "name": "Writing Tools",
       "slug": "writing-tools",
       "domain": "product_cat"
+    },
+    {
+      "name": "external",
+      "slug": "external",
+      "domain": "product_type"
     }
   ],
   "seoTitle": "HelloScribe AI Group Buy | Marketing Writing",
