@@ -58,7 +58,7 @@ const isRetiredProduct=isProduct&&(entry.slug==='alexa'||entry.stockStatus==='ou
 const curated=batchElevenRelatedSlugs[entry.slug]||batchTenRelatedSlugs[entry.slug]||batchNineRelatedSlugs[entry.slug]||batchEightRelatedSlugs[entry.slug]||batchSevenRelatedSlugs[entry.slug]||batchSixRelatedSlugs[entry.slug]||batchFiveRelatedSlugs[entry.slug]||batchFourRelatedSlugs[entry.slug];
 const related=isProduct?(curated?curated.map(slug=>products.find(p=>p.slug===slug&&p.status==='publish'&&p.stockStatus!=='outofstock')).filter(Boolean).slice(0,4):relatedProducts(entry,products,4)):[];
 const breadcrumbData=breadcrumbSchemaForEntry(entry);
-const batchNineUnverifiedMedia=new Set(["midjourney","leonardo-ai","prezi","udemy","coursera","scribd","linkedin-learning"]);
+const batchNineUnverifiedMedia=new Set(["midjourney","leonardo-ai","prezi","udemy","coursera","scribd","linkedin-learning","picmonkey","get-stencil","slidebean","lumen5"]);
 const schemaEntry=batchNineUnverifiedMedia.has(entry.slug)?{...entry,featuredImage:""}:entry;
 const structuredData=[...seoSchemaForEntry(schemaEntry,products),...(breadcrumbData?[breadcrumbData]:[])];
 
