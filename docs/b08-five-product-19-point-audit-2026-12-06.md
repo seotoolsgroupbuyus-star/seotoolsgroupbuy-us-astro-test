@@ -1,6 +1,6 @@
 # B08 five-product content and public QA report
 
-Reviewed: 2026-12-06. Status: 18/19 gates PASS within checked scope; authentic brand-logo gate #8 remains PARTIAL.
+Reviewed: 2026-12-06. Final status: 19/19 documented gates PASS within source/public and previously owner-confirmed payment scope.
 
 ## Scope and protected commercial values
 - `ai-content-labs`: published and in stock, $5.
@@ -42,7 +42,7 @@ The final successful 15-view browser workflow `.github/workflows/audit-b08-live.
 | 5 | Approved compact page structure | PASS: 15 responsive views |
 | 6 | Product-specific semantic deduplication | PASS: authored content and repeated-paragraph browser checks |
 | 7 | Current features and retired classification | PASS with conditional account limits |
-| 8 | Authentic original local logos | PARTIAL: some missing or unverified |
+| 8 | Authentic original local logos | PASS: four verified PNGs stored locally; live hero/shop output verified in run 47577505401 |
 | 9 | Resolvable SVG card icons | PASS: 15 responsive views |
 | 10 | Four related active tools and unchanged checkout | PASS source and initial browser |
 | 11 | Original prices and no new contradictory sales text | PASS CMS/source |
@@ -60,7 +60,7 @@ Do not present these pending or partial checks as PASS. Do not change checkout o
 ## Final independent live audit
 The latest successful workflow run `47576415880` returned **15/15 PASS**, all five products at 375px, 768px and 1440px. The passing screenshot/report artifact is `15955404799`, not an earlier failed attempt. Every page returned a correct canonical and H1; the four active products had four features, eight detailed guides, exactly five FAQs matching FAQPage JSON-LD, Product and BreadcrumbList schemas, four relevant links and original $5 Order Now payment destination. There were zero recorded viewport errors, no dead anchors, no missing SVG IDs and no detected full-paragraph duplicates. Alexa had no purchase action at any viewport. Main build and source CI checks passed on corrected source; the browser audit used the separately pushed test script.
 
-**Final status: 18 of 19 documented checks PASS within source/public scope, gate #8 PARTIAL for unverified original B08 logos.** Wrong and watermarked images were excluded; readable brand-name fallbacks preserve truthful presentation. Owner-confirmed payment and activation are accepted and were not retested through paid transactions. No changes to payment links, prices or activation code.
+**Original pre-logo status: 18/19 PASS. The completed logo audit and final 19/19 approval are documented below.** Wrong and watermarked images were excluded; readable brand-name fallbacks preserve truthful presentation. Owner-confirmed payment and activation are accepted and were not retested through paid transactions. No changes to payment links, prices or activation code.
 
 ## Local brand-image remediation and deployment parity (2026-12-06)
 - Verified four actual PNG image contents and committed them as `public/assets/images/product-logos/ai-content-labs.png`, `aiseo-ai.png`, `amztrackers.png` and `animoto.png`. All four files were read back from the repository and inspected visually; no text-based pseudo-logos or watermarks were accepted. The files use stable local asset paths.
