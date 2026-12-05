@@ -41,3 +41,11 @@ export const b04CopyQuality={
     uniqueValue:'Writesonic documents a GEO dashboard for AI-search visibility metrics alongside content tools. Monitoring availability and credits are not verified for this listing.'
   }
 };
+
+export const b04CardSummary={
+  'jasper-ai':'Build campaign briefs and brand-aware messages with account-dependent marketing agents.',
+  wordai:'Rewrite full sentences and review meaning, variations, protected words and article structure.',
+  copyai:'Draft product pages, outreach emails and ads with optional GTM workflow features.',
+  frase:'Research SERPs, prepare content briefs and review SEO or GEO editorial gaps.',
+  writesonic:'Draft structured articles and explore separately enabled AI-search monitoring tools.'
+};
