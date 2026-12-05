@@ -52,7 +52,7 @@ function classify(name,href){
 function logo(name,href){
  const slug=String(href||"").split("?")[0].replace(/^\/+|\/+$/g,"").toLowerCase();
  const aliases={"midjourney-group-buy":"midjourney","gamma-ai-group-buy":"gamma-ai","elevenlabs-group-buy":"elevenlabs","vidiq-group-buy":"vidiq"};
- return existingProductImages[slug]||productLogoAsset(aliases[slug]||slug)||null;
+ return productLogoAsset(aliases[slug]||slug)||existingProductImages[slug]||null;
 }
 
 const encode=s=>String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
@@ -115,7 +115,7 @@ export function upgradeCatalog(sourceMarkup,products=[]){
     const priceBlock=pricing?encode(pricing.price):'See price';
     // Keep the tool name in the title only. A decorative symbol avoids
     // duplicate-looking labels such as "Mid Midjourney" when no logo is available.
-    const visual=img?'<img src="'+encode(img)+'" alt="" width="72" height="72" loading="lazy" decoding="async" style="width:72px;height:72px;object-fit:contain;object-position:center">':'<span class="us-s2-wordmark" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m9 12 2 2 4-4"/></svg></span>';
+    const visual=img?'<img src="'+encode(img)+'" alt="" width="56" height="56" loading="lazy" decoding="async" style="display:block;width:56px;height:56px;max-width:100%;max-height:100%;object-fit:contain;object-position:center">':'<span class="us-s2-wordmark" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m9 12 2 2 4-4"/></svg></span>';
     return '<a class="us-s2-card" data-name="'+encode(name.toLowerCase())+'" data-cat="'+encode(cat)+'" data-plans="'+encode(JSON.stringify(listedPlans))+'" href="'+encode(canonicalHomeProductLinks[href]||href)+'"><div class="us-s2-identity"><span class="us-s2-logo">'+visual+'</span><span class="us-s2-info"><span class="us-s2-tool-name">'+encode(name)+'</span><span class="us-s2-tool-cat">'+encode(cat)+' Tools</span></span></div><div class="us-s2-price-row"><span class="us-s2-lock" aria-hidden="true">◈</span><strong>Premium Access</strong><small class="us-s2-price-side">' + priceBlock + '</small></div><span class="us-s2-tool-cta">Explore Tool <span aria-hidden="true"> ↗</span></span></a>';
  });
  if(cards.filter(Boolean).length!==36)return sourceMarkup; // never silently lose product links
