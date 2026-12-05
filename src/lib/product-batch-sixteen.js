@@ -280,12 +280,12 @@ export const batchSixteenEditorial={
     ],
     "insights": [
       [
-        "What the data can and cannot establish",
-        "An advertisement is an example of messaging, not a verified record of earnings."
+        "One ad is not a business model",
+        "Observed promotions do not disclose costs, returns or account-level targeting."
       ],
       [
-        "Plan-specific access",
-        "Confirm live ad database coverage, supported networks and report quotas; avoid adding private ad account credentials."
+        "Market relevance before volume",
+        "Research ads for the actual country, channel and customer problem of the campaign."
       ]
     ],
     "faq": [
@@ -350,12 +350,12 @@ export const batchSixteenEditorial={
     ],
     "insights": [
       [
-        "What the data can and cannot establish",
-        "The provided product page does not substantiate a complete modern backlink suite."
+        "Proof of an active product",
+        "Ask to see live screens and a current sample report before trusting the older product name."
       ],
       [
-        "Plan-specific access",
-        "Current provider, supported backlink fields, indexes and report quotas are unverified; contact support before paying."
+        "Never infer unlimited requests",
+        "A promotional claim cannot establish search quotas or export availability."
       ]
     ],
     "faq": [
@@ -420,12 +420,12 @@ export const batchSixteenEditorial={
     ],
     "insights": [
       [
-        "What the data can and cannot establish",
-        "Image quality and subject accuracy matter more than using the largest library."
+        "Commercial rights are separate from downloads",
+        "An available file is not automatically licensed to every client or resale use."
       ],
       [
-        "Plan-specific access",
-        "Catalog ownership, license coverage and personal download rights must be confirmed before commercial use."
+        "Keep license records",
+        "Store evidence of the terms applicable when you use the asset."
       ]
     ],
     "faq": [
@@ -490,12 +490,12 @@ export const batchSixteenEditorial={
     ],
     "insights": [
       [
-        "What the data can and cannot establish",
-        "Database size alone does not establish current ad coverage or relevance."
+        "Repeated creative is not verified profit",
+        "Campaign duration or frequency cannot reveal a competitor's return on spend."
       ],
       [
-        "Plan-specific access",
-        "Check real coverage, network filters, history windows, export rights and daily search limits."
+        "Separate research from replication",
+        "Use patterns to build original campaigns rather than copying images or headlines."
       ]
     ],
     "faq": [
@@ -560,12 +560,12 @@ export const batchSixteenEditorial={
     ],
     "insights": [
       [
-        "What the data can and cannot establish",
-        "An assistant may suggest plausible but incorrect details; verify claims."
+        "Research must be checked against sources",
+        "AI text can omit exceptions or invent plausible details."
       ],
       [
-        "Plan-specific access",
-        "Confirm service identity, model availability, message quotas and visibility of chat histories and uploads."
+        "Shared chat histories can matter",
+        "Do not enter client files before confirming who can view saved prompts."
       ]
     ],
     "faq": [
@@ -630,12 +630,12 @@ export const batchSixteenEditorial={
     ],
     "insights": [
       [
-        "What the data can and cannot establish",
-        "Rising interest may indicate opportunity but also short-lived curiosity."
+        "Rapid growth can be temporary",
+        "Compare historical interest and seasonality instead of acting on a single spike."
       ],
       [
-        "Plan-specific access",
-        "Check tracked topics, alert cadence, historical range, available exports and account seat limits."
+        "Interest is not guaranteed purchasing demand",
+        "Validate buyers, problems and distribution before committing resources."
       ]
     ],
     "faq": [
@@ -700,12 +700,12 @@ export const batchSixteenEditorial={
     ],
     "insights": [
       [
-        "What the data can and cannot establish",
-        "Spatial connections can be useful for showing how ideas relate."
+        "Movement serves explanation",
+        "Limit zoom transitions to steps that clarify the story."
       ],
       [
-        "Plan-specific access",
-        "Confirm collaboration, offline exports, video options, storage and any workspace privacy restrictions."
+        "Sharing may differ by account",
+        "Check offline exports and team editing separately from viewing rights."
       ]
     ],
     "faq": [
@@ -770,12 +770,12 @@ export const batchSixteenEditorial={
     ],
     "insights": [
       [
-        "What the data can and cannot establish",
-        "A subscription does not necessarily include every course or degree program."
+        "A course video is not a credential",
+        "Personal graded work and identity requirements still apply."
       ],
       [
-        "Plan-specific access",
-        "Verify the exact course, enrollment rights, personal progress, certificate name and whether the account meets platform terms."
+        "Program inclusion varies",
+        "A course subscription does not automatically cover degrees or every certificate."
       ]
     ],
     "faq": [
@@ -840,12 +840,12 @@ export const batchSixteenEditorial={
     ],
     "insights": [
       [
-        "What the data can and cannot establish",
-        "Voice output quality varies with language, punctuation and delivery."
+        "Consent is essential for voice cloning",
+        "Do not replicate a real person's voice without proper authorization."
       ],
       [
-        "Plan-specific access",
-        "Verify audio credits, available models, voice cloning safeguards, account privacy and commercial licensing."
+        "Generation capacity is limited by tier",
+        "Confirm models, credits and permitted commercial distribution."
       ]
     ],
     "faq": [
@@ -910,12 +910,12 @@ export const batchSixteenEditorial={
     ],
     "insights": [
       [
-        "What the data can and cannot establish",
-        "Check available languages and styles instead of relying on old voice counts."
+        "Voice counts change by subscription",
+        "Confirm available languages and the current plan instead of relying on old totals."
       ],
       [
-        "Plan-specific access",
-        "Confirm voice library, credit quota, export format, cloning consent and commercial use for the active account."
+        "Check narration as audio and video",
+        "A voice may sound natural alone but not fit a scene's timing."
       ]
     ],
     "faq": [
@@ -1267,16 +1267,16 @@ export const batchSixteenIncluded={
   ]
 };
 export const batchSixteenOverview={
-  "ad-ecommerce": "Ad Ecommerce is described as an advertising intelligence tool for affiliate and ecommerce marketers. It can inform creative research and offer positioning, but observed advertising cannot establish a competitor's sales or profitability. The listed access arrangement is independent from a provider-issued personal subscription; confirm permitted use and continuity before purchasing.",
-  "deepflush": "DeepFlush appears in the source material primarily as a low-cost group-buy offer rather than a detailed, verifiable product manual. Its exact backlink-analysis features, provider identity and operational access are not confirmed. Buyers should require a current demonstration. The listed access arrangement is independent from a provider-issued personal subscription; confirm permitted use and continuity before purchasing.",
-  "graphicstock": "GraphicStock is associated with a catalog of stock photographs, graphics and illustrations. The product page emphasizes finding assets for web, social and video projects, but present catalog ownership and license entitlements should be checked carefully. The listed access arrangement is independent from a provider-issued personal subscription; confirm permitted use and continuity before purchasing.",
-  "spyhero": "SpyHero is presented as an advertising research platform with competitor creative discovery, search filters and landing-page analysis. It can support campaign planning for affiliates and ecommerce sellers, subject to the active account's data coverage. The listed access arrangement is independent from a provider-issued personal subscription; confirm permitted use and continuity before purchasing.",
-  "youai": "You.ai is presented as a research, summarization, drafting and brainstorming assistant. Its identity and feature set should be checked against the exact live application, and a shared seat should not be mistaken for a private personal workspace. The listed access arrangement is independent from a provider-issued personal subscription; confirm permitted use and continuity before purchasing.",
-  "exploding-topics": "Exploding Topics is used to discover topics gaining attention over time. Historical charts and trend categories can inform content research, product exploration and market monitoring, but trend growth does not guarantee commercial demand. The listed access arrangement is independent from a provider-issued personal subscription; confirm permitted use and continuity before purchasing.",
-  "prezi": "Prezi is a presentation tool associated with zooming, spatial navigation and visual storytelling. Its value depends on how clearly a presenter organizes information, not merely on motion effects or template selection. The listed access arrangement is independent from a provider-issued personal subscription; confirm permitted use and continuity before purchasing.",
-  "coursera": "Coursera provides online courses, specializations and other learning programs from education and industry partners. Enrollment, assessments, graded work and credential eligibility depend on the individual course and exact account arrangement. The listed access arrangement is independent from a provider-issued personal subscription; confirm permitted use and continuity before purchasing.",
-  "elevenlabs": "ElevenLabs provides AI voice generation and related audio tools. Text-to-speech, voice editing and other production functions may differ by plan, and voice cloning or sound generation has additional permission and consent considerations. The listed access arrangement is independent from a provider-issued personal subscription; confirm permitted use and continuity before purchasing.",
-  "murf-ai": "Murf AI is a text-to-speech and voiceover platform associated with a library of voices, languages and editing controls. Its source page describes pronunciation and pacing adjustments, but counts, cloning access and integration capabilities depend on current plans. The listed access arrangement is independent from a provider-issued personal subscription; confirm permitted use and continuity before purchasing."
+  "ad-ecommerce": "Before spending on paid promotion, compare how competing stores present one narrow product problem. Ad Ecommerce-style research is useful for studying messaging and landing-page structure, but its data must be interpreted as observations, never confirmed revenue or conversions.",
+  "deepflush": "The main question for DeepFlush is not whether discounted SEO tools sound useful, but whether a currently operating product supplies the backlink fields a researcher needs. Ask for a working demonstration with public domains and a sample report before using this listing for real work.",
+  "graphicstock": "Good stock imagery has to fit a real publishing purpose and carry the appropriate usage rights. For GraphicStock, verify the current asset library and whether the supplier's seat grants the required license for blogs, advertising, client designs or videos.",
+  "spyhero": "SpyHero research can help a marketer understand why ads and landing pages appeal to a specific audience. Build a small sample, record the relevant market and formulate your own compliant experiment rather than copying creative work or presuming an observed ad is profitable.",
+  "youai": "AI writing and research are most helpful when a clear task is paired with independent verification. For You.ai, the buyer must also establish exactly which product and model they are accessing and whether messages, documents and chat histories remain private.",
+  "exploding-topics": "A topic attracting attention is a signal to investigate, not an automatic business opportunity. Look at the length and consistency of the growth pattern, compare related searches and validate actual customer demand before publishing or stocking a product.",
+  "prezi": "Prezi's spatial approach can make connected ideas memorable when the navigation is deliberate. Start with a meaningful outline, maintain readable focal points and use zoom transitions to show relationships rather than adding motion merely for effect.",
+  "coursera": "A useful Coursera choice starts with a specific learning outcome and realistic practice plan. The critical buying detail is whether the exact course, personal enrollment and any certificate are authorized under the supplied account, not simply whether a course video opens.",
+  "elevenlabs": "Voice generation needs more than a convincing sample. The script, language, selected voice, use of any real person's likeness and commercial rights all affect whether an ElevenLabs output can safely be published on the intended channel.",
+  "murf-ai": "For a practical Murf AI voiceover, the script and timing should be finalized before generating many takes. Test pronunciation, pauses and alignment with visuals, then confirm voice, export and commercial-usage entitlements for the account."
 };
 export const batchSixteenExamples={
   "ad-ecommerce": [
