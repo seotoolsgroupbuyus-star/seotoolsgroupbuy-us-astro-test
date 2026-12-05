@@ -30,7 +30,7 @@ export function productBuyingGuidance(slug,profile){
     ['Current tool permissions','Check the following '+name+' functions: '+first+'; '+second+'. Confirm which are enabled, plus any daily, project or credit limits.'],
     ['Account and project privacy','Ask where research, drafts, uploaded files or saved projects appear. Do not use confidential client material until account visibility is understood.'],
     ['Quality and permitted use',outputCopy],
-    ['Exports, support and interruptions',learningSlugs.has(slug)?(slug==='scribd'?'Check whether the required document format can be read or downloaded, what reuse rights apply and how access interruptions are handled.':'Check the available course catalog, lesson downloads, progress records, certificate eligibility and how support handles interruptions.'): 'If your workflow depends on '+third+', check its availability, export options and any support path before starting a time-sensitive project.']
+    ['Exports, support and interruptions',creativeSlugs.has(slug)?'Test the file format, export quality, saved-project access and support route before a deadline. Confirm which premium media or editing tools are actually enabled.':learningSlugs.has(slug)?(slug==='scribd'?'Check whether the required document format can be read or downloaded, what reuse rights apply and how access interruptions are handled.':'Check the available course catalog, lesson downloads, progress records, certificate eligibility and how support handles interruptions.'): 'If your workflow depends on '+third+', check its availability, export options and any support path before starting a time-sensitive project.']
   ];
 }
 
@@ -43,7 +43,7 @@ export function productComparisonNote(slug,profile){
   if(indexingSlugs.has(slug))return 'Compare submission quotas, available discovery methods and processing logs. Neither direct nor shared access can guarantee indexing.';
   if(advertisingSlugs.has(slug))return 'Compare the available ad channels, historical coverage, search filters, saved searches and export rights in the exact official and shared plans.';
   if(audioSlugs.has(slug))return 'Compare voice rights, generation credits, export quality and '+parts+' in the relevant subscription.';
-  if(creativeSlugs.has(slug))return 'Compare asset rights, export formats and '+parts+' on the official plan with what is available in the offered shared session.';
+  if(creativeSlugs.has(slug))return 'Compare commercial-use rights, project privacy, file exports and the actual account access. Test these relevant functions separately: '+first+'; '+second+'.';
   if(seoSlugs.has(slug))return 'Compare location settings, project quotas, data refresh and '+parts+' between the official plan and offered shared access.';
   return 'Check whether '+parts+' are available in each plan and whether project history, credits and privacy differ.';
 }
