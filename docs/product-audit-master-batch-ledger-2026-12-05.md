@@ -63,7 +63,7 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
 | `quillbot` | Published; $5 monthly. **P0: legacy duration prices disagree with portal** | Repeated guide cleanup and SEO/copy audit done; see `docs/quillbot-final-full-page-qa-2026-12-05.md` | **BLOCKED:** duration reconciliation + final live desktop/mobile sign-off |
-| `moz` | Published-status check | Pending full re-audit | Pending |
+| `moz` | Published: $5; original checkout retained | Source research, 7 examples and 4 related tools audited; see `docs/moz-main-product-22-step-source-audit-2026-12-05.md` | Pending production mobile/desktop and seat-access confirmation |
 | `ubersuggest` | Published-status check | Pending full re-audit | Pending |
 | `kwfinder` | Published-status check | Pending full re-audit | Pending |
 | `majestic` | Published-status check | Pending full re-audit | Pending |
