@@ -1,4 +1,3 @@
-// B04 product-specific source-informed editorial content. These statements are not managed-seat entitlement guarantees.
 export const b04={
 'jasper-ai':{
 profile:{name:'Jasper AI',tagline:'Write campaigns in a consistent brand voice.',usage:'Brand-focused marketing writing',description:'Jasper helps marketing teams prepare and revise campaigns, articles, email copy and advertisements. Brand Voice and team controls depend on the active plan and may not be available in independent managed access.',features:[
@@ -27,10 +26,10 @@ faq:[
 ['Can I upload confidential brand documents?','Do not upload sensitive client material unless project privacy and account ownership have been verified.'],
 ['Is a group buy identical to a direct Jasper subscription?','No. Account ownership, workspaces, monthly limits and available modules can differ.']]},
 included:[
-'Campaign and article writing where the appropriate editor is available.',
-'Brand Voice or brand knowledge controls only when enabled for this account.',
-'Templates and editing options subject to active managed-session permissions.',
-'Private projects, integrations, collaboration and generation quotas require confirmation.'],
+'Confirm the specific campaign editor or agent is visible before relying on it for multichannel work.',
+'Check whether personal Brand Voice, approved messaging and knowledge controls can be saved in this managed session.',
+'Verify the available template types and whether saved drafts persist between visits.',
+'Ask for the monthly word or generation allowance and whether workspace roles or integrations are supported.'],
 guides:[
 ['Building a coordinated product campaign','Collect the product benefit, target buyer, verified claims and required action. Draft one email, one short ad and one landing headline, then compare all three for consistent positioning.'],
 ['Turning a rough outline into a usable blog draft','Prepare a reader question and a source-backed outline before generating paragraphs. Remove repeated claims, add original examples and independently verify every number.'],
@@ -68,10 +67,10 @@ faq:[
 ['Can it process HTML or bulk documents?','Some vendor plans support related workflows. Check whether those options are accessible before ordering.'],
 ['Should I replace human editing with WordAI?','No. Human review remains essential for accuracy, citations and editorial quality.']]},
 included:[
-'AI-assisted rewriting of text supplied by the user, within account limits.',
-'Variation and creativity controls if enabled in the current session.',
-'Bulk submissions, HTML-aware editing and API functionality require separate permission checks.',
-'No guarantee of plagiarism-free output, private history or unlimited rewrites.'],
+'Confirm the single-text input limit before uploading an article or a long passage.',
+'Verify whether multiple variants, rewrite intensity and protected-word controls appear in this account.',
+'Ask whether HTML markup, bulk rewriting or API calls are enabled; these may need a direct subscription.',
+'Check remaining usage allowance and keep original material locally; a rewritten passage is not certified plagiarism-free.'],
 guides:[
 ['Rewriting a paragraph without losing its central claim','Highlight the key fact, comparison and exception in the original. Generate a variation, compare it line by line and correct any change to the claim.'],
 ['Working with numerical or technical content','Protect measurements, names, dates and code snippets. Rewriting around a number is acceptable; silently changing the figure is not.'],
@@ -109,10 +108,10 @@ faq:[
 ['Can generated copy guarantee sales?','No. Results depend on the offer, audience, testing and factual accuracy.'],
 ['Is shared access appropriate for confidential client data?','Avoid private customer records and secrets unless the session’s privacy controls are confirmed.']]},
 included:[
-'Editable drafts for common marketing formats, subject to available prompts and tools.',
-'Email, social and product writing suggestions for factual briefs.',
-'Advanced workflow automation, saved brand data and integrations only if specifically enabled.',
-'No guaranteed private team workspace, unlimited usage or campaign performance.'],
+'Confirm the writing interface and whether drafts can be exported and saved privately.',
+'Check permitted prompt length and generation allowance before preparing a campaign schedule.',
+'Ask whether GTM Workflows, Brand Voice, Infobase and third-party integrations are active in the managed workspace.',
+'Do not import private CRM records or client lists without verifying isolation and retention.'],
 guides:[
 ['Writing a product description from specifications','List the exact material, size, compatibility and intended use. Draft a short introduction and benefit bullets, then check every claim against the item record.'],
 ['Creating two email versions for different audiences','Separate new leads from existing customers. Give each group a different motivation and call to action, then verify both versions contain only approved offers.'],
@@ -150,10 +149,10 @@ faq:[
 ['Is AI writing included?','AI tools and allowances vary by plan; check whether they are enabled in this managed account.'],
 ['Can I store private client documents in the shared session?','Do not assume private projects or secure retention without verifying the account arrangement.']]},
 included:[
-'Content topic and SERP research if the named research editor is enabled.',
-'Writer-focused briefs and outlines assembled from selected search findings.',
-'Document optimization checks based on available account features.',
-'AI generation, research volume, exports and saved private projects must be verified.'],
+'Verify that the research editor permits the needed market, SERP and question queries.',
+'Confirm document creation and saved-brief permissions for this session.',
+'Check whether the selected account displays SEO and GEO scores as separate editing views.',
+'Ask for document/query caps, exports and private project rights rather than assuming the official plan grants them.'],
 guides:[
 ['Selecting the right SERP for a brief','Check whether the query returns guides, product pages or comparison articles. Match the page format to user intent before planning any headings.'],
 ['Turning questions into a useful outline','Group search questions by purpose, then prioritize those the reader actually needs answered. Avoid creating a separate heading for near-duplicate questions.'],
@@ -191,10 +190,10 @@ faq:[
 ['Are there unlimited AI credits?','No credit allowance has been verified for this listing. Confirm the enabled features and caps.'],
 ['Is an individual account provided?','Private account ownership and saved workspace features are not established by this managed listing.']]},
 included:[
-'Article and marketing writing interfaces where provided for the managed session.',
-'Drafting and revision features that must be manually verified for accuracy.',
-'Search visibility or GEO modules only when specifically enabled in the current plan.',
-'Credit allowances, private workspaces, exports and integrations require confirmation.'],
+'Confirm the available article writer or content editor and its word or credit allowance.',
+'Test whether editing, citation handling and document exports are permitted.',
+'Verify access to any AI search visibility dashboard, tracked prompts and observed mentions separately from writing tools.',
+'Ask for current credit balance, monitoring limits, private workspace rights and export availability before planning recurring tasks.'],
 guides:[
 ['Planning a long-form article','Record target audience, search intent and the main reader question. Create an outline from verified sources rather than starting with a long generic prompt.'],
 ['Writing a practical product introduction','Provide confirmed specifications and one customer use case. Check that generated benefits do not imply features absent from the product.'],
