@@ -29,19 +29,19 @@ export const b06={
  ['Export into an editor','Check voice permissions, file format and credit balance before mixing narration into the finished project.']
  ],
  [
- ['Consent matters','Never clone a person’s voice without their knowledge and the necessary authorization.'],
+ ['Voice ownership and verification','Professional Voice Cloning is intended for your own voice and requires the vendor’s verification; another person’s permission does not let you create their professional clone yourself.'],
  ['Credits differ by task','Speech, voice changing, dubbing and music may use different credit allowances.']
  ],
  [
  ['Is ElevenLabs only for text-to-speech?','No. The vendor also provides voice changing and dubbing, but their availability is dependent on this account and its credits.'],
- ['Can I clone someone else’s voice?','Only where the vendor permits it and you have valid rights and consent. Managed access does not grant those rights automatically.'],
+ ['Can I clone someone else’s voice?','Do not create a Professional Voice Clone of someone else, even with their consent. ElevenLabs requires the voice owner to complete the relevant verification and share a permitted voice through supported vendor controls. This managed listing does not confirm cloning access.'],
  ['Can I generate multilingual voiceovers?','ElevenLabs provides multilingual speech and dubbing tools. Check supported languages, dubbing permissions and remaining credits.'],
  ['Are commercial voice rights included?','Do not assume commercial licensing from this reseller listing. Verify the specific plan, voice and use case before publishing.'],
  ['Are unlimited generations included at $10?','No unlimited-credit or model entitlement is established. Check the current monthly allowance and accessible interface before buying.']
  ],
  [
  'Verify which Text to Speech models, voices and export formats are available in the managed account.',
- 'Check dubbing, Voice Changer, Voice Design and voice-cloning permissions separately.',
+ 'Check dubbing, Voice Changer and Voice Design separately. Professional Voice Cloning requires the voice owner to complete vendor verification; its availability is not assumed.',
  'Confirm monthly generation credits, per-task deductions and whether saved projects persist.',
  'Ask about commercial rights, privacy, consent and whether API access or personal voice history is supported.'
  ],
@@ -51,7 +51,7 @@ export const b06={
  ['Correcting difficult words','Create a small pronunciation list for names, abbreviations and numerical values. Regenerate only the incorrect sentences and compare transitions in the edit.'],
  ['Directing emotion without exaggeration','Mark which lines should sound calm, urgent or reassuring. Test modest wording and pacing changes before relying on expressive controls.'],
  ['Making a bilingual version','Translate the approved script independently, generate short clips and compare each line with the original meaning and video timing.'],
- ['Using Voice Changer responsibly','Record an authorized performance and inspect whether the output preserves intelligible words and timing. Avoid impersonating a real person without permission.'],
+ ['Using Voice Changer responsibly','Record a performance you have rights to use and check speech clarity, timing and speaker identity. Do not use a changed voice to impersonate another person or bypass ElevenLabs voice-ownership checks.'],
  ['Managing the production credit budget','Estimate passages and retries before starting a long project. Verify displayed credit cost and keep successful takes outside the shared session.'],
  ['Choosing personal access for private voice work','Direct vendor access is better for protected source recordings, personal voice profiles, persistent project libraries and clearly defined licensing.']
  ]
