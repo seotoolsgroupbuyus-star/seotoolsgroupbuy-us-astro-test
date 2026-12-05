@@ -18,7 +18,7 @@ export const batchElevenIncludedVerified={
     "Plan downloads against the actual shared-seat allowance and retain applicable license details for each commercial or client use."
   ],
   "creative-fabrica": [
-    "Browse only the resource categories actually visible in the active account. The short archived product source does not verify a comprehensive premium feature set.",
+    "Browse only the resource categories actually visible in the active account. A premium label does not establish an unrestricted resource catalog or every advanced feature.",
     "Before choosing a font, confirm required characters, readability and permissions for branding, applications or printed products.",
     "Test the selected motif or craft graphic in a finished original layout and check physical product production permissions, if relevant.",
     "Record the individual asset's license, allowed distribution and available download quota. A premium subscription does not automatically allow resale of raw files."
