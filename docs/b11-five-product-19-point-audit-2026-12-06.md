@@ -1,0 +1,55 @@
+# B11 five-product 19-point quality audit
+
+Date: 2026-12-06
+
+## Scope and commercial invariants
+
+B11 contains five published, in-stock product records: `capcut`, `cbengine`, `chaupal-tv`, `claudeai`, `closerscopy`. The existing $5 prices were preserved for CapCut, CBEngine, Chaupal TV and ClosersCopy. Claude's original $10 price, $200 regular-price field and existing Order Now destination were preserved as stored. Other records retain $10 regular and $5 sale fields. No checkout, billing, activation, entitlement or subscription code has been edited. Payment and activation were previously tested by the owner and were not retried with a paid order.
+
+The only current attached research archive is not a full product-page record for this batch. This pass used directly readable product CMS descriptions and public vendor documentation for product facts rather than claiming an unavailable exact archived-page comparison. No attribution or research-process notes were added to customer-facing code.
+
+## Page-specific quality and practical content
+
+| Product | Specific customer problem | Content emphasis |
+|---|---|---|
+| CapCut Pro | Prepare a short vertical edit without mismatched device features | Timeline, keyframes, captions, media licenses, version-specific exports |
+| CBEngine | Compare ClickBank offers without interpreting gravity as promised earnings | Historical rank, gravity, vendor-page review and compliant affiliate research |
+| Chaupal TV | Confirm actual regional films and permitted viewing devices | Punjabi, Haryanvi and Bhojpuri catalog, offline allowance, playback rights |
+| Claude AI | Understand model, coding, document and privacy restrictions | Writing, code review, files, authorized credentials and plan allowances |
+| ClosersCopy | Improve a real sales offer rather than generating vague marketing filler | Frameworks, email and ad drafts, substantiated claims, custom workflows |
+
+Each active product has one unique overview, four features, four audiences, four practical workflow steps, two clear limits, four use/account checks, eight distinct detailed guides and five user-focused FAQs. SEO metadata and shop-card copy are product-specific. The generated B11 modules contain no long em/en dash characters, unverifiable uptime/profit/savings promises or competitor brand references. Semantic overlaps were reviewed within each product: individual steps address different actions; important privacy/licensing restrictions remain in their appropriate limits section.
+
+## Product authenticity and image audit
+
+Five fake generic text plates or reseller-watermarked images were removed from the original CMS product image references. Company marks were then obtained and inspected visually as local PNGs: CapCut's black angular emblem, Chaupal TV's red/yellow CH icon, ClosersCopy's yellow pen-nib mark, Claude's starburst mark, and CBEngine's original white wordmark on a dark contrasting background. The artwork paths are under `public/assets/images/product-logos/` and are used in hero and shop/related cards. The code does not depend on remote hotlinked images.
+
+## Technical checks
+
+A dedicated source audit `scripts/audit-b11-editorial.mjs` verifies exact published records, four $5 prices and original $10 Claude, Order Now source fields, five FAQ pairs, eight guides, four feature and audience records, unique headings, practical English and metadata. A separate Playwright browser audit `scripts/audit-b11-live.mjs` verifies five products across 375px/768px/1440px, shop cards, each exact guide heading and FAQ text against current source, FAQPage JSON-LD, canonical, one H1, related links, anchor/SVG integrity and approved local-logo PNG bytes. Screenshots are retained as a GitHub Actions artifact after the run.
+
+## Quality checklist
+
+| Gate | Requirement | Status |
+|---|---|---|
+| 1 | Published status, original prices, routes | PASS source |
+| 2 | Original source research and unsupported-fact protection | PASS CMS/vendor documentation; original B11 archive comparison unavailable |
+| 3 | Useful original facts preserved | PASS editorial source |
+| 4 | Natural, specific English | PASS editorial source |
+| 5 | Approved compact hero and layout | PENDING final browser |
+| 6 | Per-page semantic deduplication | PASS manual source review, final rendered check pending |
+| 7 | Product and access limitations explained accurately | PASS source |
+| 8 | Five genuine brand assets stored locally | PASS asset inspection, live pending |
+| 9 | Working SVG icons | PENDING browser |
+| 10 | Four relevant published linked products | PASS source, live pending |
+| 11 | Original checkout and pricing protected | PASS source, live pending |
+| 12 | No AI-style punctuation and unnecessary dashes | PASS source |
+| 13 | Unique SEO and valid schema/canonicals | PENDING live |
+| 14 | Five FAQs matched to schema per product | PASS authored source, live pending |
+| 15 | Correct content routes | PASS source, live pending |
+| 16 | Images, redirects, anchors and public copy | PENDING browser |
+| 17 | Build, CMS, internal linking, readiness and website checks | PENDING latest CI |
+| 18 | Fifteen viewport screenshots and five shop cards | PENDING latest CI |
+| 19 | Action-driven English, product detail and original authoring | PASS source |
+
+**Do not mark final 19/19 approved until the current production browser run completes successfully.** Authentic logo provenance does not establish authorized access to a provider's service. In particular, Anthropic restricts sharing personal login credentials; the page describes safe authorized use without promising account sharing rights.
