@@ -1,5 +1,8 @@
 /** Existing product-matched logo files checked against the GitHub public asset tree. */
 export const productLogoAssets={
+  "bigspy": "/assets/images/product-logos/bigspy.png",
+  "bramework": "/assets/images/product-logos/bramework.png",
+  "brandoverflow": "/assets/images/product-logos/brandoverflow.png",
   "answerthepublic": "/assets/images/product-logos/answerthepublic.png",
   "article-forge": "/assets/images/product-logos/article-forge.png",
   "authority-labs": "/assets/images/product-logos/authority-labs.png",
