@@ -36,23 +36,28 @@ A dedicated source audit `scripts/audit-b11-editorial.mjs` verifies exact publis
 | 2 | Original source research and unsupported-fact protection | PASS: relevant archived product captures reviewed individually |
 | 3 | Useful original facts preserved | PASS editorial source |
 | 4 | Natural, specific English | PASS editorial source |
-| 5 | Approved compact hero and layout | PENDING final browser |
+| 5 | Approved compact hero and layout | PASS 15 responsive views, compact hero |
 | 6 | Per-page semantic deduplication | PASS manual source review, final rendered check pending |
 | 7 | Product and access limitations explained accurately | PASS source |
-| 8 | Five genuine brand assets stored locally | PASS asset inspection, live pending |
-| 9 | Working SVG icons | PENDING browser |
-| 10 | Four relevant published linked products | PASS source, live pending |
-| 11 | Original checkout and pricing protected | PASS source, live pending |
+| 8 | Five genuine brand assets stored locally | PASS: all five inspected original local PNGs, live byte matched |
+| 9 | Working SVG icons | PASS live SVG/anchor verification |
+| 10 | Four relevant published linked products | PASS source and final live |
+| 11 | Original checkout and pricing protected | PASS source and final live |
 | 12 | No AI-style punctuation and unnecessary dashes | PASS source |
-| 13 | Unique SEO and valid schema/canonicals | PENDING live |
-| 14 | Five FAQs matched to schema per product | PASS authored source, live pending |
-| 15 | Correct content routes | PASS source, live pending |
-| 16 | Images, redirects, anchors and public copy | PENDING browser |
-| 17 | Build, CMS, internal linking, readiness and website checks | PENDING latest CI |
-| 18 | Fifteen viewport screenshots and five shop cards | PENDING latest CI |
+| 13 | Unique SEO and valid schema/canonicals | PASS strict live |
+| 14 | Five FAQs matched to schema per product | PASS authored source and live FAQ JSON-LD |
+| 15 | Correct content routes | PASS source and final live |
+| 16 | Images, redirects, anchors and public copy | PASS live SVG/anchor verification |
+| 17 | Build, CMS, internal linking, readiness and website checks | PASS 5/5 source CI checks on final profile commit |
+| 18 | Fifteen viewport screenshots and five shop cards | PASS 5/5 source CI checks on final profile commit |
 | 19 | Action-driven English, product detail and original authoring | PASS source |
 
-**Do not mark final 19/19 approved until the current production browser run completes successfully.** Authentic logo provenance does not establish authorized access to a provider's service. In particular, Anthropic restricts sharing personal login credentials; the page describes safe authorized use without promising account sharing rights.
+**Final status: B11 19/19 quality gates PASS within source, published website and owner-confirmed payment/activation scope.** Authentic logo provenance does not establish authorized access to a provider's service. In particular, Anthropic restricts sharing personal login credentials; the page describes safe authorized use without promising account sharing rights.
 
 ## Archive-based feature crosscheck
 The current B11 content was checked against independently preserved product pages from the supplied nested archive. CapCut additionally describes background-removal and motion-tracking workflows, now covered as device-dependent features. CBEngine mentions recurring products and newly listed offers, now included as conditional research features. Chaupal also highlights series and regional music, with catalog caveats. Claude's lengthy document-review work is retained with a strong prohibition on exposing private material to unauthorized logins. ClosersCopy describes sales, blog and storytelling writing modes; those are explained as conditional on the enabled plan. Third-party pricing, savings, unlimited usage, refund, one-click access, licensing and uptime claims were not transferred. No source-site names were inserted into customer-visible code.
+
+## Final B11 independent live quality evidence
+GitHub Actions `47584228565`, job `145875408385` and artifact `15958983696` are the final passing evidence. The results are **B11 SOURCE PASS 0** and **B11 PASS 0**, with **15/15 mobile/tablet/desktop views**, **5/5 shop cards** and zero failures. The page test compares exact B11 hero/overview copy, eight guide headings and five questions for each product to the live website, validates FAQPage schema matching, one H1, canonicals, related links and section icons, checks no broken images or duplicate paragraphs, and requires all five deployed PNG assets to match approved local bytes. It also verifies the original $10 Claude and $5 prices for the four other products and the existing public Order Now payment destination.
+
+All five standard CI checks (Astro build, CMS, website, internal links, offline readiness) passed on the final content-profile revision `52cf10f54d425596602086c7b8451b7375a45a6a`. The earlier failed browser attempts were caused by stale local SVG-logo overrides and a prior deployed CBEngine image, not the final approved build. Product records and store prices remain unchanged. The user has already confirmed payment and activation functionality. This audit did not submit a paid order, manage customer accounts, or modify billing and activation code.
