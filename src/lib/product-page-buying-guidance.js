@@ -1,0 +1,40 @@
+const writingSlugs=new Set(['grammarly','wordai','writesonic','copyai','frase','jasper-ai','rytr-me','wordhero','article-forge','prowritingaid','peppertype','closerscopy','wordtune','spinrewriter','quetext','turnitin','jenni-ai','copymatic-ai','smartcopy','article-builder','texta-ai','chatgpt','neuronwriter','aiseo-ai','bramework','copygenius','hyperwrite-ai','katteb-ai','nichess','smodin','stealthwriterai','hixai']);
+const creativeSlugs=new Set(['canva','freepik','gamma-ai']);
+const seoSlugs=new Set(['surfer-seo','kwfinder','moz','writerzen','serpstat','spyfu','majestic','similarweb','buzzsumo','answerthepublic','ubersuggest','mangools','seoptimer','seoscout','woorank','keywordtool-io','seranking','seobility','seositecheckup','topicmojo']);
+
+export function productBuyingGuidance(slug,profile){
+  const name=profile.name;
+  const feature=profile.features.map(x=>x[0]);
+  const first=feature[0]||'core features';
+  const second=feature[1]||'additional features';
+  const third=feature[2]||'reporting';
+  let outputCopy;
+  if(creativeSlugs.has(slug)) outputCopy='Before using assets or exports in client work, inspect licensing terms, edit permissions and the output formats supplied with '+name+'.';
+  else if(['quetext','turnitin','smodin','stealthwriterai'].includes(slug)) outputCopy='Treat similarity, rewriting or detection results as aids to review. Examine actual passages and context; scores alone do not prove authorship or misconduct.';
+  else if(seoSlugs.has(slug)) outputCopy='Check the report date, geographic scope and data source before acting on '+name+' estimates. Use live search and site evidence to confirm important decisions.';
+  else if(writingSlugs.has(slug)) outputCopy='Read generated or rewritten passages in context. Verify factual claims, meaning, citations and publication rights before using the output.';
+  else outputCopy='Review results against the original project requirements and verify important claims before using the output.';
+  return [
+    ['Current tool permissions','Confirm whether '+first+' and '+second+' are enabled for this '+name+' access account, including any per-day, per-project or credit limits.'],
+    ['Account and project privacy','Ask where research, drafts, uploaded files or saved projects appear. Do not use confidential client material until account visibility is understood.'],
+    ['Quality and permitted use',outputCopy],
+    ['Exports, support and interruptions','If your workflow depends on '+third+', check its availability, export options and any support path before starting a time-sensitive project.']
+  ];
+}
+
+export function productComparisonNote(slug,profile){
+  const [first,second]=profile.features.map(x=>x[0]);
+  const parts=[first,second].filter(Boolean).join(' and ');
+  if(creativeSlugs.has(slug))return 'Compare asset rights, export formats and '+parts+' on the official plan with what is available in the offered shared session.';
+  if(seoSlugs.has(slug))return 'Compare location settings, project quotas, data refresh and '+parts+' between the official plan and offered shared access.';
+  return 'Check whether '+parts+' are available in each plan and whether project history, credits and privacy differ.';
+}
+
+export function productStepNotes(slug,profile){
+  const f=profile.features[0]?.[0]||profile.usage;
+  const second=profile.features[1]?.[0]||'other functions';
+  return {
+    review:'For '+profile.name+', confirm '+f+', '+second+', the displayed price and the shared account permissions before buying.',
+    after:'When access is active, test a small '+profile.usage.toLowerCase()+' task, check the available controls and save only nonconfidential project information.'
+  };
+}
