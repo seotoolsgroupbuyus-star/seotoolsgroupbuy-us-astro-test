@@ -9,7 +9,7 @@ const products=[
  {slug:'claudeai',term:'Writing and analysis',guide:'Debugging a small function',tagline:'Use Claude for writing, document analysis and code review through authorized access.',overview:'For a small programming task'},
  {slug:'closerscopy',term:'Sales frameworks',guide:'Drafting an AIDA message',tagline:'Plan sales messages using copywriting frameworks and a structured editor.',overview:'For a landing page advertising'}
 ];
-const verifiedBrandSlugs=new Set(['capcut','chaupal-tv','closerscopy']);
+const verifiedBrandSlugs=new Set(['capcut','chaupal-tv','closerscopy','claudeai','cbengine']);
 const expectedRelated={
 'capcut':['/invideo-io/','/pictory/','/animoto/','/canva/'],
 'cbengine':['/ecomhunt/','/jungle-scout/','/helium-10/','/bigspy/'],
