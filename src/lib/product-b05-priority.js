@@ -4,9 +4,9 @@ export const b05={
 profile:{name:'Helium 10',tagline:'Research Amazon product demand before committing to inventory.',usage:'Amazon seller product, keyword and listing research',description:'Helium 10 combines Amazon product discovery, keyword intelligence, listing analysis and market tracking. Start with an ASIN or product niche and compare demand, competition and listing gaps before making a sourcing decision.',features:[
 ['Black Box product research','Filter product ideas by category, estimated demand, price band and competition; build a shortlist rather than treating an estimate as a guaranteed sale.'],
 ['Cerebro reverse ASIN','Enter competitor ASINs to inspect search terms associated with their listings and identify relevant keyword opportunities.'],
-['Magnet keyword discovery','Expand a seed product phrase into related Amazon search queries, then sort by relevance and available demand metrics.'],
+['Cerebro keyword discovery','Enter a seed phrase in Cerebro (Plus Magnet) to find related Amazon searches, then filter by relevance and available demand metrics.'],
 ['Xray and listing analysis','Review product-level estimates and competitor listings; cross-check profitability and operational costs before ordering stock.']]},
-overview:'For a private-label launch, use Helium 10 to narrow a category to candidate products, study rival ASINs and group search terms for a listing. Treat estimated sales and keyword volumes as research signals, not verified revenue. Tools such as Black Box, Cerebro, Magnet, Xray, Listing Builder and alerts may require separate account permissions.',
+overview:'For a private-label launch, use Helium 10 to narrow a category to candidate products, study rival ASINs and group search terms for a listing. Treat estimated sales and keyword volumes as research signals, not verified revenue. Helium 10 merged Magnet into Cerebro in January 2026, combining keyword and reverse-ASIN discovery. Black Box, Xray, Listing Builder, alerts and the current Cerebro interface still require account-specific permission checks.',
 editorial:{
 audiences:[
 ['Private-label researchers','Compare niches and rank product ideas before paying for samples or inventory.'],
@@ -16,7 +16,7 @@ audiences:[
 workflow:[
 ['Define your category','Set the marketplace, expected selling price, size, margin requirement and sourcing constraints.'],
 ['Filter product candidates','Use Black Box or available product research tools to create a shortlist; validate numbers manually.'],
-['Inspect keywords and competitors','Compare key ASINs in Cerebro and seed terms in Magnet, keeping only relevant customer phrases.'],
+['Inspect keywords and competitors','Use Cerebro to compare competing ASINs and discover seed-keyword variations, then select phrases that describe your actual item.'],
 ['Decide the next test','Check fees, supplier costs and listing differentiation; then test the strongest idea with a small research plan.']],
 insights:[['Research signals have error margins','Sales estimates and keyword tools cannot know every competitor transaction or private fee.'],['One research stack is not a supplier guarantee','Always validate source costs, compliance, packaging and lead times outside the software.']],
 faq:[
@@ -26,20 +26,20 @@ faq:[
 ['Are keyword exports and searches unlimited?','No specific quota is verified by this listing. Ask for allowed daily queries, exports and account restrictions.'],
 ['Does a Helium 10 subscription guarantee Amazon sales?','No. Research estimates do not replace product viability, sourcing, compliance and advertising tests.']]},
 included:[
-'Confirm Black Box, Cerebro and Magnet access separately rather than assuming the whole vendor plan.',
+'Check Black Box and the current Cerebro (Plus Magnet) interface; Magnet research may appear within Cerebro or as a transitional separate tab.',
 'Check Xray extension installation rights and supported Amazon marketplaces for this account.',
 'Ask whether Listing Builder, tracking, alerts, exports and PPC modules are enabled.',
 'Get the current keyword queries, reverse-ASIN lookups, account history and other usage caps before planning a launch.'],
 guides:[
 ['Finding an Amazon product niche with Black Box','Start with a category and target retail price, filter product results by demand and listing quality, then shortlist a handful of ASINs. Recheck fees and supplier quotes before deciding an idea is viable.'],
 ['Using Cerebro to inspect competitor keywords','Select two comparable listings, enter their ASINs and compare which searches appear relevant to both. Remove unrelated terms and map remaining phrases to customer purchase intent.'],
-['Expanding a seed term in Magnet','Enter a natural product description instead of a vague broad word. Group resulting search terms by function, size and shopper intent, then keep terms that describe the actual item.'],
+['Expanding a seed term in Cerebro (Plus Magnet)','Enter a specific Amazon product phrase in the keyword-search mode of Cerebro. Group suggested terms by intended use, size and shopping intent, then retain only phrases that fit the item.'],
 ['Checking product demand with Xray','Review marketplace search results and available Xray estimates, noting the date and category. Contrast estimated revenue with review counts, fees and real competitive differentiation.'],
 ['Writing a listing from research','Organize validated keywords by relevance, then draft a readable title and bullet points around factual dimensions and features. Do not insert search terms that misrepresent the product.'],
 ['Testing margins before sourcing','Calculate landed cost, referral and fulfilment fees, likely returns, advertising allowance and tax obligations. Recheck the result with real supplier quotes.'],
 ['Tracking competitors without overstating alerts','If tracking or alerts are enabled, watch listing changes for a selected ASIN. Do not treat notification availability as a guarantee of real-time market data.'],
 ['Choosing direct access for an Amazon business','Compare a private official plan when saved projects, extension permissions, controlled PPC accounts or higher query quotas are essential.']],
-'b05Buy':{review:'Confirm your Amazon marketplace and which of Black Box, Cerebro, Magnet and Xray are actually enabled, including daily query and export limits.',after:'Test one public ASIN or seed product keyword; verify the selected marketplace and account limits before larger research.'}
+'b05Buy':{review:'Confirm your Amazon marketplace and whether Black Box, Cerebro (including former Magnet keyword mode) and Xray are actually enabled, including daily query and export limits.',after:'Test one public ASIN or seed product keyword; verify the selected marketplace and account limits before larger research.'}
 }
 ,
 'jungle-scout':{
@@ -122,7 +122,7 @@ guides:[
 ['Reviewing viral content without copying it','Note how a popular article structures its evidence and examples. Develop your own research, clearer answers and a unique perspective rather than paraphrasing the headline.'],
 ['Comparing social content formats','Review several successful posts in the same niche, then test whether a checklist, data story or short video suits your own audience.'],
 ['Using alerts responsibly','If the account supports monitoring, select a narrow brand or topic query. Remove irrelevant results and independently verify important mentions.'],
-['Choosing a personal research plan','Direct vendor billing may be preferable for private alerts, persistent projects, larger data windows or reliable journalist database access.']],
+['Tracing content backlinks and monitoring coverage','Where link reports are accessible, inspect which domains cite a researched article. Separate discovered links from brand mentions, and set monitoring only when the account supports saved alerts.']],
 b05Buy:{review:'Check Content Analyzer, trends, journalist discovery and alert availability separately, including search windows and query limits.',after:'Test a non-sensitive topic and date filter to establish which reports, exports or monitoring features are enabled.'}
 }
 ,
@@ -173,7 +173,7 @@ profile:{name:'Midjourney',tagline:'Explore image concepts through prompts and v
 ['Prompt-based image concepts','Describe subject, composition, atmosphere and aspect ratio to explore multiple art directions.'],
 ['Image and style references','Use appropriate visual references to guide composition or style while respecting source ownership and privacy.'],
 ['Variations and refinements','Compare generated alternatives, adjust wording and refine the concept rather than publishing the first result.'],
-['Editing and composition controls','Use edit, upscale or region controls when present in the supplied interface; inspect final resolution and usage rights.']]},
+['Editing and animation tools','Use edit, upscale, region or image-to-video controls where enabled; inspect final quality, animation rights and usage limits.']]},
 overview:'Midjourney is a visual concept-generation tool for campaigns, illustrations and mood boards. Begin with a specific brief and choose the desired framing before generating options. Evaluate details, revise prompts and export permitted outputs. A group-buy listing is not confirmation of private image history, unrestricted GPU time or access to a named model version.',
 editorial:{
 audiences:[
@@ -204,7 +204,7 @@ guides:[
 ['Using an image as a visual reference','Use only images you may lawfully provide. Study whether the reference affects subject, palette or layout, then remove confidential imagery from shared workflows.'],
 ['Exploring consistent character art','Document stable visual traits and a reference approach, compare versions and manually correct inconsistencies before using a character across multiple frames.'],
 ['Fixing common generated-image errors','Inspect hands, text, objects, shadows and facial proportions. Use permitted edits or generate a new variant rather than hiding obvious mistakes.'],
-['Exporting usable image assets','Check permitted formats and output size. If the asset needs printing or large-screen use, examine pixel dimensions and quality before final delivery.'],
+['Exporting images and short animations','Check image format, pixel dimensions and any available image-to-video animation controls. Test playback and output resolution before delivery, and confirm usage costs and rights for exported video.'],
 ['Checking commercial and privacy restrictions','Review vendor terms and the specific account arrangement. Do not assume private generation, exclusive artwork or unlimited commercial redistribution.'],
 ['Choosing direct Midjourney access','Use a personally controlled subscription when you need dedicated job history, stealth privacy, predictable GPU quotas and a consistent model selection.']],
 b05Buy:{review:'The approved price for this page is $10. Confirm current model availability, fast/relax credits, variations, exports and private generation rights.',after:'Test a harmless prompt with your intended aspect ratio. Confirm usage mode and account privacy before including private client images.'}
