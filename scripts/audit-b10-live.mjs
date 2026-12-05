@@ -6,7 +6,7 @@ const products=[
  {slug:'bigspy',term:'Multi-network ad search',guide:'Finding a product angle',tagline:'Research ad creatives and offers across supported advertising networks.',overview:'Search a specific product'},
  {slug:'blaster-online',term:'Video marketing research',guide:'Creating a focused thumbnail',tagline:'Explore legacy video marketing applications and their current access conditions.',overview:'Plan a YouTube tutorial'},
  {slug:'bramework',term:'Keyword discovery',guide:'Choosing a useful article idea',tagline:'Move from a blog topic to a reviewed outline and article draft.',overview:'Suppose a repair shop'},
- {slug:'brandoverflow',term:'Keyword research',guide:'Testing current availability',tagline:'Review keyword positions and site research without assuming current account features.',overview:'Start with one public business website'},
+ {slug:'brandoverflow',term:'Keyword research',guide:'Recording a first research question',tagline:'Review keyword positions and site research without assuming current account features.',overview:'Start with one public business website'},
  {slug:'buzzstream',term:'Prospect discovery',guide:'Creating an outreach prospect list',tagline:'Organize outreach prospects, conversations and follow-ups in one CRM.',overview:'Suppose a small publisher'}
 ];
 const verifiedBrandSlugs=new Set(['bigspy','bramework','brandoverflow','blaster-online','buzzstream']);
