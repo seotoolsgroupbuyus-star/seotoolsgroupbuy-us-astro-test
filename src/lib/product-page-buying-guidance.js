@@ -19,7 +19,7 @@ export function productBuyingGuidance(slug,profile){
   else if(writingSlugs.has(slug)) outputCopy='Read generated or rewritten passages in context. Verify factual claims, meaning, citations and publication rights before using the output.';
   else outputCopy='Review results against the original project requirements and verify important claims before using the output.';
   return [
-    ['Current tool permissions','Confirm whether '+first+' and '+second+' are enabled for this '+name+' access account, including any per-day, per-project or credit limits.'],
+    ['Current tool permissions','Check the following '+name+' functions: '+first+'; '+second+'. Confirm which are enabled, plus any daily, project or credit limits.'],
     ['Account and project privacy','Ask where research, drafts, uploaded files or saved projects appear. Do not use confidential client material until account visibility is understood.'],
     ['Quality and permitted use',outputCopy],
     ['Exports, support and interruptions','If your workflow depends on '+third+', check its availability, export options and any support path before starting a time-sensitive project.']
@@ -46,13 +46,13 @@ export function productStepNotes(slug,profile){
 }
 
 export function productAccessOverview(slug,profile){
-  const names=profile.features.slice(0,2).map(f=>f[0].toLowerCase()).join(' and ');
-  if(advertisingSlugs.has(slug))return 'This listing provides access arranged by an independent seller. Confirm '+names+' along with the ad networks, dates, saved searches and export limits actually enabled, rather than assuming that all advertised modules are included.';
-  if(audioSlugs.has(slug))return 'This listing offers access through an independent seller. Confirm '+names+', permitted voice use, generation credits, storage and export quality before relying on the account for a production project.';
-  if(creativeSlugs.has(slug))return 'This listing is for access supplied by an independent seller, not an individual account purchased from the original provider. Before using '+profile.name+' for commercial projects, check whether '+names+' are available, what assets and file formats can be exported, and which permissions or license terms apply.';
-  if(seoSlugs.has(slug))return 'Access is arranged through an independent seller rather than an official individual '+profile.name+' subscription. Verify which '+names+' reports the account allows, including project quotas, geographic coverage, update frequency, exports and saved research. Do not assume the account has every function listed on the original provider site.';
-  if(writingSlugs.has(slug))return 'This offer supplies access through an independent seller, not a private individual subscription from the original provider. Before working with '+profile.name+', confirm the allowances for '+names+', whether drafts are saved in shared history and which account restrictions apply. Keep confidential documents out of the session unless privacy controls have been verified.';
-  return 'This product is offered through an independent access seller rather than an official individual plan. Check '+names+', supported project limits, privacy controls and account permissions before ordering. Features advertised by the software provider are not necessarily included in the account supplied here.';
+  const names=profile.features.slice(0,2).map(f=>f[0].toLowerCase()).join('; ');
+  if(advertisingSlugs.has(slug))return 'This listing provides access arranged by an independent seller. Check these functions: '+names+'. Confirm the ad networks, dates, saved searches and export limits actually enabled, rather than assuming that all advertised modules are included.';
+  if(audioSlugs.has(slug))return 'This listing offers access through an independent seller. Check these functions: '+names+'. Confirm permitted voice use, generation credits, storage and export quality before relying on the account for a production project.';
+  if(creativeSlugs.has(slug))return 'This listing is for access supplied by an independent seller, not an individual account purchased from the original provider. Before using '+profile.name+' for commercial projects, review these functions: '+names+'. Confirm available assets, export formats and applicable license terms.';
+  if(seoSlugs.has(slug))return 'Access is arranged through an independent seller rather than an official individual '+profile.name+' subscription. Review these functions: '+names+'. Confirm the reports actually available and the associated project quotas, geographic coverage, update frequency, exports and saved research. Do not assume the account has every function listed on the original provider site.';
+  if(writingSlugs.has(slug))return 'This offer supplies access through an independent seller, not a private individual subscription from the original provider. Before working with '+profile.name+', check these functions: '+names+'. Confirm their usage allowances, shared draft history and account restrictions. Keep confidential documents out of the session unless privacy controls have been verified.';
+  return 'This product is offered through an independent access seller rather than an official individual plan. Review these functions: '+names+'. Confirm project limits, privacy controls and account permissions before ordering. Features advertised by the software provider are not necessarily included in the account supplied here.';
 }
 
 export function productWhyCards(slug,profile){
