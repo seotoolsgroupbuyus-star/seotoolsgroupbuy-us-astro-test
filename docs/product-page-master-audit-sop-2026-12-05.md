@@ -121,3 +121,17 @@ Do not remove content merely to shorten the page. When two sections overlap, con
 `NOT STARTED → RESEARCHED → DRAFTED → COPY AUDITED → SEO/ASSET AUDITED → SOURCE BUILD VERIFIED → PUBLIC RENDER VERIFIED → DONE`
 
 A blocked/retired item uses `BLOCKED` / `INFORMATIONAL` and requires an explicit reason. All unspecified stages remain pending.
+
+## Mandatory additional gate: action-driven, specific English copy (2026-12-05)
+
+This checkpoint is mandatory for **every previously redesigned page and every future product page**, in addition to the existing full-page semantic deduplication and source research. Detailed acceptance guidance: [action-driven English copy audit](action-driven-english-copy-audit-2026-12-05.md).
+
+- Audit the **actual rendered English copy**, not just dormant legacy CMS HTML; inspect hero, feature cards, included tools, audiences, workflow, guides, examples, comparisons, limitations, FAQs, related-product summaries and CTAs.
+- Flag vague filler such as "best tool", "powerful solution", "fast and reliable service", "great support", "boost your rankings", "save time easily", "perfect for everyone", "amazing results", and equivalent passive/general claims. Do not blindly ban a word if its sentence already contains clear substantiated information.
+- Rewrite every flagged sentence to supply a **confirmed** named capability, user input, action, meaningful output, decision, practical example, constraint or real ordering/support step. Keep natural English only, with tool-specific wording, not a replicated five-product copy template.
+- Cross-check product topics with genuine matching pages inside user-supplied ZIPs; do not copy their sales guarantees or assume their prices, credit quotas, trials or policies apply to our offering. An illustrative screenshot is not entitlement evidence.
+- Remove semantic overlap across all visible sections. Keep one authoritative explanation for each price, limit, access feature, exclusion or policy, and replace duplicate paragraphs with new valuable product-specific detail without making pages thin.
+- Preserve existing prices, billing periods, payment links, exact slug, brand/design, URLs, authentic assets, approved metadata and factual content unless expressly authorized otherwise.
+- In every per-product QA report, record **generic before -> specific after**, source/verification evidence, duplicate fact removed/replaced, preserved original fact, and remaining uncertainty. Recheck after commit and independently confirm live desktop/mobile parity.
+
+**New sign-off field:** `ACTION-DRIVEN ENGLISH COPY: PASS / FAIL / PENDING`. No product receives full DONE with this field pending. Do not retroactively mark old batches passed just because an older QA reported good prose.
