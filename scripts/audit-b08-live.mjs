@@ -34,6 +34,7 @@ for(const product of products){
     buy:document.querySelector('#tzt-hero .tzt-hero-actions a.btn')?.href||'',
     heroPriceCount:document.querySelectorAll('#tzt-hero .tzt-hero-price').length,
     heroOrderCount:document.querySelectorAll('#tzt-hero .tzt-hero-actions a.btn').length,
+    heroLogo:document.querySelector('#tzt-hero .tzt-card-brand-logo')?.getAttribute('src')||'',
     duplicateCardPrice:document.querySelectorAll('#tzt-hero .tzt-card-pricebox').length,
     duplicateCardOrder:document.querySelectorAll('#tzt-hero .tzt-card-button').length,
     price:document.querySelector('#tzt-hero .tzt-hero-price')?.textContent||'',
@@ -48,6 +49,7 @@ for(const product of products){
    if(!d.canonical.endsWith('/'+product.slug+'/'))fail.push('Canonical mismatch');
    if(!d.description)fail.push('Missing description');
    if(!d.text.includes(product.term)||!d.text.includes(product.guide))fail.push('B08 specific content not deployed');
+   if(d.heroLogo!=='/assets/images/product-logos/'+product.slug+'.png')fail.push('Authentic local hero brand logo missing: '+d.heroLogo);
    if(d.features!==4)fail.push('Feature count '+d.features);
    if(d.guides!==8)fail.push('Guide count '+d.guides);
    if(d.faqs.length!==5||JSON.stringify(d.faqs)!==JSON.stringify(d.faqSchema))fail.push('FAQ count or JSON-LD mismatch');
@@ -58,6 +60,8 @@ for(const product of products){
    if(!/\$\s*5/.test(d.price))fail.push('Expected original $5: '+d.price);
    if(d.overflow)fail.push('Horizontal overflow');
    if(d.broken.length)fail.push('Broken images '+d.broken.join(','));
+   const logoResponse=await page.request.get(base+'/assets/images/product-logos/'+product.slug+'.png');
+   if(logoResponse.status()!==200||!String(logoResponse.headers()['content-type']).includes('image/png'))fail.push('Local PNG missing or wrong MIME');
    if(d.dead.length)fail.push('Dead jump links '+d.dead.join(','));
    if(d.missingSVG.length)fail.push('Missing SVG '+d.missingSVG.join(','));
    if(d.duplicateParagraphs.length)fail.push('Repeated paragraphs '+d.duplicateParagraphs.length);
