@@ -127,13 +127,15 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B06: Priority products (5 records)
 
-| Product slug | Track | Source + page audit | Live visual proof |
+**B06 content and public technical QA: COMPLETE.** Full 19-point source and production record: `docs/b06-five-product-full-19point-audit-2026-12-06.md`. Five source CI checks successful on commit `fc21ab209c0947c3454a5e9b70956d52dd500e7c`. Final live production workflow run `47568433590`, second attempt, PASS: **15/15 responsive views, 5/5 shop cards, 0 detected issues**. Passing evidence artifact **15952744865** contains 15 screenshots + JSON. Prices/payment routes remain exactly as before. Owner confirmed actual paid system separately; this browser audit did not charge a card. **Source archive caveat:** Creative Fabrica had tag pages in the competitor ZIP but no complete matching product article; its editorial content uses owner's CMS plus official vendor help/license docs. Checklist #2 therefore remains PARTIAL in its strict archive-specific reading; the other 18 are completed within their documented scope.
+
+| Product slug | Existing price | Source + page audit | Live visual proof |
 |---|---|---|---|
-| `elevenlabs` | Published-status check | Pending full re-audit | Pending |
-| `gamma-ai` | Published-status check | Pending full re-audit | Pending |
-| `creative-fabrica` | Published-status check | Pending full re-audit | Pending |
-| `storyblocks` | Published-status check | Pending full re-audit | Pending |
-| `motionarray` | Published-status check | Pending full re-audit | Pending |
+| `elevenlabs` | **$10** unchanged | Actual ZIP TTS/voices/dubbing matched; 4 features, 8 guides, 5 matched FAQs, rights/credit limits, real logo and PNG social image | Mobile/tablet/desktop **3/3 PASS**, original pay CTA |
+| `gamma-ai` | **$5** unchanged | Actual ZIP presentation/import/export research; old FAQ override removed, 5 FAQs match FAQPage schema | Mobile/tablet/desktop **3/3 PASS**, original pay CTA |
+| `creative-fabrica` | **$5** unchanged | CMS + vendor licensing verified; no full matching competitor product HTML available; 8 hands-on font/craft/graphics guides | Mobile/tablet/desktop **3/3 PASS**, original pay CTA |
+| `storyblocks` | **$5** unchanged | Actual ZIP stock/royalty-free source research, asset license limitations, 8 practical guides and local mark | Mobile/tablet/desktop **3/3 PASS**, original pay CTA |
+| `motionarray` | **$5** unchanged | Actual ZIP templates/LUTs/plugins research, genuine Motion Array social brand asset replaces old SEOPTIMER image | Mobile/tablet/desktop **3/3 PASS**, original pay CTA |
 
 ### B07: Remaining catalog (5 records)
 
