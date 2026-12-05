@@ -1,0 +1,86 @@
+import { chromium } from 'playwright';
+import {mkdirSync,writeFileSync} from 'node:fs';
+
+const BASE='https://seotoolsgroupbuy.us';
+const slugs=['canva','envato-elements','grammarly','chatgpt','freepik'];
+const sizes=[{name:'mobile',width:375,height:812},{name:'tablet',width:768,height:1024},{name:'desktop',width:1440,height:900}];
+const expectedGuide={
+ canva:'Making a thumbnail that stays readable on mobile',
+ 'envato-elements':'Selecting stock footage for a product video',
+ grammarly:'Proofreading a client email',
+ chatgpt:'Debugging an application error',
+ freepik:'Choosing an SVG instead of a PSD'
+};
+mkdirSync('reports/b03-live',{recursive:true});
+const browser=await chromium.launch({headless:true});
+const report={checkedAt:new Date().toISOString(),base:BASE,pages:[],failures:[]};
+for(const slug of slugs){
+ const p={slug,viewports:[]};
+ for(const vp of sizes){
+  const page=await browser.newPage({viewport:{width:vp.width,height:vp.height},deviceScaleFactor:1,hasTouch:vp.name==='mobile',isMobile:vp.name==='mobile'});
+  const errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  try {
+   const response=await page.goto(BASE+'/'+slug+'/',{waitUntil:'domcontentloaded',timeout:45000});
+   await page.waitForTimeout(850);
+   await page.evaluate(async()=>{
+     const imgs=[...document.querySelectorAll('img[loading="lazy"]')];
+     for(const el of imgs)el.loading='eager';
+     await Promise.all(imgs.map(el=>el.decode?.().catch(()=>{})||Promise.resolve()));
+   });
+   const data=await page.evaluate(()=>({
+     title:document.title,
+     canonical:document.querySelector('link[rel="canonical"]')?.href||'',
+     description:document.querySelector('meta[name="description"]')?.content||'',
+     h1:[...document.querySelectorAll('h1')].map(el=>el.textContent.trim()),
+     h2:[...document.querySelectorAll('h2')].map(el=>el.textContent.trim()),
+     faqCount:document.querySelectorAll('.qb-faq details').length,
+     featureCount:document.querySelectorAll('#bp-features .qb-home-benefit-card').length,
+     guideCount:document.querySelectorAll('#bp-expert-guide .batch-deep-dive__article').length,
+     related:[...document.querySelectorAll('#bp-alternatives .qb-tool[href]')].map(a=>a.getAttribute('href')),
+     images:[...document.images].map(img=>({src:img.getAttribute('src'),alt:img.alt,loaded:img.complete&&img.naturalWidth>0,width:img.naturalWidth,height:img.naturalHeight})),
+     seoSchemas:[...document.querySelectorAll('script[type="application/ld+json"]')].map(el=>{try {const j=JSON.parse(el.textContent);return [j['@type'],...(j['@graph']||[]).map(e=>e['@type'])]}catch{return ['INVALID_JSON']}}).flat(),
+     overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+2,
+     width:document.documentElement.scrollWidth,
+     viewport:document.documentElement.clientWidth,
+     text:document.body.innerText,
+     hrefs:[...document.querySelectorAll('a[href]')].map(el=>({text:el.innerText.slice(0,60),href:el.href})),
+     heroLogo:document.querySelector('.tzt-card-brand-logo')?.getAttribute('src')||null
+   }));
+   const fail=[];
+   if(response?.status()!==200)fail.push('HTTP '+response?.status());
+   if(data.h1.length!==1)fail.push('Expected one H1, found '+data.h1.length);
+   if(!data.canonical.endsWith('/'+slug+'/'))fail.push('Canonical mismatch '+data.canonical);
+   if(!data.description)fail.push('Missing description');
+   if(data.featureCount!==4)fail.push('Feature count '+data.featureCount);
+   if(data.guideCount!==8)fail.push('Guide count '+data.guideCount);
+   if(data.faqCount<5)fail.push('FAQ count '+data.faqCount);
+   if(data.related.length!==4)fail.push('Related count '+data.related.length);
+   if(new Set(data.h2.map(x=>x.toLowerCase())).size!==data.h2.length)fail.push('Duplicate H2 headings');
+   if(!data.text.includes(expectedGuide[slug]))fail.push('Missing updated source guide');
+   if(data.overflow)fail.push('Horizontal overflow '+data.width+'/'+data.viewport);
+   if(data.images.filter(x=>!x.loaded).length)fail.push('Broken images '+data.images.filter(x=>!x.loaded).map(x=>x.src).join(';'));
+   if(!data.heroLogo)fail.push('No local hero logo');
+   if(!data.seoSchemas.includes('Product'))fail.push('Missing Product schema');
+   if(!data.seoSchemas.includes('BreadcrumbList'))fail.push('Missing BreadcrumbList schema');
+   if(!data.seoSchemas.includes('FAQPage'))fail.push('Missing FAQPage schema');
+   if(data.seoSchemas.includes('INVALID_JSON'))fail.push('Malformed JSON-LD');
+   if(errors.length)fail.push('JS errors '+errors.join(' | '));
+   await page.screenshot({path:'reports/b03-live/'+slug+'-'+vp.name+'.png',fullPage:true,animations:'disabled'});
+   p.viewports.push({viewport:vp.name,status:response?.status(),h1:data.h1,h2:data.h2,canonical:data.canonical,description:data.description,faqCount:data.faqCount,featureCount:data.featureCount,guideCount:data.guideCount,related:data.related,images:data.images,seoSchemas:data.seoSchemas,overflow:data.overflow,heroLogo:data.heroLogo,errors,fail});
+   for(const reason of fail)report.failures.push({slug,viewport:vp.name,reason});
+   console.log(slug,vp.name,fail.length?'FAIL '+fail.join(' | '):'PASS');
+  }catch(err){
+   const message=String(err?.message||err);
+   p.viewports.push({viewport:vp.name,error:message});
+   report.failures.push({slug,viewport:vp.name,reason:message});
+   console.log(slug,vp.name,'ERROR',message);
+  }finally{await page.close()}
+ }
+ report.pages.push(p);
+}
+await browser.close();
+report.passed=report.failures.length===0;
+writeFileSync('reports/b03-live/report.json',JSON.stringify(report,null,2));
+console.log('B03 audit:',report.passed?'PASSED':'FAILED',report.failures.length,'issues');
+if(!report.passed)process.exitCode=1;
