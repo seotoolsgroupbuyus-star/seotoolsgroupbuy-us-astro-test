@@ -39,9 +39,9 @@ features:[
 ],
 [
 'Confirm which writing templates are enabled for the current account.',
+'Confirm that the long-form outline and editing templates needed for your project are enabled.',
 'Ask whether model connections require a personal provider API key and separate usage charges.',
-'Check document storage and whether draft history survives between sessions.',
-'Keep confidential briefs out of the workspace until permissions are clear.'
+'Check any SEO review tools separately and confirm how drafts are stored before sharing private work.'
 ],
 [
 ['Writing a useful product description','Collect the product material, size and delivery details. Use a description template and remove any invented benefits or guarantees.'],
@@ -87,7 +87,7 @@ features:[
 ['Does the account include AI search visibility tracking?','Some current product materials discuss this area, but access to individual modules is not confirmed by a basic listing.'],
 ['Should I use AISEO for private client documents?','Check account privacy and retention rules first. Use a controlled private subscription for sensitive client material.']
 ],
-['Confirm which article writing and paraphrasing modes are enabled.','Ask about available topic and visibility reports, not just the platform marketing list.','Check word and export allowances before committing to a content calendar.','Avoid uploading private client documents to an account without known storage rights.'],
+['Confirm which article writing and paraphrasing modes are enabled.','Ask about available topic and visibility reports, not just the platform marketing list.','Check supported word lengths and rewriting allowances before committing to an article schedule.','Verify how topical or SEO reports are accessed and do not upload confidential client material into unverified storage.'],
 [
 ['Writing from a reader question','Choose a narrow question. Turn it into a useful outline and add an example drawn from verified information.'],
 ['Rewriting a technical paragraph','Keep the original facts beside the draft and correct any changed meaning after paraphrasing.'],
@@ -131,7 +131,7 @@ features:[
 ['Does a better rank guarantee more sales?','No. Price, conversion, stock and advertising also affect results.'],
 ['Can I keep private seller projects in this account?','Verify permissions and data retention before adding sensitive seller information.']
 ],
-['Confirm country and marketplace coverage for the relevant ASIN.','Check tracked-keyword quotas and refresh frequency.','Ask whether history, competitor monitoring and alerts are enabled.','Keep seller account credentials and client data out of unmanaged shared spaces.'],
+['Confirm country and marketplace coverage for the relevant ASIN.','Check available listing-review functions and whether Seller Central connections are permitted.','Ask whether competitor research and monitoring alerts are enabled.','Confirm tracked-keyword quotas, refresh frequency and rank-history retention. Do not expose seller credentials.'],
 [
 ['Choosing ranking keywords','Collect the terms shoppers use for your exact item. Drop broad phrases that refer to a different product.'],
 ['Recording an initial baseline','Save existing positions before changing a title or product details so later trends have context.'],
@@ -175,7 +175,7 @@ features:[
 ['Can I publish a client video commercially?','Check the account terms and licensing of every included audio or stock asset.'],
 ['Can I upload confidential client footage?','Only after storage privacy and account access have been confirmed.']
 ],
-['Check permitted resolutions and export quotas.','Verify watermark and branding controls in the active plan.','Review music, stock content and commercial-use permissions.','Keep private client recordings out of accounts without suitable access controls.'],
+['Check permitted resolutions and export quotas.','Verify whether the account permits photo, video and audio editing with your own media.','Review title and brand customization controls and the font or template licenses involved.','Confirm export resolution, watermarks and commercial use permissions before entering private footage.'],
 [
 ['Building a product teaser','Choose three clips that show the product itself. Add a short opening benefit and a closing action.'],
 ['Creating a vertical social edit','Use a portrait layout and position important text away from app controls and crop areas.'],
