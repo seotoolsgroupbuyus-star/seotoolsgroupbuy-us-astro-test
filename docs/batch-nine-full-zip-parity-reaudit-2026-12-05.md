@@ -61,5 +61,11 @@ No product slugs, existing purchase/contact paths, inventory flags, price values
 ## Live verification caveat
 Current fetches of Midjourney, CapCut and Udemy show the approved new shared layout and $10/$5 prices. One Leonardo result returned an old crawler snapshot, so it is not sound to infer all pages are outdated or live from that snapshot. New closure guide headings and category/social data must be confirmed after the relevant production deployment. Passing automated source and Astro tests is not the same as pixel-perfect desktop/mobile review or actual checkout completion.
 
+## Final correction: natural learning-specific buyer copy
+A live Udemy spot check revealed formulaic phrases in the shared buying guidance, such as treating learning projects like generic exported tool reports, and repeating two features joined by multiple 'and' clauses. `src/lib/product-page-buying-guidance.js` now gives education and document services appropriately specific advice on course/catalog availability, certificate identity, personal progress, downloads and independent practice. Creative products also receive a natural sample-and-export instruction instead of an awkward concatenation of a category label with the word 'task'. The shared template structure is not changed.
+
+## Current public response status
+Live crawler snapshots of Midjourney and Udemy show the new approved product design, correct base prices and the original Batch 9 feature guides. They do **not yet show** the later ZIP-closure guides, worked examples or corrected Udemy category in the public response. These are committed in the source repository but production deployment freshness remains unverified. A Coursera result was older and should not be used as proof of today's live state.
+
 ## Signoff
 The final content code revision is acceptable if GitHub Actions for Astro build, CMS integration, internal-link/crawl audit, offline readiness and website verification pass. Keep production deployment/cache visibility, genuine logo replacements and exact independent-seller account entitlements as explicit remaining gates instead of presenting them as completed.
