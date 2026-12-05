@@ -1,0 +1,29 @@
+name: B10 product pages and editorial live audit
+on:
+  push:
+    paths:
+      - scripts/audit-b10-live.mjs
+      - .github/workflows/audit-b10-live.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  b10-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Audit five B10 product pages and shop cards
+        run: node scripts/audit-b10-live.mjs
+      - name: Upload screenshots and QA results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b10-product-live-audit
+          path: reports/b10-live/
+          if-no-files-found: warn
