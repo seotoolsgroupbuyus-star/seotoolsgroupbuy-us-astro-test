@@ -67,4 +67,12 @@ The latest successful workflow run `47576415880` returned **15/15 PASS**, all fi
 - Added all four slugs to `src/lib/product-logo-assets.js` and connected the images in `BatchProductHero.astro`, `ToolsMarketplace.astro` and `RelatedProducts.astro`. B08-specific shop summaries also receive the correct conditional render. No protected commercial field or payment code changed.
 - Deleted the temporary importer after assets were saved; no external image dependencies or source URLs remain in the production code path.
 - **Source-side logo gate #8 now PASS. Live deployment parity is not yet verified.** An enhanced production-browser run `47577094953` detected still-deployed old hero fallback and old shop-card images, even though Astro/CMS/website source checks passed. It is not evidence that the new source mapping is incorrect. The current production site must serve the new build before re-running logo-level browser checks.
-- This addendum supersedes earlier wording that the four original logo assets were missing. The 15/15 responsive PASS run above predates the logo deployment. Do **not** claim 19/19 current live approval until a later browser audit verifies the mapped PNG images in the live hero and shop cards.
+- This addendum supersedes earlier wording that the four original logo assets were missing. The 15/15 responsive PASS run above predates the logo deployment. The later browser audit has now verified all mapped PNGs in live heroes and shop cards. The earlier failures remain historical pre-deployment evidence.
+
+## Final original-logo browser QA and 19-point sign-off
+The enhanced final workflow run `47577505401` succeeded. Passing job `145854089466` and artifact `15956672274` contain 15 full-page screenshots plus a browser report. The run verified:
+- Four active pages x mobile/tablet/desktop: **12/12 PASS** with exact local PNG hero logos, correct PNG HTTP/MIME, original prices and unchanged public checkout routes, four features, eight guides, five FAQ schema matches, four related links, SEO and responsiveness.
+- Discontinued Alexa x mobile/tablet/desktop: **3/3 PASS**, no commercial purchase action.
+- All four B08 shop search cards: **4/4 PASS**, correct local original logo files and meaningful two-line summaries.
+- Final result **B08 PASS 0 failures**. Source Astro, CMS and website workflows also concluded successfully.
+- Final documented quality checklist is **19/19 PASS**, within available source/public verification and the owner's previously tested payment/activation scope. No new paid purchase or activation test was necessary. The old failed logo run was from the previous deployment and must not be cited as the final result.
