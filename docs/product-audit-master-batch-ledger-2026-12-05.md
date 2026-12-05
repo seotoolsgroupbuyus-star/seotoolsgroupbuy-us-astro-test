@@ -103,13 +103,15 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B04: Priority products (5 records)
 
+**B04 source implementation:** `docs/b04-five-product-zip-content-and-qa-2026-12-06.md`. Five ZIP-grounded profile/editorial/limits/FAQ/guide modules implemented and 4 published related links checked per product. Four original local SVG brands plus official Jasper PNG; all $5 source prices and unchanged payment routing. Initial live browser test 15/15 passed; stricter logo/storefront recheck awaits its latest run. Human design polish and paid-session entitlements are separate external gates.
+
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
-| `jasper-ai` | Published-status check | Pending full re-audit | Pending |
-| `wordai` | Published-status check | Pending full re-audit | Pending |
-| `copyai` | Published-status check | Pending full re-audit | Pending |
-| `frase` | Published-status check | Pending full re-audit | Pending |
-| `writesonic` | Published-status check | Pending full re-audit | Pending |
+| `jasper-ai` | Published/in-stock; $5 sale, original regular price and purchase logic preserved | B04: 4 source-specific feature/audience/workflow cards, 8 guides, 5 FAQs; SEO and local brand logo; report `docs/b04-five-product-zip-content-and-qa-2026-12-06.md` | Initial live browser 3/3 PASS; strict updated-logo, marketplace and full visual QA pending latest run |
+| `wordai` | Published/in-stock; $5 sale, original regular price and purchase logic preserved | B04: 4 source-specific feature/audience/workflow cards, 8 guides, 5 FAQs; SEO and local brand logo; report `docs/b04-five-product-zip-content-and-qa-2026-12-06.md` | Initial live browser 3/3 PASS; strict updated-logo, marketplace and full visual QA pending latest run |
+| `copyai` | Published/in-stock; $5 sale, original regular price and purchase logic preserved | B04: 4 source-specific feature/audience/workflow cards, 8 guides, 5 FAQs; SEO and local brand logo; report `docs/b04-five-product-zip-content-and-qa-2026-12-06.md` | Initial live browser 3/3 PASS; strict updated-logo, marketplace and full visual QA pending latest run |
+| `frase` | Published/in-stock; $5 sale, original regular price and purchase logic preserved | B04: 4 source-specific feature/audience/workflow cards, 8 guides, 5 FAQs; SEO and local brand logo; report `docs/b04-five-product-zip-content-and-qa-2026-12-06.md` | Initial live browser 3/3 PASS; strict updated-logo, marketplace and full visual QA pending latest run |
+| `writesonic` | Published/in-stock; $5 sale, original regular price and purchase logic preserved | B04: 4 source-specific feature/audience/workflow cards, 8 guides, 5 FAQs; SEO and local brand logo; report `docs/b04-five-product-zip-content-and-qa-2026-12-06.md` | Initial live browser 3/3 PASS; strict updated-logo, marketplace and full visual QA pending latest run |
 
 ### B05: Priority products (5 records)
 
