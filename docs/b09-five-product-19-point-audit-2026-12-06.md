@@ -15,7 +15,7 @@ Five published commercial records were audited individually: `answerthepublic`, 
 Every published product has a unique overview, four features, four audiences, four workflows, two limitations, four access/feature checks, eight detailed practical guides and five FAQs with matching schema routing. Unique steps and introductions were authored with short natural English, without long dash glyphs, reference-site names, promised refunds or false uptime/savings claims.
 
 ## Image corrections
-Old images carried another seller's watermark on three products. Those references have been removed. AudioBlocks had an unrelated product image; that reference was removed. Authority Labs had no original graphic. Official website icons were independently retrieved, visually inspected and stored under local `public/assets/images/product-logos/` for AnswerThePublic, Article Forge and Authority Labs. They are wired to hero, shop card and related-card rendering. Article Builder and AudioBlocks use readable names, not a misleading fake logo. These two original-brand-logo cases remain tracked.
+Old images carried another seller's watermark on three products. Those references have been removed. AudioBlocks had an unrelated product image; that reference was removed. Authority Labs had no original graphic. Official website icons were independently retrieved, visually inspected and stored under local `public/assets/images/product-logos/` for AnswerThePublic, Article Forge and Authority Labs. An additional historical combined Storyblocks AudioBlocks brand asset was also inspected and saved locally, with the legacy relationship disclosed clearly on the product page. They are wired to hero, shop card and related-card rendering. Article Builder uses a readable name instead of a misleading fake logo. Its original icon remains unverified.
 
 ## Browser evidence
 Initial B09 run `47579513719` passed all 15 mobile/tablet/desktop page views and five shop cards, with no failures. A stricter post-logo browser run is being used to check actual logo PNG loading, brand-name fallbacks and final page parity. Do not claim that the later run passed until its final job result is available.
@@ -30,7 +30,7 @@ Initial B09 run `47579513719` passed all 15 mobile/tablet/desktop page views and
 | 5 | Approved compact hero and complete section structure | PASS first browser run |
 | 6 | Product-specific sections and no exact duplicate paragraphs | PASS first browser run; semantic review completed |
 | 7 | Current feature restrictions and legacy status | PASS with explicit licensing caveat |
-| 8 | Authentic original local logos for every product | PARTIAL: three verified, two readable brand fallbacks |
+| 8 | Authentic original local logos for every product | PARTIAL: four verified brand/historical logo assets, Article Builder wordmark fallback |
 | 9 | Working SVG icons and section anchors | PASS first browser run |
 | 10 | Four curated published/in-stock related products per page | PASS original source checks |
 | 11 | No price reduction or checkout changes, remove misleading text | PASS |
@@ -43,4 +43,4 @@ Initial B09 run `47579513719` passed all 15 mobile/tablet/desktop page views and
 | 18 | Fresh 15 responsive renders and five shop card checks | PASS initial run; post-logo run pending |
 | 19 | Action-driven English and semantic deduplication | PASS independently reviewed authored modules |
 
-**Current decision:** 18/19 at best until final icon QA; the brand artwork quality gate remains partial even if the live browser checks pass. Never claim the incomplete logo gate is PASS. Commercial settings and activation code were not touched.
+**Current decision:** 18/19 at best until final icon QA; the Article Builder brand artwork quality gate remains partial even if the live browser checks pass. The final post-logo verification run is pending. Never claim the incomplete logo gate is PASS. Commercial settings and activation code were not touched.
