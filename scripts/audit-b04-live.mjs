@@ -45,7 +45,21 @@ for(const slug of slugs){
      viewport:document.documentElement.clientWidth,
      text:document.body.innerText,
      hrefs:[...document.querySelectorAll('a[href]')].map(el=>({text:el.innerText.slice(0,60),href:el.href})),
-     heroLogo:document.querySelector('.tzt-card-brand-logo')?.getAttribute('src')||null
+     heroLogo:document.querySelector('.tzt-card-brand-logo')?.getAttribute('src')||null,
+     duplicateParagraphs:(()=>{
+       const c={};
+       for(const p of document.querySelectorAll('.qb-page p')){
+         const t=(p.textContent||'').trim().replace(/\\s+/g,' ');
+         if(t.length>=85)c[t]=(c[t]||0)+1;
+       }
+       return Object.entries(c).filter(([,n])=>n>1).map(([text,n])=>({text,n}));
+     })(),
+     duplicateFaqs:(()=>{
+       const a=[...document.querySelectorAll('.qb-faq summary')].map(el=>el.textContent.toLowerCase().replace(/\\s+/g,' ').trim());
+       return a.filter((x,i)=>a.indexOf(x)!==i);
+     })(),
+     missingIcons:[...new Set([...document.querySelectorAll('.qb-page use[href^="#"]')].map(el=>el.getAttribute('href').slice(1)).filter(id=>!document.getElementById(id)))],
+     deadJumpLinks:[...document.querySelectorAll('.qb-jump a[href^="#"]')].map(el=>el.getAttribute('href')).filter(href=>!document.getElementById(href.slice(1)))
    }));
    const fail=[];
    if(response?.status()!==200)fail.push('HTTP '+response?.status());
@@ -60,6 +74,10 @@ for(const slug of slugs){
    if(!data.text.includes(expectedGuide[slug]))fail.push('Missing updated source guide');
    if(data.overflow)fail.push('Horizontal overflow '+data.width+'/'+data.viewport);
    if(data.images.filter(x=>!x.loaded).length)fail.push('Broken images '+data.images.filter(x=>!x.loaded).map(x=>x.src).join(';'));
+   if(data.duplicateParagraphs.length)fail.push('Repeated full paragraphs '+JSON.stringify(data.duplicateParagraphs).slice(0,300));
+   if(data.duplicateFaqs.length)fail.push('Repeated FAQs '+data.duplicateFaqs.join('; '));
+   if(data.missingIcons.length)fail.push('Missing SVG icon IDs '+data.missingIcons.join('; '));
+   if(data.deadJumpLinks.length)fail.push('Dead section jumps '+data.deadJumpLinks.join('; '));
    if(!data.heroLogo)fail.push('No local hero logo');
    if(slug==='jasper-ai'&&data.heroLogo!=='/assets/images/hero-logos/jasper-ai.png')fail.push('Jasper official wordmark not used');
    if(!data.seoSchemas.includes('Product'))fail.push('Missing Product schema');
@@ -68,7 +86,7 @@ for(const slug of slugs){
    if(data.seoSchemas.includes('INVALID_JSON'))fail.push('Malformed JSON-LD');
    if(errors.length)fail.push('JS errors '+errors.join(' | '));
    await page.screenshot({path:'reports/b04-live/'+slug+'-'+vp.name+'.png',fullPage:true,animations:'disabled'});
-   p.viewports.push({viewport:vp.name,status:response?.status(),h1:data.h1,h2:data.h2,canonical:data.canonical,description:data.description,faqCount:data.faqCount,featureCount:data.featureCount,guideCount:data.guideCount,related:data.related,images:data.images,seoSchemas:data.seoSchemas,overflow:data.overflow,heroLogo:data.heroLogo,errors,fail});
+   p.viewports.push({viewport:vp.name,status:response?.status(),h1:data.h1,h2:data.h2,canonical:data.canonical,description:data.description,faqCount:data.faqCount,featureCount:data.featureCount,guideCount:data.guideCount,related:data.related,images:data.images,seoSchemas:data.seoSchemas,overflow:data.overflow,heroLogo:data.heroLogo,duplicateParagraphs:data.duplicateParagraphs,duplicateFaqs:data.duplicateFaqs,missingIcons:data.missingIcons,deadJumpLinks:data.deadJumpLinks,errors,fail});
    for(const reason of fail)report.failures.push({slug,viewport:vp.name,reason});
    console.log(slug,vp.name,fail.length?'FAIL '+fail.join(' | '):'PASS');
   }catch(err){
