@@ -3,6 +3,8 @@ export const productLogoAssets={
   "capcut": "/assets/images/product-logos/capcut.png",
   "chaupal-tv": "/assets/images/product-logos/chaupal-tv.png",
   "closerscopy": "/assets/images/product-logos/closerscopy.png",
+  "claudeai": "/assets/images/product-logos/claudeai.png",
+  "cbengine": "/assets/images/product-logos/cbengine.png",
   "bigspy": "/assets/images/product-logos/bigspy.png",
   "bramework": "/assets/images/product-logos/bramework.png",
   "brandoverflow": "/assets/images/product-logos/brandoverflow.png",
