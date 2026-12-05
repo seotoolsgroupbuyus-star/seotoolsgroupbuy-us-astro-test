@@ -5,7 +5,7 @@ export const b08={
 name:'AI Content Labs',
 tagline:'Draft different kinds of marketing copy with a structured writing workspace.',
 usage:'AI writing templates and configurable content generation',
-description:'AI Content Labs brings several writing tasks into one workspace. Its original description discusses content templates and the option to connect a supported model using an API key. Check the active workspace before assuming an outside model or its usage charges are included.',
+description:'AI Content Labs brings several writing tasks into one workspace. Use its writing templates for marketing copy or outlines. Some configurations connect to an outside AI model using an API key. Check the active workspace before assuming an outside model or its usage charges are included.',
 features:[
 ['Writing templates','Prepare a short caption, ad draft or product description from facts about your offer.'],
 ['Long-form planning','Outline an article with a topic, reader question and sections before drafting paragraphs.'],
