@@ -86,6 +86,10 @@ for(const slug of slugs){
    const imageResponse=await page.request.get(expectedBrandImage,{timeout:18000});
    if(imageResponse.status()!==200||!String(imageResponse.headers()['content-type']).includes('image/png'))fail.push('Product social PNG unavailable or wrong MIME '+imageResponse.status());
    if(slug==='elevenlabs'&&!data.text.includes('Voice Changer'))fail.push('ElevenLabs Voice Changer coverage missing');
+   if(slug==='elevenlabs'&&!data.text.includes('Even with their consent')&&!data.text.includes('even with their consent'))fail.push('ElevenLabs verified voice-owner rule missing');
+   if(slug==='gamma-ai'&&!data.text.includes('Google Slides'))fail.push('Gamma current Google Slides export coverage missing');
+   if(slug==='creative-fabrica'&&(!data.text.includes('lifetime')&&!data.text.includes('post-subscription')))fail.push('Creative Fabrica craft vs font subscription license distinction missing');
+   if(slug==='storyblocks'&&!data.text.includes('stockpiled'))fail.push('Storyblocks stockpiling rule missing');
    if(slug==='gamma-ai'&&!data.text.includes('Import and beautify'))fail.push('Gamma import and editing coverage missing');
    if(slug==='creative-fabrica'&&!data.text.includes('Craft SVG and cut files'))fail.push('Creative Fabrica SVG craft detail missing');
    if(slug==='storyblocks'&&!data.text.includes('editorial-only'))fail.push('Storyblocks license limitation missing');
