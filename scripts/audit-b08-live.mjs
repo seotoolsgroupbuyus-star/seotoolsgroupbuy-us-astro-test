@@ -2,10 +2,10 @@ import {chromium} from 'playwright';
 import {mkdirSync,writeFileSync} from 'node:fs';
 const base='https://seotoolsgroupbuy.us';
 const products=[
- {slug:'ai-content-labs',term:'Writing templates',guide:'Writing a useful product description'},
- {slug:'aiseo-ai',term:'Article drafting',guide:'Writing from a reader question'},
- {slug:'amztrackers',term:'Keyword rank monitoring',guide:'Choosing ranking keywords'},
- {slug:'animoto',term:'Scene templates',guide:'Building a product teaser'}
+ {slug:'ai-content-labs',term:'Writing templates',guide:'Writing a useful product description',tagline:'Draft different kinds of marketing copy with a structured writing workspace.',overview:'A store owner can begin with product specifications'},
+ {slug:'aiseo-ai',term:'Article drafting',guide:'Writing from a reader question',tagline:'Draft and refine articles around the questions readers actually ask.',overview:'For an article about a product category'},
+ {slug:'amztrackers',term:'Keyword rank monitoring',guide:'Choosing ranking keywords',tagline:'Follow Amazon keyword positions and investigate listing changes over time.',overview:'An Amazon seller can track a small list of terms'},
+ {slug:'animoto',term:'Scene templates',guide:'Building a product teaser',tagline:'Build short videos from photos, clips and readable scene text.',overview:'A shop owner can assemble three product clips'}
 ];
 const sizes=[['mobile',375,812],['tablet',768,1024],['desktop',1440,900]];
 mkdirSync('reports/b08-live',{recursive:true});
@@ -21,6 +21,11 @@ for(const product of products){
    const response=await page.goto(base+'/'+product.slug+'/',{waitUntil:'domcontentloaded',timeout:45000});
    await page.waitForTimeout(650);
    const d=await page.evaluate(()=>({
+    pageVersion:document.querySelector('.batch-product-page')?.getAttribute('data-b08-version')||'',
+    tagline:document.querySelector('#tzt-hero .tzt-hero-tagline')?.textContent?.trim()||'',
+    overview:document.querySelector('#bp-overview .qb-prose')?.textContent?.trim()||'',
+    sourceLeak:/(its original description discusses|its product materials discuss|the source material emphasizes|according to the source|copied from competitor)/i.test(document.querySelector('.qb-page')?.innerText||''),
+    allFaqSections:document.querySelectorAll('.qb-faq details').length,
     h1:[...document.querySelectorAll('h1')].map(x=>x.textContent.trim()),
     canonical:document.querySelector('link[rel=canonical]')?.href||'',
     description:document.querySelector('meta[name=description]')?.content||'',
@@ -49,6 +54,11 @@ for(const product of products){
    if(!d.canonical.endsWith('/'+product.slug+'/'))fail.push('Canonical mismatch');
    if(!d.description)fail.push('Missing description');
    if(!d.text.includes(product.term)||!d.text.includes(product.guide))fail.push('B08 specific content not deployed');
+   if(d.pageVersion!=='b08-content-v2')fail.push('Current B08 code version not deployed: '+d.pageVersion);
+   if(d.tagline!==product.tagline)fail.push('Wrong or stale hero copy: '+d.tagline);
+   if(!d.overview.includes(product.overview))fail.push('Wrong or stale overview content');
+   if(d.sourceLeak)fail.push('Internal source-process wording visible');
+   if(d.allFaqSections!==5)fail.push('Rendered FAQ duplication: '+d.allFaqSections);
    if(d.heroLogo!=='/assets/images/product-logos/'+product.slug+'.png')fail.push('Authentic local hero brand logo missing: '+d.heroLogo);
    if(d.features!==4)fail.push('Feature count '+d.features);
    if(d.guides!==8)fail.push('Guide count '+d.guides);
@@ -67,7 +77,7 @@ for(const product of products){
    if(d.duplicateParagraphs.length)fail.push('Repeated paragraphs '+d.duplicateParagraphs.length);
    if(errors.length)fail.push('Browser JS errors '+errors.join(';'));
    await page.screenshot({path:'reports/b08-live/'+product.slug+'-'+device+'.png',fullPage:true,animations:'disabled'});
-   report.views.push({slug:product.slug,device,status:response?.status(),h1:d.h1,features:d.features,guides:d.guides,faqCount:d.faqs.length,related:d.related,price:d.price,checkout:d.buy,fail});
+   report.views.push({slug:product.slug,device,status:response?.status(),version:d.pageVersion,tagline:d.tagline,overview:d.overview.slice(0,140),h1:d.h1,features:d.features,guides:d.guides,faqCount:d.faqs.length,related:d.related,price:d.price,checkout:d.buy,fail});
    for(const message of fail)report.failures.push({slug:product.slug,device,message});
    console.log(product.slug,device,fail.length?'FAIL '+fail.join('; '):'PASS');
   }catch(e){report.failures.push({slug:product.slug,device,message:String(e.message||e)});}
