@@ -1,5 +1,6 @@
 
 /** Homepage Section 2 — preserve CMS-supplied tool names, URLs and section copy. */
+import {productLogoAsset} from "./product-logo-assets.js";
 const labels={
   semrush:"SEO",ahrefs:"SEO",moz:"SEO",envato:"Design",canva:"Design",grammarly:"Writing",leonardo:"AI",wordai:"Writing",helium:"Amazon",spyfu:"SEO",chatgpt:"AI",ubersuggest:"SEO",surfer:"SEO",frase:"Writing",writesonic:"Writing",mangools:"SEO",serpstat:"SEO",majestic:"SEO",quillbot:"Writing",freepik:"Design",storyblocks:"Video",vyond:"Video",netflix:"Entertainment",skillshare:"Learning",coursera:"Learning",jungle:"Amazon",midjourney:"AI",gamma:"AI",elevenlabs:"AI",buzzsumo:"SEO",vidiq:"Video",copyai:"AI",kwfinder:"SEO",quetext:"Writing",wordhero:"Writing",udemy:"Learning"
 };
@@ -50,7 +51,8 @@ function classify(name,href){
 }
 function logo(name,href){
  const slug=String(href||"").split("?")[0].replace(/^\/+|\/+$/g,"").toLowerCase();
- return existingProductImages[slug]||null;
+ const aliases={"midjourney-group-buy":"midjourney","gamma-ai-group-buy":"gamma-ai","elevenlabs-group-buy":"elevenlabs","vidiq-group-buy":"vidiq"};
+ return productLogoAsset(aliases[slug]||slug)||existingProductImages[slug]||null;
 }
 
 const encode=s=>String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
