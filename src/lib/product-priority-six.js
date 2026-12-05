@@ -700,34 +700,34 @@ export const prioritySixOverview={
 };
 export const prioritySixBuyingFacts={
   "ahrefs": {
-    "review": "Confirm the $20 monthly price, 50 daily credits and available research reports. Rank Tracker and API are not included.",
-    "privacy": "Do not enter private client credentials into an account without confirmed separation.",
-    "rights": "Managed access differs from an official personal license. Confirm permitted usage."
+    "review": "Review the current $20 monthly listing and its 50 daily credits before ordering. Check which research reports can be opened, how credits are used and which exports are supported.",
+    "privacy": "Avoid placing confidential client files or private project credentials into an account whose user separation and saved report visibility have not been established.",
+    "rights": "The offered managed account is not the same as a direct individual Ahrefs subscription. Rank Tracker and API are excluded, so confirm every required function first."
   },
   "quillbot": {
-    "review": "Check available modes, word limits and any excluded plagiarism features.",
-    "privacy": "Avoid uploading private documents to a shared account without clear safeguards.",
-    "rights": "Official personal plans and managed access can offer different limits."
+    "review": "Check the rewriting modes and text limits available in the current QuillBot access before selecting a duration. Plagiarism checking should be confirmed separately rather than assumed.",
+    "privacy": "Remove confidential client information and sensitive personal details before pasting documents into any shared writing workspace whose storage and account permissions are unclear.",
+    "rights": "A directly licensed account may provide different premium modes, usage allowances and support. Review the actual managed access terms before promising a particular feature to a client."
   },
   "semrush-group-buy": {
-    "review": "Confirm which Semrush features, reports and projects work in the offered account.",
-    "privacy": "Avoid saving confidential client strategies in unverified shared projects.",
-    "rights": "Managed access is not the same as a direct licensed Semrush seat."
+    "review": "Confirm the current $5 monthly listing and inspect which Semrush reports, saved projects and exports work in the offered account before planning a regular research workflow.",
+    "privacy": "Use only projects and data that are appropriate for the account arrangement. Private client strategies should not be uploaded without clear access controls and authorization.",
+    "rights": "Managed access may not include the same features or project quotas as an individual Semrush plan. Verify permissions for the tools needed before making a purchase."
   },
   "tools": {
-    "review": "Compare individual tools and clearly listed bundle inclusions before choosing.",
-    "privacy": "Account sharing and project privacy depend on the selected application.",
-    "rights": "A catalog listing does not establish permission to use every premium product."
+    "review": "Browse the named product pages and compare their current features, prices and account limitations. A general tool catalog does not establish the contents of any particular paid bundle.",
+    "privacy": "Each application can store different kinds of information, including drafts and marketing research. Check the privacy and access arrangement of the actual product you select.",
+    "rights": "The catalog lists separate applications and bundles, not a universal license. Confirm the named inclusions and permitted usage of a plan before expecting access to multiple tools."
   },
   "content-and-writing": {
-    "review": "Select the named writing product and check its current features and limits.",
-    "privacy": "Do not submit sensitive drafts to shared workspaces without clear policies.",
-    "rights": "Commercial usage and account rights depend on the selected tool."
+    "review": "Choose a named grammar, paraphrasing or drafting application based on your writing task. Compare the actual available modes and word limits instead of treating the category as one subscription.",
+    "privacy": "Writing drafts may contain unpublished articles or confidential client details. Use an appropriate account and avoid uploading sensitive material until its data permissions are clear.",
+    "rights": "Editing, drafting and citation applications have different plan terms. A category entry does not grant access to every premium writing product shown on the website."
   },
   "graphic-stock": {
-    "review": "Ask for the exact current image collection, download allowance and account terms.",
-    "privacy": "Keep client projects separate from any unverified shared resource workspace.",
-    "rights": "Direct Storyblocks licenses do not automatically transfer to a reseller account."
+    "review": "Check which current stock image collection is available and confirm the formats and download allowance before ordering. Historical GraphicStock descriptions do not establish a standalone present-day service.",
+    "privacy": "Keep a record of the downloaded asset and the project where it is used. Avoid storing confidential client plans in accounts without confirmed privacy controls.",
+    "rights": "Commercial media licenses depend on the specific asset and account terms. A shared download does not automatically grant rights for redistribution or every client use."
   }
 };
 export const prioritySixRelatedSlugs={
