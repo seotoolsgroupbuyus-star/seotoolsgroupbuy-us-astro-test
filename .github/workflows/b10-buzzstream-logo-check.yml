@@ -1,0 +1,71 @@
+name: Check BuzzStream original logo
+on:
+  push:
+    paths:
+      - .github/workflows/b10-buzzstream-logo-check.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  find-logo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 pillow
+      - name: Inspect recognizable BuzzStream brand media
+        run: |
+          python - <<'PY'
+          import requests,bs4,urllib.parse,io,pathlib
+          from PIL import Image,ImageOps,ImageStat
+          sites=['https://theorg.com/org/buzzstream','https://startupstash.com/tools/buzzstream/','https://www.getapp.com/marketing-software/a/buzzstream/','https://get.alternative.to/buzzstream','https://www.serchen.com/company/buzzstream']
+          head={'User-Agent':'Mozilla/5.0','Accept':'text/html,image/*'}
+          done=False
+          for site in sites:
+           if done:break
+           try:
+            r=requests.get(site,timeout=15,headers=head);r.raise_for_status()
+            soup=bs4.BeautifulSoup(r.text,'html.parser')
+            possibilities=[]
+            for img in soup.find_all('img'):
+             alt=(img.get('alt') or '').lower()
+             src=img.get('src') or img.get('data-src') or ''
+             if 'buzzstream' in alt or ('buzzstream' in src.lower() and 'placeholder' not in src.lower()):
+              possibilities.append((alt,urllib.parse.urljoin(site,src)))
+            print('CANDIDATES',site,possibilities[:10])
+            for label,url in possibilities[:8]:
+             try:
+              if 'placeholder' in url.lower():continue
+              z=requests.get(url,timeout=12,headers=head);z.raise_for_status()
+              im=Image.open(io.BytesIO(z.content)).convert('RGBA')
+              if min(im.size)<80:continue
+              stat=ImageStat.Stat(im.convert('RGB'))
+              if max(stat.stddev)<15:continue
+              canvas=Image.new('RGBA',(600,400),'white')
+              fit=ImageOps.contain(im,(560,360),Image.Resampling.LANCZOS)
+              canvas.alpha_composite(fit,((600-fit.width)//2,(400-fit.height)//2))
+              file=pathlib.Path('public/assets/images/product-logos/buzzstream.png')
+              file.parent.mkdir(parents=True,exist_ok=True)
+              canvas.save(file,optimize=True)
+              print('SAVED_BRAND_CANDIDATE',label,im.size,url,file.stat().st_size)
+              done=True
+              break
+             except Exception as e:print('CANDIDATE_FAILED',str(e)[:100])
+           except Exception as e:print('PAGE_FAILED',site,str(e)[:100])
+          if not done:print('NO_VERIFIED_BUZZSTREAM_LOGO')
+          PY
+      - name: Commit candidate for visual review
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f public/assets/images/product-logos/buzzstream.png ]; then
+            git add public/assets/images/product-logos/buzzstream.png
+            if ! git diff --cached --quiet; then
+              git commit -m "Store BuzzStream brand image for independent inspection"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+          fi
