@@ -2,6 +2,7 @@ const writingSlugs=new Set(['grammarly','wordai','writesonic','copyai','frase','
 const creativeSlugs=new Set(['canva','freepik','gamma-ai','invideo-io','pictory','storyblocks','envato-elements','placeit','vecteezy','vyond','motionarray','graphicstock']);
 const advertisingSlugs=new Set(['spyhero','ad-ecommerce','adspy','bigspy','ecomhunt']);
 const audioSlugs=new Set(['elevenlabs','murf-ai','lovo-ai','play-ht']);
+const learningSlugs=new Set(['udemy','skillshare','coursera','linkedin-learning','scribd']);
 const seoSlugs=new Set(['frase','surfer-seo','kwfinder','moz','writerzen','serpstat','spyfu','majestic','similarweb','buzzsumo','answerthepublic','ubersuggest','mangools','seoptimer','seoscout','woorank','keywordtool-io','seranking','seobility','seositecheckup','topicmojo']);
 
 export function productBuyingGuidance(slug,profile){
@@ -11,7 +12,8 @@ export function productBuyingGuidance(slug,profile){
   const second=feature[1]||'additional features';
   const third=feature[2]||'reporting';
   let outputCopy;
-  if(advertisingSlugs.has(slug)) outputCopy='Check data dates, ad-platform coverage, creative rights and original evidence. A displayed advertisement does not establish another advertiser\'s sales or profit.';
+  if(learningSlugs.has(slug)) outputCopy='Confirm course or document availability, personal learner identity, progress history, download rights and certificate eligibility. Shared access does not establish course ownership or verified credentials.';
+  else if(advertisingSlugs.has(slug)) outputCopy='Check data dates, ad-platform coverage, creative rights and original evidence. A displayed advertisement does not establish another advertiser\'s sales or profit.';
   else if(audioSlugs.has(slug)) outputCopy='Review recording permissions, voice consent, audio rights and credit usage before creating or distributing speech outputs.';
   else if(creativeSlugs.has(slug)) outputCopy='Before using assets or exports in client work, inspect licensing terms, edit permissions and the output formats supplied with '+name+'.';
   else if(['quetext','turnitin','smodin','stealthwriterai'].includes(slug)) outputCopy='Treat similarity, rewriting or detection results as aids to review. Examine actual passages and context; scores alone do not prove authorship or misconduct.';
@@ -29,6 +31,7 @@ export function productBuyingGuidance(slug,profile){
 export function productComparisonNote(slug,profile){
   const [first,second]=profile.features.map(x=>x[0]);
   const parts=[first,second].filter(Boolean).join(' and ');
+  if(learningSlugs.has(slug))return 'Compare course inclusion, progress ownership, certificates, reading/download rights and '+parts+' in the actual direct and shared plans.';
   if(advertisingSlugs.has(slug))return 'Compare covered ad channels, search filters, data dates and '+parts+' in official versus shared access.';
   if(audioSlugs.has(slug))return 'Compare voice rights, generation credits, export quality and '+parts+' in the relevant subscription.';
   if(creativeSlugs.has(slug))return 'Compare asset rights, export formats and '+parts+' on the official plan with what is available in the offered shared session.';
@@ -47,6 +50,7 @@ export function productStepNotes(slug,profile){
 
 export function productAccessOverview(slug,profile){
   const names=profile.features.slice(0,2).map(f=>f[0].toLowerCase()).join('; ');
+  if(learningSlugs.has(slug))return 'This listing provides learning or reading access through an independent seller, not a guaranteed personal enrollment. Review these functions: '+names+'. Confirm exactly which course or catalog is included, how private progress is stored and whether certificates or downloads are available under the learner\'s own identity.';
   if(advertisingSlugs.has(slug))return 'This listing provides access arranged by an independent seller. Check these functions: '+names+'. Confirm the ad networks, dates, saved searches and export limits actually enabled, rather than assuming that all advertised modules are included.';
   if(audioSlugs.has(slug))return 'This listing offers access through an independent seller. Check these functions: '+names+'. Confirm permitted voice use, generation credits, storage and export quality before relying on the account for a production project.';
   if(creativeSlugs.has(slug))return 'This listing is for access supplied by an independent seller, not an individual account purchased from the original provider. Before using '+profile.name+' for commercial projects, review these functions: '+names+'. Confirm available assets, export formats and applicable license terms.';
