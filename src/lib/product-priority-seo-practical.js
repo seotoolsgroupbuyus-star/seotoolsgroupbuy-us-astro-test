@@ -1,4 +1,4 @@
-// Additional product-specific help for two primary SEO tools. Keep account terms in the main limits section.
+// Product-specific features, worked examples, access guidance and comparisons.
 export const prioritySeoPractical={
   "ahrefs":{
     terms:[
