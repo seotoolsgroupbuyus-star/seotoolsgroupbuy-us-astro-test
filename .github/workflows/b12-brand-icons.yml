@@ -58,6 +58,17 @@ jobs:
                 except Exception as exc:print('CANDIDATE_FAILED',slug,str(exc)[:110])
               if not found:print('NO_USABLE_ICON',slug)
             except Exception as exc:print('SITE_ERROR',slug,str(exc)[:150])
+          try:
+            url='https://assets-global.website-files.com/64f605bdfa749671fed117a9/654131288b361ddd025267dd_Copymatic%20AI.png'
+            r=requests.get(url,headers=headers,timeout=16);r.raise_for_status()
+            im=Image.open(io.BytesIO(r.content)).convert('RGBA')
+            if min(im.size)<100:raise ValueError('Unusable Copymatic source image')
+            canvas=Image.new('RGBA',(480,320),'white')
+            fit=ImageOps.contain(im,(450,290),Image.Resampling.LANCZOS)
+            canvas.alpha_composite(fit,((480-fit.width)//2,(320-fit.height)//2))
+            p=dest/'copymatic-ai.png';canvas.save(p,optimize=True)
+            print('SAVED copymatic-ai independent brand image',im.size)
+          except Exception as exc:print('COPMYMATIC_FALLBACK_UNAVAILABLE',str(exc)[:160])
           p=dest/'coursera.svg'
           if p.exists():
             try:
