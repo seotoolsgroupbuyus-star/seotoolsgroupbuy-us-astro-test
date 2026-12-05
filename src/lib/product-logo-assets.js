@@ -1,5 +1,8 @@
 /** Existing product-matched logo files checked against the GitHub public asset tree. */
 export const productLogoAssets={
+  "capcut": "/assets/images/product-logos/capcut.png",
+  "chaupal-tv": "/assets/images/product-logos/chaupal-tv.png",
+  "closerscopy": "/assets/images/product-logos/closerscopy.png",
   "bigspy": "/assets/images/product-logos/bigspy.png",
   "bramework": "/assets/images/product-logos/bramework.png",
   "brandoverflow": "/assets/images/product-logos/brandoverflow.png",
