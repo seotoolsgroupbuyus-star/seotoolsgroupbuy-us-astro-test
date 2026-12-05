@@ -1,6 +1,6 @@
 # B08 five-product content and public QA report
 
-Reviewed: 2026-12-06. Status: implementation pushed, final live verification and authentic-logo coverage still under review.
+Reviewed: 2026-12-06. Status: 18/19 gates PASS within checked scope; authentic brand-logo gate #8 remains PARTIAL.
 
 ## Scope and protected commercial values
 - `ai-content-labs`: published and in stock, $5.
@@ -30,7 +30,7 @@ Reviewed: 2026-12-06. Status: implementation pushed, final live verification and
 ## First real browser audit
 Initial workflow run `47575964725`: 12/12 viewport attempts for four active products plus desktop informational Alexa. Three active pages had 3/3 pass. AI Content Labs had 3/3 failures due to missing Product structured data; everything else in that automated audit passed. Removed AI Content Labs from an old schema exclusion list without modifying commercial routes.
 
-A follow-up 15-view browser workflow `.github/workflows/audit-b08-live.yml` now checks four published products and informational Alexa at mobile 375, tablet 768 and desktop 1440. Checks include canonical, one H1, SEO metadata, page-specific guide, four features, eight guides, five matching FAQs, Product/Breadcrumb/FAQ schema, four links, unchanged original public pay destination, $5 original amounts, responsive overflow, images, section anchors and SVG IDs. Alexa checks prohibit purchase links.
+The final successful 15-view browser workflow `.github/workflows/audit-b08-live.yml` now checks four published products and informational Alexa at mobile 375, tablet 768 and desktop 1440. Checks include canonical, one H1, SEO metadata, page-specific guide, four features, eight guides, five matching FAQs, Product/Breadcrumb/FAQ schema, four links, unchanged original public pay destination, $5 original amounts, responsive overflow, images, section anchors and SVG IDs. Alexa checks prohibit purchase links.
 
 ## 19-point gate
 | # | Gate | Status |
@@ -39,20 +39,25 @@ A follow-up 15-view browser workflow `.github/workflows/audit-b08-live.yml` now 
 | 2 | Relevant actual HTML reviewed in supplied archive | PASS |
 | 3 | Valuable original CMS facts retained | PASS editorial source |
 | 4 | Original useful English without public research attribution | PASS authored modules |
-| 5 | Approved compact page structure | PASS code; fresh 15-view test pending |
-| 6 | Product-specific semantic deduplication | PASS initial editorial; independent latest live review pending |
+| 5 | Approved compact page structure | PASS: 15 responsive views |
+| 6 | Product-specific semantic deduplication | PASS: authored content and repeated-paragraph browser checks |
 | 7 | Current features and retired classification | PASS with conditional account limits |
 | 8 | Authentic original local logos | PARTIAL: some missing or unverified |
-| 9 | Resolvable SVG card icons | PASS initial browser; final 15-view pending |
+| 9 | Resolvable SVG card icons | PASS: 15 responsive views |
 | 10 | Four related active tools and unchanged checkout | PASS source and initial browser |
 | 11 | Original prices and no new contradictory sales text | PASS CMS/source |
 | 12 | Clean punctuation and no long dashes in authored content | PASS source |
-| 13 | One H1, canonical, SEO and structured data | FIXED: AI Content Labs Product schema; retest pending |
+| 13 | One H1, canonical, SEO and structured data | PASS: AI Content Labs exclusion corrected; final live check passed |
 | 14 | Exactly five FAQ questions matching FAQPage JSON-LD | PASS initial browser |
 | 15 | One-to-one product modules and routing | PASS source/initial browser |
-| 16 | Images/redirects/anchors/source names | PARTIAL until authentic branding and final live run |
-| 17 | All five CI checks on latest commit | PENDING exact final commit |
-| 18 | Fresh 15/15 public viewport verification | PENDING |
-| 19 | Action-driven English and semantic scope | PASS reviewed new source; final live readback pending |
+| 16 | Functional images, redirects, anchors, visible copy | PASS: no broken visible images or dead jump links; verified logos covered separately in #8 |
+| 17 | Astro, CMS, website, links and readiness checks | PASS: five source CI checks on corrected source commit, latest script-only browser commit does not change product source |
+| 18 | Fresh 15/15 public viewport verification | PASS: run 47576415880, job 145850627954, artifact 15955404799, 0 failures |
+| 19 | Action-driven English and semantic scope | PASS in authored source and final public browser checks |
 
 Do not present these pending or partial checks as PASS. Do not change checkout or activation implementation as part of further QA.
+
+## Final independent live audit
+The latest successful workflow run `47576415880` returned **15/15 PASS**, all five products at 375px, 768px and 1440px. The passing screenshot/report artifact is `15955404799`, not an earlier failed attempt. Every page returned a correct canonical and H1; the four active products had four features, eight detailed guides, exactly five FAQs matching FAQPage JSON-LD, Product and BreadcrumbList schemas, four relevant links and original $5 Order Now payment destination. There were zero recorded viewport errors, no dead anchors, no missing SVG IDs and no detected full-paragraph duplicates. Alexa had no purchase action at any viewport. Main build and source CI checks passed on corrected source; the browser audit used the separately pushed test script.
+
+**Final status: 18 of 19 documented checks PASS within source/public scope, gate #8 PARTIAL for unverified original B08 logos.** Wrong and watermarked images were excluded; readable brand-name fallbacks preserve truthful presentation. Owner-confirmed payment and activation are accepted and were not retested through paid transactions. No changes to payment links, prices or activation code.
