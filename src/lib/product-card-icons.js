@@ -1,6 +1,6 @@
 export const featureIconSets={
   'adobe-creative-cloud':['tzt-image','tzt-palette','tzt-film','tzt-shield'],
-  'claudeai':['tzt-filetext','tzt-pen','tzt-code','tzt-check'],
+  'claudeai':['tzt-filetext','tzt-pen','tzt-layout','tzt-check'],
   'lynda':['tzt-book','tzt-graduation','tzt-layers','tzt-check'],
   'terapeak':['tzt-search','tzt-chart','tzt-gauge','tzt-list'],
   'keywords-everywhere':['tzt-search','tzt-gauge','tzt-list','tzt-globe'],
