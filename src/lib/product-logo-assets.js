@@ -1,5 +1,9 @@
 /** Existing product-matched logo files checked against the GitHub public asset tree. */
 export const productLogoAssets={
+  "ai-content-labs": "/assets/images/product-logos/ai-content-labs.png",
+  "aiseo-ai": "/assets/images/product-logos/aiseo-ai.png",
+  "amztrackers": "/assets/images/product-logos/amztrackers.png",
+  "animoto": "/assets/images/product-logos/animoto.png",
   "jasper-ai": "/assets/images/hero-logos/jasper-ai.png",
   "surfer-seo": "/assets/images/product-logos/surfer-seo.svg",
   "quillbot": "/assets/images/product-logos/quillbot.svg",
