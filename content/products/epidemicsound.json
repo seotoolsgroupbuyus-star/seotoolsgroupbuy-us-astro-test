@@ -11,6 +11,11 @@
   "featuredAlt": "",
   "categories": [
     {
+      "name": "Videos Tools",
+      "slug": "videos-tools",
+      "domain": "product_cat"
+    },
+    {
       "name": "external",
       "slug": "external",
       "domain": "product_type"
