@@ -1,7 +1,7 @@
 export const featureIconSets={
   'chaupal-tv':["tzt-film","tzt-play","tzt-monitor","tzt-users"],
   'semscoop':["tzt-search","tzt-gauge","tzt-layers","tzt-target"],
-  'epidemicsound':["tzt-search","tzt-mail","tzt-film","tzt-shield"],
+  'epidemicsound':["tzt-search","tzt-sparkles","tzt-film","tzt-shield"],
   'authority-labs':["tzt-trending","tzt-globe","tzt-chart","tzt-list"],
   'animoto':["tzt-layout","tzt-film","tzt-type","tzt-download"],
   'doodly':["tzt-image","tzt-pen","tzt-chat","tzt-download"],
