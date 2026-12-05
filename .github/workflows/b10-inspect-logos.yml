@@ -73,4 +73,8 @@ jobs:
               git add "public/assets/images/product-logos/$slug.png"
             fi
           done
-          git diff --cached --quiet || (git commit -m "Save verified B10 vendor icon images" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Save verified B10 vendor icon images"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
