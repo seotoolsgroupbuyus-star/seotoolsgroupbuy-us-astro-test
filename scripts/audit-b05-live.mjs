@@ -37,6 +37,8 @@ for(const slug of slugs){
      h1:[...document.querySelectorAll('h1')].map(el=>el.textContent.trim()),
      h2:[...document.querySelectorAll('h2')].map(el=>el.textContent.trim()),
      faqCount:document.querySelectorAll('.qb-faq details').length,
+     visibleFaqQuestions:[...document.querySelectorAll('.qb-faq summary')].map(x=>(x.textContent||'').trim()),
+     schemaFaqQuestions:[...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(el=>{try{const j=JSON.parse(el.textContent);return [j,...(j['@graph']||[])].filter(o=>o['@type']==='FAQPage').flatMap(o=>(o.mainEntity||[]).map(e=>e.name))}catch{return []}}),
      featureCount:document.querySelectorAll('#bp-features .qb-home-benefit-card').length,
      guideCount:document.querySelectorAll('#bp-expert-guide .batch-deep-dive__article').length,
      related:[...document.querySelectorAll('#bp-alternatives .qb-tool[href]')].map(a=>a.getAttribute('href')),
@@ -95,7 +97,8 @@ for(const slug of slugs){
    if(slug==='vidiq'&&!data.text.includes('AI Coach'))fail.push('vidIQ AI Coach optional feature context missing');
    if(data.featureCount!==4)fail.push('Feature count '+data.featureCount);
    if(data.guideCount!==8)fail.push('Guide count '+data.guideCount);
-   if(data.faqCount<5)fail.push('FAQ count '+data.faqCount);
+   if(data.faqCount!==5)fail.push('B05 FAQ count expected 5, got '+data.faqCount);
+   if(JSON.stringify(data.visibleFaqQuestions)!==JSON.stringify(data.schemaFaqQuestions))fail.push('Visible FAQs and FAQPage schema questions differ');
    if(data.related.length!==4)fail.push('Related count '+data.related.length);
    if(new Set(data.h2.map(x=>x.toLowerCase())).size!==data.h2.length)fail.push('Duplicate H2 headings');
    if(!data.text.includes(expectedGuide[slug]))fail.push('Missing updated source guide');
@@ -118,7 +121,7 @@ for(const slug of slugs){
    if(data.seoSchemas.includes('INVALID_JSON'))fail.push('Malformed JSON-LD');
    if(errors.length)fail.push('JS errors '+errors.join(' | '));
    await page.screenshot({path:'reports/b05-live/'+slug+'-'+vp.name+'.png',fullPage:true,animations:'disabled'});
-   p.viewports.push({viewport:vp.name,status:response?.status(),h1:data.h1,h2:data.h2,canonical:data.canonical,description:data.description,ogImage:data.ogImage,productSchemaImage:data.productSchemaImage,faqCount:data.faqCount,featureCount:data.featureCount,guideCount:data.guideCount,related:data.related,images:data.images,seoSchemas:data.seoSchemas,overflow:data.overflow,heroLogo:data.heroLogo,quickFactCount:data.quickFactCount,heroPriceCount:data.heroPriceCount,heroPriceText:data.heroPriceText,heroOrderHref:data.heroOrderHref,heroOrderCount:data.heroOrderCount,duplicateCardPrice:data.duplicateCardPrice,duplicateCardOrder:data.duplicateCardOrder,howIntro:data.howIntro,usefulHabit:data.usefulHabit,featureIntro:data.featureIntro,duplicateParagraphs:data.duplicateParagraphs,duplicateFaqs:data.duplicateFaqs,missingIcons:data.missingIcons,deadJumpLinks:data.deadJumpLinks,errors,fail});
+   p.viewports.push({viewport:vp.name,status:response?.status(),h1:data.h1,h2:data.h2,canonical:data.canonical,description:data.description,ogImage:data.ogImage,productSchemaImage:data.productSchemaImage,faqCount:data.faqCount,visibleFaqQuestions:data.visibleFaqQuestions,schemaFaqQuestions:data.schemaFaqQuestions,featureCount:data.featureCount,guideCount:data.guideCount,related:data.related,images:data.images,seoSchemas:data.seoSchemas,overflow:data.overflow,heroLogo:data.heroLogo,quickFactCount:data.quickFactCount,heroPriceCount:data.heroPriceCount,heroPriceText:data.heroPriceText,heroOrderHref:data.heroOrderHref,heroOrderCount:data.heroOrderCount,duplicateCardPrice:data.duplicateCardPrice,duplicateCardOrder:data.duplicateCardOrder,howIntro:data.howIntro,usefulHabit:data.usefulHabit,featureIntro:data.featureIntro,duplicateParagraphs:data.duplicateParagraphs,duplicateFaqs:data.duplicateFaqs,missingIcons:data.missingIcons,deadJumpLinks:data.deadJumpLinks,errors,fail});
    for(const reason of fail)report.failures.push({slug,viewport:vp.name,reason});
    console.log(slug,vp.name,fail.length?'FAIL '+fail.join(' | '):'PASS');
   }catch(err){
