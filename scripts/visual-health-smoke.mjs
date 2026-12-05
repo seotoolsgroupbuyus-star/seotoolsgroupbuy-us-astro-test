@@ -74,7 +74,18 @@ for(const size of sizes) {
  }
  await page.close();
 }
+let contactFlow={status:0,whatsapp:false,messenger:false,email:false,error:null};
+try{
+ const contactPage=await browser.newPage();
+ const response=await contactPage.goto(base+'/contact/',{waitUntil:'domcontentloaded',timeout:30000});
+ contactFlow.status=response?.status()||0;
+ contactFlow.whatsapp=await contactPage.locator('a[href^="https://wa.me/"]').count()>0;
+ contactFlow.messenger=await contactPage.locator('a[href^="https://m.me/"]').count()>0;
+ contactFlow.email=await contactPage.locator('a[href^="mailto:"]').count()>0;
+ await contactPage.close();
+}catch(e){contactFlow.error=String(e.message||e)}
+console.log('CONTACT_ROUTE_CHECK',JSON.stringify(contactFlow));
 await browser.close();
-const report={checkedAt:new Date().toISOString(),base,results,summary:{pages:results.length,httpFailures:results.filter(x=>x.status!==200).length,mobileOverflow:results.filter(x=>x.size!=='desktop'&&x.overflow).map(x=>({route:x.route,size:x.size,overflowing:x.overflowing})),missingImages:results.flatMap(x=>(x.missingImages||[]).map(i=>({route:x.route,size:x.size,...i}))),pendingImages:results.flatMap(x=>(x.pendingImages||[]).map(i=>({route:x.route,size:x.size,...i}))),invalidSchema:results.filter(x=>x.jsonLdValid===false).map(x=>({route:x.route,size:x.size})),missingBatchSections:results.filter(x=>batchFifteenRoutes.includes(x.route)&&((x.batchSections||[]).length<10)).map(x=>({route:x.route,size:x.size,found:x.batchSections||[]})),missingContactCta:results.filter(x=>batchFifteenRoutes.includes(x.route)&&!x.contactCta).map(x=>({route:x.route,size:x.size,status:x.status})),jsErrors:results.filter(x=>x.jsErrors?.length).map(x=>({route:x.route,size:x.size,errors:x.jsErrors}))}};
+const report={checkedAt:new Date().toISOString(),base,contactFlow,results,summary:{pages:results.length,httpFailures:results.filter(x=>x.status!==200).length,mobileOverflow:results.filter(x=>x.size!=='desktop'&&x.overflow).map(x=>({route:x.route,size:x.size,overflowing:x.overflowing})),missingImages:results.flatMap(x=>(x.missingImages||[]).map(i=>({route:x.route,size:x.size,...i}))),pendingImages:results.flatMap(x=>(x.pendingImages||[]).map(i=>({route:x.route,size:x.size,...i}))),invalidSchema:results.filter(x=>x.jsonLdValid===false).map(x=>({route:x.route,size:x.size})),missingBatchSections:results.filter(x=>batchFifteenRoutes.includes(x.route)&&((x.batchSections||[]).length<10)).map(x=>({route:x.route,size:x.size,found:x.batchSections||[]})),missingContactCta:results.filter(x=>batchFifteenRoutes.includes(x.route)&&!x.contactCta).map(x=>({route:x.route,size:x.size,status:x.status})),jsErrors:results.filter(x=>x.jsErrors?.length).map(x=>({route:x.route,size:x.size,errors:x.jsErrors}))}};
 writeFileSync('reports/visual-health/report.json',JSON.stringify(report,null,2)+'\n');
 console.log('VISUAL_HEALTH_SUMMARY',JSON.stringify({pages:report.summary.pages,httpFailures:report.summary.httpFailures,mobileOverflow:report.summary.mobileOverflow.length,missingImages:report.summary.missingImages.length,pendingLazyImages:report.summary.pendingImages.length,missingSections:report.summary.missingBatchSections.length,missingContactCta:report.summary.missingContactCta.length,invalidSchema:report.summary.invalidSchema.length,jsErrors:report.summary.jsErrors.length}));
