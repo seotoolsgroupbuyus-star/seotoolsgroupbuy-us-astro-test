@@ -1,0 +1,75 @@
+name: Import B11 verified site identities
+on:
+  push:
+    paths:
+      - .github/workflows/import-b11-brand-identities.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow beautifulsoup4
+      - name: Get original product icons from official domains
+        run: |
+          python - <<'PY'
+          import requests,bs4,urllib.parse,io,pathlib
+          from PIL import Image,ImageOps
+          sites={
+            'capcut':'https://www.capcut.com/',
+            'cbengine':'https://cbengine.com/',
+            'chaupal-tv':'https://www.chaupal.com/',
+            'claudeai':'https://claude.ai/',
+            'closerscopy':'https://www.closerscopy.com/'
+          }
+          headers={'User-Agent':'Mozilla/5.0','Accept':'text/html,image/*'}
+          dest=pathlib.Path('public/assets/images/product-logos');dest.mkdir(parents=True,exist_ok=True)
+          for slug,site in sites.items():
+            try:
+              response=requests.get(site,headers=headers,timeout=15)
+              response.raise_for_status()
+              soup=bs4.BeautifulSoup(response.text,'html.parser')
+              candidates=[]
+              for tag in soup.find_all('link',href=True):
+                rel=' '.join(tag.get('rel',[])).lower()
+                if 'icon' in rel:
+                  candidates.append((2 if 'apple' in rel else 1,urllib.parse.urljoin(site,tag['href'])))
+              candidates.sort(reverse=True)
+              candidates.extend([(0,urllib.parse.urljoin(site,x)) for x in ['/apple-touch-icon.png','/favicon.ico']])
+              saved=False
+              for _,url in candidates[:12]:
+                try:
+                  r=requests.get(url,headers=headers,timeout=12);r.raise_for_status()
+                  im=Image.open(io.BytesIO(r.content))
+                  if getattr(im,'n_frames',1)>1:im.seek(im.n_frames-1)
+                  im=im.convert('RGBA')
+                  if min(im.size)<48:continue
+                  canvas=Image.new('RGBA',(360,360),'white')
+                  fit=ImageOps.contain(im,(330,330),Image.Resampling.LANCZOS)
+                  canvas.alpha_composite(fit,((360-fit.width)//2,(360-fit.height)//2))
+                  out=dest/(slug+'.png');canvas.save(out,optimize=True)
+                  print('SAVED',slug,im.size,url,out.stat().st_size)
+                  saved=True
+                  break
+                except Exception as e:print('IMAGE_UNUSABLE',slug,str(e)[:110])
+              if not saved:print('NO_USABLE_VENDOR_ICON',slug)
+            except Exception as e:print('VENDOR_UNAVAILABLE',slug,str(e)[:140])
+          PY
+      - name: Store candidate icons in GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for slug in capcut cbengine chaupal-tv claudeai closerscopy; do
+            if [ -f "public/assets/images/product-logos/$slug.png" ]; then git add "public/assets/images/product-logos/$slug.png"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "Store B11 vendor icon candidates for visual review"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
