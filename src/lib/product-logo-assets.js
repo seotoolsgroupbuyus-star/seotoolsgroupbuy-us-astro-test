@@ -27,6 +27,7 @@ export const productLogoAssets={
   "scribd": "/assets/images/product-logos/scribd.svg",
   "semrush": "/assets/images/product-logos/semrush.svg",
   "semrush-group-buy": "/assets/images/hero-logos/semrush.png",
+  "seranking": "/assets/images/product-logos/seranking.svg",
   "serpstat": "/assets/images/product-logos/serpstat.svg",
   "similarweb": "/assets/images/product-logos/similarweb.svg",
   "skillshare": "/assets/images/product-logos/skillshare.svg",
@@ -35,6 +36,7 @@ export const productLogoAssets={
   "udemy": "/assets/images/product-logos/udemy.svg",
   "unbounce": "/assets/images/product-logos/unbounce.svg",
   "vidiq": "/assets/images/product-logos/vidiq.svg",
-  "vyond": "/assets/images/product-logos/vyond.svg"
+  "vyond": "/assets/images/product-logos/vyond.svg",
+  "woorank": "/assets/images/product-logos/woorank.svg"
 };
 export function productLogoAsset(slug){return productLogoAssets[slug]||null;}

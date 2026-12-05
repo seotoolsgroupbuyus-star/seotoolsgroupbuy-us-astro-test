@@ -1,0 +1,158 @@
+# Product logo verification status
+
+Audit date: 2026-12-05. Product source: GitHub CMS catalog. Do not treat stock thumbnails, text-only initials tiles, or unrelated product images as original logos.
+
+- Catalog records: 176
+- Product/logo mappings: 37
+- Catalog products still requiring an independently verifiable brand image: 139
+- Extra legacy aliases: semrush
+
+## Remaining unmapped product slugs
+
+- ad-ecommerce
+- adheart-me
+- adspy
+- advertsuite
+- ai-content-labs
+- aiseo-ai
+- alexa
+- amztrackers
+- animoto
+- answerthepublic
+- article-builder
+- article-forge
+- audio-block
+- authority-labs
+- bigspy
+- blaster-online
+- bramework
+- brandoverflow
+- buzzstream
+- buzzsumo
+- cbengine
+- chaupal-tv
+- closerscopy
+- content-and-writing
+- content-samurai
+- copyai
+- copygenius
+- copymatic-ai
+- creator-ai
+- deepflush
+- designsai
+- doodly
+- dreamart-image-ai
+- ecomhunt
+- epidemicsound
+- exploding-topics
+- findniche
+- fotojet
+- frase
+- freshdrop
+- get-stencil
+- gpl
+- graphic-stock
+- graphicstock
+- hashtagforlikes
+- helloscribe-ai
+- hixai
+- hyperwrite-ai
+- iconscout
+- indexification
+- inkforall
+- invideo-io
+- ispionage
+- jasper-ai
+- jenni-ai
+- jungle-scout
+- katteb-ai
+- keyword-eye
+- keywordrevealer
+- keywords-everywhere
+- keywordtool-io
+- kwfinder
+- leonardo-ai
+- linkedin-learning
+- lovepik
+- lovo-ai
+- lsigraph
+- lumen5
+- lynda
+- marmalead
+- motionarray
+- murf-ai
+- neuronwriter
+- niche-scraper
+- nichess
+- nobuna
+- onlinetools-ai
+- peppercontent
+- peppertype
+- pexda
+- picovico
+- pictory
+- pillbanana
+- pipio
+- pixteller
+- pizap
+- placeit
+- play-ht
+- prowritingaid
+- quetext
+- quillbot
+- rank-key-top-seo
+- renderforest
+- rytr-me
+- salehoo
+- screaming-frog
+- screaming-frog-group-buy
+- selleramp
+- sellthetrend
+- semscoop
+- seobility
+- seoprofiler
+- seoptimer
+- seoscout
+- seositecheckup
+- slidebean
+- smartcopy
+- smhack
+- smodin
+- snapied
+- spamzilla
+- spinrewriter
+- spyfu
+- spyhero
+- stealthwriterai
+- stencil
+- steven-ai
+- surfer-seo
+- terapeak
+- texta-ai
+- textwizard
+- theoptimizer
+- tools
+- topicmojo
+- tuberanker
+- turnitin
+- vecteezy
+- videoblocks
+- vidnami
+- viral-launch
+- wave-video
+- wordai
+- wordhero
+- wordtracker
+- wordtune
+- writerzen
+- writesonic
+- wrytly
+- youai
+
+## Implementation rules
+
+- Use the productLogoAsset helper for homepage product cards, individual hero cards, and related product cards wherever a verified brand asset exists.
+- Historical WordPress group-buy-logo PNGs were sampled and several contained text and initials instead of official artwork. Do not mark them authentic.
+- For unidentified or discontinued products use a named fallback rather than inventing a manufacturer logo.
+- Preserve checkout links, product prices, headings, and editorial content when changing logos.
+- The paths in src/lib/product-logo-assets.js are the approved common mapping.
