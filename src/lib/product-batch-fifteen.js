@@ -945,20 +945,20 @@ export const batchFifteenEditorial={
 export const batchFifteenDeepDive={
   "ai-content-labs": [
     [
-      "Multi-provider model access in practice",
-      "Work with connected AI models where credentials and permissions are available Confirm the actual enabled account controls before relying on this feature."
+      "Configuring provider access",
+      "Different AI models may require distinct API keys, provider subscriptions and billing. Confirm what the platform accepts without exposing credentials to a shared environment."
     ],
     [
-      "Content templates in practice",
-      "Draft product descriptions, social captions and short marketing messages from a brief Confirm the actual enabled account controls before relying on this feature."
+      "Creating useful templates",
+      "A template works best when it captures the real audience and verified product facts. Review a sample draft for generic claims before expanding it."
     ],
     [
-      "Reusable content flows in practice",
-      "Structure repeated drafting and review steps rather than sending one-off prompts Confirm the actual enabled account controls before relying on this feature."
+      "Building a repeatable content flow",
+      "Separate outline, drafting and final review. Stop a flow when the generated content invents data rather than publishing its output automatically."
     ],
     [
-      "Provider API connections in practice",
-      "Check whether personal API keys, quotas and third-party billing are required Confirm the actual enabled account controls before relying on this feature."
+      "Protecting model credentials",
+      "Shared seats create a real risk if API keys are reused or visible to other users. Prefer authorized private connections or avoid connecting sensitive accounts."
     ],
     [
       "Provider keys may be required",
@@ -971,20 +971,20 @@ export const batchFifteenDeepDive={
   ],
   "designsai": [
     [
-      "Brand and logo concepts in practice",
-      "Explore visual directions and structured brand assets Confirm the actual enabled account controls before relying on this feature."
+      "Evaluating a brand direction",
+      "Compare symbols, color choices and typography against the brief. Generated visual marks still need human review for originality and legibility."
     ],
     [
-      "Images and layouts in practice",
-      "Generate or edit artwork for specific design requirements Confirm the actual enabled account controls before relying on this feature."
+      "Preparing social design assets",
+      "Check the final aspect ratio and platform safe areas. Text baked into AI-generated images may require manual correction."
     ],
     [
-      "Video and storyboards in practice",
-      "Plan scenes and create media outputs where enabled Confirm the actual enabled account controls before relying on this feature."
+      "Planning an AI video",
+      "Define a shot sequence first, then inspect generated scenes for visual continuity, factual accuracy and the intended pacing."
     ],
     [
-      "Speech and audio tasks in practice",
-      "Check generated voice capabilities, consent and commercial rights Confirm the actual enabled account controls before relying on this feature."
+      "Checking speech and audio rights",
+      "Synthetic voice and audio generation involve different permissions from design files. Verify consent and commercial use before release."
     ],
     [
       "The interface has evolved",
@@ -997,20 +997,20 @@ export const batchFifteenDeepDive={
   ],
   "dreamart-image-ai": [
     [
-      "Text-to-image prompts in practice",
-      "Describe subject, composition and visual constraints Confirm the actual enabled account controls before relying on this feature."
+      "Prompting a specific visual",
+      "Describe purpose, scene, light and composition. Do not put private identity details into an uncertain generation system."
     ],
     [
-      "Style variations in practice",
-      "Explore illustration, realistic and abstract treatments where available Confirm the actual enabled account controls before relying on this feature."
+      "Comparing visual styles",
+      "Use one controlled prompt across styles to see what changes; do not assume every image model or preset is available."
     ],
     [
-      "Image dimensions in practice",
-      "Confirm supported aspect ratios and export quality Confirm the actual enabled account controls before relying on this feature."
+      "Choosing the output format",
+      "A low-resolution preview may not suit a print layout. Confirm pixel dimensions, ratios and downloadable formats in the actual product."
     ],
     [
-      "Generation credits in practice",
-      "Check limits and current access to saved outputs Confirm the actual enabled account controls before relying on this feature."
+      "Reviewing generation limits",
+      "Establish the provider, monthly credits and storage before committing to a project that depends on repeated image generation."
     ],
     [
       "Legacy identity is uncertain",
@@ -1023,20 +1023,20 @@ export const batchFifteenDeepDive={
   ],
   "nobuna": [
     [
-      "Theme catalog review in practice",
-      "Check available themes for compatibility with your site Confirm the actual enabled account controls before relying on this feature."
+      "Reviewing WordPress themes",
+      "Check official publisher, version compatibility and responsive behavior rather than selecting by a storefront screenshot."
     ],
     [
-      "Plugin license checks in practice",
-      "Distinguish file distribution rights from paid service access Confirm the actual enabled account controls before relying on this feature."
+      "Validating a plugin download",
+      "Inspect licensing, changelog and file provenance. Never install unknown code directly on a production server."
     ],
     [
-      "Version and security review in practice",
-      "Confirm current version and vulnerability status Confirm the actual enabled account controls before relying on this feature."
+      "Testing security and compatibility",
+      "Stage extensions with the same PHP and WordPress versions as the live environment and inspect conflicts before rollout."
     ],
     [
-      "Support and updates in practice",
-      "Verify whether official updates and developer support are included Confirm the actual enabled account controls before relying on this feature."
+      "Planning future maintenance",
+      "Ask who delivers vulnerability patches, updates and developer support, since owning a download is not the same as owning vendor services."
     ],
     [
       "GPL does not guarantee vendor services",
@@ -1049,20 +1049,20 @@ export const batchFifteenDeepDive={
   ],
   "peppercontent": [
     [
-      "Content briefs in practice",
-      "Define audience, required evidence and deliverable structure Confirm the actual enabled account controls before relying on this feature."
+      "Creating an editorial brief",
+      "Set the audience, deliverable, factual evidence and approval owner. A precise brief reduces repeated corrections."
     ],
     [
-      "Creator coordination in practice",
-      "Organize writers, editors and design contributors where supported Confirm the actual enabled account controls before relying on this feature."
+      "Working with external creators",
+      "Only invite writers or designers into workflows where current access permissions and client privacy are documented."
     ],
     [
-      "Campaign content planning in practice",
-      "Set themes for email and social materials Confirm the actual enabled account controls before relying on this feature."
+      "Adapting a campaign by channel",
+      "An email and a social post can share facts but need different structure, length and calls to action."
     ],
     [
-      "Editorial review in practice",
-      "Validate facts, tone, originality and final approvals Confirm the actual enabled account controls before relying on this feature."
+      "Approving final content",
+      "Use a review stage for dates, product claims, copyright and brand voice instead of relying on a promised conversion or ROI outcome."
     ],
     [
       "Peppertype is not automatically included",
@@ -1075,20 +1075,20 @@ export const batchFifteenDeepDive={
   ],
   "steven-ai": [
     [
-      "Script-to-video in practice",
-      "Turn a short clear script into a scene sequence Confirm the actual enabled account controls before relying on this feature."
+      "Preparing a scene-based script",
+      "Write one main visual idea per beat and mark narration timing. Confirm the provided editor can actually accept the script."
     ],
     [
-      "Animated explainers in practice",
-      "Choose illustrated or animated presentation styles Confirm the actual enabled account controls before relying on this feature."
+      "Choosing animation style",
+      "Compare the tone of illustrated scenes with the audience and explanation. Check continuity across shots before publication."
     ],
     [
-      "Live-action video styles in practice",
-      "Explore generated or stock-driven scenes where available Confirm the actual enabled account controls before relying on this feature."
+      "Evaluating live-action options",
+      "The listed software identity must be confirmed before assuming stock scenes, AI avatars or other live-action tools are available."
     ],
     [
-      "Narration and captions in practice",
-      "Align voice, timing and on-screen language with the story Confirm the actual enabled account controls before relying on this feature."
+      "Finishing the video sound",
+      "Test subtitle placement, narration timing, soundtrack permissions and export resolution on the actual account."
     ],
     [
       "Text-to-video is not fully automatic quality",
@@ -1101,20 +1101,20 @@ export const batchFifteenDeepDive={
   ],
   "textwizard": [
     [
-      "Drafting assistance in practice",
-      "Develop an outline and first draft from a clear task Confirm the actual enabled account controls before relying on this feature."
+      "Planning a draft",
+      "Give the intended reader, format and factual constraints. Test a short excerpt before using the purported writer for large jobs."
     ],
     [
-      "Revision prompts in practice",
-      "Identify where writing needs better structure or precision Confirm the actual enabled account controls before relying on this feature."
+      "Reviewing a rewrite",
+      "Compare the revised sentence with the original for changes to meaning, legal statements or unsupported claims."
     ],
     [
-      "Proofreading review in practice",
-      "Inspect grammar and readability suggestions Confirm the actual enabled account controls before relying on this feature."
+      "Proofreading correctly",
+      "Grammar suggestions may miss domain-specific terminology. Verify numbers and citations separately from wording improvements."
     ],
     [
-      "Document workflow in practice",
-      "Check actual editor integrations before uploading material Confirm the actual enabled account controls before relying on this feature."
+      "Checking integrations",
+      "The product identity must be established before assuming plugins, editor connections or unrelated text-commerce functions."
     ],
     [
       "Old source mixes different companies",
@@ -1127,20 +1127,20 @@ export const batchFifteenDeepDive={
   ],
   "theoptimizer": [
     [
-      "Rule-based optimization in practice",
-      "Run defined actions when performance conditions are met Confirm the actual enabled account controls before relying on this feature."
+      "Writing a safe automation rule",
+      "Start with reporting alerts, then evaluate the exact threshold, data window and action. Require permission before any rule can pause or scale a campaign."
     ],
     [
-      "Unified campaign reporting in practice",
-      "Compare relevant campaign costs and outcomes across permitted networks Confirm the actual enabled account controls before relying on this feature."
+      "Interpreting campaign metrics",
+      "A useful report aligns network spend with reliable conversions and revenue attribution. Misconfigured tracking can produce misleading ROI."
     ],
     [
-      "Time and schedule controls in practice",
-      "Review dayparting or timing options where enabled Confirm the actual enabled account controls before relying on this feature."
+      "Scheduling campaign actions",
+      "Validate account timezone and date boundaries, especially when dayparting rules adjust delivery during low-performing periods."
     ],
     [
-      "Creative management in practice",
-      "Organize creative variations and evaluate fatigue signals Confirm the actual enabled account controls before relying on this feature."
+      "Managing creative variants",
+      "Group ad assets by actual experiment and preserve change history so an analyst can tell what was modified."
     ],
     [
       "Automation can spend or pause real ads",
@@ -1153,20 +1153,20 @@ export const batchFifteenDeepDive={
   ],
   "wrytly": [
     [
-      "Draft generation in practice",
-      "Produce outline and paragraph starting points Confirm the actual enabled account controls before relying on this feature."
+      "Creating a useful outline",
+      "Group related questions before drafting. Avoid turning each minor keyword variant into a redundant section."
     ],
     [
-      "Proofreading in practice",
-      "Review grammar and writing clarity Confirm the actual enabled account controls before relying on this feature."
+      "Editing a rough passage",
+      "Improve phrasing and grammar while protecting the writer's intended meaning and factual precision."
     ],
     [
-      "Article structuring in practice",
-      "Organize sections around reader questions Confirm the actual enabled account controls before relying on this feature."
+      "Building substantive article sections",
+      "Add real explanations, examples and verified facts rather than treating a longer draft as inherently better."
     ],
     [
-      "Editing control in practice",
-      "Rewrite inaccurate or generic passages into original prose Confirm the actual enabled account controls before relying on this feature."
+      "Reviewing output for publication",
+      "Check facts, citations, originality and tone in an editor-controlled document before releasing AI-assisted prose."
     ],
     [
       "SEO rankings are not guaranteed",
@@ -1179,20 +1179,20 @@ export const batchFifteenDeepDive={
   ],
   "onlinetools-ai": [
     [
-      "Application identity check in practice",
-      "Identify the official provider and current login Confirm the actual enabled account controls before relying on this feature."
+      "Verifying the product identity",
+      "Request the provider domain and a working account demonstration. A generic catalog label is insufficient."
     ],
     [
-      "Feature inventory in practice",
-      "Request a concrete list of enabled tools Confirm the actual enabled account controls before relying on this feature."
+      "Confirming the feature inventory",
+      "Ask the seller to perform one actual task that matches the intended workflow instead of relying on a broad tools list."
     ],
     [
-      "Quota and billing check in practice",
-      "Clarify access limits and any extra credits Confirm the actual enabled account controls before relying on this feature."
+      "Checking quotas and costs",
+      "Clarify file size, credits and renewal conditions before any order or sensitive project upload."
     ],
     [
-      "Account privacy in practice",
-      "Check whether saved projects and inputs are shared Confirm the actual enabled account controls before relying on this feature."
+      "Understanding shared data",
+      "Determine whether other users can see tasks, saved files or account details. Do not enter private information before this is known."
     ],
     [
       "Original listing lacks feature evidence",
@@ -1201,182 +1201,6 @@ export const batchFifteenDeepDive={
     [
       "Current service not established",
       "A commercial listing is not proof of an operational product"
-    ]
-  ]
-};
-export const batchFifteenOverview={
-  "ai-content-labs": "AI Content Labs organizes writing tasks and template-driven workflows across multiple model providers. Its documented API-key setup means model usage and billing permissions should not be assumed to be included in an independent shared account. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "designsai": "Designs.ai now presents a broader multimodal creative workspace covering branding, images, video, audio and slides. Older product descriptions refer to separate maker tools, so exact modules and model quotas must be checked against the current subscription. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "dreamart-image-ai": "The DreamArt listing describes prompt-based AI image generation, aesthetic variations and account-specific credit tiers. Some of its old content also refers to other unrelated image editors, so the actual product identity and active generator require confirmation. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "nobuna": "The Nobuna listing contains WordPress theme and plugin discount references, but it also mixes unrelated fictional character descriptions. Only the possible WordPress extension sourcing use case is relevant here; the current shop, license terms and update access have not been verified. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "peppercontent": "Pepper Content is associated with content production workflows, creator collaboration and marketing operations. The existing product listing discusses freelance writers, email campaigns and social templates, while current offerings and older Peppertype writing functions must not be treated as interchangeable. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "steven-ai": "Steve AI is a script-to-video and AI video creation platform. The earlier listing mixes writing-product descriptions into its explanation, but the relevant tool workflow is video storyboarding, scene generation, voice or audio selection and export. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "textwizard": "TextWizard's earlier listing describes AI-assisted drafting, revision and proofreading, but also includes an unrelated text-commerce platform called Wizard. The actual current writing application and integrations have not been established, so verify the service before purchasing. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "theoptimizer": "TheOptimizer is a campaign management platform supporting performance monitoring, rules-based actions, reporting and bulk campaign launch tools. The official documentation describes adjusting budgets and pausing ads, which makes account security and spend limits especially important for a shared-access offer. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "wrytly": "Wrytly is described in the previous product description as an AI writing assistant for content generation, proofreading and SEO-related articles. The listing makes ranking and productivity promises that are not independently established; current editor features and licensing require confirmation. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "onlinetools-ai": "The archived OnlineTools.ai listing primarily discusses group buying and user counts, without identifying a stable set of product functions. This page therefore does not claim specific SEO or AI capabilities. The seller must confirm the current application, login, included tools and usage rights before an order. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy."
-};
-export const batchFifteenIncluded={
-  "ai-content-labs": [
-    "Work with connected AI models where credentials and permissions are available The relevant task should be tested with a small nonconfidential example.",
-    "Draft product descriptions, social captions and short marketing messages from a brief The relevant task should be tested with a small nonconfidential example.",
-    "Structure repeated drafting and review steps rather than sending one-off prompts The relevant task should be tested with a small nonconfidential example.",
-    "Check whether personal API keys, quotas and third-party billing are required The relevant task should be tested with a small nonconfidential example."
-  ],
-  "designsai": [
-    "Explore visual directions and structured brand assets The relevant task should be tested with a small nonconfidential example.",
-    "Generate or edit artwork for specific design requirements The relevant task should be tested with a small nonconfidential example.",
-    "Plan scenes and create media outputs where enabled The relevant task should be tested with a small nonconfidential example.",
-    "Check generated voice capabilities, consent and commercial rights The relevant task should be tested with a small nonconfidential example."
-  ],
-  "dreamart-image-ai": [
-    "Describe subject, composition and visual constraints The relevant task should be tested with a small nonconfidential example.",
-    "Explore illustration, realistic and abstract treatments where available The relevant task should be tested with a small nonconfidential example.",
-    "Confirm supported aspect ratios and export quality The relevant task should be tested with a small nonconfidential example.",
-    "Check limits and current access to saved outputs The relevant task should be tested with a small nonconfidential example."
-  ],
-  "nobuna": [
-    "Check available themes for compatibility with your site The relevant task should be tested with a small nonconfidential example.",
-    "Distinguish file distribution rights from paid service access The relevant task should be tested with a small nonconfidential example.",
-    "Confirm current version and vulnerability status The relevant task should be tested with a small nonconfidential example.",
-    "Verify whether official updates and developer support are included The relevant task should be tested with a small nonconfidential example."
-  ],
-  "peppercontent": [
-    "Define audience, required evidence and deliverable structure The relevant task should be tested with a small nonconfidential example.",
-    "Organize writers, editors and design contributors where supported The relevant task should be tested with a small nonconfidential example.",
-    "Set themes for email and social materials The relevant task should be tested with a small nonconfidential example.",
-    "Validate facts, tone, originality and final approvals The relevant task should be tested with a small nonconfidential example."
-  ],
-  "steven-ai": [
-    "Turn a short clear script into a scene sequence The relevant task should be tested with a small nonconfidential example.",
-    "Choose illustrated or animated presentation styles The relevant task should be tested with a small nonconfidential example.",
-    "Explore generated or stock-driven scenes where available The relevant task should be tested with a small nonconfidential example.",
-    "Align voice, timing and on-screen language with the story The relevant task should be tested with a small nonconfidential example."
-  ],
-  "textwizard": [
-    "Develop an outline and first draft from a clear task The relevant task should be tested with a small nonconfidential example.",
-    "Identify where writing needs better structure or precision The relevant task should be tested with a small nonconfidential example.",
-    "Inspect grammar and readability suggestions The relevant task should be tested with a small nonconfidential example.",
-    "Check actual editor integrations before uploading material The relevant task should be tested with a small nonconfidential example."
-  ],
-  "theoptimizer": [
-    "Run defined actions when performance conditions are met The relevant task should be tested with a small nonconfidential example.",
-    "Compare relevant campaign costs and outcomes across permitted networks The relevant task should be tested with a small nonconfidential example.",
-    "Review dayparting or timing options where enabled The relevant task should be tested with a small nonconfidential example.",
-    "Organize creative variations and evaluate fatigue signals The relevant task should be tested with a small nonconfidential example."
-  ],
-  "wrytly": [
-    "Produce outline and paragraph starting points The relevant task should be tested with a small nonconfidential example.",
-    "Review grammar and writing clarity The relevant task should be tested with a small nonconfidential example.",
-    "Organize sections around reader questions The relevant task should be tested with a small nonconfidential example.",
-    "Rewrite inaccurate or generic passages into original prose The relevant task should be tested with a small nonconfidential example."
-  ],
-  "onlinetools-ai": [
-    "Identify the official provider and current login The relevant task should be tested with a small nonconfidential example.",
-    "Request a concrete list of enabled tools The relevant task should be tested with a small nonconfidential example.",
-    "Clarify access limits and any extra credits The relevant task should be tested with a small nonconfidential example.",
-    "Check whether saved projects and inputs are shared The relevant task should be tested with a small nonconfidential example."
-  ]
-};
-export const batchFifteenWorkedExamples={
-  "ai-content-labs": [
-    [
-      "A practical AI Content Labs project",
-      "Define audience, product facts and approved claims Confirm the available model and any API-key requirement Check relevance, originality and factual support Store finished copy outside a shared workspace"
-    ],
-    [
-      "Deciding whether AI Content Labs access fits",
-      "Identify which Multi-provider AI content generation functions you actually need. Compare those permissions, project visibility and ongoing usage limits against an individual provider plan. Confirm the order route before supplying payment or private account credentials."
-    ]
-  ],
-  "designsai": [
-    [
-      "A practical Designs.ai project",
-      "Specify audience, colors, logo rules and intended format Check the enabled category for image, video or audio Compare outputs against design accuracy and brand requirements Check plan credits, model rights and resolution before reuse"
-    ],
-    [
-      "Deciding whether Designs.ai access fits",
-      "Identify which AI creative assets across media formats functions you actually need. Compare those permissions, project visibility and ongoing usage limits against an individual provider plan. Confirm the order route before supplying payment or private account credentials."
-    ]
-  ],
-  "dreamart-image-ai": [
-    [
-      "A practical DreamArt Image AI project",
-      "Specify purpose, subject and appropriate art direction Test current model capability and output quality Inspect misleading details and any protected likenesses Verify resolution, watermark status and usage conditions"
-    ],
-    [
-      "Deciding whether DreamArt Image AI access fits",
-      "Identify which AI image prompts and style exploration functions you actually need. Compare those permissions, project visibility and ongoing usage limits against an individual provider plan. Confirm the order route before supplying payment or private account credentials."
-    ]
-  ],
-  "nobuna": [
-    [
-      "A practical Nobuna project",
-      "Record publisher, current version and website requirements Review official license terms and supply chain Check installation behavior without touching production Use a reliable source for security fixes and ongoing support"
-    ],
-    [
-      "Deciding whether Nobuna access fits",
-      "Identify which WordPress theme and plugin sourcing functions you actually need. Compare those permissions, project visibility and ongoing usage limits against an individual provider plan. Confirm the order route before supplying payment or private account credentials."
-    ]
-  ],
-  "peppercontent": [
-    [
-      "A practical Pepper Content project",
-      "State target audience, deliverable and verified facts Use only the workflow allowed by the current product Check sources, brand voice and permission to publish Save approved copies in controlled storage"
-    ],
-    [
-      "Deciding whether Pepper Content access fits",
-      "Identify which Content operations, briefs and collaboration functions you actually need. Compare those permissions, project visibility and ongoing usage limits against an individual provider plan. Confirm the order route before supplying payment or private account credentials."
-    ]
-  ],
-  "steven-ai": [
-    [
-      "A practical Steve AI project",
-      "Use one main idea per beat and verify factual details Choose animation or live action according to the story Check generated mismatches, pacing and rights Test quality, watermark, aspect ratio and commercial use"
-    ],
-    [
-      "Deciding whether Steve AI access fits",
-      "Identify which Script-to-video and animated explainers functions you actually need. Compare those permissions, project visibility and ongoing usage limits against an individual provider plan. Confirm the order route before supplying payment or private account credentials."
-    ]
-  ],
-  "textwizard": [
-    [
-      "A practical TextWizard project",
-      "Provide audience, purpose and factual constraints Review actual output from the enabled tool Verify numbers, terminology, originality and meaning Use a private approved editor and save revisions"
-    ],
-    [
-      "Deciding whether TextWizard access fits",
-      "Identify which Writing assistance and revision workflow functions you actually need. Compare those permissions, project visibility and ongoing usage limits against an individual provider plan. Confirm the order route before supplying payment or private account credentials."
-    ]
-  ],
-  "theoptimizer": [
-    [
-      "A practical TheOptimizer.io project",
-      "Confirm verified spend and conversion attribution Specify when an alert or action should happen Avoid changing live budget without account-owner approval Keep logs and compare metrics against a control period"
-    ],
-    [
-      "Deciding whether TheOptimizer.io access fits",
-      "Identify which Paid advertising campaign automation functions you actually need. Compare those permissions, project visibility and ongoing usage limits against an individual provider plan. Confirm the order route before supplying payment or private account credentials."
-    ]
-  ],
-  "wrytly": [
-    [
-      "A practical Wrytly project",
-      "Specify audience, scope and evidence requirements Choose a sensible content sequence Verify facts, intent, quotations and originality Use natural language and approved sources"
-    ],
-    [
-      "Deciding whether Wrytly access fits",
-      "Identify which AI writing, drafting and proofreading functions you actually need. Compare those permissions, project visibility and ongoing usage limits against an individual provider plan. Confirm the order route before supplying payment or private account credentials."
-    ]
-  ],
-  "onlinetools-ai": [
-    [
-      "A practical OnlineTools.ai project",
-      "Confirm the active application rather than relying on an earlier listing Specify exactly what workflow you need Request clear information on quotas and credentials Do not pay without a working offer and appropriate rights"
-    ],
-    [
-      "Deciding whether OnlineTools.ai access fits",
-      "Identify which Unverified multi-tool access listing functions you actually need. Compare those permissions, project visibility and ongoing usage limits against an individual provider plan. Confirm the order route before supplying payment or private account credentials."
     ]
   ]
 };
