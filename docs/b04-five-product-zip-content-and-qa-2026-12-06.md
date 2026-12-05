@@ -58,3 +58,15 @@ Source record: `publish` / `instock` / listed sale `$5` / regular `$10`; untouch
 - Prior B01/B02 source audits and deferred legacy generic-copy cleanup remain out of scope, per user instruction. Newly written B04 prose uses specific tasks and keeps copy useful without adding unverified commercial promises.
 
 Status at report creation: **B04 source/copy implementation committed; live viewport evidence pending**.
+
+
+## Final CI and production browser evidence — VERIFIED
+
+- Final B04 **source and marketplace card** commit: `88c0674c56c84b344b03f727802252029e6b2158`. Its five GitHub Actions workflows completed successfully: Astro build, website verification, CMS integration, internal linking/crawl and offline source readiness.
+- Final **strict live browser QA** workflow: `B04 live browser responsive SEO audit`, GitHub run `47560889914` from `a3abc8371b62779a0f5f7607427e1cb71b309c68`. The run completed **SUCCESS**, with **15/15 product page/viewport tests PASS** and **zero detected failures**. Details and screenshots are stored in GitHub artifact `b04-live-browser-audit` ID `15948619928` (15 screenshots and `report.json`).
+- For every product and viewport, automation confirmed HTTP 200, one H1, correct canonical/description, four feature cards, eight distinct guide cards, minimum five FAQs, four related products, presence of the new source content, zero exact long-form repeated paragraphs, no duplicate FAQ question labels, no missing referenced SVG sprite IDs, no broken section anchors, no horizontal overflow, loaded image assets, local hero logo, valid Product/BreadcrumbList/FAQPage JSON-LD and no uncaught JavaScript errors.
+- Separate **live /shop/ search QA** confirmed exactly **five out of five** named product cards and matching authentic local asset URLs: Jasper PNG, WordAI SVG, Copy.ai SVG, Frase SVG, Writesonic SVG. The shop renders **20 cards initially** and filters/re-renders on search. The first naive audit incorrectly treated Jasper/Copy.ai not being among those 20 as a missing-record error; the corrected browser check searched by product name and found both. All five shop checks PASS.
+- Genuine Jasper wordmark was downloaded from Jasper's official brand guide and validated in run `47560119716`. The vendor asset is checked into `public/assets/images/hero-logos/jasper-ai.png` and shown in the hero and marketplace. Other four existing local logo assets load in both.
+- Run: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47560889914
+
+**B04 final source and automated production QA: PASS.** Full paid-account entitlement/credit limits, login/activation, commercial permissions, and final aesthetic/human design-polish approval remain **external/manual confirmation**, not automatically inferred from website HTML. Per user direction, the separate retrospective generic-copy sweep for previously completed batches is deferred. The new B04 copy itself uses task-specific wording and no unverified sales figures.
