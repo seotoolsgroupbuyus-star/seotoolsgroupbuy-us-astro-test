@@ -11,6 +11,11 @@
   "featuredAlt": "Marmalead Group Buy product image",
   "categories": [
     {
+      "name": "Etsy tools",
+      "slug": "etsy-tools",
+      "domain": "product_cat"
+    },
+    {
       "name": "ebay tools",
       "slug": "ebay-tools",
       "domain": "product_cat"
@@ -23,11 +28,6 @@
     {
       "name": "ecommerce tools",
       "slug": "ecommerce-tools",
-      "domain": "product_cat"
-    },
-    {
-      "name": "Etsy tools",
-      "slug": "etsy-tools",
       "domain": "product_cat"
     },
     {
