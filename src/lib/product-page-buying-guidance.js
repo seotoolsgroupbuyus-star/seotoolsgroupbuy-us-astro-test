@@ -1,5 +1,7 @@
-const writingSlugs=new Set(['grammarly','wordai','writesonic','copyai','frase','jasper-ai','rytr-me','wordhero','article-forge','prowritingaid','peppertype','closerscopy','wordtune','spinrewriter','quetext','turnitin','jenni-ai','copymatic-ai','smartcopy','article-builder','texta-ai','chatgpt','neuronwriter','aiseo-ai','bramework','copygenius','hyperwrite-ai','katteb-ai','nichess','smodin','stealthwriterai','hixai']);
-const creativeSlugs=new Set(['canva','freepik','gamma-ai']);
+const writingSlugs=new Set(['grammarly','wordai','writesonic','copyai','frase','jasper-ai','rytr-me','wordhero','article-forge','prowritingaid','peppertype','closerscopy','wordtune','spinrewriter','quetext','turnitin','jenni-ai','copymatic-ai','smartcopy','article-builder','texta-ai','chatgpt','neuronwriter','aiseo-ai','bramework','copygenius','hyperwrite-ai','katteb-ai','nichess','smodin','stealthwriterai','hixai','youai']);
+const creativeSlugs=new Set(['canva','freepik','gamma-ai','invideo-io','pictory']);
+const advertisingSlugs=new Set(['spyhero','ad-ecommerce','adspy','bigspy','ecomhunt']);
+const audioSlugs=new Set(['elevenlabs']);
 const seoSlugs=new Set(['frase','surfer-seo','kwfinder','moz','writerzen','serpstat','spyfu','majestic','similarweb','buzzsumo','answerthepublic','ubersuggest','mangools','seoptimer','seoscout','woorank','keywordtool-io','seranking','seobility','seositecheckup','topicmojo']);
 
 export function productBuyingGuidance(slug,profile){
@@ -9,7 +11,9 @@ export function productBuyingGuidance(slug,profile){
   const second=feature[1]||'additional features';
   const third=feature[2]||'reporting';
   let outputCopy;
-  if(creativeSlugs.has(slug)) outputCopy='Before using assets or exports in client work, inspect licensing terms, edit permissions and the output formats supplied with '+name+'.';
+  if(advertisingSlugs.has(slug)) outputCopy='Check data dates, ad-platform coverage, creative rights and original evidence. A displayed advertisement does not establish another advertiser\'s sales or profit.';
+  else if(audioSlugs.has(slug)) outputCopy='Review recording permissions, voice consent, audio rights and credit usage before creating or distributing speech outputs.';
+  else if(creativeSlugs.has(slug)) outputCopy='Before using assets or exports in client work, inspect licensing terms, edit permissions and the output formats supplied with '+name+'.';
   else if(['quetext','turnitin','smodin','stealthwriterai'].includes(slug)) outputCopy='Treat similarity, rewriting or detection results as aids to review. Examine actual passages and context; scores alone do not prove authorship or misconduct.';
   else if(seoSlugs.has(slug)) outputCopy='Check the report date, geographic scope and data source before acting on '+name+' estimates. Use live search and site evidence to confirm important decisions.';
   else if(writingSlugs.has(slug)) outputCopy='Read generated or rewritten passages in context. Verify factual claims, meaning, citations and publication rights before using the output.';
@@ -25,6 +29,8 @@ export function productBuyingGuidance(slug,profile){
 export function productComparisonNote(slug,profile){
   const [first,second]=profile.features.map(x=>x[0]);
   const parts=[first,second].filter(Boolean).join(' and ');
+  if(advertisingSlugs.has(slug))return 'Compare covered ad channels, search filters, data dates and '+parts+' in official versus shared access.';
+  if(audioSlugs.has(slug))return 'Compare voice rights, generation credits, export quality and '+parts+' in the relevant subscription.';
   if(creativeSlugs.has(slug))return 'Compare asset rights, export formats and '+parts+' on the official plan with what is available in the offered shared session.';
   if(seoSlugs.has(slug))return 'Compare location settings, project quotas, data refresh and '+parts+' between the official plan and offered shared access.';
   return 'Check whether '+parts+' are available in each plan and whether project history, credits and privacy differ.';
@@ -41,6 +47,8 @@ export function productStepNotes(slug,profile){
 
 export function productAccessOverview(slug,profile){
   const names=profile.features.slice(0,2).map(f=>f[0].toLowerCase()).join(' and ');
+  if(advertisingSlugs.has(slug))return 'This listing provides access arranged by an independent seller. Confirm '+names+' along with the ad networks, dates, saved searches and export limits actually enabled, rather than assuming that all advertised modules are included.';
+  if(audioSlugs.has(slug))return 'This listing offers access through an independent seller. Confirm '+names+', permitted voice use, generation credits, storage and export quality before relying on the account for a production project.';
   if(creativeSlugs.has(slug))return 'This listing is for access supplied by an independent seller, not an individual account purchased from the original provider. Before using '+profile.name+' for commercial projects, check whether '+names+' are available, what assets and file formats can be exported, and which permissions or license terms apply.';
   if(seoSlugs.has(slug))return 'Access is arranged through an independent seller rather than an official individual '+profile.name+' subscription. Verify which '+names+' reports the account allows, including project quotas, geographic coverage, update frequency, exports and saved research. Do not assume the account has every function listed on the original provider site.';
   if(writingSlugs.has(slug))return 'This offer supplies access through an independent seller, not a private individual subscription from the original provider. Before working with '+profile.name+', confirm the allowances for '+names+', whether drafts are saved in shared history and which account restrictions apply. Keep confidential documents out of the session unless privacy controls have been verified.';
