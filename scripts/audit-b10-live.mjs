@@ -8,7 +8,7 @@ const products=[
  {slug:'brandoverflow',term:'Keyword research',guide:'Testing current availability',tagline:'Review keyword positions and site research without assuming current account features.',overview:'Start with one public business website'},
  {slug:'buzzstream',term:'Prospect discovery',guide:'Creating an outreach prospect list',tagline:'Organize outreach prospects, conversations and follow-ups in one CRM.',overview:'Suppose a small publisher'}
 ];
-const verifiedBrandSlugs=new Set(['bigspy','bramework','brandoverflow','blaster-online']);
+const verifiedBrandSlugs=new Set(['bigspy','bramework','brandoverflow','blaster-online','buzzstream']);
 const expectedRelated={
 'bigspy':['/adspy/','/adheart-me/','/ad-ecommerce/','/advertsuite/'],
 'blaster-online':['/pictory/','/vidiq/','/invideo-io/','/canva/'],
