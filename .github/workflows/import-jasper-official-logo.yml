@@ -1,0 +1,40 @@
+name: Import official Jasper wordmark asset
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/import-jasper-official-logo.yml
+permissions:
+  contents: write
+jobs:
+  import-logo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch Jasper PNG from official brand style guide link
+        run: |
+          mkdir -p public/assets/images/hero-logos
+          curl --fail --location --silent --show-error --retry 2 --max-time 25 \
+            'https://22774847.fs1.hubspotusercontent-na1.net/hubfs/22774847/Jasper%20Logos%20%282025%29/Jasper%20Logo%20%282025%29.png' \
+            --output public/assets/images/hero-logos/jasper-ai.png
+          python - <<'PY'
+          import struct
+          from pathlib import Path
+          p=Path('public/assets/images/hero-logos/jasper-ai.png')
+          b=p.read_bytes()
+          assert b[:8]==b'\x89PNG\r\n\x1a\n', 'Asset is not PNG'
+          width,height=struct.unpack('>II',b[16:24])
+          assert width>=200 and height>=100 and len(b)>1000, (width,height,len(b))
+          print('Verified official Jasper PNG:',width,height,len(b))
+          PY
+      - name: Commit authentic PNG asset only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/assets/images/hero-logos/jasper-ai.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Jasper official brand wordmark PNG"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
