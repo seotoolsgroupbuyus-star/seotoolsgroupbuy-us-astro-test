@@ -98,6 +98,28 @@ for(const slug of slugs){
  }
  report.pages.push(p);
 }
+const shop=await browser.newPage({viewport:{width:1440,height:900}});
+try{
+ const response=await shop.goto(BASE+'/shop/',{waitUntil:'domcontentloaded',timeout:45000});
+ const expected={
+   'jasper-ai':'/assets/images/hero-logos/jasper-ai.png',
+   wordai:'/assets/images/product-logos/wordai.svg',
+   copyai:'/assets/images/product-logos/copyai.svg',
+   frase:'/assets/images/product-logos/frase.svg',
+   writesonic:'/assets/images/product-logos/writesonic.svg'
+ };
+ const cards=await shop.evaluate((expected)=>Object.entries(expected).map(([slug,src])=>{
+   const link=document.querySelector('.stgb-tools-list-grid a[href="/'+slug+'/"]');
+   const image=link?.querySelector('.stgb-related-card__media img');
+   return {slug,expected:src,actual:image?.getAttribute('src')||null,found:!!link};
+ }),expected);
+ report.shopCards={status:response?.status(),cards};
+ for(const c of cards){
+   if(!c.found||c.actual!==c.expected)report.failures.push({slug:c.slug,viewport:'shop-desktop',reason:'Shop logo expected '+c.expected+'; saw '+c.actual});
+ }
+ console.log('Shop card local-logo verification:',cards.map(c=>c.slug+':'+(c.actual===c.expected?'PASS':'FAIL')).join(', '));
+}catch(err){report.failures.push({slug:'shop',viewport:'desktop',reason:String(err.message||err)})}
+finally{await shop.close()}
 await browser.close();
 report.passed=report.failures.length===0;
 writeFileSync('reports/b04-live/report.json',JSON.stringify(report,null,2));
