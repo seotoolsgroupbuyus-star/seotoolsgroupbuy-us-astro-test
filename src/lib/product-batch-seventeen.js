@@ -1,25 +1,25 @@
 export const batchSeventeenProfiles={
   "adobe-creative-cloud": {
-    "name": "Adobe Creative Cloud",
-    "tagline": "Choose the actual Adobe apps and licenses your project requires.",
-    "usage": "creative software and asset workflows",
-    "description": "Adobe's creative ecosystem covers photo editing, vector design, video editing and stock assets, but a listing branded as Adobe Stock does not automatically include Creative Cloud All Apps.",
+    "name": "Adobe Stock",
+    "tagline": "Compare licensed photos, vectors, templates and footage before purchasing access.",
+    "usage": "stock imagery and asset licensing",
+    "description": "This existing listing is titled Adobe Stock, a licensed media library for photographs, illustrations, vectors and other design assets. It should not be presented as a confirmed subscription to Photoshop, Illustrator, Premiere Pro or the complete Creative Cloud suite.",
     "features": [
       [
-        "Photoshop editing",
-        "Prepare layered image composites, masks and color corrections for an actual campaign."
+        "Stock photographs",
+        "Select editorial or campaign photos after checking releases, image size and the use permitted by the asset license."
       ],
       [
-        "Illustrator artwork",
-        "Create scalable logos, diagrams and vector assets for screen or print."
+        "Vectors and illustrations",
+        "Choose scalable icons or illustrations and confirm editing and redistribution conditions for the intended design."
       ],
       [
-        "Premiere Pro workflows",
-        "Edit footage, trim sequences and prepare exports for the intended channel."
+        "Templates and video assets",
+        "Check whether the offered library tier includes design templates, motion footage or specific file formats."
       ],
       [
-        "Stock asset licensing",
-        "Check which photos, vectors or footage the specific Stock entitlement permits."
+        "License and download rights",
+        "Record the exact asset license and verify whether commercial client work and distribution are permitted."
       ]
     ]
   },
@@ -192,26 +192,26 @@ export const batchSeventeenProfiles={
     ]
   },
   "blaster-online": {
-    "name": "Blaster Online",
-    "tagline": "Prepare readable thumbnail concepts and verify the exact Blaster product offered.",
-    "usage": "YouTube thumbnail production",
-    "description": "Blaster Online is associated in the existing catalog with Thumbnail Blaster, a thumbnail design tool. The current product identity, templates and publishing features need confirmation before any subscription promise.",
+    "name": "Blaster Suite Online",
+    "tagline": "Explore the individual video marketing, thumbnail and voiceover applications behind the Blaster name.",
+    "usage": "YouTube video research and creative packaging",
+    "description": "Blaster Suite refers to a historical family of video marketing tools rather than a thumbnail editor alone. Video Marketing Blaster, Thumbnail Blaster and other related products serve different stages of planning and producing videos. Confirm which applications are still supported and accessible before ordering.",
     "features": [
       [
-        "Thumbnail templates",
-        "Choose a starting layout that fits the video's main object and message."
+        "Video Marketing Blaster",
+        "Research a real YouTube query and improve titles, descriptions and packaging without treating keyword tags as a ranking guarantee."
       ],
       [
-        "Headline composition",
-        "Balance a few readable words with imagery rather than filling the frame with text."
+        "Thumbnail Blaster",
+        "Make a readable video cover that reflects the actual episode, with strong subject contrast and a short headline."
       ],
       [
-        "Image arrangement",
-        "Position the subject and contrast focal elements for small-screen visibility."
+        "Voiceover and caption tools",
+        "Check whether products such as Speechelo or Lingo Blaster are separately available and licensed in the offered suite."
       ],
       [
-        "Export checks",
-        "Inspect dimensions, sharpness and final files before uploading."
+        "Legacy activation and export checks",
+        "Verify functioning app access, export rights, support and the exact modules included with the listing."
       ]
     ]
   },
@@ -290,16 +290,16 @@ export const batchSeventeenEditorial={
     ],
     "faq": [
       [
-        "Does this include every Adobe application?",
-        "The current product listing does not establish an All Apps license. Confirm the named applications first."
+        "Does Adobe Stock include Photoshop or Illustrator?",
+        "Not automatically. Adobe Stock asset access and Creative Cloud application licenses are distinct offerings."
       ],
       [
-        "Can I use downloaded Stock media for customers?",
-        "Only if the actual media license and user entitlement permit the intended client work."
+        "Can a downloaded stock file be used in a client campaign?",
+        "Only if the exact asset license and the actual authorized account permit that use."
       ],
       [
-        "Will my cloud files be private?",
-        "Do not rely on account isolation until the active seat and storage permissions are confirmed."
+        "Can several unrelated users share one Adobe account?",
+        "Do not assume a personal license is transferable; check official named-user, organizational and file-storage terms."
       ]
     ]
   },
@@ -786,16 +786,16 @@ export const batchSeventeenEditorial={
     ],
     "faq": [
       [
-        "Is this an all-in-one video editor?",
-        "The known listing concerns thumbnail design, not a complete video-editing suite."
+        "Does Blaster Suite include every application?",
+        "No bundle entitlement has been verified. Ask whether Video Marketing Blaster, Thumbnail Blaster and any voice or caption tools are actually included."
       ],
       [
-        "Can I publish straight to YouTube?",
-        "Only if the current product and connected account support a permitted publishing integration."
+        "Can it automatically rank a YouTube video?",
+        "No. Research and optimization tools cannot guarantee search placement or viewer engagement."
       ],
       [
-        "Are templates licensed for client work?",
-        "Verify the actual template and asset rights before promising commercial delivery."
+        "Are the older products still supported?",
+        "Availability varies by legacy application and existing license. Confirm the active service and working export route before buying."
       ]
     ]
   },
@@ -864,10 +864,10 @@ export const batchSeventeenEditorial={
 };
 export const batchSeventeenIncluded={
   "adobe-creative-cloud": [
-    "Keep editable masks and layered source images so client revisions remain possible.",
-    "Export vectors with intact paths and suitable color settings for print or web.",
-    "Check codecs, aspect ratio and audio levels before delivering edited footage.",
-    "Document downloaded asset IDs and the license applicable to the finished project."
+    "Select the correct stock photo by composition, crop, resolution and model or property releases.",
+    "Keep the vector asset identifier and verify whether modifications and client deliverables are licensed.",
+    "Confirm whether the media tier covers the particular video footage, mockup or template you need.",
+    "Store license evidence and review commercial reuse and redistribution limits before delivery."
   ],
   "claudeai": [
     "Match each summary claim to a passage in the original approved document.",
@@ -912,10 +912,10 @@ export const batchSeventeenIncluded={
     "Store the audio file's permitted-use license with the final client project."
   ],
   "blaster-online": [
-    "Keep the focal object readable in a thumbnail-sized phone preview.",
-    "Use a short truthful phrase rather than copying the entire video title.",
-    "Separate subject and background to establish a strong visual hierarchy.",
-    "Inspect the platform's crop and final image quality after exporting."
+    "Build video metadata from the actual topic and current search results, not keyword stuffing.",
+    "Create a phone-readable cover with a recognizable subject and honest video promise.",
+    "Check voice or caption app access separately; they are not implied by the main product name.",
+    "Test a current application launch and export before treating a historic bundle as available."
   ],
   "smhack": [
     "Assign channel, deadline and approval owner to each planned post.",
@@ -1107,7 +1107,7 @@ export const batchSeventeenDeepDive={
   ]
 };
 export const batchSeventeenOverview={
-  "adobe-creative-cloud": "Adobe's creative ecosystem covers photo editing, vector design, video editing and stock assets, but a listing branded as Adobe Stock does not automatically include Creative Cloud All Apps. Creative Cloud applications and the Stock media library involve different entitlements. The listing needs an exact product and seat confirmation.",
+  "adobe-creative-cloud": "Adobe Stock supplies licensed media assets for creative projects. This catalog entry has previously combined an Adobe Stock name with broader Creative Cloud wording, which can mislead buyers. Photos, vectors, illustrations, footage and templates have their own licensing conditions, while Photoshop and other Adobe editing applications are separately licensed. Check the active library, seat permissions and actual downloads before paying.",
   "claudeai": "Claude is an AI assistant used for summarization, writing, coding and careful question answering. Available models, file tools and usage caps depend on the actual account. A long brief can contain exceptions that disappear in a short summary. Ask for citations to exact sections and verify them yourself.",
   "lynda": "Lynda.com is a legacy learning brand whose courses transitioned into LinkedIn Learning. Course availability, learner progress and certificates depend on the current individual or organization entitlement. An old Lynda listing does not itself grant access to the current LinkedIn Learning library.",
   "terapeak": "Terapeak is known for eBay product research, including sold-price context, listing activity and demand signals. Current research tools and seller eligibility should be checked within eBay's seller environment. Even a simple item varies by voltage, accessory bundle and shipping location; compare genuinely like-for-like sales.",
@@ -1115,7 +1115,7 @@ export const batchSeventeenOverview={
   "wordtracker": "Wordtracker provides keyword research and related search analysis. Its research interface supports market selection, keyword lists and ranking-oriented workflows; exact saved lists and export access depend on the plan. Even low-competition keywords require a relevant page and useful content.",
   "crunchyroll": "Crunchyroll is an anime streaming service with series, simulcasts and Premium tiers. Catalog titles and viewing options vary by region, and a third-party listing does not establish permitted shared-account access. A show promoted in one country may not be licensed for the same region elsewhere.",
   "audio-block": "AudioBlocks is an earlier stock-audio brand associated with the Storyblocks media platform. A legacy listing does not itself grant a current music library subscription or commercial usage rights. The older AudioBlocks name should not be mistaken for a separately verified modern account.",
-  "blaster-online": "Blaster Online is associated in the existing catalog with Thumbnail Blaster, a thumbnail design tool. The current product identity, templates and publishing features need confirmation before any subscription promise. The brand has covered more than one marketing product, so the exact application and subscription must be verified.",
+  "blaster-online": "Blaster Suite is a family of tools connected to YouTube video research, packaging, voiceover and caption workflows. Video Marketing Blaster and Thumbnail Blaster are distinct products; the older suite name is not proof that all modules are included in a modern offer. The right buying question is which actual application opens, what exports it can make and whether the license is still supported.",
   "smhack": "SMHack is described as a social media management platform with scheduling, engagement and competitor analysis. The supported networks, login integrations and live service status require verification. A network that was supported years ago may change its permissions; verify active publishing before connecting a business account."
 };
 export const batchSeventeenBuyingFacts={
