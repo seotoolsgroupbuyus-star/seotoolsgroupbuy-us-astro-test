@@ -1,7 +1,7 @@
 export const batchFourteenProfiles={
   "keyword-eye": {
     "name": "Keyword Eye",
-    "tagline": "Keyword Eye is an older visual keyword research product associated with keyword suggestions, relative search volume and competitor context.",
+    "tagline": "Explore keyword relationships visually before planning search content.",
     "description": "Keyword Eye is an older visual keyword research product associated with keyword suggestions, relative search volume and competitor context. Confirm whether the original service is still operating before treating the legacy listing as an available subscription.",
     "usage": "visual keyword and search question research",
     "features": [
@@ -25,7 +25,7 @@ export const batchFourteenProfiles={
   },
   "hashtagforlikes": {
     "name": "HashtagsForLikes",
-    "tagline": "HashtagsForLikes is used to compare hashtags, relevant related tags and popularity or growth signals for social posts.",
+    "tagline": "Find relevant social tags and test them against real audience response.",
     "description": "HashtagsForLikes is used to compare hashtags, relevant related tags and popularity or growth signals for social posts. It helps plan a more focused tagging approach without guaranteeing views, followers or account growth.",
     "usage": "Instagram and TikTok hashtag research",
     "features": [
@@ -49,7 +49,7 @@ export const batchFourteenProfiles={
   },
   "picovico": {
     "name": "Picovico",
-    "tagline": "Picovico is an older web-based video maker known for turning photographs and captions into short invitation or celebration videos.",
+    "tagline": "Plan personal photo invitations with clear scene order and readable details.",
     "description": "Picovico is an older web-based video maker known for turning photographs and captions into short invitation or celebration videos. Its live app and template availability require confirmation because some older product descriptions refer to an older workflow.",
     "usage": "photo slideshow and event invitation videos",
     "features": [
@@ -73,7 +73,7 @@ export const batchFourteenProfiles={
   },
   "snapied": {
     "name": "Snapied",
-    "tagline": "Snapied provides an online graphic design workspace for assembling layouts, photographs, text and visual elements.",
+    "tagline": "Shape editable social graphics with careful layouts, color and type.",
     "description": "Snapied provides an online graphic design workspace for assembling layouts, photographs, text and visual elements. Designers can use its templates and editing controls to prepare social graphics or promotional material.",
     "usage": "template-based graphic design and social visuals",
     "features": [
@@ -97,7 +97,7 @@ export const batchFourteenProfiles={
   },
   "wave-video": {
     "name": "Wave.video",
-    "tagline": "Wave.",
+    "tagline": "Assemble branded videos and check editing, export and hosting entitlements.",
     "description": "Wave.video brings video templates, stock media, text and audio editing into a browser-based creation workflow. Hosting and embedding are also described as available functions, but these may belong to separate subscription tiers.",
     "usage": "video editing, branded clips and video hosting",
     "features": [
@@ -121,7 +121,7 @@ export const batchFourteenProfiles={
   },
   "brandoverflow": {
     "name": "BrandOverflow",
-    "tagline": "BrandOverflow is a legacy SEO research and rank-monitoring product.",
+    "tagline": "Review the legacy SEO research workflow without assuming current service access.",
     "description": "BrandOverflow is a legacy SEO research and rank-monitoring product. The older listing gives limited functional detail, so current service availability and exact modules should be confirmed instead of assuming a full SEO suite.",
     "usage": "SEO rank and competitive research",
     "features": [
@@ -145,7 +145,7 @@ export const batchFourteenProfiles={
   },
   "advertsuite": {
     "name": "AdvertSuite",
-    "tagline": "AdvertSuite is associated with searching and filtering paid social advertisements and studying their destination pages.",
+    "tagline": "Study paid-social ad patterns before creating your own compliant campaigns.",
     "description": "AdvertSuite is associated with searching and filtering paid social advertisements and studying their destination pages. Competitive ads can suggest marketing angles but cannot prove a rival's revenue, profitability or conversions.",
     "usage": "Facebook and Instagram advertisement research",
     "features": [
@@ -169,7 +169,7 @@ export const batchFourteenProfiles={
   },
   "pizap": {
     "name": "piZap",
-    "tagline": "piZap is a browser-based editing tool known for photo collages, filters, text overlays and quick designs such as invitations or social graphics.",
+    "tagline": "Edit photographs, collages and invitations without overcomplicating the design.",
     "description": "piZap is a browser-based editing tool known for photo collages, filters, text overlays and quick designs such as invitations or social graphics. Available export formats and premium asset libraries should be confirmed with the active account.",
     "usage": "photo collage, editing and graphic design",
     "features": [
@@ -193,7 +193,7 @@ export const batchFourteenProfiles={
   },
   "helloscribe-ai": {
     "name": "HelloScribe AI",
-    "tagline": "HelloScribe AI is a writing and brainstorming assistant described for producing first drafts of advertising, outreach and business messages.",
+    "tagline": "Develop marketing draft options and refine them with human fact-checking.",
     "description": "HelloScribe AI is a writing and brainstorming assistant described for producing first drafts of advertising, outreach and business messages. Collaboration and research capabilities have also been described, but current module availability requires confirmation.",
     "usage": "AI marketing writing and idea generation",
     "features": [
@@ -217,7 +217,7 @@ export const batchFourteenProfiles={
   },
   "tuberanker": {
     "name": "TubeRanker",
-    "tagline": "TubeRanker is associated with YouTube keyword research, video metadata review and competitive search analysis.",
+    "tagline": "Connect YouTube search questions with accurate titles and useful videos.",
     "description": "TubeRanker is associated with YouTube keyword research, video metadata review and competitive search analysis. Its research scores may help organize a content plan but do not guarantee higher YouTube rankings or views.",
     "usage": "YouTube keyword and video optimization research",
     "features": [
@@ -280,12 +280,12 @@ export const batchFourteenEditorial={
     ],
     "insights": [
       [
-        "An evidence-first workflow",
-        "The older product material describes generating suggestions from a keyword or a webpage address."
+        "Search intent before volume",
+        "A visually prominent keyword may be too broad for the intended audience. Confirm the actual search results and location before choosing a topic."
       ],
       [
-        "What the account must permit",
-        "Turn relevant questions into standalone useful answers where justified."
+        "Availability of older tools",
+        "Do not start a paid research workflow until the seller can demonstrate which current Keyword Eye functions still operate."
       ]
     ],
     "faq": [
@@ -350,12 +350,12 @@ export const batchFourteenEditorial={
     ],
     "insights": [
       [
-        "An evidence-first workflow",
-        "A small topical community can matter more than a very broad high-volume tag."
+        "Hashtags must fit the post",
+        "A tag that attracts unrelated viewers can dilute engagement even when its popularity estimate appears attractive."
       ],
       [
-        "What the account must permit",
-        "Do not provide social login credentials to an unauthorized shared workspace."
+        "Measure with platform insights",
+        "Keep a record of the actual tag groups used and review retention, saves and genuine interaction in the social account."
       ]
     ],
     "faq": [
@@ -420,12 +420,12 @@ export const batchFourteenEditorial={
     ],
     "insights": [
       [
-        "An evidence-first workflow",
-        "The product documentation describes several styles, including minimalist and decorative frames."
+        "Respect recipient privacy",
+        "Family pictures, guest names and contact lists should not be placed in a pooled workspace without confirmed controls."
       ],
       [
-        "What the account must permit",
-        "Current export methods cannot be assumed from old screenshots."
+        "Verify the current editor",
+        "Before writing a full invitation, confirm that the service accepts media and offers an export compatible with the event."
       ]
     ],
     "faq": [
@@ -490,12 +490,12 @@ export const batchFourteenEditorial={
     ],
     "insights": [
       [
-        "An evidence-first workflow",
-        "Lock or move elements to maintain a consistent composition."
+        "Work at the final size",
+        "A design that looks balanced on a desktop can crop important details in a small social preview."
       ],
       [
-        "What the account must permit",
-        "Check cropped images and line breaks after resizing."
+        "Use only authorized assets",
+        "Template access does not automatically grant commercial reuse rights to every font, stock photo or graphic."
       ]
     ],
     "faq": [
@@ -560,12 +560,12 @@ export const batchFourteenEditorial={
     ],
     "insights": [
       [
-        "An evidence-first workflow",
-        "Search by the actual need rather than collecting unrelated premium footage."
+        "Editing and hosting are different",
+        "The subscription used to produce a video may not include public embedding, storage or video-hosting privileges."
       ],
       [
-        "What the account must permit",
-        "Check file duration, watermark treatment and any upload quota."
+        "Publication has license conditions",
+        "Check that stock footage, music and any client channel are covered by the account used to produce the project."
       ]
     ],
     "faq": [
@@ -630,12 +630,12 @@ export const batchFourteenEditorial={
     ],
     "insights": [
       [
-        "An evidence-first workflow",
-        "The older listing does not establish an operating modern subscription."
+        "Historical rank data needs context",
+        "A ranking change without consistent date, region and device settings can be misleading."
       ],
       [
-        "What the account must permit",
-        "Compare the needed function with an established current SEO tool before paying."
+        "Legacy product identity matters",
+        "An archived description cannot confirm that a present-day BrandOverflow login or report is actually offered."
       ]
     ],
     "faq": [
@@ -700,12 +700,12 @@ export const batchFourteenEditorial={
     ],
     "insights": [
       [
-        "An evidence-first workflow",
-        "Use ad type, location or advertiser filters only where the account supports them."
+        "Ad visibility is not profit",
+        "A frequently observed creative does not reveal real conversions, spend or return on investment."
       ],
       [
-        "What the account must permit",
-        "Observing an advertisement cannot establish return on ad spend."
+        "Compare equivalent markets",
+        "Use a consistent audience, geography, period and ad format when reviewing rival campaign examples."
       ]
     ],
     "faq": [
@@ -770,12 +770,12 @@ export const batchFourteenEditorial={
     ],
     "insights": [
       [
-        "An evidence-first workflow",
-        "Use crop, exposure and saturation carefully."
+        "Clarity before effects",
+        "A restrained crop, legible text and balanced grid can communicate more than multiple competing stickers or filters."
       ],
       [
-        "What the account must permit",
-        "Older descriptions mention JPG; current formats must be verified."
+        "Confirm the file you need",
+        "Old editor tutorials cannot guarantee current PNG, JPG or premium export permissions."
       ]
     ],
     "faq": [
@@ -840,12 +840,12 @@ export const batchFourteenEditorial={
     ],
     "insights": [
       [
-        "An evidence-first workflow",
-        "Treat generated claims as suggestions until evidenced."
+        "Ideas are not verified sources",
+        "Generated claims, statistics and quotations need independent checks before becoming customer-facing copy."
       ],
       [
-        "What the account must permit",
-        "AI text can resemble existing writing; review sources and passages manually."
+        "Keep collaboration private",
+        "An invited teammate may see drafts and notes; verify the permissions of any shared account before adding client material."
       ]
     ],
     "faq": [
@@ -910,12 +910,12 @@ export const batchFourteenEditorial={
     ],
     "insights": [
       [
-        "An evidence-first workflow",
-        "A specific long-tail question can be more actionable than a broad keyword."
+        "Useful metadata reflects the recording",
+        "A search phrase belongs in a video title only when the final video really addresses the viewer's question."
       ],
       [
-        "What the account must permit",
-        "Retention and satisfaction reveal whether a topic served the intended viewer."
+        "Search scores cannot forecast views",
+        "Use retention, search impressions and audience feedback after publishing to assess whether the topic worked."
       ]
     ],
     "faq": [
