@@ -1,3 +1,4 @@
+# B05 full 19-point final verification after current content and PNG metadata fixes
 name: B05 live browser responsive SEO audit
 on:
   workflow_dispatch:
