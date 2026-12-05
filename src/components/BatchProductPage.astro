@@ -34,6 +34,7 @@ import {batchThirteenExpandedGuides,batchThirteenExtraFaq} from '../lib/product-
 import {batchThirteenIncludedVerified} from '../lib/product-batch-thirteen-included.js';
 import {batchThirteenDistinctOverview} from '../lib/product-batch-thirteen-overview.js';
 import {batchThirteenSourceCoverage} from '../lib/product-batch-thirteen-source-gaps.js';
+import {batchThirteenBuyingGuidance,batchThirteenBuyingSteps,batchThirteenComparison,batchThirteenAccessCopy} from '../lib/product-batch-thirteen-buying.js';
 import {batchElevenWorkedExamples} from '../lib/product-batch-eleven-worked-examples.js';
 import {batchElevenIncludedVerified} from '../lib/product-batch-eleven-included-verified.js';
 import {batchElevenExtraFaq} from '../lib/product-batch-eleven-extra-faq.js';
@@ -121,11 +122,11 @@ const price=formatProductPrice(pricing.current);
 const contactOnly=/\/contact\/?(?:[?#]|$)/i.test(buy||'');
 const guideSlugs=['step-by-step-guide-joining-a-group-buy-for-seo-tools','are-group-buy-seo-tools-safe','group-buy-vs-standard-subscriptions-for-seo-tools-which-is-right-for-you'];
 const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
-const buyerNotes=productStepNotes(entry.slug,profile);
-const limitations=productBuyingGuidance(entry.slug,profile);
-const accessOverview=productAccessOverview(entry.slug,profile);
+const buyerNotes=batchThirteenBuyingSteps(entry.slug,profile)||productStepNotes(entry.slug,profile);
+const limitations=batchThirteenBuyingGuidance(entry.slug,profile)||productBuyingGuidance(entry.slug,profile);
+const accessOverview=batchThirteenAccessCopy(entry.slug)||productAccessOverview(entry.slug,profile);
 const whyCards=productWhyCards(entry.slug,profile);
-const comparisonNote=productComparisonNote(entry.slug,profile);
+const comparisonNote=batchThirteenComparison(entry.slug)||productComparisonNote(entry.slug,profile);
 const steps=[
 {name:'Review the listing',copy:buyerNotes.review},
 {name:contactOnly?'Contact about access':'Complete your order',copy:contactOnly?'Use the contact link to confirm payment and account availability before placing an order.':'Use the purchase button to proceed through the existing order route.'},
