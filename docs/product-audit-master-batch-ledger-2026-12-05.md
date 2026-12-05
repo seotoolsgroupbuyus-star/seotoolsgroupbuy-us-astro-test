@@ -151,6 +151,8 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B08: Remaining catalog (5 records)
 
+**B08 implementation:** Four active product modules now use source-specific content, four features/audiences/workflows, eight guides and five matched FAQs each. Original $5 values, slugs and checkout/activation paths remain unchanged. Alexa stays out of stock and informational. New buyer descriptions replace unsupported older short-description claims. Wrong images removed from Alexa, AMZ Trackers and watermarked AISEO. AI Content Labs Product schema exclusion corrected after first B08 browser audit found three failures. Initial production checks: AISEO 3/3, AMZ Trackers 3/3, Animoto 3/3 and Alexa 3/3 passed; AI Content Labs 0/3 due to Product schema on the deployed version. **Do not mark B08 done until the corrected deployment passes 15/15 and authentic brand assets are verified.** Detailed gate record: `docs/b08-five-product-19-point-audit-2026-12-06.md`.
+
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
 | `ai-content-labs` | Published-status check | Pending full re-audit | Pending |
