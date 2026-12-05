@@ -11,38 +11,8 @@
   "featuredAlt": "Midjourney Group Buy official product features",
   "categories": [
     {
-      "name": "AI Content tools",
-      "slug": "ai-content-tools",
-      "domain": "product_cat"
-    },
-    {
-      "name": "AI Technology",
-      "slug": "ai-technology",
-      "domain": "product_cat"
-    },
-    {
       "name": "Ai tools",
       "slug": "ai-tools",
-      "domain": "product_cat"
-    },
-    {
-      "name": "Ai video maker",
-      "slug": "ai-video-maker",
-      "domain": "product_cat"
-    },
-    {
-      "name": "Ai writer",
-      "slug": "ai-writer",
-      "domain": "product_cat"
-    },
-    {
-      "name": "Animations tools",
-      "slug": "animations-tools",
-      "domain": "product_cat"
-    },
-    {
-      "name": "Anime tools",
-      "slug": "anime-tools",
       "domain": "product_cat"
     },
     {
@@ -51,34 +21,14 @@
       "domain": "product_cat"
     },
     {
-      "name": "external",
-      "slug": "external",
-      "domain": "product_type"
-    },
-    {
       "name": "Graphic Designing tools",
       "slug": "graphic-designing-tools",
       "domain": "product_cat"
     },
     {
-      "name": "Graphic Stock tools",
-      "slug": "graphic-stock-tools",
-      "domain": "product_cat"
-    },
-    {
-      "name": "Marketing tools",
-      "slug": "marketing-tools",
-      "domain": "product_cat"
-    },
-    {
-      "name": "SEO TOOLS",
-      "slug": "seo-tools",
-      "domain": "product_cat"
-    },
-    {
-      "name": "Videos Tools",
-      "slug": "videos-tools",
-      "domain": "product_cat"
+      "name": "external",
+      "slug": "external",
+      "domain": "product_type"
     }
   ],
   "seoTitle": "Midjourney Group Buy | AI Image Generation",
