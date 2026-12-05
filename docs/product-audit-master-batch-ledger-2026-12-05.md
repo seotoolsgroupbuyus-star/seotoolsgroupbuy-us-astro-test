@@ -187,13 +187,15 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B11: Remaining catalog (5 records)
 
+**B11 COMPLETE: 19/19 checklist PASS.** Five individual product records and actual archive HTML compared. Source CI 5/5 PASS. Strict final public run `47584228565`, artifact `15958983696`: 15/15 responsive views, 5/5 shop cards, exact 40 guide headings, 25 FAQs/schema and five original local PNGs PASS, zero failures. Original Claude $10, other four $5, payment routes, slugs and activation code unchanged. Detailed QA: `docs/b11-five-product-19-point-audit-2026-12-06.md`.
+
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
-| `capcut` | Published-status check | Pending full re-audit | Pending |
-| `cbengine` | Published-status check | Pending full re-audit | Pending |
-| `chaupal-tv` | Published-status check | Pending full re-audit | Pending |
-| `claudeai` | Published-status check | Pending full re-audit | Pending |
-| `closerscopy` | Published-status check | Pending full re-audit | Pending |
+| `capcut` | Published | PASS: Video editing, captions, platform-specific exports | PASS 3/3 responsive + shop |
+| `cbengine` | Published | PASS: Marketplace rank/gravity and offer research | PASS 3/3 responsive + shop |
+| `chaupal-tv` | Published | PASS: Regional streaming, devices and catalog | PASS 3/3 responsive + shop |
+| `claudeai` | Published | PASS: AI writing/coding with authorized-access limits | PASS 3/3 responsive + shop |
+| `closerscopy` | Published | PASS: Sales frameworks and verified marketing claims | PASS 3/3 responsive + shop |
 
 ### B12: Remaining catalog (5 records)
 
