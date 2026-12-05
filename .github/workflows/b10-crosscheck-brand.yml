@@ -1,0 +1,62 @@
+name: Verify B10 BrandOverflow visual identity
+on:
+  push:
+    paths:
+      - .github/workflows/b10-crosscheck-brand.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cross-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 pillow
+      - name: Check an independent published app image
+        run: |
+          python - <<'PY'
+          import requests,bs4,urllib.parse,io,pathlib
+          from PIL import Image,ImageOps
+          urls=['https://webcatalog.io/en/apps/brand-overflow','https://www.dotstore.io/apps/brand-overflow','https://www.getapp.com/marketing-software/a/brand-overflow/','https://www.softwareadvice.com/marketing/brand-overflow-profile/']
+          headers={'User-Agent':'Mozilla/5.0','Accept':'text/html,image/*'}
+          saved=False
+          for url in urls:
+           if saved:break
+           try:
+            r=requests.get(url,headers=headers,timeout=12);r.raise_for_status()
+            soup=bs4.BeautifulSoup(r.text,'html.parser')
+            candidates=[]
+            for im in soup.find_all('img'):
+             a=(im.get('alt') or '').lower()
+             src=im.get('src') or im.get('data-src') or ''
+             if ('brand overflow' in a or 'brandoverflow' in a or ('brand-overflow' in src.lower() and 'placeholder' not in src.lower())):
+              candidates.append((a,urllib.parse.urljoin(url,src)))
+            print('CANDIDATES',url,candidates[:8])
+            for alt,asset in candidates[:8]:
+             try:
+              t=requests.get(asset,headers=headers,timeout=12);t.raise_for_status()
+              img=Image.open(io.BytesIO(t.content)).convert('RGBA')
+              if min(img.size)<70:continue
+              canvas=Image.new('RGBA',(420,420),'white')
+              resized=ImageOps.contain(img,(390,390),Image.Resampling.LANCZOS)
+              canvas.alpha_composite(resized,((420-resized.width)//2,(420-resized.height)//2))
+              p=pathlib.Path('reports/b10-brand-check/independent-brand.png')
+              p.parent.mkdir(parents=True,exist_ok=True)
+              canvas.save(p,optimize=True)
+              print('SAVED_CANDIDATE',alt,img.size,asset)
+              saved=True
+              break
+             except Exception as e:print('IMAGE_FAILED',str(e)[:100])
+           except Exception as e:print('SITE_FAILED',url,str(e)[:130])
+          if not saved:print('NO_INDEPENDENT_ICON')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b10-independent-logo-check
+          path: reports/b10-brand-check/
+          if-no-files-found: ignore
