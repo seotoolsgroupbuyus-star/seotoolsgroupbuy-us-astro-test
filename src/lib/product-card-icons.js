@@ -1,6 +1,10 @@
 export const featureIconSets={
   'ahrefs':['tzt-link','tzt-search','tzt-gauge','tzt-chart'],
   'quillbot':['tzt-refresh','tzt-check','tzt-text','tzt-book'],
+  'moz':['tzt-search','tzt-link','tzt-gauge','tzt-chart'],
+  'ubersuggest':['tzt-search','tzt-chart','tzt-shield','tzt-filetext'],
+  'kwfinder':['tzt-search','tzt-gauge','tzt-globe','tzt-eye'],
+  'majestic':['tzt-link','tzt-gauge','tzt-layers','tzt-trending'],
   'semrush-group-buy':['tzt-search','tzt-chart','tzt-gauge','tzt-trending'],
   'tools':['tzt-search','tzt-pen','tzt-palette','tzt-chart'],
   'content-and-writing':['tzt-check','tzt-refresh','tzt-filetext','tzt-book'],
