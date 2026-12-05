@@ -30,7 +30,7 @@ export const previousBatchVerifiedGapGuides={
   "seoscout": [
     [
       "Distinguishing SEO Scout features from unrelated claims",
-      "The archived product material includes a claim about tracking commodity prices that does not explain an SEO workflow. Do not repeat that claim as a supported feature. Focus on independently verifiable content research and site optimization tasks, and confirm which version of the service the account actually opens."
+      "SEOScout should be evaluated for its content research and site optimization workflows, not unrelated commodity price tracking. Confirm the actual service interface and available reports before using it for keyword or page research. Only describe functions that are demonstrably available in the account."
     ],
     [
       "Test a specific page before relying on optimization suggestions",
