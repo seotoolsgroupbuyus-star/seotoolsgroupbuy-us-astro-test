@@ -245,19 +245,19 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "Graphic designers",
-        "Need layered raster and vector files that can be revised for client delivery."
+        "Designers selecting campaign photographs need consistent dimensions, crop flexibility and documentation of any people or property releases. A licensed image may help a visual brief, but Adobe Stock access should not be confused with permission to use editing applications."
       ],
       [
         "Video editors",
-        "Work with sequences, sound and exports rather than static image templates."
+        "Video editors looking for B-roll or motion graphics should confirm which footage resolutions, templates and file types the current library tier makes available. Keep the selected clips linked to the project and check rights before publishing to commercial channels."
       ],
       [
         "Marketing teams",
-        "Coordinate campaign creative while preserving asset licenses."
+        "Brand and marketing teams need assets that match the actual product, customer and campaign channel. Compare image releases, usage limitations and existing brand guidelines before choosing a stock photo merely because it looks polished."
       ],
       [
         "Students and freelancers",
-        "Choose software based on assignment formats and actual seat permissions."
+        "Freelancers delivering design work to clients should distinguish stock download rights from software licenses and client ownership. Record asset IDs, terms and the final usage context so a later website, print or advertising adaptation can be reviewed."
       ]
     ],
     "workflow": [
@@ -307,19 +307,19 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "Content editors",
-        "Need critical review of structure and clarity without outsourcing fact checking."
+        "Editors handling a long content brief can use Claude to locate contradictions, organize reader questions and compare revision options. The final copy still needs verification against the company's real product data and an independent review of important claims."
       ],
       [
         "Developers",
-        "Explore code behavior, debugging steps and test coverage."
+        "Developers can submit a small, safe code sample to explore edge cases, error messages and unit tests. They should compare suggested changes to existing application behavior rather than trusting generated patches or exposing credentials from a production repository."
       ],
       [
         "Researchers",
-        "Summarize authorized source material while checking original documents."
+        "Researchers can turn authorized notes into a structured comparison table with questions left unresolved. Any extracted statistic or citation should be checked against the original document, particularly when a summary combines several sources."
       ],
       [
         "Small-business teams",
-        "Draft clear internal instructions and client-facing outlines."
+        "Small business teams often need clearer support instructions, campaign outlines and internal documentation. They should specify an intended audience and actual process before drafting, and keep confidential client or financial data outside an unverified shared conversation."
       ]
     ],
     "workflow": [
@@ -369,19 +369,19 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "Developers",
-        "Learn a specific programming workflow with practice projects."
+        "Software learners benefit from courses that match the exact application version they use. After following a demonstration, they should repeat the task with a fresh practice file and check whether they can explain the important decisions."
       ],
       [
         "Designers",
-        "Build familiarity with creative software through guided demonstrations."
+        "Creative professionals may study image editing, typography or video workflows without receiving the commercial software demonstrated in the lessons. Confirm required apps, practice assets and hardware before committing to a course."
       ],
       [
         "Career changers",
-        "Evaluate skills in a defined learning path before investing in longer training."
+        "Career changers should select a sequence tied to a specific target role, then complete independent exercises demonstrating the skill. A collection of watched videos is weaker evidence than a small finished project."
       ],
       [
         "Workplace learners",
-        "Use short lessons to address an immediate business task."
+        "Employers evaluating training for staff need to know whose learner profile holds the progress record, whether the course is included and what certificate rules apply. A shared login is not equivalent to a properly assigned workplace seat."
       ]
     ],
     "workflow": [
@@ -431,19 +431,19 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "eBay resellers",
-        "Validate demand for a specific product before committing inventory."
+        "eBay resellers can review completed transactions for the exact model and condition they plan to stock. They should compare the sample against their acquisition costs and avoid treating high historical sales as a promise about future demand."
       ],
       [
         "Second-hand sellers",
-        "Compare condition and shipping differences among sold listings."
+        "Second-hand sellers often handle product variants with very different values. Include missing accessories, wear, postage and returns when comparing apparently similar sold items; otherwise an average price may overstate the opportunity."
       ],
       [
         "Marketplace analysts",
-        "Study visible price bands and competitive listing density."
+        "Marketplace researchers can study listing competition, price distributions and seasonal differences. The task is to understand observed market behavior, not to infer a competitor's private profit or exact inventory costs."
       ],
       [
         "Small ecommerce stores",
-        "Use completed-marketplace transactions as one input for pricing."
+        "Small ecommerce operators may use completed marketplace sales as one input when choosing inventory. They still need eligibility checks, supplier documentation, realistic delivery estimates and a conservative margin model."
       ]
     ],
     "workflow": [
@@ -493,19 +493,19 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "SEO specialists",
-        "Build keyword shortlists from real search and page context."
+        "SEO specialists can use browser suggestions to assemble a list of search questions tied to a client's actual offering. Paid metrics are more useful when filtered for the correct country and compared with the pages currently ranking."
       ],
       [
         "Content planners",
-        "Distinguish informational questions from product-led searches."
+        "Blog editors can distinguish tutorial requests, reviews and transactional comparisons before planning a page structure. Search volume alone cannot decide whether the reader wants a definition, a tool walkthrough or a product recommendation."
       ],
       [
         "YouTube creators",
-        "Compare video search phrases without confusing views with search demand."
+        "Video creators may use YouTube-specific suggestions to name the audience problem and compare video formats. They should examine current videos and viewer expectations instead of copying phrases designed for regular web search."
       ],
       [
         "Marketplace sellers",
-        "Explore marketplace-specific queries and validate their relevance."
+        "Ecommerce researchers may test product-related queries on supported platforms, but marketplace demand is not identical to informational web traffic. Record the platform, product variation and timing before interpreting keyword metrics."
       ]
     ],
     "workflow": [
@@ -555,19 +555,19 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "SEO consultants",
-        "Translate keyword lists into page decisions supported by SERP analysis."
+        "SEO consultants can use keyword lists to group closely related problems and identify which existing page should answer them. They should review current results and client priorities before suggesting a new URL for every term."
       ],
       [
         "Blog editors",
-        "Choose a primary question and related subtopics for an article."
+        "Blog editors can build a clear article outline from a main question and supporting subtopics. They should not convert every keyword variation into a separate repetitive heading simply to imitate a research export."
       ],
       [
         "Local businesses",
-        "Consider country and location context rather than global volume alone."
+        "Local businesses should consider the language and geography of their customers. A global estimate may hide local variations in wording, season and demand, so country settings and actual inquiries matter."
       ],
       [
         "Agency researchers",
-        "Store and compare keyword ideas for a defined project."
+        "Agency researchers need organized lists for different clients, products and campaign stages. Export permissions and list ownership should be confirmed before a project depends on data saved inside a shared seat."
       ]
     ],
     "workflow": [
@@ -617,19 +617,19 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "Anime viewers",
-        "Want to locate a specific licensed series or season."
+        "Anime viewers choosing a streaming option should search for the exact show, season and audio language available in their country. A title advertised in one region may not be part of the library shown elsewhere."
       ],
       [
         "Simulcast followers",
-        "Track release availability and subtitles for ongoing shows."
+        "Simulcast followers need the actual episode schedule and subtitle or dub release status. Checking the current series page is more reliable than assuming each episode arrives at the same time worldwide."
       ],
       [
         "Traveling subscribers",
-        "Need to understand regional catalog and offline limitations."
+        "Traveling subscribers should review regional playback, downloaded-episode support and device requirements before departure. Offline watching may require a particular official tier and supported mobile application."
       ],
       [
         "Household viewers",
-        "Compare official plan rules for separate screens and profiles."
+        "Households comparing streaming plans should distinguish simultaneous screens from the provider's actual account rules. An unofficial shared login may not provide personal profiles, full device support or approved household sharing."
       ]
     ],
     "workflow": [
@@ -679,19 +679,19 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "Video editors",
-        "Need music and transition effects that fit picture changes."
+        "Video editors often need a restrained music bed, a handful of motivated effects and a clear handoff license. They should check whether each chosen track can legally accompany a monetized or client-owned production."
       ],
       [
         "Podcasters",
-        "Use licensed intros, beds and ambient audio with voice clarity."
+        "Podcasters balancing narration and background sound can use consistent ambience to connect scenes. They need to avoid masking dialogue and should verify whether music can be used across future episodes or redistributed in an audio feed."
       ],
       [
         "Motion designers",
-        "Choose short cues for logo reveals and interface animations."
+        "Motion designers can choose short stingers for logo reveals and interface transitions. The timing, mix and reuse rights matter more than a track's popularity in the search catalog."
       ],
       [
         "Client producers",
-        "Track licenses and deliverables for paid campaigns."
+        "Agencies delivering campaigns should archive the track name, download date and license with the final project. A production sent to multiple clients or advertising platforms may require further rights checks."
       ]
     ],
     "workflow": [
@@ -741,19 +741,19 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "YouTube creators",
-        "Need repeatable thumbnails for a series with clear visual identities."
+        "YouTube creators can use video research and thumbnail concepts to make the value of an episode clear before it is published. They should not expect any legacy optimization module to guarantee ranking or views."
       ],
       [
         "Video editors",
-        "Prepare alternate covers for a client's upload workflow."
+        "Video editors creating channel packaging may benefit from readable covers and correctly titled exports. A thumbnail tool cannot replace the editing timeline or provide every other product in the Blaster family."
       ],
       [
         "Channel managers",
-        "Review consistency across a batch of video titles and images."
+        "Channel managers can test how changes to title and image affect audience expectations while monitoring impressions and watch behavior. Current access to individual Blaster applications must be verified before relying on them in production."
       ],
       [
         "Education channels",
-        "Communicate the lesson topic without misleading visual promises."
+        "Educators publishing lessons should choose truthful visual examples, accessible captions and informative descriptions. If a voiceover or caption module is advertised, check that it is part of the actual account rather than a separate legacy purchase."
       ]
     ],
     "workflow": [
@@ -803,19 +803,19 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "Social media managers",
-        "Plan posting schedules without losing track of approvals."
+        "Social media managers coordinating many posts need a calendar, ownership and timely approval rather than another disconnected scheduling tool. Confirm supported channels and the posting permissions of any connected account."
       ],
       [
         "Agency coordinators",
-        "Compare campaign activity across several client brands."
+        "Agency coordinators may compare client campaigns and produce engagement reports, but client credentials and analytics must be isolated appropriately. A legacy dashboard's historical support list does not prove today's integrations work."
       ],
       [
         "Small business owners",
-        "Review what content produces genuine conversations."
+        "Small business owners can use participation and monitoring views to identify questions from customers and keep follow-up responsibilities clear. The value is in improving response quality, not only posting more frequently."
       ],
       [
         "Community teams",
-        "Track unanswered interactions and response priorities."
+        "Community teams reviewing comments need to distinguish urgent support requests, ordinary discussion and spam. Historical SMHack tools covered engagement and monitoring, but current network permissions should be tested first."
       ]
     ],
     "workflow": [
