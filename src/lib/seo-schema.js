@@ -14,7 +14,7 @@ export function seoSchemaForEntry(entry,products=[]){
  const common={name:entry.title,url,description,...(image?{image}:{})};
  const unavailableTools=new Set(['alexa','content-samurai','freshdrop','pipio','vidnami']);
  // Contact-confirmation listings are not confirmed direct checkout offers.
- const contactOnlyProducts=new Set(['authority-labs','doodly','marmalead','selleramp','lsigraph','keyword-eye','hashtagforlikes','picovico','snapied','wave-video','brandoverflow','advertsuite','pizap','helloscribe-ai','tuberanker','ai-content-labs','designsai','dreamart-image-ai','nobuna','peppercontent','steven-ai','textwizard','theoptimizer','wrytly','onlinetools-ai']);
+ const contactOnlyProducts=new Set(['authority-labs','doodly','marmalead','selleramp','lsigraph','keyword-eye','hashtagforlikes','picovico','snapied','wave-video','brandoverflow','advertsuite','pizap','helloscribe-ai','tuberanker','ai-content-labs','designsai','dreamart-image-ai','nobuna','peppercontent','steven-ai','textwizard','theoptimizer','wrytly','onlinetools-ai','ad-ecommerce','deepflush','graphicstock','spyhero','youai','exploding-topics','prezi','coursera','elevenlabs','murf-ai']);
  if(entry.type==='product'&&(unavailableTools.has(entry.slug)||contactOnlyProducts.has(entry.slug))){
   return [{'@context':'https://schema.org','@type':'WebPage',...common}];
  }
