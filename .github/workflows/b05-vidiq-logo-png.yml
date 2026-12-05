@@ -1,4 +1,4 @@
-name: B05 build real vidIQ PNG from existing verified SVG
+name: B05 build genuine product PNGs from existing verified SVG logos
 on:
   workflow_dispatch:
   push:
@@ -12,29 +12,30 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - name: Rasterize existing vidIQ branded SVG into transparent PNG
+      - name: Rasterize five existing B05 branded SVGs into transparent PNGs
         run: |
           python -m pip install --quiet cairosvg
           python - <<'PY'
           import cairosvg,struct
           from pathlib import Path
-          src=Path('public/assets/images/product-logos/vidiq.svg')
-          out=Path('public/assets/images/product-logos/vidiq.png')
-          assert src.exists()
-          cairosvg.svg2png(bytestring=src.read_bytes(),write_to=str(out),output_width=640,output_height=640)
-          b=out.read_bytes()
-          assert b[:8]==b'\x89PNG\r\n\x1a\n'
-          w,h=struct.unpack('>II',b[16:24])
-          assert (w,h)==(640,640) and len(b)>1000,(w,h,len(b))
-          print('Converted verified local vidIQ SVG into branded PNG',w,h,len(b))
+          for slug in ['helium-10','jungle-scout','buzzsumo','vidiq','midjourney']:
+            src=Path(f'public/assets/images/product-logos/{slug}.svg')
+            out=src.with_suffix('.png')
+            assert src.exists()
+            cairosvg.svg2png(bytestring=src.read_bytes(),write_to=str(out),output_width=640,output_height=640)
+            b=out.read_bytes()
+            assert b[:8]==b'\\x89PNG\\r\\n\\x1a\\n'
+            w,h=struct.unpack('>II',b[16:24])
+            assert (w,h)==(640,640) and len(b)>1000,(slug,w,h,len(b))
+            print('Rendered',slug,w,h,len(b))
           PY
-      - name: Commit only newly built vidIQ PNG
+      - name: Commit only authentic branded B05 PNG assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/assets/images/product-logos/vidiq.png
+          git add public/assets/images/product-logos/{helium-10,jungle-scout,buzzsumo,vidiq,midjourney}.png
           if ! git diff --cached --quiet; then
-            git commit -m "Add real vidIQ PNG image for product social previews"
+            git commit -m "Add five correct B05 PNG brand assets for social previews"
             git pull --rebase origin main
             git push origin HEAD:main
           fi
