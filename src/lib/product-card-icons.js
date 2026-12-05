@@ -1,5 +1,5 @@
 export const featureIconSets={
-  spamzilla:['tzt-search','tzt-link','tzt-history','tzt-shield'],
+  spamzilla:['tzt-search','tzt-link','tzt-filetext','tzt-shield'],
   indexification:['tzt-link','tzt-check','tzt-filetext','tzt-gauge'],
   'helium-10':['tzt-search','tzt-target','tzt-pen','tzt-chart'],
   'jungle-scout':['tzt-search','tzt-chart','tzt-key','tzt-users'],
