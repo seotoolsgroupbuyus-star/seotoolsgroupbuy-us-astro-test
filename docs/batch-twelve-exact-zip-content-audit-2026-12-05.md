@@ -33,8 +33,11 @@ This batch adds 10 previously unbatched, existing, published and in-stock produc
 - VideoBlocks stock resources, Netflix and Prime Video account sharing, and Unbounce lead-data publishing are described conditionally; a shared seat does not establish commercial asset licenses, platform household compliance or private user entitlements.
 - Two media assets were obviously wrong: Keyword Revealer and AMZ Trackers had inherited Screaming Frog images. The original file paths remain in JSON for later replacement, but misleading images are suppressed from the product's share metadata and structured data as well as related product cards. Hero shows safe wordmark.
 
+## Final duplication correction
+- Following a second copy review, found that the original What's Inside four-line per-tool text duplicated the feature descriptions. Added `src/lib/product-batch-twelve-included-verified.js` with **40 independently written, product-and-function-specific descriptions**, and wired it ahead of the fallback `batchTwelveIncluded` in the shared approved template. No layout or price changes were made.
+
 ## Structural checks
-- 4 individual features, 4 audiences, 4 workflow steps, 9 guide topics plus 2 worked examples, 6 unique base buyer FAQs plus 2 extra buyer FAQs per product, before shared purchasing FAQs.
+- 4 individual features, 4 separately written What's Inside explanations, 4 audiences, 4 workflow steps, 9 guide topics plus 2 worked examples, 6 unique base buyer FAQs plus 2 extra buyer FAQs per product, before shared purchasing FAQs.
 - No exact duplicate newly written guide/FAQ headings; SVG ids correspond to the existing symbol sprite; newly authored content has no competitor hostnames or typographic long dashes.
 - Contextual related products are published and in stock. Netflix and Prime Video link only to each other, because stock-footage websites are not real streaming-service substitutes; no unrelated recommendations were invented merely to reach four cards.
 - No assumption of fixed dataset accuracy, affiliate profit, product sales, backlink placement, platform permissions, unlimited downloads, private account identity, official plan tier or refund terms.
