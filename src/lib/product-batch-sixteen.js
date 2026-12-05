@@ -25,8 +25,8 @@ export const batchSixteenProfiles={
   },
   "deepflush": {
     "name": "DeepFlush",
-    "tagline": "Check the real backlink-analysis capabilities before committing to a legacy listing.",
-    "description": "DeepFlush appears in the source material primarily as a low-cost group-buy offer rather than a detailed, verifiable product manual. Its exact backlink-analysis features, provider identity and operational access are not confirmed. Buyers should require a current demonstration.",
+    "tagline": "Check the real backlink-analysis capabilities before committing to an unverified access offer.",
+    "description": "DeepFlush is listed as a group-buy SEO tool, but its current feature inventory has not been independently established. Its exact backlink-analysis features, provider identity and operational access are not confirmed. Buyers should require a current demonstration.",
     "usage": "tool identity verification",
     "features": [
       [
@@ -50,7 +50,7 @@ export const batchSixteenProfiles={
   "graphicstock": {
     "name": "GraphicStock",
     "tagline": "Find creative imagery while checking download and commercial licensing rights.",
-    "description": "GraphicStock is associated with a catalog of stock photographs, graphics and illustrations. The product page emphasizes finding assets for web, social and video projects, but present catalog ownership and license entitlements should be checked carefully.",
+    "description": "GraphicStock is associated with a catalog of stock photographs, graphics and illustrations. Its potential value is in selecting assets for web, social and video projects, but present catalog ownership and license entitlements should be checked carefully.",
     "usage": "stock photography",
     "features": [
       [
@@ -218,7 +218,7 @@ export const batchSixteenProfiles={
   "murf-ai": {
     "name": "Murf AI",
     "tagline": "Build controlled voiceovers for lessons, presentations and videos.",
-    "description": "Murf AI is a text-to-speech and voiceover platform associated with a library of voices, languages and editing controls. Its source page describes pronunciation and pacing adjustments, but counts, cloning access and integration capabilities depend on current plans.",
+    "description": "Murf AI is a text-to-speech and voiceover platform associated with a library of voices, languages and editing controls. Voice pacing and pronunciation are useful editing functions, while available voices, cloning permissions and integrations depend on the actual plan.",
     "usage": "voice selection",
     "features": [
       [
@@ -972,7 +972,7 @@ export const batchSixteenDeepDive={
   "deepflush": [
     [
       "Unclear historical functionality",
-      "The provided product page does not substantiate a complete modern backlink suite."
+      "An active, complete backlink research suite has not been verified for this account."
     ],
     [
       "Referring domains",
