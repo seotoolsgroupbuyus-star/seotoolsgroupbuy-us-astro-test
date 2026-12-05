@@ -1,0 +1,41 @@
+name: B06 motionarray official-profile brand logo
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/b06-motionarray-logo.yml
+permissions:
+  contents: write
+jobs:
+  save-brand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve Motion Array official X profile mark as local PNG
+        run: |
+          mkdir -p public/assets/images/product-logos
+          curl --fail --location --retry 2 --connect-timeout 12 --max-time 35 \
+            --output /tmp/motionarray-source.jpg \
+            'https://pbs.twimg.com/profile_images/1824031101553197056/pMq80oKA_400x400.jpg'
+          python -m pip install --quiet pillow
+          python - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          a=Image.open('/tmp/motionarray-source.jpg').convert('RGB')
+          assert a.width>=200 and a.height>=200
+          p=Path('public/assets/images/product-logos/motionarray.png')
+          a.save(p,optimize=True)
+          assert p.read_bytes()[:8]==b'\x89PNG\r\n\x1a\n'
+          print('Official X profile image saved:',p,a.size)
+          PY
+      - name: Commit official brand asset only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/assets/images/product-logos/motionarray.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Add genuine Motion Array brand mark from official social profile"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
