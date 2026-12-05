@@ -161,7 +161,7 @@ export const batchEightEditorialA={
     "insights": [
       [
         "A voice count is not an entitlement",
-        "Different Murf product pages quote different voice numbers. Use the current available library, not an archived count, to plan client projects."
+        "Voice selection can vary by account tier. Inspect the actual available library before planning client projects around a particular number of voices."
       ],
       [
         "Voice cloning and API are different features",
@@ -238,7 +238,7 @@ export const batchEightEditorialA={
         "A named style can change the delivery but does not make every sentence sound natural or emotionally correct."
       ],
       [
-        "Historical group-buy claims can be unreliable",
+        "Verify the actual access and usage allowances",
         "Descriptions of a specific one-click portal or unlimited generation do not establish how the current offer works."
       ]
     ],
@@ -309,7 +309,7 @@ export const batchEightEditorialA={
     "insights": [
       [
         "Platform availability needs checking",
-        "Old listings mention trials and broad voice counts; they cannot establish that a specific current PlayHT service or tier remains available."
+        "Current PlayHT availability, voice selection and generation limits must be confirmed in the actual account before purchase."
       ],
       [
         "Article voiceover is not a substitute for editing",
@@ -331,11 +331,11 @@ export const batchEightEditorialA={
       ],
       [
         "Is the free trial included with this group buy?",
-        "Do not assume a separate provider trial or older reseller offer applies here."
+        "A free trial from the original provider is not automatically included in this independent access offer."
       ],
       [
         "Can I embed audio on my site?",
-        "Earlier materials discuss audio players, but embedding, playback and download permissions must be checked in this listing."
+        "Audio embedding, playback and download permissions must be checked in the specific account."
       ],
       [
         "Does PlayHT provide commercial rights?",
@@ -387,7 +387,7 @@ export const batchEightEditorialA={
       ],
       [
         "Storyblocks and a downloader are not identical",
-        "Some reseller material describes a downloader or mirror interface. Confirm which service and account functions are actually provided."
+        "Confirm whether the account opens the main media library, a restricted downloader or another approved interface."
       ]
     ],
     "faq": [
@@ -592,7 +592,7 @@ export const batchEightDeepDiveA={
     ],
     [
       "Cloning and voice authorization",
-      "Voice replication may be described in older PlayHT materials. Do not assume it is available, and do not create a recognizable person's voice without appropriate permission."
+      "Voice replication must not be assumed available in the supplied account, and recognizable voices require appropriate permission."
     ],
     [
       "A small audio publishing checklist",
@@ -600,7 +600,7 @@ export const batchEightDeepDiveA={
     ],
     [
       "Comparing PlayHT to other narration tools",
-      "If account access is uncertain, compare the demonstrated functionality with services that provide known available voices, editing controls and licenses. Select based on current verified availability, not an old feature list."
+      "If account access is uncertain, compare the demonstrated functionality with services that provide known available voices, editing controls and licenses. Select based on the demonstrated functions and current licensing, not promotional feature claims."
     ],
     [
       "Production privacy and credit limits",
@@ -687,7 +687,7 @@ export const batchEightDeepDiveA={
 export const batchEightOverviewA={
   "murf-ai": "Murf AI is a voice production platform that converts written text into spoken narration. Its studio-oriented workflow can help with e-learning, company presentations, explainer videos and shorter podcast segments. The practical work includes preparing a voice-friendly script, selecting a suitable voice, adjusting pronunciations and pauses, then checking the finished audio against the original message. A generated voice may sound convincing yet misread names or figures, so the listening review is essential. Some Murf offerings describe cloning, music and integrations, but access to those functions depends on the specific subscription. Before ordering, confirm available voices, credit or hour limits, commercial rights and the shared project's privacy controls.",
   "lovo-ai": "LOVO AI is an AI narration platform for turning written scripts into audio that can accompany videos, teaching resources and marketing content. Its described strengths include selectable voices, languages, accents and different speaking styles. A useful production process begins with a well-structured script, proceeds to voice previews and pronunciation checks, and ends with a complete listening review. Some LOVO product offerings also include a broader editing environment, but the specific account provided through this listing must be confirmed before assuming those tools are accessible. Commercial rights, available character allowances, voice ownership and project privacy deserve attention whenever the output will be published for a client.",
-  "play-ht": "PlayHT is a text-to-speech service described in product listings as supporting narrated blog posts, voiceovers and audio for courses or podcasts. A creator can adapt written copy for listening, choose a suitable synthetic voice and review the pronunciation and pace before publishing. Older pages also mention multilingual output, optional voice cloning, audio players and controls for speech delivery. These descriptions do not prove the exact service or subscription is active today, so the account interface should be confirmed before purchase. Ask about current available voices, exports, audio-player features, licensing and project privacy, particularly when the material is for commercial publication.",
+  "play-ht": "PlayHT is a text-to-speech service for narrated blog posts, voiceovers and audio for courses or podcasts. A creator can adapt written copy for listening, choose a suitable synthetic voice and review the pronunciation and pace before publishing. Potential features include multilingual speech, voice editing and audio players, but the current service, active modules and subscription availability must be confirmed before purchase. Ask about current available voices, exports, audio-player features, licensing and project privacy, particularly when the material is for commercial publication.",
   "storyblocks": "Storyblocks is a creative stock media library aimed at people producing video, audio and marketing projects. Its described assets include footage, B-roll, music, sound effects and in some offerings templates or motion backgrounds. A video editor can use the service to fill specific visual gaps after outlining a story, while a course creator may look for contextual imagery and sound. Useful stock research depends on precise searches, software compatibility and licensing checks. The phrase royalty-free does not imply unrestricted raw-file redistribution, and a shared account may have different download entitlements from a private subscription. Verify available collections and actual permissions before client use.",
   "envato-elements": "Envato Elements provides a broad library of creative production resources. Designers and editors can search for graphics, fonts, video templates, music, presentation files and materials intended for web projects. The main advantage is having several asset categories available for one creative workflow, but the library's practical value depends on correct software compatibility and the permission to use an asset in the intended project. A resource downloaded through shared access may have restrictions different from a direct account, and no claim of unlimited downloads should replace reviewing the actual license. Buyers should confirm the catalog, formats, any project registration requirements and account terms before relying on it for client work."
 };
