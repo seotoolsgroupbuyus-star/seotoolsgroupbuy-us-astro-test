@@ -98,7 +98,7 @@ export const batchFourteenProfiles={
   "wave-video": {
     "name": "Wave.video",
     "tagline": "Wave.",
-    "description": "Wave.video brings video templates, stock media, text and audio editing into a browser-based creation workflow. The archive also describes hosting and embed options, but these may belong to separate subscription tiers.",
+    "description": "Wave.video brings video templates, stock media, text and audio editing into a browser-based creation workflow. Hosting and embedding are also described as available functions, but these may belong to separate subscription tiers.",
     "usage": "video editing, branded clips and video hosting",
     "features": [
       [
@@ -194,7 +194,7 @@ export const batchFourteenProfiles={
   "helloscribe-ai": {
     "name": "HelloScribe AI",
     "tagline": "HelloScribe AI is a writing and brainstorming assistant described for producing first drafts of advertising, outreach and business messages.",
-    "description": "HelloScribe AI is a writing and brainstorming assistant described for producing first drafts of advertising, outreach and business messages. Its archived materials mention collaboration and research features, but current module availability requires confirmation.",
+    "description": "HelloScribe AI is a writing and brainstorming assistant described for producing first drafts of advertising, outreach and business messages. Collaboration and research capabilities have also been described, but current module availability requires confirmation.",
     "usage": "AI marketing writing and idea generation",
     "features": [
       [
@@ -435,7 +435,7 @@ export const batchFourteenEditorial={
       ],
       [
         "Can I create birthday invitations?",
-        "That is a primary use described in the archived listing."
+        "That is a primary use described in previous versions of the product."
       ],
       [
         "Can I change an invitee name?",
@@ -505,7 +505,7 @@ export const batchFourteenEditorial={
       ],
       [
         "Can I create multiple pages?",
-        "The reference material describes multiple-page designs."
+        "Multiple-page editing is among the described design options."
       ],
       [
         "Are all templates premium?",
@@ -859,7 +859,7 @@ export const batchFourteenEditorial={
       ],
       [
         "Can multiple people edit?",
-        "Archived material mentions collaboration, but verify the current account."
+        "Collaboration is among the previously described functions, but verify the current account."
       ],
       [
         "Does it have a research assistant?",
@@ -1209,11 +1209,11 @@ export const batchFourteenOverview={
   "hashtagforlikes": "HashtagsForLikes is used to compare hashtags, relevant related tags and popularity or growth signals for social posts. It helps plan a more focused tagging approach without guaranteeing views, followers or account growth. Compare direct subscription rights with the independent access listing before using any private projects.",
   "picovico": "Picovico is an older web-based video maker known for turning photographs and captions into short invitation or celebration videos. Its live app and template availability require confirmation because some older product descriptions refer to an older workflow. Compare direct subscription rights with the independent access listing before using any private projects.",
   "snapied": "Snapied provides an online graphic design workspace for assembling layouts, photographs, text and visual elements. Designers can use its templates and editing controls to prepare social graphics or promotional material. Compare direct subscription rights with the independent access listing before using any private projects.",
-  "wave-video": "Wave.video brings video templates, stock media, text and audio editing into a browser-based creation workflow. The archive also describes hosting and embed options, but these may belong to separate subscription tiers. Compare direct subscription rights with the independent access listing before using any private projects.",
+  "wave-video": "Wave.video brings video templates, stock media, text and audio editing into a browser-based creation workflow. Hosting and embedding are also described as available functions, but these may belong to separate subscription tiers. Compare direct subscription rights with the independent access listing before using any private projects.",
   "brandoverflow": "BrandOverflow is a legacy SEO research and rank-monitoring product. The older listing gives limited functional detail, so current service availability and exact modules should be confirmed instead of assuming a full SEO suite. Compare direct subscription rights with the independent access listing before using any private projects.",
   "advertsuite": "AdvertSuite is associated with searching and filtering paid social advertisements and studying their destination pages. Competitive ads can suggest marketing angles but cannot prove a rival's revenue, profitability or conversions. Compare direct subscription rights with the independent access listing before using any private projects.",
   "pizap": "piZap is a browser-based editing tool known for photo collages, filters, text overlays and quick designs such as invitations or social graphics. Available export formats and premium asset libraries should be confirmed with the active account. Compare direct subscription rights with the independent access listing before using any private projects.",
-  "helloscribe-ai": "HelloScribe AI is a writing and brainstorming assistant described for producing first drafts of advertising, outreach and business messages. Its archived materials mention collaboration and research features, but current module availability requires confirmation. Compare direct subscription rights with the independent access listing before using any private projects.",
+  "helloscribe-ai": "HelloScribe AI is a writing and brainstorming assistant described for producing first drafts of advertising, outreach and business messages. Collaboration and research capabilities have also been described, but current module availability requires confirmation. Compare direct subscription rights with the independent access listing before using any private projects.",
   "tuberanker": "TubeRanker is associated with YouTube keyword research, video metadata review and competitive search analysis. Its research scores may help organize a content plan but do not guarantee higher YouTube rankings or views. Compare direct subscription rights with the independent access listing before using any private projects."
 };
 export const batchFourteenIncluded={
