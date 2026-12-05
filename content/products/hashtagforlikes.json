@@ -11,14 +11,14 @@
   "featuredAlt": "HashtagsForLikes Group Buy product illustration",
   "categories": [
     {
-      "name": "AI Technology",
-      "slug": "ai-technology",
+      "name": "Social Media tools",
+      "slug": "social-media-tools",
       "domain": "product_cat"
     },
     {
-      "name": "external",
-      "slug": "external",
-      "domain": "product_type"
+      "name": "AI Technology",
+      "slug": "ai-technology",
+      "domain": "product_cat"
     },
     {
       "name": "SEO TOOLS",
@@ -26,9 +26,9 @@
       "domain": "product_cat"
     },
     {
-      "name": "Social Media tools",
-      "slug": "social-media-tools",
-      "domain": "product_cat"
+      "name": "external",
+      "slug": "external",
+      "domain": "product_type"
     }
   ],
   "seoTitle": "HashtagsForLikes Group Buy | Hashtag Research",
