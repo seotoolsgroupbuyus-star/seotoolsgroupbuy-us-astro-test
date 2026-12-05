@@ -2,7 +2,7 @@ export const batchSeventeenWhyCards={
   "adobe-creative-cloud": [
     [
       "Asset type clarity",
-      "This listing needs to identify Adobe Stock media separately from Photoshop, Illustrator and other editing applications. Confirm the exact library tier rather than assuming one Adobe purchase includes everything."
+      "This listing needs to identify Adobe Stock media separately from Photoshop, Illustrator and other editing applications."
     ],
     [
       "License evidence",
@@ -38,13 +38,13 @@ export const batchSeventeenWhyCards={
     ],
     [
       "Credential eligibility",
-      "A completed course on a shared seat may not yield a certificate in your own name. Check this before depending on the result for employment."
+      "A completed course on a shared seat may not yield a certificate in your own name."
     ]
   ],
   "terapeak": [
     [
       "Seller Hub context",
-      "eBay Product Research is the current name associated with Terapeak research. Check what is already available in your Seller Hub account before considering another offer."
+      "eBay Product Research is the current name associated with Terapeak research."
     ],
     [
       "Sold-price evidence",
@@ -86,7 +86,7 @@ export const batchSeventeenWhyCards={
   "crunchyroll": [
     [
       "Regional catalog first",
-      "Look up the exact series, season and language in your own country before considering payment. Global marketing does not confirm every local title."
+      "Look up the exact series, season and language in your own country before considering payment."
     ],
     [
       "Device restrictions",
@@ -114,7 +114,7 @@ export const batchSeventeenWhyCards={
   "blaster-online": [
     [
       "Know the actual application",
-      "Video Marketing Blaster, Thumbnail Blaster and voice or caption products support different tasks. The suite name does not prove that all programs are included."
+      "Video Marketing Blaster, Thumbnail Blaster and voice or caption products support different tasks."
     ],
     [
       "Honest video packaging",

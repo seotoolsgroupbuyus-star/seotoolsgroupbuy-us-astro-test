@@ -2,7 +2,7 @@ export const batchSeventeenAdditionalGuides={
   "adobe-creative-cloud": [
     [
       "Photo composition and masks",
-      "For a product campaign, isolate the real product with a clean mask, maintain reflections and prepare a second crop for smaller mobile placements. Save the layered file so art direction can change without redrawing the whole scene."
+      "For a product campaign, isolate the real product with a clean mask, maintain reflections and prepare a second crop for smaller mobile placements."
     ],
     [
       "Designing a reusable identity",
@@ -162,25 +162,25 @@ export const batchSeventeenAdditionalFaq={
     ],
     [
       "Is Claude conversation history private on this listing?",
-      "Privacy depends on the exact account, login method and storage controls. A seller saying the session is separate does not prove other users cannot access messages or uploads. Verify history visibility, attachment retention and organizational permissions."
+      "Privacy depends on the exact account, login method and storage controls. A seller saying the session is separate does not prove other users cannot access messages or uploads."
     ],
     [
       "Can I rely on its code without testing?",
-      "No. Generated patches can overlook edge cases, dependencies, security concerns and deployment configuration. Read the complete diff, add meaningful tests and run the application in an appropriate environment before accepting a change."
+      "No. Generated patches can overlook edge cases, dependencies, security concerns and deployment configuration."
     ]
   ],
   "lynda": [
     [
       "How is Lynda related to LinkedIn Learning?",
-      "Lynda.com was incorporated into LinkedIn Learning, which offers professional training and online courses. The legacy name is still used in some listings, but the important question is whether the current library and exact course can be accessed through an authorized learner account."
+      "Lynda.com was incorporated into LinkedIn Learning, which offers professional training and online courses."
     ],
     [
       "Do legacy course titles guarantee access to today's catalog?",
-      "No. Course titles can be renamed, updated or retired and an archived page may describe a library that has changed. Check the specific instructor, training date, lesson level and current platform before committing to a course plan."
+      "No. Course titles can be renamed, updated or retired and an archived page may describe a library that has changed."
     ],
     [
       "Can an unrelated shared learner account issue my personal certificate?",
-      "Do not count on it without confirmation. A course certificate may need personal enrollment and identity-linked progress. A general shared training login is not a substitute for a legitimate credential under the learner's own name."
+      "Do not count on it without confirmation. A course certificate may need personal enrollment and identity-linked progress."
     ]
   ],
   "terapeak": [
@@ -190,67 +190,67 @@ export const batchSeventeenAdditionalFaq={
     ],
     [
       "Can I use a competitor's sale ratio as a forecast?",
-      "No. A competitor's historical sale ratio describes observed transactions in a previous period. Your inventory condition, seller reputation, pricing and shipping may be different and future demand can change."
+      "No. A competitor's historical sale ratio describes observed transactions in a previous period."
     ],
     [
       "What costs should I subtract from an eBay sale?",
-      "Include the acquisition price, marketplace fees, packing, delivery, returns and any business-specific costs. Compare the result with conservative sold prices from comparable items, rather than assuming a high listing price automatically creates a healthy margin."
+      "Include the acquisition price, marketplace fees, packing, delivery, returns and any business-specific costs."
     ]
   ],
   "keywords-everywhere": [
     [
       "Why are keyword metrics sometimes unavailable?",
-      "Metrics may be unavailable because the current request is outside supported platforms, regions or the paid account's credit allowance. Confirm extension settings and active subscription details before interpreting an empty field as evidence of zero search demand."
+      "Metrics may be unavailable because the current request is outside supported platforms, regions or the paid account's credit allowance."
     ],
     [
       "Does every keyword idea consume a credit?",
-      "Paid data lookups can consume credits, while some suggestion functions are available without them. Deduplicate your list and review automatic request settings before browsing at scale; otherwise repeated searches may exhaust the account's allowance."
+      "Paid data lookups can consume credits, while some suggestion functions are available without them."
     ],
     [
       "Can I use the extension on Safari?",
-      "The product is known chiefly as a supported desktop browser extension rather than a universal Safari or mobile service. Check the provider's current supported-browser list instead of installing an unofficial copy or assuming every environment works."
+      "The product is known chiefly as a supported desktop browser extension rather than a universal Safari or mobile service."
     ]
   ],
   "wordtracker": [
     [
       "Is a high search volume always the best keyword?",
-      "No. Volume does not capture all competitive conditions or business relevance. A moderately searched question that directly matches your service may be more useful than a broad term whose results serve an unrelated audience."
+      "No. Volume does not capture all competitive conditions or business relevance."
     ],
     [
       "Can I research older demand periods?",
-      "Historical demand comparison is part of keyword-research workflows, but available dates and locations depend on the current interface and plan. Use a consistent market and period when assessing seasonal changes or emerging topics."
+      "Historical demand comparison is part of keyword-research workflows, but available dates and locations depend on the current interface and plan."
     ],
     [
       "Does it replace Search Console?",
-      "No. Wordtracker helps discover and evaluate potential keywords, whereas Search Console records the queries for which your own verified site is seen or clicked. Combining these signals is more useful than replacing one with the other."
+      "No. Wordtracker helps discover and evaluate potential keywords, whereas Search Console records the queries for which your own verified site is seen or clicked."
     ]
   ],
   "crunchyroll": [
     [
       "Are simulcast dates the same for every country?",
-      "No. Series, seasons, dubs and subtitles can vary by country due to licensing arrangements. Check the exact show inside the catalog available at your location rather than assuming a title seen in another region will stream."
+      "No. Series, seasons, dubs and subtitles can vary by country due to licensing arrangements."
     ],
     [
       "Do all Premium subscriptions allow the same number of screens?",
-      "No. Each official Premium plan can have different playback, simultaneous stream and offline-download conditions. A separate desktop reseller arrangement may be limited to PC browsers and provide none of the mobile app benefits."
+      "No. Each official Premium plan can have different playback, simultaneous stream and offline-download conditions."
     ],
     [
       "Can I use one account without checking platform terms?",
-      "Playback rights and account sharing are governed by the provider's current terms. A third-party reseller description does not independently grant a family plan or permit unrelated members to use the same credentials."
+      "Playback rights and account sharing are governed by the provider's current terms."
     ]
   ],
   "audio-block": [
     [
       "Does royalty-free mean unrestricted resale?",
-      "No. Royalty-free media can still restrict redistribution, resale and other commercial uses. Check the exact current catalog and license before placing a track in a monetized production or delivering downloadable original files."
+      "No. Royalty-free media can still restrict redistribution, resale and other commercial uses."
     ],
     [
       "Will an old AudioBlocks login work with today's Storyblocks catalog?",
-      "A legacy AudioBlocks name does not guarantee a working standalone login to the current Storyblocks media library. Verify the active subscription, supported audio categories and download or licensing entitlements."
+      "A legacy AudioBlocks name does not guarantee a working standalone login to the current Storyblocks media library."
     ],
     [
       "Should I keep a license record for a client video?",
-      "Yes. Keep a record of the track name, file identifier, license terms and intended distribution channel. These details make it easier to assess future revisions, client handoffs or reuse in a different campaign."
+      "Yes. Keep a record of the track name, file identifier, license terms and intended distribution channel."
     ]
   ],
   "blaster-online": [
@@ -260,25 +260,25 @@ export const batchSeventeenAdditionalFaq={
     ],
     [
       "Can misleading imagery improve channel quality?",
-      "Click curiosity should arise from the actual subject, not an unrelated celebrity face or misleading promise. Clear visual hierarchy and accurate text help set expectations, while long-term performance still depends on the finished video."
+      "Click curiosity should arise from the actual subject, not an unrelated celebrity face or misleading promise."
     ],
     [
       "What should I check before a commercial thumbnail project?",
-      "Check which actual app supplies the asset, who owns the template or embedded graphic and whether commercial exports are permitted. Licensing and support may differ across legacy products in the suite."
+      "Check which actual app supplies the asset, who owns the template or embedded graphic and whether commercial exports are permitted."
     ]
   ],
   "smhack": [
     [
       "Are all social network integrations permanent?",
-      "No. Integrations depend on the service's current API agreements and valid account authorization. A legacy screenshot or product page cannot establish that all historical networks remain connected and fully functional."
+      "No. Integrations depend on the service's current API agreements and valid account authorization."
     ],
     [
       "Does public competitor reporting reveal actual revenue?",
-      "No. Public competitor content can suggest topics and formats but cannot reveal private sales, advertising ROI or actual audience reach. Use your own platform analytics to measure whether a borrowed idea has value."
+      "No. Public competitor content can suggest topics and formats but cannot reveal private sales, advertising ROI or actual audience reach."
     ],
     [
       "Can I connect client accounts to a shared tool without approval?",
-      "Only with explicit authorization, appropriate role separation and current security controls. Before connecting customer profiles, confirm how access tokens are stored and whether one client's data can be viewed by another account."
+      "Only with explicit authorization, appropriate role separation and current security controls."
     ]
   ]
 };

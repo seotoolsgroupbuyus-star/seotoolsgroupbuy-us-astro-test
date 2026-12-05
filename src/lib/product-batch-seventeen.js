@@ -3,7 +3,7 @@ export const batchSeventeenProfiles={
     "name": "Adobe Stock",
     "tagline": "Compare licensed photos, vectors, templates and footage before purchasing access.",
     "usage": "stock imagery and asset licensing",
-    "description": "This existing listing is titled Adobe Stock, a licensed media library for photographs, illustrations, vectors and other design assets. It should not be presented as a confirmed subscription to Photoshop, Illustrator, Premiere Pro or the complete Creative Cloud suite.",
+    "description": "This existing listing is titled Adobe Stock, a licensed media library for photographs, illustrations, vectors and other design assets.",
     "features": [
       [
         "Stock photographs",
@@ -11,11 +11,11 @@ export const batchSeventeenProfiles={
       ],
       [
         "Vectors and illustrations",
-        "Illustrations and vectors can support interface icons, editorial graphics and scalable brand material. Confirm whether the file may be modified and included in a finished client design."
+        "Illustrations and vectors can support interface icons, editorial graphics and scalable brand material."
       ],
       [
         "Templates and video assets",
-        "The library may contain media templates or footage suitable for a campaign. Check the actual subscription tier and download format before planning a project around an asset."
+        "The library may contain media templates or footage suitable for a campaign."
       ],
       [
         "License and download rights",
@@ -31,19 +31,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Long-document review",
-        "Review lengthy proposals or briefs by asking for exact obligations, exceptions and unanswered questions. Verify important findings against the original document rather than accepting a compressed summary."
+        "Review lengthy proposals or briefs by asking for exact obligations, exceptions and unanswered questions."
       ],
       [
         "Content restructuring",
-        "Develop an outline from approved customer information, compare alternative structures and remove repetition. Do not invent statistics, customer testimonials or search-performance claims to complete the draft."
+        "Develop an outline from approved customer information, compare alternative structures and remove repetition."
       ],
       [
         "Coding assistance",
-        "Use a small code example to explore potential errors, propose tests and explain a failing condition. Inspect the generated patch before applying changes to a live application."
+        "Use a small code example to explore potential errors, propose tests and explain a failing condition."
       ],
       [
         "Iterative editing",
-        "Refine a draft over several targeted passes for clarity, audience fit and factual accuracy. Maintain a separate approved version so generated edits cannot silently alter important commitments."
+        "Refine a draft over several targeted passes for clarity, audience fit and factual accuracy."
       ]
     ]
   },
@@ -55,15 +55,15 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Software tutorials",
-        "Follow software lessons that match the installed application version and practice with an independent file. Record the steps required to complete the task without replaying the whole video."
+        "Follow software lessons that match the installed application version and practice with an independent file."
       ],
       [
         "Business courses",
-        "Explore communication, management and productivity topics, then connect each lesson to a workplace exercise. Passive video completion is not equivalent to demonstrating the skill."
+        "Explore communication, management and productivity topics, then connect each lesson to a workplace exercise."
       ],
       [
         "Learning paths",
-        "Choose prerequisite topics in a coherent order, completing an applied exercise before moving to advanced material. Verify whether saved progress belongs to your own learner profile."
+        "Choose prerequisite topics in a coherent order, completing an applied exercise before moving to advanced material."
       ],
       [
         "Progress and certificates",
@@ -79,19 +79,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Sold price comparisons",
-        "Compare completed eBay sales for the exact model, condition and marketplace. Use a realistic sold-price range rather than adopting a high asking price from an unsold listing."
+        "Compare completed eBay sales for the exact model, condition and marketplace."
       ],
       [
         "Listing activity",
-        "Review how many competing products are listed and how often genuinely comparable items sold during a defined period. Consider seasonal variation and the size of the data sample."
+        "Review how many competing products are listed and how often genuinely comparable items sold during a defined period."
       ],
       [
         "Shipping and total cost",
-        "Calculate estimated profit only after factoring purchase cost, marketplace charges, shipping, packing and potential returns. A high historical sales rate does not guarantee a healthy margin."
+        "Calculate estimated profit only after factoring purchase cost, marketplace charges, shipping, packing and potential returns."
       ],
       [
         "Category and timing clues",
-        "Research the appropriate eBay marketplace and date window, then inspect category, format and variation differences. Seller Hub access should be checked before buying a duplicate research entitlement."
+        "Research the appropriate eBay marketplace and date window, then inspect category, format and variation differences."
       ]
     ]
   },
@@ -107,15 +107,15 @@ export const batchSeventeenProfiles={
       ],
       [
         "Search volume and CPC",
-        "Paid estimates such as search volume and CPC need the correct country and supported platform. Review credit consumption and remember that estimated metrics cannot predict traffic precisely."
+        "Paid estimates such as search volume and CPC need the correct country and supported platform."
       ],
       [
         "Bulk keyword analysis",
-        "Prepare a deduplicated list of relevant phrases before running paid bulk checks. Save the market, search platform and lookup date alongside the results to make later comparisons meaningful."
+        "Prepare a deduplicated list of relevant phrases before running paid bulk checks."
       ],
       [
         "Cross-platform context",
-        "Compare search patterns separately for web search, YouTube and ecommerce platforms. Similar phrase wording can represent different audience intentions and requires different content or video formats."
+        "Compare search patterns separately for web search, YouTube and ecommerce platforms."
       ]
     ]
   },
@@ -127,19 +127,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Keyword discovery",
-        "Begin with a customer problem and review relevant related search phrases. Group genuine subquestions into useful page topics rather than making near-duplicate articles for slight wording differences."
+        "Begin with a customer problem and review relevant related search phrases."
       ],
       [
         "Country and time filters",
-        "Compare keyword demand for the audience's country and a suitable time period. Seasonal or local wording can change the interpretation of an apparently popular global keyword."
+        "Compare keyword demand for the audience's country and a suitable time period."
       ],
       [
         "Saved lists and exports",
-        "Organize shortlisted phrases by topic and project, then check whether the current plan supports exports and saved lists. Keep separate clients' research workspaces appropriately isolated."
+        "Organize shortlisted phrases by topic and project, then check whether the current plan supports exports and saved lists."
       ],
       [
         "Ranking research",
-        "Review the search results and any supported rank observations before choosing a topic. Validate the final page's performance with actual search impressions and clicks after publishing."
+        "Review the search results and any supported rank observations before choosing a topic."
       ]
     ]
   },
@@ -151,15 +151,15 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Anime catalog",
-        "Search for the exact series, season and language version in the viewer's country. Licensing arrangements can prevent a promoted title from being available in every location."
+        "Search for the exact series, season and language version in the viewer's country."
       ],
       [
         "Simulcasts",
-        "Follow current release calendars for ongoing episodes and check whether subtitled and dubbed versions arrive at different times. A simulcast headline is not a worldwide schedule guarantee."
+        "Follow current release calendars for ongoing episodes and check whether subtitled and dubbed versions arrive at different times."
       ],
       [
         "Ad-free Premium viewing",
-        "Compare the exact paid tier's supported devices, ads and offline-download conditions. A third-party browser-only seat may not provide the same functionality as a personal Premium subscription."
+        "Compare the exact paid tier's supported devices, ads and offline-download conditions."
       ],
       [
         "Device and stream rules",
@@ -175,19 +175,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Music discovery",
-        "Search for music with the pace and instrumentation that support a scene, then mix it below spoken narration. Check both the actual audio preview and its commercial licensing."
+        "Search for music with the pace and instrumentation that support a scene, then mix it below spoken narration."
       ],
       [
         "Sound effects",
-        "Choose ambient recordings and short action effects that reinforce real scene changes. Avoid overloading edits with repetitive impacts that distract from dialogue or the visual story."
+        "Choose ambient recordings and short action effects that reinforce real scene changes."
       ],
       [
         "Audio loops",
-        "Review the start and end of rhythmic loops for seamless repeating sections. Use controlled crossfades to prevent sudden volume jumps in music beds and atmospheric backgrounds."
+        "Review the start and end of rhythmic loops for seamless repeating sections."
       ],
       [
         "License checks",
-        "Archive the asset name, license and permitted distribution context with each delivered project. A download alone is not evidence of rights to resell the original audio file."
+        "Archive the asset name, license and permitted distribution context with each delivered project."
       ]
     ]
   },
@@ -195,23 +195,23 @@ export const batchSeventeenProfiles={
     "name": "Blaster Suite Online",
     "tagline": "Explore the individual video marketing, thumbnail and voiceover applications behind the Blaster name.",
     "usage": "YouTube video research and creative packaging",
-    "description": "Blaster Suite refers to a historical family of video marketing tools rather than a thumbnail editor alone. Video Marketing Blaster, Thumbnail Blaster and other related products serve different stages of planning and producing videos. Confirm which applications are still supported and accessible before ordering.",
+    "description": "Blaster Suite refers to a historical family of video marketing tools rather than a thumbnail editor alone.",
     "features": [
       [
         "Video Marketing Blaster",
-        "Identify relevant YouTube search topics and review actual competing results before choosing a title or description. Do not rely on repeated tags or historical optimization claims."
+        "Identify relevant YouTube search topics and review actual competing results before choosing a title or description."
       ],
       [
         "Thumbnail Blaster",
-        "Build video covers with recognizable subjects, strong visual hierarchy and concise truthful text. Check whether the composition remains understandable when shown in a small mobile preview."
+        "Build video covers with recognizable subjects, strong visual hierarchy and concise truthful text."
       ],
       [
         "Voiceover and caption tools",
-        "The historical suite mentions separate voiceover or caption products, but they may require different licenses. Verify application names and actual export access rather than assuming an all-in-one bundle."
+        "The historical suite mentions separate voiceover or caption products, but they may require different licenses."
       ],
       [
         "Legacy activation and export checks",
-        "Test a working login, specific software module and final file export. Older Blaster products may not be sold or supported in the same form described by historic marketing material."
+        "Test a working login, specific software module and final file export."
       ]
     ]
   },
@@ -223,7 +223,7 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Publishing calendar",
-        "Coordinate drafts, publishing dates and channel assignments in a single editorial calendar. Verify current API connections and the authority needed to schedule for each social account."
+        "Coordinate drafts, publishing dates and channel assignments in a single editorial calendar."
       ],
       [
         "Engagement review",
@@ -253,7 +253,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Marketing teams",
-        "Brand and marketing teams need assets that match the actual product, customer and campaign channel. Compare image releases, usage limitations and existing brand guidelines before choosing a stock photo merely because it looks polished."
+        "Brand and marketing teams need assets that match the actual product, customer and campaign channel."
       ],
       [
         "Students and freelancers",
@@ -263,7 +263,7 @@ export const batchSeventeenEditorial={
     "workflow": [
       [
         "Define deliverables",
-        "List the visual deliverables and required file formats before choosing any asset. A photograph for a homepage hero needs different composition, release documentation and pixel dimensions from a scalable icon or a printed brochure."
+        "List the visual deliverables and required file formats before choosing any asset."
       ],
       [
         "Match the application",
@@ -275,17 +275,17 @@ export const batchSeventeenEditorial={
       ],
       [
         "Export responsibly",
-        "Save the chosen asset identifiers and licensed-use terms with the design project. Check final dimensions, crop, releases and distribution channels before sending a deliverable to a client or publishing an advertisement."
+        "Save the chosen asset identifiers and licensed-use terms with the design project."
       ]
     ],
     "insights": [
       [
         "Creative Cloud versus Adobe Stock",
-        "Adobe Stock offers licensed creative assets, while Creative Cloud applications are separately licensed software. A listing with a broad Adobe title must explain which library or app entitlement actually comes with the purchase."
+        "Adobe Stock offers licensed creative assets, while Creative Cloud applications are separately licensed software."
       ],
       [
         "Shared-account licensing",
-        "Do not assume an individual Adobe seat can be transferred to unrelated users. Confirm the account owner, permitted projects, storage separation and rights for any stock assets supplied to clients."
+        "Do not assume an individual Adobe seat can be transferred to unrelated users."
       ]
     ],
     "faq": [
@@ -299,7 +299,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Can several unrelated users share one Adobe account?",
-        "Do not assume a shared account has personal cloud storage or isolated libraries. Ask how uploaded designs, saved files, downloads and license records are managed and avoid placing confidential client material into an unverified workspace."
+        "Do not assume a shared account has personal cloud storage or isolated libraries."
       ]
     ]
   },
@@ -315,11 +315,11 @@ export const batchSeventeenEditorial={
       ],
       [
         "Researchers",
-        "Researchers can turn authorized notes into a structured comparison table with questions left unresolved. Any extracted statistic or citation should be checked against the original document, particularly when a summary combines several sources."
+        "Researchers can turn authorized notes into a structured comparison table with questions left unresolved."
       ],
       [
         "Small-business teams",
-        "Small business teams often need clearer support instructions, campaign outlines and internal documentation. They should specify an intended audience and actual process before drafting and keep confidential client or financial data outside an unverified shared conversation."
+        "Small business teams often need clearer support instructions, campaign outlines and internal documentation."
       ]
     ],
     "workflow": [
@@ -333,17 +333,17 @@ export const batchSeventeenEditorial={
       ],
       [
         "Request a structured result",
-        "Ask for a structured artifact such as a decision table, outlined argument or test plan. Request unresolved assumptions explicitly, then compare the answer against the supplied document or actual code behavior."
+        "Ask for a structured artifact such as a decision table, outlined argument or test plan."
       ],
       [
         "Validate and refine",
-        "Check key claims, run suggested tests and read the final text as the intended user. Revise any unsupported assertion or misplaced confidence before sending work to a client or deploying a software change."
+        "Check key claims, run suggested tests and read the final text as the intended user."
       ]
     ],
     "insights": [
       [
         "Context-sensitive summaries",
-        "Long-context analysis and saved projects can depend on the specific active subscription and its usage limits. A reseller's general Claude description cannot promise every available model, private project space or unlimited requests."
+        "Long-context analysis and saved projects can depend on the specific active subscription and its usage limits."
       ],
       [
         "Projects, models and limits",
@@ -369,7 +369,7 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "Developers",
-        "Software learners benefit from courses that match the exact application version they use. After following a demonstration, they should repeat the task with a fresh practice file and check whether they can explain the important decisions."
+        "Software learners benefit from courses that match the exact application version they use."
       ],
       [
         "Designers",
@@ -387,15 +387,15 @@ export const batchSeventeenEditorial={
     "workflow": [
       [
         "Choose one outcome",
-        "Choose a skill that results in a concrete task, such as editing a video sequence or debugging a simple application. This creates a standard against which course progress can be tested."
+        "Choose a skill that results in a concrete task, such as editing a video sequence or debugging a simple application."
       ],
       [
         "Inspect the syllabus",
-        "Read the syllabus for prerequisites, practice files and the software version used by the instructor. A popular course may teach an older interface that requires adaptation on a current machine."
+        "Read the syllabus for prerequisites, practice files and the software version used by the instructor."
       ],
       [
         "Practice independently",
-        "Complete the demonstrated exercise with your own project files before advancing. Make notes of the decisions, keyboard actions and common mistakes instead of recording only how many minutes you watched."
+        "Complete the demonstrated exercise with your own project files before advancing."
       ],
       [
         "Record progress safely",
@@ -409,7 +409,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Learning records and credentials",
-        "Learner history, assessments and certificates may be assigned to a named profile. If you need a credential for employment, confirm the individual enrollment route before relying on any shared login."
+        "Learner history, assessments and certificates may be assigned to a named profile."
       ]
     ],
     "faq": [
@@ -419,11 +419,11 @@ export const batchSeventeenEditorial={
       ],
       [
         "Are certificates included?",
-        "That depends on whether the learner is properly enrolled under a plan that supports named completion records. A shared training account may not provide an independently verifiable certificate in your name."
+        "That depends on whether the learner is properly enrolled under a plan that supports named completion records."
       ],
       [
         "Can I download lessons offline?",
-        "Offline viewing, if offered, depends on the current platform's supported apps, course permissions and subscription. Do not assume that a browser-based shared seat allows lesson downloads, permanent local files or viewing on every device."
+        "Offline viewing, if offered, depends on the current platform's supported apps, course permissions and subscription."
       ]
     ]
   },
@@ -431,7 +431,7 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "eBay resellers",
-        "eBay resellers can review completed transactions for the exact model and condition they plan to stock. They should compare the sample against their acquisition costs and avoid treating high historical sales as a promise about future demand."
+        "eBay resellers can review completed transactions for the exact model and condition they plan to stock."
       ],
       [
         "Second-hand sellers",
@@ -439,11 +439,11 @@ export const batchSeventeenEditorial={
       ],
       [
         "Marketplace analysts",
-        "Marketplace researchers can study listing competition, price distributions and seasonal differences. The task is to understand observed market behavior, not to infer a competitor's private profit or exact inventory costs."
+        "Marketplace researchers can study listing competition, price distributions and seasonal differences."
       ],
       [
         "Small ecommerce stores",
-        "Small ecommerce operators may use completed marketplace sales as one input when choosing inventory. They still need eligibility checks, supplier documentation, realistic delivery estimates and a conservative margin model."
+        "Small ecommerce operators may use completed marketplace sales as one input when choosing inventory."
       ]
     ],
     "workflow": [
@@ -457,7 +457,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Estimate true margin",
-        "Estimate net contribution after purchase cost, fees, packaging, delivery and a realistic allowance for returns. Check the lower end of the sold-price range before committing to inventory."
+        "Estimate net contribution after purchase cost, fees, packaging, delivery and a realistic allowance for returns."
       ],
       [
         "Test a listing",
@@ -467,17 +467,17 @@ export const batchSeventeenEditorial={
     "insights": [
       [
         "Researching a glue-gun category",
-        "The glue-gun research example illustrates why model specifications, condition and shipping need to be comparable. An average across unrelated variants can mislead a seller about a realistic completed-sale price."
+        "The glue-gun research example illustrates why model specifications, condition and shipping need to be comparable."
       ],
       [
         "Interpreting sell-through",
-        "A historical sell-through statistic is an observed pattern, not a promise. Compare it with current competition and conservative fees and check the Product Research features already accessible in Seller Hub."
+        "A historical sell-through statistic is an observed pattern, not a promise."
       ]
     ],
     "faq": [
       [
         "Is Terapeak separate from eBay selling tools?",
-        "Terapeak Product Research has been integrated into eBay Seller Hub as Product Research. Before paying a seller for a separate listing, inspect the research access already available through your own seller account and establish what additional service would actually be supplied."
+        "Terapeak Product Research has been integrated into eBay Seller Hub as Product Research."
       ],
       [
         "Does high sell-through guarantee profit?",
@@ -497,25 +497,25 @@ export const batchSeventeenEditorial={
       ],
       [
         "Content planners",
-        "Blog editors can distinguish tutorial requests, reviews and transactional comparisons before planning a page structure. Search volume alone cannot decide whether the reader wants a definition, a tool walkthrough or a product recommendation."
+        "Blog editors can distinguish tutorial requests, reviews and transactional comparisons before planning a page structure."
       ],
       [
         "YouTube creators",
-        "Video creators may use YouTube-specific suggestions to name the audience problem and compare video formats. They should examine current videos and viewer expectations instead of copying phrases designed for regular web search."
+        "Video creators may use YouTube-specific suggestions to name the audience problem and compare video formats."
       ],
       [
         "Marketplace sellers",
-        "Ecommerce researchers may test product-related queries on supported platforms, but marketplace demand is not identical to informational web traffic. Record the platform, product variation and timing before interpreting keyword metrics."
+        "Ecommerce researchers may test product-related queries on supported platforms, but marketplace demand is not identical to informational web traffic."
       ]
     ],
     "workflow": [
       [
         "Install supported extension",
-        "Check that the extension is installed from its legitimate browser listing and that its permissions fit the intended workflow. Set the relevant marketplace or country before using paid keyword metrics."
+        "Check that the extension is installed from its legitimate browser listing and that its permissions fit the intended workflow."
       ],
       [
         "Choose a market",
-        "Enter a seed phrase from a real product or reader question. Compare related phrases on the correct platform instead of mixing search, shopping and video queries into one undifferentiated list."
+        "Enter a seed phrase from a real product or reader question."
       ],
       [
         "Collect keyword ideas",
@@ -529,11 +529,11 @@ export const batchSeventeenEditorial={
     "insights": [
       [
         "Free suggestions versus paid metrics",
-        "The extension offers free discovery functions and paid metrics that can depend on keyword credits. Review the active credit balance and lookup settings before assuming all volume and CPC figures are continuously available."
+        "The extension offers free discovery functions and paid metrics that can depend on keyword credits."
       ],
       [
         "One keyword, one credit",
-        "A reported search volume or CPC is specific to the platform and selected market. Keep country, date and search-intent context when turning browser suggestions into a content plan."
+        "A reported search volume or CPC is specific to the platform and selected market."
       ]
     ],
     "faq": [
@@ -547,7 +547,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Does a group listing include my own credit balance?",
-        "The documented mainstream desktop integrations are browser extensions rather than a universally supported mobile app. Verify the currently supported browser and installation method from the actual provider before enabling a third-party package or sharing account credentials."
+        "The documented mainstream desktop integrations are browser extensions rather than a universally supported mobile app."
       ]
     ]
   },
@@ -559,21 +559,21 @@ export const batchSeventeenEditorial={
       ],
       [
         "Blog editors",
-        "Blog editors can build a clear article outline from a main question and supporting subtopics. They should not convert every keyword variation into a separate repetitive heading simply to imitate a research export."
+        "Blog editors can build a clear article outline from a main question and supporting subtopics."
       ],
       [
         "Local businesses",
-        "Local businesses should consider the language and geography of their customers. A global estimate may hide local variations in wording, season and demand, so country settings and actual inquiries matter."
+        "Local businesses should consider the language and geography of their customers."
       ],
       [
         "Agency researchers",
-        "Agency researchers need organized lists for different clients, products and campaign stages. Export permissions and list ownership should be confirmed before a project depends on data saved inside a shared seat."
+        "Agency researchers need organized lists for different clients, products and campaign stages."
       ]
     ],
     "workflow": [
       [
         "Enter a seed topic",
-        "Begin with a concrete customer problem instead of a broad one-word category. Record the page or business outcome the keyword research should ultimately support."
+        "Begin with a concrete customer problem instead of a broad one-word category."
       ],
       [
         "Set the market",
@@ -581,7 +581,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Evaluate opportunities",
-        "Review competition and the types of pages visible in search results. Group terms that belong in one useful article and distinguish those that need separate product or comparison pages."
+        "Review competition and the types of pages visible in search results."
       ],
       [
         "Build a page map",
@@ -595,7 +595,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Saved research and Search Console",
-        "Some research tools support saved lists and integrations with site-performance data, but permissions depend on the active subscription. Verify account access before importing confidential client projects."
+        "Some research tools support saved lists and integrations with site-performance data, but permissions depend on the active subscription."
       ]
     ],
     "faq": [
@@ -605,7 +605,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Can I export keyword lists?",
-        "Historical comparisons and geographic filters may be available, but their coverage and retention depend on the current product and plan. Select the appropriate market and research window before interpreting apparent seasonal increases or declines."
+        "Historical comparisons and geographic filters may be available, but their coverage and retention depend on the current product and plan."
       ],
       [
         "Does Wordtracker write complete articles?",
@@ -621,33 +621,33 @@ export const batchSeventeenEditorial={
       ],
       [
         "Simulcast followers",
-        "Simulcast followers need the actual episode schedule and subtitle or dub release status. Checking the current series page is more reliable than assuming each episode arrives at the same time worldwide."
+        "Simulcast followers need the actual episode schedule and subtitle or dub release status."
       ],
       [
         "Traveling subscribers",
-        "Traveling subscribers should review regional playback, downloaded-episode support and device requirements before departure. Offline watching may require a particular official tier and supported mobile application."
+        "Traveling subscribers should review regional playback, downloaded-episode support and device requirements before departure."
       ],
       [
         "Household viewers",
-        "Households comparing streaming plans should distinguish simultaneous screens from the provider's actual account rules. An unofficial shared login may not provide personal profiles, full device support or approved household sharing."
+        "Households comparing streaming plans should distinguish simultaneous screens from the provider's actual account rules."
       ]
     ],
     "workflow": [
       [
         "Check your country catalog",
-        "Search the catalog for the specific anime, season and language you want to watch in your location. A series shown in another country's promotional page may be unavailable locally."
+        "Search the catalog for the specific anime, season and language you want to watch in your location."
       ],
       [
         "Review device support",
-        "Check playback compatibility with the intended device, whether that is a PC browser, phone application or television. Desktop-only arrangements may not support the other devices."
+        "Check playback compatibility with the intended device, whether that is a PC browser, phone application or television."
       ],
       [
         "Compare plan features",
-        "Compare the official Premium tiers for advertisements, simultaneous streams and downloads. Verify the current account-sharing terms separately from the advertised number of screens."
+        "Compare the official Premium tiers for advertisements, simultaneous streams and downloads."
       ],
       [
         "Verify account legitimacy",
-        "Before payment, confirm the region, exact access method and what happens if the session is interrupted. Do not assume that a third-party shared seat provides your own named Crunchyroll membership."
+        "Before payment, confirm the region, exact access method and what happens if the session is interrupted."
       ]
     ],
     "insights": [
@@ -657,21 +657,21 @@ export const batchSeventeenEditorial={
       ],
       [
         "Simultaneous streams versus account sharing",
-        "The ability to play several streams does not automatically permit unrelated users to share an account. Compare official tier conditions with the limitations of any independently supplied session."
+        "The ability to play several streams does not automatically permit unrelated users to share an account."
       ]
     ],
     "faq": [
       [
         "Is every anime series available worldwide?",
-        "No. Streaming rights are often negotiated by region and sometimes by season or language version. Search the actual title in the catalog for your country and confirm that the episodes and audio options you want are present."
+        "No. Streaming rights are often negotiated by region and sometimes by season or language version."
       ],
       [
         "Are offline downloads available?",
-        "No. Premium plans can differ in the number of screens, offline downloads and other viewing capabilities. A third-party desktop-only arrangement may be more limited than the official tier being referenced."
+        "No. Premium plans can differ in the number of screens, offline downloads and other viewing capabilities."
       ],
       [
         "Does a reseller listing grant an authorized family seat?",
-        "Account sharing must comply with the streaming provider's current terms and the selected plan. A promise of multiple simultaneous streams does not automatically establish that unrelated customers may share credentials or receive their own individual membership."
+        "Account sharing must comply with the streaming provider's current terms and the selected plan."
       ]
     ]
   },
@@ -683,25 +683,25 @@ export const batchSeventeenEditorial={
       ],
       [
         "Podcasters",
-        "Podcasters balancing narration and background sound can use consistent ambience to connect scenes. They need to avoid masking dialogue and should verify whether music can be used across future episodes or redistributed in an audio feed."
+        "Podcasters balancing narration and background sound can use consistent ambience to connect scenes."
       ],
       [
         "Motion designers",
-        "Motion designers can choose short stingers for logo reveals and interface transitions. The timing, mix and reuse rights matter more than a track's popularity in the search catalog."
+        "Motion designers can choose short stingers for logo reveals and interface transitions."
       ],
       [
         "Client producers",
-        "Agencies delivering campaigns should archive the track name, download date and license with the final project. A production sent to multiple clients or advertising platforms may require further rights checks."
+        "Agencies delivering campaigns should archive the track name, download date and license with the final project."
       ]
     ],
     "workflow": [
       [
         "Map the sound requirements",
-        "Listen to the narration and mark where a music bed, environmental sound or short transition cue would actually improve the edit. Avoid choosing effects simply to fill silence."
+        "Listen to the narration and mark where a music bed, environmental sound or short transition cue would actually improve the edit."
       ],
       [
         "Search by purpose",
-        "Search by mood, duration and instrumentation for music or by specific action for effects. Check the sound's length and whether clean loop points are available."
+        "Search by mood, duration and instrumentation for music or by specific action for effects."
       ],
       [
         "Check licensing",
@@ -715,7 +715,7 @@ export const batchSeventeenEditorial={
     "insights": [
       [
         "AudioBlocks and Storyblocks",
-        "AudioBlocks is an older stock-audio name associated with Storyblocks, so the historical label does not establish a new standalone license. Confirm the actual media catalog before relying on the offer."
+        "AudioBlocks is an older stock-audio name associated with Storyblocks, so the historical label does not establish a new standalone license."
       ],
       [
         "Royalty-free is not rights-free",
@@ -733,7 +733,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Can I monetize a video using downloaded music?",
-        "Potentially, if the actual subscription and track license cover the intended commercial use. Keep the track ID and applicable terms and check restrictions for monetized platforms, client advertising or music embedded in downloadable products."
+        "Potentially, if the actual subscription and track license cover the intended commercial use."
       ]
     ]
   },
@@ -745,7 +745,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Video editors",
-        "Video editors creating channel packaging may benefit from readable covers and correctly titled exports. A thumbnail tool cannot replace the editing timeline or provide every other product in the Blaster family."
+        "Video editors creating channel packaging may benefit from readable covers and correctly titled exports."
       ],
       [
         "Channel managers",
@@ -753,25 +753,25 @@ export const batchSeventeenEditorial={
       ],
       [
         "Education channels",
-        "Educators publishing lessons should choose truthful visual examples, accessible captions and informative descriptions. If a voiceover or caption module is advertised, check that it is part of the actual account rather than a separate legacy purchase."
+        "Educators publishing lessons should choose truthful visual examples, accessible captions and informative descriptions."
       ]
     ],
     "workflow": [
       [
         "Identify the video promise",
-        "Write down the actual viewer question and the single idea your video will answer. The search keyword and thumbnail promise should match the finished footage or instruction."
+        "Write down the actual viewer question and the single idea your video will answer."
       ],
       [
         "Select a composition",
-        "Check whether the working application is Video Marketing Blaster, Thumbnail Blaster or another component. Research, design, captioning and voiceover features are not interchangeable entitlements."
+        "Check whether the working application is Video Marketing Blaster, Thumbnail Blaster or another component."
       ],
       [
         "Build two variants",
-        "Create a readable title and test thumbnail composition at small preview size. Review video description and chapter information without relying on repeated keywords or excessive tags."
+        "Create a readable title and test thumbnail composition at small preview size."
       ],
       [
         "Export and review",
-        "Publish a truthful version, then inspect impressions, click-through rate and retention. Compare alternative packaging only after collecting meaningful data and verify that any legacy export workflow still functions."
+        "Publish a truthful version, then inspect impressions, click-through rate and retention."
       ]
     ],
     "insights": [
@@ -787,7 +787,7 @@ export const batchSeventeenEditorial={
     "faq": [
       [
         "Does Blaster Suite include every application?",
-        "The Blaster Suite name has covered several products with different purposes, including Video Marketing Blaster, Thumbnail Blaster and tools associated with caption or voice work. The existing listing cannot establish that every component is active or included."
+        "The Blaster Suite name has covered several products with different purposes, including Video Marketing Blaster, Thumbnail Blaster and tools associated with caption or voice work."
       ],
       [
         "Can it automatically rank a YouTube video?",
@@ -803,7 +803,7 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "Social media managers",
-        "Social media managers coordinating many posts need a calendar, ownership and timely approval rather than another disconnected scheduling tool. Confirm supported channels and the posting permissions of any connected account."
+        "Social media managers coordinating many posts need a calendar, ownership and timely approval rather than another disconnected scheduling tool."
       ],
       [
         "Agency coordinators",
@@ -815,7 +815,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Community teams",
-        "Community teams reviewing comments need to distinguish urgent support requests, ordinary discussion and spam. Historical SMHack tools covered engagement and monitoring, but current network permissions should be tested first."
+        "Community teams reviewing comments need to distinguish urgent support requests, ordinary discussion and spam."
       ]
     ],
     "workflow": [
@@ -825,21 +825,21 @@ export const batchSeventeenEditorial={
       ],
       [
         "Build a weekly calendar",
-        "Build a weekly publishing calendar with draft ownership, asset links and approval deadlines. Specify who can edit, schedule or release each post to avoid accidental publication."
+        "Build a weekly publishing calendar with draft ownership, asset links and approval deadlines."
       ],
       [
         "Set approval responsibilities",
-        "Use participation or monitoring views to follow real audience questions and route complicated requests to the responsible person. Do not assume all older network features still expose the same metrics."
+        "Use participation or monitoring views to follow real audience questions and route complicated requests to the responsible person."
       ],
       [
         "Measure useful outcomes",
-        "Review campaigns by content format, relevant engagements and actual business inquiries. Compare public competitor activity cautiously and document integration outages or reporting limits."
+        "Review campaigns by content format, relevant engagements and actual business inquiries."
       ]
     ],
     "insights": [
       [
         "API availability changes",
-        "A network integration supported in an older SMHack version may not still publish or report data today. Confirm live platform permissions before connecting a business account or promising scheduled delivery."
+        "A network integration supported in an older SMHack version may not still publish or report data today."
       ],
       [
         "Competitor metrics have limits",
@@ -849,7 +849,7 @@ export const batchSeventeenEditorial={
     "faq": [
       [
         "Can SMHack publish to every social network?",
-        "Not necessarily. Social networks change their APIs, authentication requirements and available reporting fields. Even if an older dashboard mentions Facebook, Instagram or Twitter integrations, confirm each current publishing connection and whether the active seat has appropriate permissions."
+        "Not necessarily. Social networks change their APIs, authentication requirements and available reporting fields."
       ],
       [
         "Does it reveal competitor ad performance?",
@@ -857,70 +857,70 @@ export const batchSeventeenEditorial={
       ],
       [
         "Can several clients share one connected login safely?",
-        "Only with clear permission from the client and verified account separation. Review what an administrator can see, how connected credentials are protected and whether the current platform still supports the required network integrations."
+        "Only with clear permission from the client and verified account separation."
       ]
     ]
   }
 };
 export const batchSeventeenIncluded={
   "adobe-creative-cloud": [
-    "Check the original stock photo at full resolution and note any model or property-release requirements before using it in a campaign. A preview's visual fit does not establish its license.",
-    "For a vector graphic, preserve the editable file and verify allowed transformations. If a client receives a logo-like asset, confirm that the chosen stock license supports its proposed usage.",
-    "Choose templates or footage only after confirming compatibility and whether the active Adobe Stock tier actually permits downloading the needed format. The editing application may be licensed separately.",
-    "Keep a project record of the asset identifier, license tier, download date and distribution channel. This helps review later reuse without assuming unrestricted redistribution."
+    "Check the original stock photo at full resolution and note any model or property-release requirements before using it in a campaign.",
+    "For a vector graphic, preserve the editable file and verify allowed transformations.",
+    "Choose templates or footage only after confirming compatibility and whether the active Adobe Stock tier actually permits downloading the needed format.",
+    "Keep a project record of the asset identifier, license tier, download date and distribution channel."
   ],
   "claudeai": [
-    "Turn a long document into a table of key terms, exceptions and missing information. Compare each critical answer to the original source rather than trusting a generated overview.",
-    "Prepare a structured brief with the audience, known facts and desired action. Ask for a clearer outline, then check that every section is supported by approved information.",
-    "Ask for a failure scenario and a regression test around the function being reviewed. Run the tests in your own development environment before considering a change complete.",
-    "Use a separate pass to catch duplicated points, unsupported promises and awkward sentence structure. Preserve the original meaning when refining technical or contractual text."
+    "Turn a long document into a table of key terms, exceptions and missing information.",
+    "Prepare a structured brief with the audience, known facts and desired action.",
+    "Ask for a failure scenario and a regression test around the function being reviewed.",
+    "Use a separate pass to catch duplicated points, unsupported promises and awkward sentence structure."
   ],
   "lynda": [
     "Select a course with clear prerequisites and current practice requirements. Work through the demonstration using the installed software rather than simply marking each lesson watched.",
-    "Use business training to prepare a real meeting agenda, process improvement or customer message. Compare the finished exercise with the objectives defined before starting the course.",
-    "Plan course order around a target skill and complete short practical milestones between lessons. Check whether the learning platform retains your progress across sessions.",
-    "If a course certificate matters, confirm it will be issued to your own approved learner identity. A legacy or shared account label does not prove credential eligibility."
+    "Use business training to prepare a real meeting agenda, process improvement or customer message.",
+    "Plan course order around a target skill and complete short practical milestones between lessons.",
+    "If a course certificate matters, confirm it will be issued to your own approved learner identity."
   ],
   "terapeak": [
     "Filter sold items by exact specifications, condition and shipping region. A model sold with accessories should not be averaged with a bare unit when estimating market value.",
     "Compare recent sale activity with current listing saturation. Use a defined research interval and resist treating historical demand as a permanent guarantee for new inventory.",
-    "Subtract fees, handling and shipping from a realistic completed-sale price, then allow for returns. Recalculate the margin for the lowest plausible price band before sourcing stock.",
-    "Within Seller Hub, review the product research controls and market filters already available to your seller account. Determine whether any outside listing adds genuine functionality."
+    "Subtract fees, handling and shipping from a realistic completed-sale price, then allow for returns.",
+    "Within Seller Hub, review the product research controls and market filters already available to your seller account."
   ],
   "keywords-everywhere": [
-    "Collect related phrases while researching a relevant question and remove those with a different audience intent. A suggestion list is a starting point, not an automatic article outline.",
-    "Check the supported browser and available paid credits before requesting volume or CPC figures. Note the region because estimates from one market may mislead another.",
-    "Deduplicate a research sheet before paid bulk lookup and keep useful phrases grouped by purpose. Track credits so repeated browsing does not consume the allowance unexpectedly.",
+    "Collect related phrases while researching a relevant question and remove those with a different audience intent.",
+    "Check the supported browser and available paid credits before requesting volume or CPC figures.",
+    "Deduplicate a research sheet before paid bulk lookup and keep useful phrases grouped by purpose.",
     "Treat YouTube, Google and marketplace research as separate projects. Confirm the platform and then inspect real results to understand the kind of content people expect."
   ],
   "wordtracker": [
-    "Use seed keyword research to identify reader questions about the same problem. Choose topics that can be answered with useful examples rather than producing a separate page for every phrase.",
+    "Use seed keyword research to identify reader questions about the same problem.",
     "Compare research windows for seasonal topics and check country-specific demand. An apparent global trend may not match the audience of a local business.",
-    "Save lists in a project structure that records topic, search intent and intended destination page. Verify plan-level export restrictions before depending on the stored results.",
-    "Review current results and your site's search performance alongside keyword estimates. Use observations after publication to decide whether the page needs better explanations or a different intent."
+    "Save lists in a project structure that records topic, search intent and intended destination page.",
+    "Review current results and your site's search performance alongside keyword estimates."
   ],
   "crunchyroll": [
-    "Look for the intended title in your own regional catalog and confirm the available seasons and language tracks. A global promotion cannot establish local streaming rights.",
-    "Use the current episode schedule to follow ongoing releases and check whether the dub arrives separately. Release patterns may change for a particular series.",
-    "Verify the exact subscription tier's advertisements, streaming devices and offline options. Avoid assuming a desktop-only third-party session includes mobile app or television access.",
-    "Check whether several people are actually permitted to use the membership under the provider's account rules. Stream limits and household permissions are separate conditions."
+    "Look for the intended title in your own regional catalog and confirm the available seasons and language tracks.",
+    "Use the current episode schedule to follow ongoing releases and check whether the dub arrives separately.",
+    "Verify the exact subscription tier's advertisements, streaming devices and offline options.",
+    "Check whether several people are actually permitted to use the membership under the provider's account rules."
   ],
   "audio-block": [
-    "Select music based on pace, tone and dialogue needs and keep the audio bed below narration. Review the terms for commercial uploads before placing it in the final cut.",
-    "Use effects for concrete motion and environment cues, then review the mix for clutter. The best sound may be a subtle transition rather than a large cinematic impact.",
-    "Trim loops at appropriate musical points and test for audible seams. Save reusable edits independently of the original stock file so client revisions remain possible.",
-    "Document what a current license permits across video platforms, paid promotions and client delivery. An older AudioBlocks brand listing is not an active license certificate."
+    "Select music based on pace, tone and dialogue needs and keep the audio bed below narration.",
+    "Use effects for concrete motion and environment cues, then review the mix for clutter.",
+    "Trim loops at appropriate musical points and test for audible seams.",
+    "Document what a current license permits across video platforms, paid promotions and client delivery."
   ],
   "blaster-online": [
-    "Check a target search query and the actual videos currently answering it. Build an accurate title and description that support the finished material instead of relying on keyword stuffing.",
-    "Review the thumbnail at mobile size and remove details that disappear when scaled down. Keep the subject and headline connected to what viewers will actually watch.",
-    "Determine whether a voiceover or captioning application is separate from Thumbnail Blaster or Video Marketing Blaster. Request a working feature demonstration for the exact license.",
-    "Export a real test file from the active application and confirm the format, permissions and support status. Do not assume that legacy suite descriptions equal present-day functionality."
+    "Check a target search query and the actual videos currently answering it.",
+    "Review the thumbnail at mobile size and remove details that disappear when scaled down.",
+    "Determine whether a voiceover or captioning application is separate from Thumbnail Blaster or Video Marketing Blaster.",
+    "Export a real test file from the active application and confirm the format, permissions and support status."
   ],
   "smhack": [
     "Build a publication schedule with deadlines, owners and required approvals. Check that each connected network supports the intended posting action through the current app.",
-    "Assign incoming questions and comments to the team member who can respond accurately. Monitor urgent conversations without confusing interaction volume with customer satisfaction.",
-    "Benchmark public activity against similar accounts and record which post formats attract visible discussion. Do not infer sales, private reach or advertising return from public reactions.",
+    "Assign incoming questions and comments to the team member who can respond accurately.",
+    "Benchmark public activity against similar accounts and record which post formats attract visible discussion.",
     "Confirm current report availability, export access and network integration permissions. Preserve the reporting timeframe so a campaign is compared against a meaningful baseline."
   ]
 };
@@ -928,7 +928,7 @@ export const batchSeventeenDeepDive={
   "adobe-creative-cloud": [
     [
       "Photoshop files and revisions",
-      "Layered design files make it possible to adjust a crop, mask or composite without starting from a flat export. That workflow requires suitable editing software in addition to licensed stock imagery."
+      "Layered design files make it possible to adjust a crop, mask or composite without starting from a flat export."
     ],
     [
       "Illustrator for print and web",
@@ -936,11 +936,11 @@ export const batchSeventeenDeepDive={
     ],
     [
       "Video editing handoff",
-      "Stock footage may be useful in an editor's timeline, but video resolution, codecs and rights must match the final distribution. A media library listing cannot guarantee access to a particular editing application or unrestricted commercial reuse."
+      "Stock footage may be useful in an editor's timeline, but video resolution, codecs and rights must match the final distribution."
     ],
     [
       "Choosing the correct Adobe plan",
-      "Create a list of the exact photo, vector and video assets required by the project. Review the Stock library tier, permitted licenses and expected downloads, then compare those entitlements with any separately needed Creative Cloud applications."
+      "Create a list of the exact photo, vector and video assets required by the project."
     ]
   ],
   "claudeai": [
@@ -950,39 +950,39 @@ export const batchSeventeenDeepDive={
     ],
     [
       "Improving an article brief",
-      "Use the assistant to propose section order for a specific customer question and compare the outline with genuine research already collected. It should not invent search volumes, customer quotes or outside citations to make a brief appear complete."
+      "Use the assistant to propose section order for a specific customer question and compare the outline with genuine research already collected."
     ],
     [
       "Reviewing a code patch",
-      "When reviewing a pull request, ask for edge cases around the actual changed function and tests that would detect the proposed failure. Run those tests in the application's environment before accepting generated code."
+      "When reviewing a pull request, ask for edge cases around the actual changed function and tests that would detect the proposed failure."
     ],
     [
       "Maintaining conversation privacy",
-      "A shared conversation may retain prompts, uploaded documents or saved project information. Verify whether the account has isolated history and suitable permission controls before providing non-public code, employee information or customer files."
+      "A shared conversation may retain prompts, uploaded documents or saved project information."
     ]
   ],
   "lynda": [
     [
       "Choosing an up-to-date course",
-      "Software training can become outdated when menus, licensing or installation methods change. Compare the course release date and required software with your current setup and focus on reusable techniques where individual interface steps no longer match."
+      "Software training can become outdated when menus, licensing or installation methods change."
     ],
     [
       "Turning lessons into portfolio work",
-      "After learning a video-editing or coding technique, create a fresh demonstration with your own material. A small, finished independent project gives a clearer view of practical ability than a playlist marked as completed."
+      "After learning a video-editing or coding technique, create a fresh demonstration with your own material."
     ],
     [
       "Course sequence planning",
-      "Choose a foundation course that supports a target role, then add applied projects that require the key skill. Record what you built at each stage instead of collecting unrelated completion badges that do not demonstrate progress."
+      "Choose a foundation course that supports a target role, then add applied projects that require the key skill."
     ],
     [
       "Personal progress concerns",
-      "A certificate may be linked to the learner's own identity, enrollment and completed assessments. Shared access could prevent a valid record from being issued. Check the account route and certificate policy before beginning a course for employment purposes."
+      "A certificate may be linked to the learner's own identity, enrollment and completed assessments. Shared access could prevent a valid record from being issued."
     ]
   ],
   "terapeak": [
     [
       "Average price versus selling price distribution",
-      "Two versions of a glue gun can have different selling values because of wattage, supplied accessories, voltage or condition. Compare completed transactions using the same specifications and marketplace before drawing a conclusion from an average."
+      "Two versions of a glue gun can have different selling values because of wattage, supplied accessories, voltage or condition."
     ],
     [
       "Listing format and timing",
@@ -990,53 +990,53 @@ export const batchSeventeenDeepDive={
     ],
     [
       "Category and keyword selection",
-      "Look at the wording used in genuinely comparable completed listings, including brand, size and included parts. Use that information to describe your own item accurately without adding unrelated search phrases or unsupported product claims."
+      "Look at the wording used in genuinely comparable completed listings, including brand, size and included parts."
     ],
     [
       "Research before sourcing",
-      "Confirm the purchase cost, supplier legitimacy and any marketplace eligibility conditions before acquiring inventory. Product Research is a decision-support tool; historic demand cannot substitute for a verified sourcing plan and realistic margin calculation."
+      "Confirm the purchase cost, supplier legitimacy and any marketplace eligibility conditions before acquiring inventory."
     ]
   ],
   "keywords-everywhere": [
     [
       "Understanding keyword volume",
-      "Search volume is an estimated measure of demand, not a forecast of visits. Inspect the actual result formats and distinguish informational, comparative and transactional searches before selecting a keyword for a particular page."
+      "Search volume is an estimated measure of demand, not a forecast of visits."
     ],
     [
       "Bulk research without wasted credits",
-      "Removing duplicates before a bulk metrics request protects the credit allowance. Keep country and platform labels with each row so research from Google, video search and marketplace interfaces cannot be mixed into a misleading comparison."
+      "Removing duplicates before a bulk metrics request protects the credit allowance."
     ],
     [
       "Comparing platforms",
-      "A tutorial query on YouTube often needs a demonstration, while a product question on a marketplace may require specifications and comparison details. Analyze what the platform displays before deciding which content format will serve the user."
+      "A tutorial query on YouTube often needs a demonstration, while a product question on a marketplace may require specifications and comparison details."
     ],
     [
       "Credit and extension security",
-      "Only install the authorized browser extension and verify its permissions before adding an account or browsing private work. If paid metrics are included, check how credits are consumed and avoid uncontrolled automatic requests."
+      "Only install the authorized browser extension and verify its permissions before adding an account or browsing private work."
     ]
   ],
   "wordtracker": [
     [
       "Building a focused keyword set",
-      "An editorial keyword set should start from one real user problem and group supporting questions that can be answered together. Separate purchase comparisons from tutorials when they require a different page purpose and a different reader decision."
+      "An editorial keyword set should start from one real user problem and group supporting questions that can be answered together."
     ],
     [
       "Using historical research",
-      "A seasonal query needs comparisons across more than one date range. Consider country, language and the product's natural buying cycle before interpreting a short increase as evidence of a lasting market opportunity."
+      "A seasonal query needs comparisons across more than one date range."
     ],
     [
       "Integrating ranking observations",
-      "Use a website's actual Search Console queries and impressions to verify how published content performs. A third-party difficulty estimate is useful for screening, but it does not fully describe your site's current topical authority."
+      "Use a website's actual Search Console queries and impressions to verify how published content performs."
     ],
     [
       "Managing multiple client projects",
-      "Client keyword lists may contain sensitive business plans and unpublished targets. Keep distinct projects separated, check whether exports are permitted and avoid connecting private analytics to an account with unverified access boundaries."
+      "Client keyword lists may contain sensitive business plans and unpublished targets."
     ]
   ],
   "crunchyroll": [
     [
       "Finding the correct season",
-      "Check that the series is licensed for your country, then confirm the exact season and episode order. The availability of subtitles or a particular dub can vary separately from the presence of the main title in the catalog."
+      "Check that the series is licensed for your country, then confirm the exact season and episode order."
     ],
     [
       "Comparing premium tiers",
@@ -1044,57 +1044,57 @@ export const batchSeventeenDeepDive={
     ],
     [
       "Watching on several devices",
-      "Some subscriptions permit several simultaneous streams while still imposing other account and household conditions. Review both the permitted devices and the provider's actual membership rules before planning to share one login."
+      "Some subscriptions permit several simultaneous streams while still imposing other account and household conditions."
     ],
     [
       "Travel and regional playback",
-      "Travel can change the visible catalog or playback rights, even for a subscriber with an active account. Verify the permitted region and whether offline downloads are supported before relying on episodes being accessible during a journey."
+      "Travel can change the visible catalog or playback rights, even for a subscriber with an active account."
     ]
   ],
   "audio-block": [
     [
       "Choosing a voiceover bed",
-      "A voiceover-led video benefits from music that leaves room in the frequencies occupied by speech. Adjust the bed dynamically under important lines and compare the final mix on ordinary phone speakers rather than making narration excessively loud."
+      "A voiceover-led video benefits from music that leaves room in the frequencies occupied by speech."
     ],
     [
       "Editing transition sounds",
-      "A transition effect should correspond to movement or an action in the edit, such as a scene reveal or door closing. Reusing a dramatic whoosh on every cut can flatten pacing and distract from the content."
+      "A transition effect should correspond to movement or an action in the edit, such as a scene reveal or door closing."
     ],
     [
       "Managing client licenses",
-      "Keep the downloaded audio identifier and applicable license with a client's final deliverables. If the production later becomes a paid advertisement or is transferred to a different publisher, review the permissions again."
+      "Keep the downloaded audio identifier and applicable license with a client's final deliverables."
     ],
     [
       "Understanding old subscriptions",
-      "AudioBlocks is a historical media-library brand, not proof of a currently active independent subscription. Confirm the live catalog and license class before making plans that depend on a particular track or download allowance."
+      "AudioBlocks is a historical media-library brand, not proof of a currently active independent subscription."
     ]
   ],
   "blaster-online": [
     [
       "Hierarchy at small sizes",
-      "Before adding styling, view the proposed thumbnail at a realistic mobile size. A recognizable subject and short phrase should communicate the episode's promise even after secondary decoration disappears."
+      "Before adding styling, view the proposed thumbnail at a realistic mobile size."
     ],
     [
       "Using faces and objects",
-      "Use a face, object or screenshot only when it accurately represents the video. Replacing the real subject with unrelated celebrity imagery can attract the wrong audience and create a misleading expectation."
+      "Use a face, object or screenshot only when it accurately represents the video."
     ],
     [
       "Maintaining a visual series",
-      "Maintain a consistent channel identity with typography, contrast and framing, but vary the actual subject of each episode. The strongest visual packaging reflects content differences rather than making every cover identical."
+      "Maintain a consistent channel identity with typography, contrast and framing, but vary the actual subject of each episode."
     ],
     [
       "Evaluating performance",
-      "Assess thumbnail changes against impressions, click-through rate, audience source and watch retention. A higher click rate alone is not proof that the overall video performed better or that a particular legacy optimization tool caused the result."
+      "Assess thumbnail changes against impressions, click-through rate, audience source and watch retention."
     ]
   ],
   "smhack": [
     [
       "Building an approval workflow",
-      "Create a content calendar that identifies the owner, review deadline, target network and approval status for each post. A current scheduling integration should be tested before entrusting a client campaign to unattended publication."
+      "Create a content calendar that identifies the owner, review deadline, target network and approval status for each post."
     ],
     [
       "Interpreting engagement",
-      "Meaningful engagement may involve customer questions, support issues or product feedback rather than only likes. Review posts within comparable contexts and identify whether the team responded to the conversations generated."
+      "Meaningful engagement may involve customer questions, support issues or product feedback rather than only likes."
     ],
     [
       "Maintaining integration health",
@@ -1107,67 +1107,67 @@ export const batchSeventeenDeepDive={
   ]
 };
 export const batchSeventeenOverview={
-  "adobe-creative-cloud": "A stock library is most useful when the asset brief is clear before downloading. Teams may need commercial photographs, vectors that remain sharp on large displays or footage that matches the look of an existing campaign. Adobe Stock focuses on finding and licensing those materials, while software such as Photoshop and Illustrator is a different entitlement.",
-  "claudeai": "A useful Claude session begins with an explicit task and supporting material that may safely be shared. For example, an editor can ask for conflicting requirements in a proposal, while a developer can request tests around a small failing function. The assistant may organize information or suggest revisions, but it cannot validate facts or execute quality assurance on its own.",
-  "lynda": "Learners searching for Lynda usually want structured video courses in software, professional skills or creative production. The name comes from the historical Lynda.com library that later became LinkedIn Learning. For someone learning a new application, the real value lies in selecting the appropriate level, practicing along with the lessons and preserving progress.",
+  "adobe-creative-cloud": "A stock library is most useful when the asset brief is clear before downloading. Teams may need commercial photographs, vectors that remain sharp on large displays or footage that matches the look of an existing campaign.",
+  "claudeai": "A useful Claude session begins with an explicit task and supporting material that may safely be shared. For example, an editor can ask for conflicting requirements in a proposal, while a developer can request tests around a small failing function.",
+  "lynda": "Learners searching for Lynda usually want structured video courses in software, professional skills or creative production. The name comes from the historical Lynda.com library that later became LinkedIn Learning.",
   "terapeak": "Researching marketplace demand is different from looking at advertised prices. Terapeak's historic product-research workflows centered on examining transactions, market activity and practical seller decisions, such as comparing a specific glue-gun model by condition and shipping cost. This capability now relates to Product Research within eBay Seller Hub.",
-  "keywords-everywhere": "Keywords Everywhere is designed to bring keyword suggestions and optional paid metrics into an active browsing workflow. Rather than switching repeatedly between a search result and a separate spreadsheet, researchers can collect relevant phrases, compare supported demand estimates and build a topical shortlist. The important distinction is between free exploration and metric requests that consume credits.",
-  "wordtracker": "Wordtracker's primary use is researching search language and organizing possible topics before committing to content. A consultant might begin with a product category, compare related questions by country and then decide which queries belong on an existing service page versus a distinct article. This requires judging search intent and relevance as well as numerical estimates.",
-  "crunchyroll": "Crunchyroll is primarily a place to watch licensed anime series and releases, so a useful purchase decision starts with the viewer's own catalog and device requirements. A subscriber looking for a specific dubbed season may find a different selection from someone following the newest subtitled episodes. Paid tiers can also differ in downloads and simultaneous playback.",
-  "audio-block": "AudioBlocks refers to an older stock-audio library name associated with the Storyblocks media business. Editors may encounter the historic name while looking for background music, cinematic sound effects or repeatable loops. Those media types serve different purposes in a finished mix and each has usage and redistribution terms. A buyer should verify the current library identity and licensing before relying on an archived AudioBlocks offer.",
-  "blaster-online": "Blaster Suite Online is better understood as a collection of historically marketed YouTube and video-production applications than as one simple thumbnail editor. Video Marketing Blaster targeted research and metadata workflows, Thumbnail Blaster focused on visual packaging and related products addressed voice or captions. These capabilities affect different stages of production.",
-  "smhack": "SMHack's older social management workflow combined planning, publishing, audience participation, reporting and competitor comparison in one interface. For an agency, this structure could support a calendar, response ownership and periodic performance review. Its historical descriptions mention several social networks, but platform APIs and data permissions have changed over time."
+  "keywords-everywhere": "Keywords Everywhere is designed to bring keyword suggestions and optional paid metrics into an active browsing workflow. Rather than switching repeatedly between a search result and a separate spreadsheet, researchers can collect relevant phrases, compare supported demand estimates and build a topical shortlist.",
+  "wordtracker": "Wordtracker's primary use is researching search language and organizing possible topics before committing to content. A consultant might begin with a product category, compare related questions by country and then decide which queries belong on an existing service page versus a distinct article.",
+  "crunchyroll": "Crunchyroll is primarily a place to watch licensed anime series and releases, so a useful purchase decision starts with the viewer's own catalog and device requirements. A subscriber looking for a specific dubbed season may find a different selection from someone following the newest subtitled episodes.",
+  "audio-block": "AudioBlocks refers to an older stock-audio library name associated with the Storyblocks media business. Editors may encounter the historic name while looking for background music, cinematic sound effects or repeatable loops. Those media types serve different purposes in a finished mix and each has usage and redistribution terms.",
+  "blaster-online": "Blaster Suite Online is better understood as a collection of historically marketed YouTube and video-production applications than as one simple thumbnail editor. Video Marketing Blaster targeted research and metadata workflows, Thumbnail Blaster focused on visual packaging and related products addressed voice or captions.",
+  "smhack": "SMHack's older social management workflow combined planning, publishing, audience participation, reporting and competitor comparison in one interface. For an agency, this structure could support a calendar, response ownership and periodic performance review."
 };
 export const batchSeventeenBuyingFacts={
   "adobe-creative-cloud": {
-    "review": "Ask whether this listing grants Adobe Stock assets, a named Creative Cloud application or both. Check the exact library plan, file types, permitted download count and intended commercial use before treating the listed monthly price as a usable creative subscription.",
-    "privacy": "Do not upload unreleased client campaigns or store finished designs in a managed Adobe seat until the storage owner, available libraries and access separation are known. Keep stock asset receipts and license terms in your own project records.",
-    "rights": "An official Adobe software license and an independent media access arrangement do not confer identical named-user rights. Check whether licensed Stock files can be transferred in the finished client deliverable and never assume an editing app is included."
+    "review": "Ask whether this listing grants Adobe Stock assets, a named Creative Cloud application or both.",
+    "privacy": "Do not upload unreleased client campaigns or store finished designs in a managed Adobe seat until the storage owner, available libraries and access separation are known.",
+    "rights": "An official Adobe software license and an independent media access arrangement do not confer identical named-user rights."
   },
   "claudeai": {
-    "review": "Test the precise Claude capability needed for your project: long-document analysis, structured writing or coding review. Check model availability, attachment limits, rate restrictions and whether the subscription permits the offered user arrangement before ordering.",
-    "privacy": "A long contract, codebase or internal business memo can expose confidential information through stored prompts and uploads. Use only authorized non-sensitive samples until conversation-history isolation, permissions and retention behavior have been verified.",
-    "rights": "A personal Claude subscription, a permitted team seat and a seller-managed session can differ in project storage, model allowances and user permissions. Choose the authorized arrangement that matches your real workload rather than assuming feature parity."
+    "review": "Test the precise Claude capability needed for your project: long-document analysis, structured writing or coding review.",
+    "privacy": "A long contract, codebase or internal business memo can expose confidential information through stored prompts and uploads.",
+    "rights": "A personal Claude subscription, a permitted team seat and a seller-managed session can differ in project storage, model allowances and user permissions."
   },
   "lynda": {
-    "review": "Search for the exact course, instructor and software version in the current LinkedIn Learning library before choosing an offer labeled Lynda. Confirm lesson access, learner identity, saved progress and certificate eligibility if training records matter.",
-    "privacy": "Practice files and learning history may be associated with the account holder instead of you. Do not submit private employer exercises or rely on shared progress until profile ownership and authorized enrollment are clear.",
-    "rights": "An individually assigned learning account may support a named course history and certificate, while a shared login may not. Confirm whether the intended training and credential rules are satisfied by the actual enrollment route."
+    "review": "Search for the exact course, instructor and software version in the current LinkedIn Learning library before choosing an offer labeled Lynda.",
+    "privacy": "Practice files and learning history may be associated with the account holder instead of you.",
+    "rights": "An individually assigned learning account may support a named course history and certificate, while a shared login may not."
   },
   "terapeak": {
-    "review": "Before paying for Terapeak, inspect Product Research in your own eBay Seller Hub account. Determine whether the seller provides any separate, legitimate service, then test the exact marketplace, research window and completed-transaction filters you need.",
-    "privacy": "Avoid entering eBay credentials, private inventory files or supplier costs into an unverified external research panel. Public sold-listing comparisons can be performed without sharing a business account with unrelated users.",
-    "rights": "eBay Seller Hub research access and an independently advertised Terapeak listing are not interchangeable subscriptions. Confirm what is already available to your seller account and do not treat historical sales statistics as a performance guarantee."
+    "review": "Before paying for Terapeak, inspect Product Research in your own eBay Seller Hub account.",
+    "privacy": "Avoid entering eBay credentials, private inventory files or supplier costs into an unverified external research panel.",
+    "rights": "eBay Seller Hub research access and an independently advertised Terapeak listing are not interchangeable subscriptions."
   },
   "keywords-everywhere": {
-    "review": "Confirm which browser extension is used, whether paid monthly volume and CPC are enabled and how many lookup credits are genuinely available. Test market and platform settings before planning research that depends on a paid allowance.",
+    "review": "Confirm which browser extension is used, whether paid monthly volume and CPC are enabled and how many lookup credits are genuinely available.",
     "privacy": "Browser extensions can receive permissions over pages you visit. Install only the authentic extension, review its permissions and avoid granting a managed browser access to client dashboards or private account screens without authorization.",
-    "rights": "A direct individual credit balance differs from a managed extension session. Check who controls the API key or credit usage, whether paid lookups are shared and which browser integrations the account actually supports."
+    "rights": "A direct individual credit balance differs from a managed extension session."
   },
   "wordtracker": {
-    "review": "Test a seed keyword in the intended country and see whether the current plan provides useful related phrases, historical comparisons, saved lists and exports. Verify project capacity before organizing a client's research inside the account.",
-    "privacy": "A saved keyword list can reveal unpublished launches, campaign targets or customer research. Confirm whether project data belongs to your own account and avoid connecting private Search Console properties until access separation is proven.",
-    "rights": "Direct research subscriptions may allow personal projects, exports and approved integrations that are absent in an independent access arrangement. Confirm entitlements before treating a screenshot of keyword metrics as a full working research workspace."
+    "review": "Test a seed keyword in the intended country and see whether the current plan provides useful related phrases, historical comparisons, saved lists and exports.",
+    "privacy": "A saved keyword list can reveal unpublished launches, campaign targets or customer research.",
+    "rights": "Direct research subscriptions may allow personal projects, exports and approved integrations that are absent in an independent access arrangement."
   },
   "crunchyroll": {
-    "review": "Check the desired anime title, region, preferred language and viewing device before considering the listed account. Confirm whether the arrangement is limited to a desktop browser and what happens when episodes or sessions are unavailable.",
-    "privacy": "A shared streaming profile can expose watch history and preferences and it may lack a personal named membership. Do not assume private profiles, offline downloads or device access beyond what has actually been demonstrated.",
+    "review": "Check the desired anime title, region, preferred language and viewing device before considering the listed account.",
+    "privacy": "A shared streaming profile can expose watch history and preferences and it may lack a personal named membership.",
     "rights": "Official Premium benefits and household rules vary by subscription tier. A managed shared session does not independently grant personal Crunchyroll membership or permission for unrelated users to exchange account credentials."
   },
   "audio-block": {
-    "review": "Verify which modern stock-audio catalog is supplied under this historical AudioBlocks title. Ask for a working music or effects preview, available file formats, download conditions and the exact license covering your intended video or client project.",
-    "privacy": "Keep private client edits and unpublished productions in your own editing environment. An independent stock library session should be used only for authorized media selection, with downloaded asset identifiers and license records stored securely.",
-    "rights": "An official media license can permit music in a finished production without granting permission to distribute untouched source tracks. Confirm client handoff, advertising and redistribution conditions before relying on an independent download arrangement."
+    "review": "Verify which modern stock-audio catalog is supplied under this historical AudioBlocks title.",
+    "privacy": "Keep private client edits and unpublished productions in your own editing environment.",
+    "rights": "An official media license can permit music in a finished production without granting permission to distribute untouched source tracks."
   },
   "blaster-online": {
-    "review": "Identify which legacy Blaster application actually runs: video research, thumbnail creation, voiceover or caption tooling. Ask for a live demonstration and a sample export from that precise module; the suite title alone is not evidence of active access.",
-    "privacy": "Do not connect a live YouTube channel, supply creator credentials or upload unreleased scripts to a software session whose current security and maintenance are unverified. Use non-sensitive sample media when testing legacy functions.",
+    "review": "Identify which legacy Blaster application actually runs: video research, thumbnail creation, voiceover or caption tooling.",
+    "privacy": "Do not connect a live YouTube channel, supply creator credentials or upload unreleased scripts to a software session whose current security and maintenance are unverified.",
     "rights": "Historic Blaster applications may have distinct licenses and support arrangements. Confirm whether commercial exports, integrations and updates are permitted for the current product rather than assuming one bundled entitlement covers every tool."
   },
   "smhack": {
-    "review": "Test the particular social network connection, approval workflow and report export before relying on SMHack for a real campaign. An old dashboard's list of publishing and analytics tabs cannot prove those features still operate.",
-    "privacy": "Client social accounts, tokens and unpublished posts are sensitive business assets. Do not connect them to an unverified managed panel until role permissions, account separation and current network authorization have been established.",
-    "rights": "An authorized individual or agency social-management account may provide role controls that a shared seat does not. Confirm data permissions and the current provider API limitations before offering clients scheduling or competitor reports."
+    "review": "Test the particular social network connection, approval workflow and report export before relying on SMHack for a real campaign.",
+    "privacy": "Client social accounts, tokens and unpublished posts are sensitive business assets.",
+    "rights": "An authorized individual or agency social-management account may provide role controls that a shared seat does not."
   }
 };
 export const batchSeventeenRelatedSlugs={

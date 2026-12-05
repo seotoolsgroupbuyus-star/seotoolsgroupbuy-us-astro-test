@@ -2,7 +2,7 @@ export const batchEighteenWhyCards={
   "screaming-frog-group-buy": [
     [
       "Crawl the problem, not just the homepage",
-      "A meaningful technical audit needs URL responses, the links pointing to each problem and the exact crawl configuration. Use these findings to create a reproducible fix list."
+      "A meaningful technical audit needs URL responses, the links pointing to each problem and the exact crawl configuration."
     ],
     [
       "Verify the actual licensed environment",
@@ -10,7 +10,7 @@ export const batchEighteenWhyCards={
     ],
     [
       "Track repairs across releases",
-      "Compare a baseline crawl with a new crawl after redirects, canonicals or templates change. Improvement should be supported by verified behavior on the deployed pages."
+      "Compare a baseline crawl with a new crawl after redirects, canonicals or templates change."
     ]
   ],
   "gpl": [
@@ -48,7 +48,7 @@ export const batchEighteenWhyCards={
     ],
     [
       "Connect position with actual traffic",
-      "A change in one reported keyword position is not a complete SEO result. Review relevant pages, impressions and clicks alongside the ranking observations."
+      "A change in one reported keyword position is not a complete SEO result."
     ],
     [
       "Keep client research separated",
@@ -58,7 +58,7 @@ export const batchEighteenWhyCards={
   "pillbanana": [
     [
       "Resolve the product mismatch",
-      "The old entry contains incompatible descriptions of seller analytics and WordPress resources. Confirm which actual service, if any, is delivered before evaluating its price."
+      "The old entry contains incompatible descriptions of seller analytics and WordPress resources."
     ],
     [
       "Ask for one working example",
@@ -66,7 +66,7 @@ export const batchEighteenWhyCards={
     ],
     [
       "Avoid unsafe credentials or files",
-      "Do not share marketplace logins or deploy software from an unidentified provider. Use harmless examples and staging until identity and maintenance are established."
+      "Do not share marketplace logins or deploy software from an unidentified provider."
     ]
   ]
 };
