@@ -1,4 +1,14 @@
 export const featureIconSets={
+  'ai-content-labs':["tzt-sparkles","tzt-filetext","tzt-layers","tzt-key"],
+  'designsai':["tzt-palette","tzt-image","tzt-film","tzt-chat"],
+  'dreamart-image-ai':["tzt-pen","tzt-palette","tzt-image","tzt-gauge"],
+  'nobuna':["tzt-layout","tzt-shield","tzt-filetext","tzt-download"],
+  'peppercontent':["tzt-filetext","tzt-users","tzt-mail","tzt-check"],
+  'steven-ai':["tzt-film","tzt-image","tzt-play","tzt-chat"],
+  'textwizard':["tzt-filetext","tzt-pen","tzt-check","tzt-layout"],
+  'theoptimizer':["tzt-target","tzt-chart","tzt-gauge","tzt-image"],
+  'wrytly':["tzt-filetext","tzt-pen","tzt-layers","tzt-check"],
+  'onlinetools-ai':["tzt-search","tzt-list","tzt-gauge","tzt-lock"],
   'keyword-eye':["tzt-search","tzt-gauge","tzt-eye","tzt-chat"],
   'hashtagforlikes':["tzt-search","tzt-chart","tzt-trending","tzt-layers"],
   'picovico':["tzt-layout","tzt-image","tzt-type","tzt-film"],
@@ -178,6 +188,16 @@ export function productCardIcon(slug,heading,index=0,used=[],preferHeading=false
   return [...set,...safeFallback].find(icon=>!used.includes(icon))||'tzt-filetext';
 }
 const batchTwelveAudienceIcons={
+  'ai-content-labs':["tzt-filetext","tzt-package","tzt-target","tzt-briefcase"],
+  'designsai':["tzt-palette","tzt-image","tzt-film","tzt-briefcase"],
+  'dreamart-image-ai':["tzt-palette","tzt-image","tzt-package","tzt-graduation"],
+  'nobuna':["tzt-layout","tzt-shield","tzt-briefcase","tzt-package"],
+  'peppercontent':["tzt-filetext","tzt-target","tzt-briefcase","tzt-pen"],
+  'steven-ai':["tzt-graduation","tzt-target","tzt-film","tzt-briefcase"],
+  'textwizard':["tzt-filetext","tzt-pen","tzt-graduation","tzt-target"],
+  'theoptimizer':["tzt-target","tzt-chart","tzt-briefcase","tzt-trending"],
+  'wrytly':["tzt-filetext","tzt-package","tzt-pen","tzt-graduation"],
+  'onlinetools-ai':["tzt-search","tzt-briefcase","tzt-users","tzt-shield"],
   'keyword-eye':["tzt-search","tzt-filetext","tzt-target","tzt-briefcase"],
   'hashtagforlikes':["tzt-image","tzt-film","tzt-briefcase","tzt-users"],
   'picovico':["tzt-users","tzt-image","tzt-graduation","tzt-palette"],
