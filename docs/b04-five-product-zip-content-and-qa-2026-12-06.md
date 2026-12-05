@@ -22,7 +22,7 @@ A filename in the same archive for `closercopy-ai` is an unrelated product; it w
 
 Source record: `publish` / `instock` / listed sale `$5` / regular `$10`. Commercial fields untouched. Previous batch-two profile has generic marketing descriptions; new winning source module offers brand-oriented campaigns with **4 real feature descriptions, 4 distinct audiences, 4 workflow actions, 8 extended guides and 5 FAQs**. No unlimited-generation or private Brand Voice guarantee. Current official Jasper brand page now emphasizes marketing agents; see https://www.jasper.ai/brand as contemporary vendor context, not managed-seat entitlement evidence.
 
-**Asset blocker:** no curated Jasper local logo mapping was found in `product-logo-assets.js`; original legacy JPG featured image remains until a real logo can be saved and verified. Do not invent an initial/logo.
+**Authentic asset resolved:** downloaded the official Jasper PNG wordmark from the vendor's 2025 brand guide link (https://www.jasper.ai/brand), verified its PNG signature and dimensions in GitHub Actions run `47560119716`, inspected the actual PNG, saved locally at `public/assets/images/hero-logos/jasper-ai.png`, and mapped it through `product-logo-assets.js` and `BatchProductHero.astro`. Public CDN parity must still pass the final browser run.
 
 ### WordAI
 
@@ -47,14 +47,14 @@ Source record: `publish` / `instock` / listed sale `$5` / regular `$10`; untouch
 - Routing now curates exactly four relevant published and in-stock related items for each product. Checked all related slugs in existing JSON records.
 - `src/pages/[...slug].astro` adds FAQPage JSON-LD for the five visible B04 questions, alongside existing Product and BreadcrumbList schemas. Canonical generation remains slug-only.
 - SEO descriptions rewritten to remove unsupported premium claims while preserving approved slugs, titles (except overly long Copy.ai SEO title), price/discount values, stock states and original externalURL records.
-- Hero mapping now favors local SVG logos for WordAI, Copy.ai, Frase, Writesonic. Jasper needs authentic local logo.
+- Hero mapping now uses official local Jasper PNG and existing SVG logos for WordAI, Copy.ai, Frase and Writesonic. Shop and legacy related-card components now also prefer these five local authentic assets, with `object-fit:contain` and adequate padding.
 - User's `externalUrl` fields currently contain `https://seotoolsgroupbuy.us/contact/`, but `purchaseLink()` in existing site routing resolves the displayed purchase button to configured `paymentBaseUrl`. This shared business logic was not altered. Real flow beyond the public CTA requires external account verification.
 
 ## Release checks
 
 - Current full build QA: track GitHub commit-specific Astro, CMS, internal linking, offline and website verification checks. Their successful status does not prove live deployment.
 - Added dedicated browser run `B04 live browser responsive SEO audit` via `.github/workflows/audit-b04-live.yml` and `scripts/audit-b04-live.mjs`. It checks five public pages at 375, 768 and 1440px for actual new guide text, H1, canonical, 4 features, 8 guides, 5 FAQs, 4 related links, loaded images, Product/FAQ/Breadcrumb schema, JavaScript errors and horizontal overflow, with 15 screenshots.
-- **Live run outcome must be checked before calling the batch pass.** Jasper authentic logo, human visual review, paid-feature permissions and actual checkout/activation are separately pending until verified.
+- Initial B04 run `47559964484`: **15/15 live product-page checks passed** before the stricter Jasper-logo gate. Run `47560267032` then correctly detected stale production Jasper logo while the official asset was still propagating; the other 12 views passed. Recheck on final source deployment and store the latest artifact. Human visual review, paid-feature permissions and actual checkout/activation remain separately pending until verified.
 - Prior B01/B02 source audits and deferred legacy generic-copy cleanup remain out of scope, per user instruction. Newly written B04 prose uses specific tasks and keeps copy useful without adding unverified commercial promises.
 
 Status at report creation: **B04 source/copy implementation committed; live viewport evidence pending**.
