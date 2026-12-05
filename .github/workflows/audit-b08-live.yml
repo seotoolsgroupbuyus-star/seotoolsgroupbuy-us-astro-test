@@ -1,0 +1,29 @@
+name: B08 live page and responsive audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/audit-b08-live.mjs
+      - .github/workflows/audit-b08-live.yml
+permissions:
+  contents: read
+jobs:
+  b08-public-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Verify B08 pages and original checkout routes
+        run: node scripts/audit-b08-live.mjs
+      - name: Upload B08 screenshots and result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b08-live-audit
+          path: reports/b08-live/
+          if-no-files-found: warn
