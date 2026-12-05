@@ -7,18 +7,18 @@
   "date": "2026-08-30 15:58:41",
   "modified": "2026-11-20 14:42:51",
   "originalUrl": "https://seotoolsgroupbuy.us/brandoverflow/",
-  "featuredImage": "/media/wp-uploads/2026/08/SEOPTIMER-3-9.jpg",
-  "featuredAlt": "BrandOverflow Group Buy product illustration",
+  "featuredImage": "",
+  "featuredAlt": "",
   "categories": [
-    {
-      "name": "external",
-      "slug": "external",
-      "domain": "product_type"
-    },
     {
       "name": "SEO TOOLS",
       "slug": "seo-tools",
       "domain": "product_cat"
+    },
+    {
+      "name": "external",
+      "slug": "external",
+      "domain": "product_type"
     }
   ],
   "seoTitle": "BrandOverflow Group Buy | SEO Research Overview",
