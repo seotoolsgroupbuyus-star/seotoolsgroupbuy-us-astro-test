@@ -31,6 +31,7 @@ export const productLogoAssets={
   "majestic": "/assets/images/product-logos/majestic.svg",
   "mangools": "/assets/images/product-logos/mangools.svg",
   "midjourney": "/assets/images/product-logos/midjourney.svg",
+  "motionarray": "/assets/images/product-logos/motionarray.png",
   "moz": "/assets/images/hero-logos/moz.png",
   "netflix": "/assets/images/product-logos/netflix.svg",
   "picmonkey": "/assets/images/product-logos/picmonkey.svg",
