@@ -94,6 +94,30 @@ export const batchEighteenProfiles={
         "Compare any ranking estimates with actual impressions and clicks from an authorized Search Console property before making traffic or revenue claims."
       ]
     ]
+  },
+  "pillbanana": {
+    "name": "Pillbanana",
+    "tagline": "Confirm the actual provider and product category before paying for legacy access.",
+    "usage": "legacy product identity and entitlement review",
+    "description": "The Pillbanana entry has conflicting descriptions: its title and metadata reference Amazon FBA software, while its older page describes downloadable website themes and plugins. Neither category should be advertised as a verified working subscription without a clear vendor identity.",
+    "features": [
+      [
+        "Product category verification",
+        "Request the live provider website and identify whether the actual product is an Amazon seller tool, a WordPress resource library or something else. The current record gives contradictory clues."
+      ],
+      [
+        "Working service demonstration",
+        "Ask to view an actual feature from the offered account, with a safe example and the complete input to output process. Screenshots and broad marketing claims do not establish live access."
+      ],
+      [
+        "Update or data-feed requirements",
+        "If the service involves software files, examine version history and update channels. If it involves marketplace research, identify the data provider, supported market and reporting limits."
+      ],
+      [
+        "Subscription and permission checks",
+        "Verify who owns the account, which tools or files are licensed, how support operates and whether access may be used for the specific professional project intended."
+      ]
+    ]
   }
 };
 export const batchEighteenEditorial={
@@ -344,6 +368,68 @@ export const batchEighteenEditorial={
         "Confirm the vendor, active login, keyword allowance, tracking frequency, location coverage, exports and data privacy. An older listing name is not enough evidence of working access."
       ]
     ]
+  },
+  "pillbanana": {
+    "audiences": [
+      [
+        "Developers comparing resource libraries",
+        "Need an inventory of actual plugin or theme files, version dates and a reliable update process before treating an older website-resource listing as suitable for customer projects."
+      ],
+      [
+        "Amazon marketplace sellers",
+        "Should not assume the Pillbanana title grants FBA research, profit analysis or listing tools. They need evidence of an identifiable live seller platform with demonstrated marketplace coverage."
+      ],
+      [
+        "Agencies evaluating low-cost tools",
+        "Need a clear product identity, scope of supported features and authorized account type before promising the software to a client or including it in a service package."
+      ],
+      [
+        "Buyers researching historic subscriptions",
+        "Can use the conflicting listing as a caution to request a real product demonstration and license details. An archived category label cannot substitute for knowing the software delivered."
+      ]
+    ],
+    "workflow": [
+      [
+        "Identify the actual provider",
+        "Ask for the current vendor name, working application domain and exact paid plan. Compare those details against the service being offered rather than relying on an old product title."
+      ],
+      [
+        "Establish the real category",
+        "Determine whether the tool serves WordPress downloads, marketplace research or another purpose. Request a specific feature list that can be demonstrated instead of accepting both unrelated descriptions."
+      ],
+      [
+        "Test the relevant feature",
+        "For downloadable software, check a named file and its version in staging. For marketplace analytics, test a public example with a named marketplace and inspect whether the resulting data is meaningful."
+      ],
+      [
+        "Verify rights and decide",
+        "Review account permissions, support, limits, updates and applicable commercial rights. If the actual product remains unclear, choose a separate verified tool rather than paying for unconfirmed capabilities."
+      ]
+    ],
+    "insights": [
+      [
+        "Conflicting category descriptions need resolving",
+        "The old record labels Pillbanana as an Amazon-related resource in one place and a WordPress plugin library elsewhere. These are different products that cannot both be assumed available from the same subscription."
+      ],
+      [
+        "A feature list must be demonstrated",
+        "A current login, sample workflow and identifiable provider matter more than claims about unlimited downloads, seller analytics or instant support that may belong to unrelated services."
+      ]
+    ],
+    "faq": [
+      [
+        "Does Pillbanana definitely offer Amazon FBA tools?",
+        "No verified current provider or Amazon research application can be established from the existing record. The metadata mentions FBA while the page body discusses WordPress resources. Confirm the real product before buying."
+      ],
+      [
+        "Are premium WordPress plugins included?",
+        "The older page contains those descriptions, but it does not verify which exact files are supplied now, their update status or any official vendor service entitlement. Request an actual inventory."
+      ],
+      [
+        "How can I choose if the identity is still unclear?",
+        "Ask for a working application or download example, exact vendor, current plan and permitted usage. If those details cannot be provided, avoid treating the listing as a confirmed subscription."
+      ]
+    ]
   }
 };
 export const batchEighteenIncluded={
@@ -370,6 +456,12 @@ export const batchEighteenIncluded={
     "Country, device and engine controls determine whether a ranking number is relevant to a real business audience.",
     "Saved reports and recurring observations matter more than isolated screenshots. Confirm quotas and export permissions.",
     "Tracking should be connected to a specific URL and actual search performance instead of presented as a guaranteed ranking improvement."
+  ],
+  "pillbanana": [
+    "Verify the exact provider and current application address before accepting any tool category or feature claim from the older listing.",
+    "Use one safe working task to test real capability. The output should match the function being advertised, whether media, seller data or software files.",
+    "Any genuine file library needs an update history; an analytics system needs a known data source. Without these, the subscription cannot be evaluated reliably.",
+    "Confirm user rights, account isolation, supported outputs and refund or support terms before placing private business information into a managed system."
   ]
 };
 export const batchEighteenDeepDive={
@@ -444,13 +536,32 @@ export const batchEighteenDeepDive={
       "Checking sensitive project access",
       "Shared tools may display customer domains, saved keywords or reporting history. Verify role separation and account permissions before entering private client work."
     ]
+  ],
+  "pillbanana": [
+    [
+      "Why this listing needs a product identity check",
+      "An Amazon seller analytics dashboard and a WordPress plugin library have very different users, workflows, sources and licensing. Combining them on a sales page can lead to incorrect purchase expectations. The underlying provider must be identified before promising either entitlement."
+    ],
+    [
+      "Testing a real marketplace product claim",
+      "If the vendor says the software supports Amazon sellers, ask to see the applicable marketplace, a safe public item and a current report. Review which figures are observations and which are estimates. No sales, profit or rank guarantee should be inferred."
+    ],
+    [
+      "Checking a downloadable website resource claim",
+      "If the service supplies website themes or plugins, request named files, present versions and update methods. Confirm whether a vendor API key, license-bound service or support subscription is separate from the downloadable code."
+    ],
+    [
+      "Deciding when to reject an unclear offer",
+      "A buyer should be able to name the actual software, know what task it performs and confirm how access works. If an older listing cannot meet these basic checks, an established alternative with demonstrated capability is preferable."
+    ]
   ]
 };
 export const batchEighteenOverview={
   "screaming-frog-group-buy": "Screaming Frog SEO Spider audits a website by following links and collecting technical information about discovered URLs. Unlike a backlink database that estimates external references, the Spider examines a site's crawlable pages, responses and metadata. A practical audit starts with a narrow scope, records the crawler configuration and ends with a prioritized fix list. The older catalog page includes historical prices and broad licensing promises that should not be treated as confirmed current entitlements. A managed listing must demonstrate the real installed version and permission to use it.",
   "gpl": "GPL WordPress resources are not a single software product. They are files, often themes and plugins, whose code may be licensed under the GNU General Public License. Website builders use such resources to add layouts and functionality, but running a reliable website requires more than installing a downloaded archive. The critical questions concern file integrity, update speed, compatibility, security and any service entitlement bundled by the original developer. This listing should be evaluated as an inventory of specific files rather than a promise of every premium WordPress product.",
   "creator-ai": "Creator.ai is an ambiguous product name in this catalog. The older listing suggests a creative software subscription but does not identify a verified active product matching all its claims. Creative apps can offer script assistance, video generation, editing or design, yet these capabilities cannot be inferred from a generic creator label. The practical next step is identifying the provider and testing the specific function that a buyer actually needs. Until that can be done, this page is a product verification guide rather than a promise of working creative software.",
-  "rank-key-top-seo": "Rank Key Top SEO is an older catalog label without a clearly established active software provider. A name containing ranking keywords does not prove the existence of a current tracking dashboard, keyword database or crawler. An accurate listing should explain what a buyer needs to verify, including the official vendor, working login, location coverage, reporting history and account permissions. Until those details are demonstrated, treating this as a confirmed premium service would be misleading."
+  "rank-key-top-seo": "Rank Key Top SEO is an older catalog label without a clearly established active software provider. A name containing ranking keywords does not prove the existence of a current tracking dashboard, keyword database or crawler. An accurate listing should explain what a buyer needs to verify, including the official vendor, working login, location coverage, reporting history and account permissions. Until those details are demonstrated, treating this as a confirmed premium service would be misleading.",
+  "pillbanana": "Pillbanana appears as a legacy catalog listing with inconsistent product descriptions. One part of the record suggests Amazon seller tools, while another advertises a library of WordPress and digital resources. These are unrelated categories with different technical and licensing requirements. Until the current software provider is identified and a working feature is demonstrated, the page should help visitors verify what would actually be delivered rather than imply that either product family is available."
 };
 export const batchEighteenBuyingFacts={
   "screaming-frog-group-buy": {
@@ -472,6 +583,11 @@ export const batchEighteenBuyingFacts={
     "review": "Request the real vendor identity, working software address and a live ranking report for a harmless public example. Confirm keywords, regions, update frequency and the exact purchasing terms before accepting a subscription.",
     "privacy": "Saved keyword plans and customer URLs can reveal private client strategy. Avoid uploading account credentials or connecting analytics until the seller demonstrates authorized access and project isolation.",
     "rights": "There is no established direct subscription to compare until the current vendor and plan are verified. Do not advertise equivalent official entitlements based only on the legacy label."
+  },
+  "pillbanana": {
+    "review": "Request the current company or vendor, application URL, exact product category, working demonstration and authorized subscription terms. A price attached to conflicting historical descriptions does not establish a usable tool.",
+    "privacy": "Do not connect Amazon seller accounts, upload private store data or install downloadable code from an unidentified provider. Use public samples until the real product and data-handling practices have been verified.",
+    "rights": "Website resource file licenses, cloud APIs, marketplace databases and seller accounts each have different usage terms. None of these entitlements can be inferred from the older Pillbanana label without a confirmed provider."
   }
 };
 export const batchEighteenRelatedSlugs={
@@ -496,5 +612,10 @@ export const batchEighteenRelatedSlugs={
     "seranking",
     "serpstat",
     "seobility"
+  ],
+  "pillbanana": [
+    "selleramp",
+    "jungle-scout",
+    "get-stencil"
   ]
 };
