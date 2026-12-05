@@ -3,23 +3,23 @@ export const prioritySixProfiles={
     "name": "Ahrefs",
     "tagline": "Explore backlinks, competing pages and keyword opportunities.",
     "usage": "Backlink analysis and SEO research",
-    "description": "Ahrefs helps SEO teams study referring domains, keyword demand and competitor visibility. This listing states 50 daily credits and $20 monthly access.",
+    "description": "Ahrefs helps SEO teams study referring domains, keyword demand and competing pages. This listing states 50 daily credits and $20 monthly access. Rank Tracker and API are not included.",
     "features": [
       [
         "Site Explorer",
-        "Review competitor pages, referring domains and search visibility."
+        "Review a competitor's organic pages and referring domains."
+      ],
+      [
+        "Backlink Checker",
+        "Examine backlinks and linking websites for a chosen domain."
       ],
       [
         "Keywords Explorer",
-        "Compare keyword ideas, demand and ranking difficulty."
+        "Compare search demand, difficulty and relevant queries."
       ],
       [
-        "Site Audit",
-        "Find technical issues and review affected website URLs."
-      ],
-      [
-        "Rank Tracker",
-        "Track keyword positions when the account supports saved projects."
+        "Report Exports",
+        "Export supported reports within the listed daily credits."
       ]
     ]
   },
@@ -206,8 +206,8 @@ export const prioritySixEditorial={
         "Ahrefs offers backlink data. Check which reports work in the offered access."
       ],
       [
-        "Are all advanced tools available?",
-        "Do not assume so. Confirm access to Site Audit, Rank Tracker and exports."
+        "Are all advanced Ahrefs tools available?",
+        "No. The current listing excludes Rank Tracker and API access. Site Explorer, Backlink Checker, Keywords Explorer and exports are listed within the credit allowance."
       ]
     ]
   },
@@ -544,10 +544,10 @@ export const prioritySixEditorial={
 };
 export const prioritySixIncluded={
   "ahrefs": [
-    "Site Explorer backlink and organic research where enabled.",
-    "Keywords Explorer for keyword and competitor comparisons.",
-    "Site Audit capabilities subject to the account's project permissions.",
-    "Rank tracking and report exports depend on available permissions."
+    "Site Explorer for backlink and organic competitor research.",
+    "Backlink Checker for examining links and referring domains.",
+    "Keywords Explorer for keyword ideas, search demand and difficulty.",
+    "Exports within the available daily credits. Rank Tracker and API are excluded."
   ],
   "quillbot": [
     "Paraphrasing modes for sentence and paragraph revision.",
@@ -700,7 +700,7 @@ export const prioritySixOverview={
 };
 export const prioritySixBuyingFacts={
   "ahrefs": {
-    "review": "Confirm the listed $20 monthly price, 50 daily credits and enabled research tools.",
+    "review": "Confirm the $20 monthly price, 50 daily credits and available research reports. Rank Tracker and API are not included.",
     "privacy": "Do not enter private client credentials into an account without confirmed separation.",
     "rights": "Managed access differs from an official personal license. Confirm permitted usage."
   },
