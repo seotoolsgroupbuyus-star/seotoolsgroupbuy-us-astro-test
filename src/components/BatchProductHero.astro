@@ -11,7 +11,7 @@ const batchTenUnverifiedLegacyGraphic=['spamzilla','indexification','helium-10',
 const batchElevenUnverifiedLegacyGraphic=['picmonkey','iconscout','lovepik','creative-fabrica','fotojet','pixteller','get-stencil','slidebean','lumen5','picsart'].includes(entry.slug);
 const batchThirteenUnverifiedLegacyGraphic=['chaupal-tv','semscoop','epidemicsound','authority-labs','animoto','doodly','ispionage','lsigraph','marmalead','selleramp'].includes(entry.slug);
 const batchTwelveUnverifiedLegacyGraphic=['cbengine','keywordrevealer','pexda','unbounce','videoblocks','amztrackers','salehoo','buzzstream','prime-video','netflix'].includes(entry.slug);
-const batchThirteenPortalOnly=batchThirteenUnverifiedLegacyGraphic;
+const batchThirteenPortalOnly=batchThirteenUnverifiedLegacyGraphic&&!contactOnly;
 const needsVerifiedLogo=batchThirteenUnverifiedLegacyGraphic || batchTwelveUnverifiedLegacyGraphic || batchElevenUnverifiedLegacyGraphic || batchTenUnverifiedLegacyGraphic || batchNineUnverifiedLegacyGraphic || batchEightUnverifiedLegacyGraphic || batchSevenUnverifiedLegacyGraphic || batchSixLegacyGraphic || (entry.slug==='prowritingaid' && /SEOPTIMER-13-10\.jpg/i.test(entry.featuredImage||'')) || (entry.slug==='serpstat' && /Heading-1-6\.jpg/i.test(entry.featuredImage||'')) || (entry.slug==='seositecheckup' && /seo-site-checkup-group-buy-affordable-se-logo-1\.png/i.test(entry.featuredImage||''));
 const whatsapp='https://wa.me/447845432224?text='+encodeURIComponent('Hi, I have a question about '+name+' group buy');
 ---
