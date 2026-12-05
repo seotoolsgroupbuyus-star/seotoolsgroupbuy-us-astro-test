@@ -18,10 +18,10 @@ export const batchTwelveRelatedSlugs={
     "sellthetrend"
   ],
   "unbounce": [
-    "crazy-egg",
-    "hotjar",
     "similarweb",
-    "semrush-group-buy"
+    "spyfu",
+    "semrush-group-buy",
+    "answerthepublic"
   ],
   "videoblocks": [
     "storyblocks",
@@ -48,15 +48,9 @@ export const batchTwelveRelatedSlugs={
     "indexification"
   ],
   "prime-video": [
-    "netflix",
-    "videoblocks",
-    "storyblocks",
-    "lumen5"
+    "netflix"
   ],
   "netflix": [
-    "prime-video",
-    "videoblocks",
-    "storyblocks",
-    "lumen5"
+    "prime-video"
   ]
 };
