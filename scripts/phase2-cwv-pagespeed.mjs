@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 const base='https://www.googleapis.com/pagespeedonline/v5/runPagespeed';
-const sites=['https://seotoolsgroupbuy.us/','https://seotoolsgroupbuy.us/ahrefs/'];
+const sites=['https://seotoolsgroupbuy.us/','https://seotoolsgroupbuy.us/ahrefs/','https://seotoolsgroupbuy.us/ai-content-labs/','https://seotoolsgroupbuy.us/theoptimizer/'];
 const out=[];
 for(const url of sites)for(const strategy of ['mobile','desktop']){
  const endpoint=base+'?'+new URLSearchParams({url,strategy,category:'performance'});
