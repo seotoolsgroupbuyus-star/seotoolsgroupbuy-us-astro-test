@@ -4,7 +4,8 @@ const {entry,price,buy,category,profile}=Astro.props;
 const name=profile.name;
 const contactOnly=/\/contact\/?(?:[?#]|$)/i.test(buy||'');
 const batchSixLegacyGraphic=['aiseo-ai','bramework','copygenius','hyperwrite-ai','katteb-ai','nichess','smodin','stealthwriterai','hixai','topicmojo'].includes(entry.slug);
-const needsVerifiedLogo=batchSixLegacyGraphic || (entry.slug==='prowritingaid' && /SEOPTIMER-13-10\.jpg/i.test(entry.featuredImage||'')) || (entry.slug==='serpstat' && /Heading-1-6\.jpg/i.test(entry.featuredImage||'')) || (entry.slug==='seositecheckup' && /seo-site-checkup-group-buy-affordable-se-logo-1\.png/i.test(entry.featuredImage||''));
+const batchSevenUnverifiedLegacyGraphic=['spyhero','ad-ecommerce','invideo-io','youai','elevenlabs','adspy','ecomhunt','pictory','bigspy','vidiq'].includes(entry.slug);
+const needsVerifiedLogo=batchSevenUnverifiedLegacyGraphic || batchSixLegacyGraphic || (entry.slug==='prowritingaid' && /SEOPTIMER-13-10\.jpg/i.test(entry.featuredImage||'')) || (entry.slug==='serpstat' && /Heading-1-6\.jpg/i.test(entry.featuredImage||'')) || (entry.slug==='seositecheckup' && /seo-site-checkup-group-buy-affordable-se-logo-1\.png/i.test(entry.featuredImage||''));
 const whatsapp='https://wa.me/447845432224?text='+encodeURIComponent('Hi, I have a question about '+name+' group buy');
 ---
 <div id="tzt-page">
