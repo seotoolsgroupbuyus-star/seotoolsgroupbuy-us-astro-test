@@ -11,6 +11,11 @@
   "featuredAlt": "Renderforest Group Buy official product features",
   "categories": [
     {
+      "name": "Videos Tools",
+      "slug": "videos-tools",
+      "domain": "product_cat"
+    },
+    {
       "name": "designing tools",
       "slug": "designing-tools",
       "domain": "product_cat"
