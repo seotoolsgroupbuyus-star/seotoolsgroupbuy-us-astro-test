@@ -37,7 +37,7 @@ A dedicated source audit `scripts/audit-b11-editorial.mjs` verifies exact publis
 | 3 | Useful original facts preserved | PASS editorial source |
 | 4 | Natural, specific English | PASS editorial source |
 | 5 | Approved compact hero and layout | PASS 15 responsive views, compact hero |
-| 6 | Per-page semantic deduplication | PASS manual source review, final rendered check pending |
+| 6 | Per-page semantic deduplication | PASS source editorial review and final rendered duplicate checks |
 | 7 | Product and access limitations explained accurately | PASS source |
 | 8 | Five genuine brand assets stored locally | PASS: all five inspected original local PNGs, live byte matched |
 | 9 | Working SVG icons | PASS live SVG/anchor verification |
@@ -49,7 +49,7 @@ A dedicated source audit `scripts/audit-b11-editorial.mjs` verifies exact publis
 | 15 | Correct content routes | PASS source and final live |
 | 16 | Images, redirects, anchors and public copy | PASS live SVG/anchor verification |
 | 17 | Build, CMS, internal linking, readiness and website checks | PASS 5/5 source CI checks on final profile commit |
-| 18 | Fifteen viewport screenshots and five shop cards | PASS 5/5 source CI checks on final profile commit |
+| 18 | Fifteen viewport screenshots and five shop cards | PASS 15/15 responsive views, 5/5 shop cards in run 47584228565 |
 | 19 | Action-driven English, product detail and original authoring | PASS source |
 
 **Final status: B11 19/19 quality gates PASS within source, published website and owner-confirmed payment/activation scope.** Authentic logo provenance does not establish authorized access to a provider's service. In particular, Anthropic restricts sharing personal login credentials; the page describes safe authorized use without promising account sharing rights.
