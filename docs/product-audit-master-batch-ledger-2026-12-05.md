@@ -2,7 +2,7 @@
 
 Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pages are published, available or already audited. The exact product list is from the repository's `content/products/*.json` filenames. Each item's `status`, retirement state and payment route must be checked from its current JSON before its batch is approved.
 
-**Total product records:** 176. **Initial deep-audit exemplars:** Ahrefs and Semrush, both content-corrected but awaiting independent final public rendering parity. **Next queue:** 174 records across 18 batches. Prioritise the 30 core products in B01-B03, then review remaining records in groups of up to 10.
+**Total product records:** 176. **Initial deep-audit exemplars:** Ahrefs and Semrush, both content-corrected but awaiting independent final public rendering parity. **Next queue:** 174 records across 35 batches. Prioritise the 30 core products in B01-B03, then review remaining records in groups of up to 5.
 
 ## Every page's pass/fail tracking fields
 
@@ -34,6 +34,13 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 - Removed internal research-note wording from public practical modules.
 - **Remaining for both exemplars:** independent fresh public render checks; final proof that Cloudflare serves new material; investigate stale/commercial claims in legacy HTML separately if this HTML is rendered. Do not silently delete reviews, change refunds or override plan terms.
 
+## Five-product execution and sign-off rules
+
+- **35 batches, maximum 5 product records each:** B01 through B06 hold the 30 priority products, B07 through B35 hold the remaining 144 records. Ordering is inherited exactly from the original 18-batch ledger.
+- **One product at a time, no bulk rewrites:** research, edit, audit, commit and record blockers for one slug before starting another. A finished source build is not a live visual approval.
+- **Do not modify prices, durations, payment routes or checkout**, per latest owner instruction. Report mismatches without 'fixing' commercial terms.
+- Keep individual per-product audit reports and exact-SHA Actions results; mark batches complete only when all five records reach their applicable final QA gates.
+
 ## Batch execution rules
 
 1. Verify which of the batch's records are published and not retired. Retired or draft listings go to an informational/redirect track, not to a paid-content update.
@@ -58,7 +65,7 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 **Priority:** B01-B03 are the 30 main products. Remaining batches are an inventory queue, not verified order of business value. Every row starts pending regardless of work in earlier redesign passes.
 
-### B01: Main products (10 records)
+### B01: Priority products (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -67,13 +74,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `ubersuggest` | Published; original pricing and checkout unchanged | 2nd-pass ZIP+GitHub audit; punctuation and generic copy fixed; 5/5 CI; see `docs/ubersuggest-second-pass-full-audit-2026-12-05.md` | **Pending** current live desktop/mobile parity and authentic logo |
 | `kwfinder` | Published; original prices and checkout untouched | Source ZIP inspected; 4 features, 4 audiences/workflows, 8 deep guides, 6 examples, 4 related; 5/5 CI on `2ef1dcb3`; see `docs/kwfinder-b01-product-four-source-audit-2026-12-05.md` | Pending latest live mobile/desktop and KWFinder-specific authentic logo |
 | `majestic` | Published-status check | Pending full re-audit | Pending |
+
+### B02: Priority products (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `serpstat` | Published-status check | Pending full re-audit | Pending |
 | `spyfu` | Published-status check | Pending full re-audit | Pending |
 | `similarweb` | Published-status check | Pending full re-audit | Pending |
 | `surfer-seo` | Published-status check | Pending full re-audit | Pending |
 | `seranking` | Published-status check | Pending full re-audit | Pending |
 
-### B02: Main products (10 records)
+### B03: Priority products (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -82,13 +94,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `grammarly` | Published-status check | Pending full re-audit | Pending |
 | `chatgpt` | Published-status check | Pending full re-audit | Pending |
 | `freepik` | Published-status check | Pending full re-audit | Pending |
+
+### B04: Priority products (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `jasper-ai` | Published-status check | Pending full re-audit | Pending |
 | `wordai` | Published-status check | Pending full re-audit | Pending |
 | `copyai` | Published-status check | Pending full re-audit | Pending |
 | `frase` | Published-status check | Pending full re-audit | Pending |
 | `writesonic` | Published-status check | Pending full re-audit | Pending |
 
-### B03: Main products (10 records)
+### B05: Priority products (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -97,13 +114,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `buzzsumo` | Published-status check | Pending full re-audit | Pending |
 | `vidiq` | Published-status check | Pending full re-audit | Pending |
 | `midjourney` | Published-status check | Pending full re-audit | Pending |
+
+### B06: Priority products (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `elevenlabs` | Published-status check | Pending full re-audit | Pending |
 | `gamma-ai` | Published-status check | Pending full re-audit | Pending |
 | `creative-fabrica` | Published-status check | Pending full re-audit | Pending |
 | `storyblocks` | Published-status check | Pending full re-audit | Pending |
 | `motionarray` | Published-status check | Pending full re-audit | Pending |
 
-### B04: Remaining catalog (10 records)
+### B07: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -112,13 +134,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `adobe-creative-cloud` | Published-status check | Pending full re-audit | Pending |
 | `adspy` | Published-status check | Pending full re-audit | Pending |
 | `advertsuite` | Published-status check | Pending full re-audit | Pending |
+
+### B08: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `ai-content-labs` | Published-status check | Pending full re-audit | Pending |
 | `aiseo-ai` | Published-status check | Pending full re-audit | Pending |
 | `alexa` | **Retirement/draft check first** | Pending full re-audit | Pending |
 | `amztrackers` | Published-status check | Pending full re-audit | Pending |
 | `animoto` | Published-status check | Pending full re-audit | Pending |
 
-### B05: Remaining catalog (10 records)
+### B09: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -127,13 +154,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `article-forge` | Published-status check | Pending full re-audit | Pending |
 | `audio-block` | Published-status check | Pending full re-audit | Pending |
 | `authority-labs` | Published-status check | Pending full re-audit | Pending |
+
+### B10: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `bigspy` | Published-status check | Pending full re-audit | Pending |
 | `blaster-online` | Published-status check | Pending full re-audit | Pending |
 | `bramework` | Published-status check | Pending full re-audit | Pending |
 | `brandoverflow` | Published-status check | Pending full re-audit | Pending |
 | `buzzstream` | Published-status check | Pending full re-audit | Pending |
 
-### B06: Remaining catalog (10 records)
+### B11: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -142,13 +174,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `chaupal-tv` | Published-status check | Pending full re-audit | Pending |
 | `claudeai` | Published-status check | Pending full re-audit | Pending |
 | `closerscopy` | Published-status check | Pending full re-audit | Pending |
+
+### B12: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `content-and-writing` | **Category/landing classification first** | Pending full re-audit | Pending |
 | `content-samurai` | **Retirement/draft check first** | Pending full re-audit | Pending |
 | `copygenius` | Published-status check | Pending full re-audit | Pending |
 | `copymatic-ai` | Published-status check | Pending full re-audit | Pending |
 | `coursera` | Published-status check | Pending full re-audit | Pending |
 
-### B07: Remaining catalog (10 records)
+### B13: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -157,13 +194,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `deepflush` | Published-status check | Pending full re-audit | Pending |
 | `designsai` | Published-status check | Pending full re-audit | Pending |
 | `doodly` | Published-status check | Pending full re-audit | Pending |
+
+### B14: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `dreamart-image-ai` | Published-status check | Pending full re-audit | Pending |
 | `ecomhunt` | Published-status check | Pending full re-audit | Pending |
 | `epidemicsound` | Published-status check | Pending full re-audit | Pending |
 | `exploding-topics` | Published-status check | Pending full re-audit | Pending |
 | `findniche` | Published-status check | Pending full re-audit | Pending |
 
-### B08: Remaining catalog (10 records)
+### B15: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -172,13 +214,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `get-stencil` | Published-status check | Pending full re-audit | Pending |
 | `gpl` | **Category/landing classification first** | Pending full re-audit | Pending |
 | `graphic-stock` | **Category/landing classification first** | Pending full re-audit | Pending |
+
+### B16: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `graphicstock` | Published-status check | Pending full re-audit | Pending |
 | `hashtagforlikes` | Published-status check | Pending full re-audit | Pending |
 | `helloscribe-ai` | Published-status check | Pending full re-audit | Pending |
 | `hixai` | Published-status check | Pending full re-audit | Pending |
 | `hyperwrite-ai` | Published-status check | Pending full re-audit | Pending |
 
-### B09: Remaining catalog (10 records)
+### B17: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -187,13 +234,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `inkforall` | Published-status check | Pending full re-audit | Pending |
 | `invideo-io` | Published-status check | Pending full re-audit | Pending |
 | `ispionage` | Published-status check | Pending full re-audit | Pending |
+
+### B18: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `jenni-ai` | Published-status check | Pending full re-audit | Pending |
 | `katteb-ai` | Published-status check | Pending full re-audit | Pending |
 | `keyword-eye` | Published-status check | Pending full re-audit | Pending |
 | `keywordrevealer` | Published-status check | Pending full re-audit | Pending |
 | `keywords-everywhere` | Published-status check | Pending full re-audit | Pending |
 
-### B10: Remaining catalog (10 records)
+### B19: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -202,13 +254,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `linkedin-learning` | Published-status check | Pending full re-audit | Pending |
 | `lovepik` | Published-status check | Pending full re-audit | Pending |
 | `lovo-ai` | Published-status check | Pending full re-audit | Pending |
+
+### B20: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `lsigraph` | Published-status check | Pending full re-audit | Pending |
 | `lumen5` | Published-status check | Pending full re-audit | Pending |
 | `lynda` | Published-status check | Pending full re-audit | Pending |
 | `mangools` | Published-status check | Pending full re-audit | Pending |
 | `marmalead` | Published-status check | Pending full re-audit | Pending |
 
-### B11: Remaining catalog (10 records)
+### B21: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -217,13 +274,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `neuronwriter` | Published-status check | Pending full re-audit | Pending |
 | `niche-scraper` | Published-status check | Pending full re-audit | Pending |
 | `nichess` | Published-status check | Pending full re-audit | Pending |
+
+### B22: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `nobuna` | Published-status check | Pending full re-audit | Pending |
 | `onlinetools-ai` | Published-status check | Pending full re-audit | Pending |
 | `peppercontent` | Published-status check | Pending full re-audit | Pending |
 | `peppertype` | Published-status check | Pending full re-audit | Pending |
 | `pexda` | Published-status check | Pending full re-audit | Pending |
 
-### B12: Remaining catalog (10 records)
+### B23: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -232,13 +294,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `picsart` | Published-status check | Pending full re-audit | Pending |
 | `pictory` | Published-status check | Pending full re-audit | Pending |
 | `pillbanana` | Published-status check | Pending full re-audit | Pending |
+
+### B24: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `pipio` | **Retirement/draft check first** | Pending full re-audit | Pending |
 | `pixteller` | Published-status check | Pending full re-audit | Pending |
 | `pizap` | Published-status check | Pending full re-audit | Pending |
 | `placeit` | Published-status check | Pending full re-audit | Pending |
 | `play-ht` | Published-status check | Pending full re-audit | Pending |
 
-### B13: Remaining catalog (10 records)
+### B25: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -247,13 +314,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `prowritingaid` | Published-status check | Pending full re-audit | Pending |
 | `quetext` | Published-status check | Pending full re-audit | Pending |
 | `rank-key-top-seo` | Published-status check | Pending full re-audit | Pending |
+
+### B26: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `renderforest` | Published-status check | Pending full re-audit | Pending |
 | `rytr-me` | Published-status check | Pending full re-audit | Pending |
 | `salehoo` | Published-status check | Pending full re-audit | Pending |
 | `screaming-frog` | Published-status check | Pending full re-audit | Pending |
 | `screaming-frog-group-buy` | **Retirement/draft check first** | Pending full re-audit | Pending |
 
-### B14: Remaining catalog (10 records)
+### B27: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -262,13 +334,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `sellthetrend` | Published-status check | Pending full re-audit | Pending |
 | `semscoop` | Published-status check | Pending full re-audit | Pending |
 | `seobility` | Published-status check | Pending full re-audit | Pending |
+
+### B28: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `seoprofiler` | Published-status check | Pending full re-audit | Pending |
 | `seoptimer` | Published-status check | Pending full re-audit | Pending |
 | `seoscout` | Published-status check | Pending full re-audit | Pending |
 | `seositecheckup` | Published-status check | Pending full re-audit | Pending |
 | `skillshare` | Published-status check | Pending full re-audit | Pending |
 
-### B15: Remaining catalog (10 records)
+### B29: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -277,13 +354,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `smhack` | Published-status check | Pending full re-audit | Pending |
 | `smodin` | Published-status check | Pending full re-audit | Pending |
 | `snapied` | Published-status check | Pending full re-audit | Pending |
+
+### B30: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `spamzilla` | Published-status check | Pending full re-audit | Pending |
 | `spinrewriter` | Published-status check | Pending full re-audit | Pending |
 | `spyhero` | Published-status check | Pending full re-audit | Pending |
 | `stealthwriterai` | Published-status check | Pending full re-audit | Pending |
 | `stencil` | **Retirement/draft check first** | Pending full re-audit | Pending |
 
-### B16: Remaining catalog (10 records)
+### B31: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -292,13 +374,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `texta-ai` | Published-status check | Pending full re-audit | Pending |
 | `textwizard` | Published-status check | Pending full re-audit | Pending |
 | `theoptimizer` | Published-status check | Pending full re-audit | Pending |
+
+### B32: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `tools` | **Category/landing classification first** | Pending full re-audit | Pending |
 | `topicmojo` | Published-status check | Pending full re-audit | Pending |
 | `tuberanker` | Published-status check | Pending full re-audit | Pending |
 | `turnitin` | Published-status check | Pending full re-audit | Pending |
 | `udemy` | Published-status check | Pending full re-audit | Pending |
 
-### B17: Remaining catalog (10 records)
+### B33: Remaining catalog (5 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -307,13 +394,18 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `videoblocks` | Published-status check | Pending full re-audit | Pending |
 | `vidnami` | **Retirement/draft check first** | Pending full re-audit | Pending |
 | `viral-launch` | Published-status check | Pending full re-audit | Pending |
+
+### B34: Remaining catalog (5 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
 | `vyond` | Published-status check | Pending full re-audit | Pending |
 | `wave-video` | Published-status check | Pending full re-audit | Pending |
 | `woorank` | Published-status check | Pending full re-audit | Pending |
 | `wordhero` | Published-status check | Pending full re-audit | Pending |
 | `wordtracker` | Published-status check | Pending full re-audit | Pending |
 
-### B18: Remaining catalog (4 records)
+### B35: Remaining catalog (4 records)
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
@@ -324,6 +416,8 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ## Reconciliation
 
-- 2 initial exemplars + 174 queued records = 176 unique product JSON files.
-- Main batch 3 x 10 = 30 records. The remaining 144 occupy 15 later batches.
-- Suspected retired/redirect/duplicate variants are **review flags**, not proof of retirement. Do not create checkout offers for them without verification.
+- 2 initial exemplars (Ahrefs, Semrush) + 174 queued records = **176 unique product JSON files**.
+- **35 batches:** 34 full batches of 5 + 1 final batch of 4.
+- **Priority B01–B06:** 30 products. **B07–B35:** 144 other records.
+- The first three records, QuillBot, Moz and Ubersuggest, retain their documented source audits and outstanding live visual items. KWFinder is the next active product and is in B01.
+- Suspected retired/redirect/duplicate variants remain flagged for verification; do not treat them as paid offerings without proof.
