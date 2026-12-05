@@ -1,7 +1,7 @@
 const writingSlugs=new Set(['grammarly','wordai','writesonic','copyai','frase','jasper-ai','rytr-me','wordhero','article-forge','prowritingaid','peppertype','closerscopy','wordtune','spinrewriter','quetext','turnitin','jenni-ai','copymatic-ai','smartcopy','article-builder','texta-ai','chatgpt','neuronwriter','aiseo-ai','bramework','copygenius','hyperwrite-ai','katteb-ai','nichess','smodin','stealthwriterai','hixai','youai']);
-const creativeSlugs=new Set(['canva','freepik','gamma-ai','invideo-io','pictory']);
+const creativeSlugs=new Set(['canva','freepik','gamma-ai','invideo-io','pictory','storyblocks','envato-elements','placeit','vecteezy','vyond','motionarray','graphicstock']);
 const advertisingSlugs=new Set(['spyhero','ad-ecommerce','adspy','bigspy','ecomhunt']);
-const audioSlugs=new Set(['elevenlabs']);
+const audioSlugs=new Set(['elevenlabs','murf-ai','lovo-ai','play-ht']);
 const seoSlugs=new Set(['frase','surfer-seo','kwfinder','moz','writerzen','serpstat','spyfu','majestic','similarweb','buzzsumo','answerthepublic','ubersuggest','mangools','seoptimer','seoscout','woorank','keywordtool-io','seranking','seobility','seositecheckup','topicmojo']);
 
 export function productBuyingGuidance(slug,profile){
