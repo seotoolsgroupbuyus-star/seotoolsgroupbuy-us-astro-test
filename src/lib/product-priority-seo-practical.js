@@ -208,4 +208,36 @@ export const prioritySeoPractical={
     ],
     note:"KWFinder is part of the Mangools family, but its vendor catalogue and this managed offer are different things. Confirm separate app access, query allowances and exports before purchasing."
   },
+  "majestic":{
+    terms:[
+      ["Site Explorer","Investigate websites and their backlink/referring-domain profiles","Core research; verify available reports"],
+      ["Trust Flow, Citation Flow and Topical Trust Flow","Use Majestic's own metrics for link-profile investigation","Research indicators, not rankings"],
+      ["Fresh Index","Review more recently discovered links and record the crawl date","Check report availability"],
+      ["Historic Index","Investigate longer-term link history if enabled","Confirm before buying"],
+      ["Link Context and comparison tools","Inspect how backlinks are placed in source pages where accessible","Confirm before buying"],
+      ["Bulk exports and API","Data rows, download rights and API commands are not guaranteed by a shared login","Not guaranteed"],
+      ["Private projects and lists","Saved campaigns and private account ownership differ from direct subscriptions","Managed access"],
+      ["Activation and usage limits","Follow the original order method and check current monthly/search limits","Confirm before ordering"]
+    ],
+    examples:[
+      ["Review a suspicious link cluster","A website appears to have thousands of backlinks from only a handful of referring domains. Inspect whether these come from sitewide footers or repeated navigation links. Count unique relevant sources before suggesting any action."],
+      ["Investigate topical relevance","A cooking website has citations from recipes, general directories and unrelated finance pages. Check Topical Trust Flow as a starting clue, then read the real linking pages to judge whether they serve the right audience."],
+      ["Check a newly lost reference","A historical report still lists an editorial article that no longer appears in a current link view. Open the publication, follow redirects and check whether the citation moved. Note the index date before contacting the publisher."],
+      ["Compare two competitors for outreach ideas","Choose two websites serving the same niche. Inspect linking domains associated with their useful resources and shortlist publications with genuine editorial relevance. Do not use a broad domain score as the only inclusion rule."],
+      ["Distinguish recent and historic patterns","Look at a site's profile in the Fresh Index, then compare it with Historic when available. A large historical total may reflect years of crawl data rather than a recent growth trend."],
+      ["Create a link review for a client","Provide the analyzed URL, index selected, example referring pages, link context and what merits verification. Avoid promising higher Google rankings from changing Majestic's proprietary Flow Metrics."]
+    ],
+    comparisons:[
+      ["Majestic","Specialist backlink intelligence and proprietary trust/topical metrics","Useful for referring-domain and link-context investigations"],
+      ["Ahrefs","Backlinks combined with organic search and page research","Useful when the project also requires broader organic competitor analysis"],
+      ["Moz Pro","Backlink research with DA/PA and keyword tooling","Useful when domain comparisons and site audit fit the brief"]
+    ],
+    access:[
+      ["Define the link question","Decide whether you need recent links, topical sources, link placement or longer history."],
+      ["Check enabled tools","Confirm which index, Site Explorer views, export rights and daily/search limits the supplied session permits."],
+      ["Use original Order Now route","Follow the site's standard ordering and activation instructions. Do not assume private Majestic credentials or API access."],
+      ["Verify the source pages","Start with public domain data. Check selected link pages in a browser and avoid placing confidential client documents in an unverified shared workspace."]
+    ],
+    note:"Majestic vendor capabilities and this managed offer can differ. Confirm Historic Index, Link Context, exports, API rights and the account's daily limits before depending on those functions."
+  },
 };
