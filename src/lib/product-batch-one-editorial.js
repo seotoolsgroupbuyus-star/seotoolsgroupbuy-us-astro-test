@@ -55,11 +55,31 @@ workflow:[['Enter a seed term','Start with a topic that matches your product or 
 insights:[['Difficulty and intent answer different questions','A low competition estimate does not mean a keyword fits your page. Inspect the search results to see whether users want a guide, tool or product.'],['Search volume is an estimate','Keyword data is useful for comparing opportunities, but precise traffic cannot be promised. Consider trend, location and topic relevance.'],['Local research changes the picture','A keyword may behave differently across locations and languages. Use location-specific results where the account permits them.']],
 faq:[['Is KWFinder useful for long-tail keywords?','Yes. Its keyword discovery workflows help explore more specific search phrases.'],['Does a low difficulty score guarantee ranking?','No. Rankings depend on many factors, including relevance and page quality.'],['Can I research keywords for different locations?','KWFinder supports location-oriented research features, subject to the available plan and limits.']]
 },
+
 moz:{
-audiences:[['SEO specialists','Research keywords, link profiles and site problems.'],['Website owners','Use site checks to prioritise technical and content improvements.'],['Agencies','Compare competitor link signals while planning editorial work.'],['Content planners','Organise keyword groups around relevant pages and topics.']],
-workflow:[['Audit the website','Identify technical issues that may block crawling or navigation.'],['Research keyword themes','Compare phrases by audience intent and page relevance.'],['Review link information','Inspect linking domains and look for genuine, relevant references.'],['Prioritise next steps','Choose fixes based on evidence rather than one isolated metric.']],
-insights:[['Domain Authority is not a Google ranking score','Moz’s Domain Authority and Page Authority are useful comparison metrics. Treat them as external indicators, not promises of performance.'],['Links require context','A backlink list is most useful when combined with relevance, quality and the actual page that earns the reference. Avoid copying a competitor’s links indiscriminately.'],['Research and site audits work together','Keyword selection, link checks and crawl issues affect different parts of an SEO plan. Review them together without assuming a single score explains every outcome.']],
-faq:[['Can Moz help with keyword and backlink research?','Moz Pro includes tools used for keyword discovery, link analysis and site research. Exact access depends on the offered account.'],['Does Domain Authority determine Google rankings?','No. It is an external comparative metric, not Google’s own ranking score.'],['Can I use Moz to assess site issues?','Site-audit workflows can help identify potential issues, subject to the tools available in the account.']]
+audiences:[
+['SEO consultants','Consultants can explain why a client is losing organic visibility by separating page relevance, linking context and technical reachability. Their recommendations should cite affected URLs rather than one authority score.'],
+['Small business owners','A local service business can explore location-specific search questions and compare the pages competing for those searches without chasing unrelated national terms.'],
+['Content strategists','Writers planning a topic hub can inspect related query intent before deciding which questions belong on one guide and which deserve a separate page.'],
+['Technical site managers','Website maintainers can investigate crawl issues and work through the affected routes if Site Crawl is enabled, then retest fixes on their own website.']
+],
+workflow:[
+['Define one website problem','Choose the affected URL and market. Identify whether you need a new topic, a link investigation or a technical fix before opening several reports.'],
+['Inspect the relevant Moz report','Use Keyword Explorer for search topics or Link Explorer for referring websites. Confirm the report is available in the managed account.'],
+['Validate the finding','Read search results and linking pages, or reproduce a crawl warning. Check Moz metrics in their proper context rather than treating them as standalone ranking signals.'],
+['Write an actionable recommendation','Record the affected URL, evidence and next step. Check changes later with first-party search data and a consistent review date.']
+],
+insights:[
+['When an authority score is misleading','A website may have a high Domain Authority without matching the topic or local intent of your page. Compare the actual search results and relevant competing URLs before choosing a strategy.'],
+['Do not confuse crawl warnings with traffic losses','A tool can flag duplicate titles or redirect paths, but the business impact varies. Verify whether an important page is affected before opening a development ticket.']
+],
+faq:[
+['Is Domain Authority a Google ranking factor?','No. Domain Authority is a Moz metric for comparative link research. Google does not use Moz DA as its own ranking score.'],
+['Can I create tracking campaigns with the managed Moz access?','Only if the provided session permits it. Campaign creation, tracking history and exports must be confirmed before planning recurring reports.'],
+['What is the difference between Link Explorer and Keyword Explorer?','Link Explorer investigates who links to a site and the pages involved. Keyword Explorer helps examine searches, related terms and search competition.'],
+['Does a high Spam Score mean a link should be removed?','No. It signals that closer review may be worthwhile. Inspect the actual linking site and context instead of making a removal decision from a score alone.'],
+['Can Moz help identify technical SEO problems?','Moz offers crawl and on-page tools, but those reports depend on the enabled account. Confirm availability and reproduce important warnings before making changes.']
+]
 }
 };
 
