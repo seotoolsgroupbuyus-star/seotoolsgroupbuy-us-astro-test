@@ -6,7 +6,7 @@ on:
       - scripts/audit-b12-editorial.mjs
       - scripts/audit-b12-live.mjs
       - scripts/audit-b12-special.mjs
-      - src/pages/[...slug].astro
+      - 'src/pages/**'
       - src/components/ToolsMarketplace.astro
       - .github/workflows/audit-b12-live.yml
       - src/lib/product-b12-priority.js
