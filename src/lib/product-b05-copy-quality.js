@@ -2,8 +2,8 @@ export const b05CopyQuality={
  'helium-10':{
   howIntro:'Select one Amazon marketplace, a product category and a specific sourcing question before opening research reports.',
   usefulHabit:'Record estimated demand, fulfillment fees and competing ASINs separately. A research estimate is not an actual profit figure.',
-  guideIntro:'Eight distinct Amazon seller investigations from Black Box discovery to Cerebro, Magnet, Xray and listing decisions.',
-  review:'Check which Black Box, Cerebro, Magnet, Xray and Listing Builder tools are enabled. Ask for exact daily searches, export permissions and available marketplaces.',
+  guideIntro:'Eight distinct Amazon seller investigations from Black Box discovery to Cerebro keyword modes, Xray and listing decisions.',
+  review:'Check Black Box, current Cerebro keyword/ASIN modes, Xray and Listing Builder availability. Ask for exact daily searches, export permissions and available marketplaces.',
   after:'Test one public ASIN or a seed term with the correct Amazon country selected. Review the displayed quota before running additional reports.',
   featureIntro:'Use product and ASIN evidence to prioritize one research hypothesis instead of treating estimated sales as guaranteed.'
  },
@@ -41,7 +41,7 @@ export const b05CopyQuality={
  }
 };
 export const b05CardSummary={
- 'helium-10':'Research Amazon niches, reverse-ASIN keywords and listings with Black Box, Cerebro and Magnet.',
+ 'helium-10':'Research Amazon niches, ASIN keywords and listings using Black Box and Cerebro (Plus Magnet).',
  'jungle-scout':'Assess Amazon product opportunities, sales estimates, Keyword Scout terms and tracked ASINs.',
  buzzsumo:'Research engaged articles, trending topics, audience questions and relevant publishers.',
  vidiq:'Plan YouTube topics using keyword insights, competitor videos, daily ideas and title guidance.',
