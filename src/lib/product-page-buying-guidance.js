@@ -1,6 +1,6 @@
 const writingSlugs=new Set(['grammarly','wordai','writesonic','copyai','frase','jasper-ai','rytr-me','wordhero','article-forge','prowritingaid','peppertype','closerscopy','wordtune','spinrewriter','quetext','turnitin','jenni-ai','copymatic-ai','smartcopy','article-builder','texta-ai','chatgpt','neuronwriter','aiseo-ai','bramework','copygenius','hyperwrite-ai','katteb-ai','nichess','smodin','stealthwriterai','hixai']);
 const creativeSlugs=new Set(['canva','freepik','gamma-ai']);
-const seoSlugs=new Set(['surfer-seo','kwfinder','moz','writerzen','serpstat','spyfu','majestic','similarweb','buzzsumo','answerthepublic','ubersuggest','mangools','seoptimer','seoscout','woorank','keywordtool-io','seranking','seobility','seositecheckup','topicmojo']);
+const seoSlugs=new Set(['frase','surfer-seo','kwfinder','moz','writerzen','serpstat','spyfu','majestic','similarweb','buzzsumo','answerthepublic','ubersuggest','mangools','seoptimer','seoscout','woorank','keywordtool-io','seranking','seobility','seositecheckup','topicmojo']);
 
 export function productBuyingGuidance(slug,profile){
   const name=profile.name;
@@ -37,4 +37,24 @@ export function productStepNotes(slug,profile){
     review:'For '+profile.name+', confirm '+f+', '+second+', the displayed price and the shared account permissions before buying.',
     after:'When access is active, test a small '+profile.usage.toLowerCase()+' task, check the available controls and save only nonconfidential project information.'
   };
+}
+
+export function productAccessOverview(slug,profile){
+  const names=profile.features.slice(0,2).map(f=>f[0].toLowerCase()).join(' and ');
+  if(creativeSlugs.has(slug))return 'This listing is for access supplied by an independent seller, not an individual account purchased from the original provider. Before using '+profile.name+' for commercial projects, check whether '+names+' are available, what assets and file formats can be exported, and which permissions or license terms apply.';
+  if(seoSlugs.has(slug))return 'Access is arranged through an independent seller rather than an official individual '+profile.name+' subscription. Verify which '+names+' reports the account allows, including project quotas, geographic coverage, update frequency, exports and saved research. Do not assume the account has every function listed on the original provider site.';
+  if(writingSlugs.has(slug))return 'This offer supplies access through an independent seller, not a private individual subscription from the original provider. Before working with '+profile.name+', confirm the allowances for '+names+', whether drafts are saved in shared history and which account restrictions apply. Keep confidential documents out of the session unless privacy controls have been verified.';
+  return 'This product is offered through an independent access seller rather than an official individual plan. Check '+names+', supported project limits, privacy controls and account permissions before ordering. Features advertised by the software provider are not necessarily included in the account supplied here.';
+}
+
+export function productWhyCards(slug,profile){
+  const name=profile.name;
+  const one=profile.features[0]?.[0]||'primary tools';
+  const two=profile.features[1]?.[0]||'supporting tools';
+  const three=profile.features[2]?.[0]||'additional tools';
+  return [
+    ['Listed price','Review the current '+name+' starting price on this page and confirm the account terms before checkout.'],
+    ['Existing purchase path','Use the linked order or support route for '+name+'. Verify what is included instead of relying on a general plan description.'],
+    ['Relevant product guidance','Compare '+one+', '+two+' and '+three+' with the work you need to do before choosing access.']
+  ];
 }
