@@ -13,7 +13,7 @@ features:[
 ['SEO content review','Refine headings and suggested topics against actual search intent instead of publishing raw generated text.']
 ]
 },
-'A store owner can begin with product specifications and turn them into a description or a short ad draft. A content editor might instead create an outline and add verified examples section by section. Choose the correct template first. Any external model connection and its charges need to be established before using it.',
+'A store owner can begin with product specifications and turn them into a description or a short ad draft. An editor can start with an outline and then add examples to each section. Select the template that matches the job. An outside model may require separate API billing.',
 [
 ['Ecommerce copywriters','Turn product attributes and shipping information into draft descriptions that a buyer can understand.'],
 ['Social media managers','Prepare caption variations for a specific campaign while keeping claims consistent.'],
@@ -56,7 +56,7 @@ features:[
 ),
 'aiseo-ai':create(
 {name:'AISEO',tagline:'Draft and refine articles around the questions readers actually ask.',usage:'AI article writing, rewriting and SEO content planning',
-description:'AISEO combines content drafting with rewriting and readability work. Its product materials also discuss topical planning and search optimization. The current set of features depends on the specific account, so confirm any newer AI search visibility tools before relying on them.',
+description:'AISEO combines content drafting with rewriting and readability work. Use the topic planning tools to connect individual articles with a clear reader question. AI search visibility reports are a separate capability and should not be assumed to be enabled.',
 features:[
 ['Article drafting','Build a draft from a defined topic and an outline instead of asking for an entire page without context.'],
 ['Paraphrasing and editing','Rewrite a rough paragraph while keeping names, facts and the intended meaning intact.'],
