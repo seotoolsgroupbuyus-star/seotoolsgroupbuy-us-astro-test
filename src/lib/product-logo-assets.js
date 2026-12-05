@@ -4,7 +4,6 @@ export const productLogoAssets={
   "quillbot": "/assets/images/product-logos/quillbot.svg",
   "copyai": "/assets/images/product-logos/copyai.svg",
   "quetext": "/assets/images/product-logos/quetext.svg",
-  "kwfinder": "/assets/images/product-logos/kwfinder.svg",
   "buzzsumo": "/assets/images/product-logos/buzzsumo.svg",
   "jungle-scout": "/assets/images/product-logos/jungle-scout.svg",
   "writesonic": "/assets/images/product-logos/writesonic.svg",
