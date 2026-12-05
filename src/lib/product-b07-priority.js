@@ -150,5 +150,105 @@ export const b07={
 ['Checking Firefly credits and restrictions','Run a non-sensitive supported test only if AI tools are enabled. Record available credits, permitted models and commercial-use conditions before project planning.'],
 ['Selecting a private direct Adobe plan','Choose an individually controlled official subscription when desktop activation, personal cloud files, enterprise compliance or dependable licensed Stock assets are required.']
 ]
+),
+'adspy':product(
+'AdSpy','Find relevant Facebook and Instagram ads using text, comment and advertiser search.','Meta advertising research, competitor and affiliate intelligence',
+'AdSpy provides searchable Facebook and Instagram advertising data with detailed text, comments, advertiser and landing-page-related filters. Use its research reports to understand messaging and distribution patterns rather than to claim competitor profits.',
+[
+['Ad copy and advertiser search','Search an advertiser name, landing URL or exact phrase to uncover relevant creatives for a defined campaign.'],
+['Ad comment search','Explore terms mentioned by people responding to ads and identify recurring customer objections or questions.'],
+['Country, date and format filtering','Narrow the available archive by geography, seen dates and media types before comparing campaigns.'],
+['Affiliate and landing-page clues','Inspect available affiliate identifiers, page URLs or destination information where the vendor exposes them.']
+],
+'For a new product campaign, start with two or three comparable brands and search their ad copy. Use comment search to identify questions the original creative does not answer, then inspect dates and landing pages for offer consistency. The dataset may not reveal exact budgets, conversions or profits.',
+[
+['Paid social researchers','Compare advertiser messages in a relevant market and propose evidence-led creative tests.'],
+['Ecommerce sellers','Inspect product demos and shopper reactions before deciding which objections to address.'],
+['Affiliate marketers','Investigate visible offer identifiers and landing destinations without assuming campaign ROI.'],
+['Copywriters','Use ad-comment questions to create original headlines, captions and landing-page answers.']
+],
+[
+['Define a competitor set','Choose actual product peers or an offer category and the market you can serve.'],
+['Search the ad archive','Enter advertiser, text or destination terms and restrict by relevant date and country.'],
+['Read creative and comments','Record the ad promise, format and recurring concerns expressed by viewers.'],
+['Create an original campaign hypothesis','Draft a new message responding to verified customer needs and test it in your own media account.']
+],
+[
+['Comments are research, not testimonials','Individual ad replies may be inaccurate, spam or unrelated to customer experience.'],
+['Visibility does not reveal ROAS','The archive cannot independently prove competitor spend, conversion rate or net profit.']
+],
+[
+['Can AdSpy search comments on ads?','The official AdSpy platform advertises comment search. Verify the relevant search mode and query allowance in this managed session.'],
+['Can I find Facebook and Instagram advertisements?','Those are the vendor’s core ad datasets, though coverage and historical windows may change.'],
+['Does AdSpy reveal which ads are profitable?','No. Ad longevity and engagement are incomplete signals and should not be treated as private business results.'],
+['Are affiliate-network and landing-page filters included?','The vendor offers specialized criteria, but exact filter permissions and export rights require account verification.'],
+['Can I export a list of competitor ads?','Do not assume export rights or saved project privacy; check supported downloads and research limits before ordering.']
+],
+[
+'Confirm AdSpy’s Facebook/Instagram search, advertiser and ad-copy field coverage.',
+'Ask whether comment search, affiliate filters, date/country selectors and landing-page fields are available.',
+'Verify search frequency, result limits, downloads and saved collections for this account.',
+'Check account privacy, permitted use and restrictions before entering private campaign material.'
+],
+[
+['Searching ads by headline copy','Choose a product promise or recurring phrase, then compare how advertisers use the same keyword across different creatives and dates.'],
+['Finding buyer questions in comments','Search a relevant question or objection and read the context of several replies. Verify factual complaints before treating them as evidence.'],
+['Researching an advertiser by name','Use the exact brand or page name and compare current and older ads, making sure look-alike page names are not confused.'],
+['Comparing countries and language','Keep the product and format consistent while filtering different markets. Record which offers or wording change with locality.'],
+['Inspecting landing-page destinations','Review the visible URL and actual current page. Confirm the ad’s headline matches the offer and identify any missing delivery or return conditions.'],
+['Using affiliate identifiers carefully','If an affiliate filter is active, inspect offer or network fields as research clues. Do not infer that matching campaigns generated a profit.'],
+['Planning new creative from comments','Turn recurring verified questions into a new product demonstration, comparison or FAQ creative using your own original assets.'],
+['Choosing personal AdSpy access','Direct access may be needed for reliable bulk searches, private records, persistent saved lists or sensitive agency research.']
+]
+),
+'advertsuite':product(
+'AdvertSuite','Examine ad creatives and ecommerce offers without mistaking visibility for profit.','Facebook and ecommerce advertising intelligence',
+'AdvertSuite is a social advertising research product focused on discovering creatives and ecommerce offers. Its own website describes Ecom Search and campaign-filter tools. Investigate current advertiser examples, product messaging and links, then validate every performance hypothesis independently.',
+[
+['Ecom Search','Explore competitor product ideas and advertised offers by a specific niche instead of accepting a purported winning-product label.'],
+['Facebook creative research','Compare visible advertiser examples and presentation styles in Meta advertising datasets.'],
+['Ad time-window and type filters','Check launch timing, media placement and the available campaign date range before comparing old and current offers.'],
+['Advertiser and funnel analysis','Inspect available ad copy, calls to action and the destination-page steps that the customer actually sees.']
+],
+'An AdvertSuite research project can begin with a product niche and a target customer complaint. Collect available ads, examine how offers are packaged and compare destination pages. Build a distinct testing plan around original creative and verified economics rather than repeating the vendor’s promotional success claims.',
+[
+['Ecommerce founders','Compare product positioning before deciding which offer could meet a real customer need.'],
+['Meta ad researchers','Study creative styles and funnel entry points in a defined campaign category.'],
+['Affiliate campaign planners','Check ad-to-offer consistency and applicable promotion rules before using a product idea.'],
+['Creative analysts','Organize competitor hooks, proof and offer structure into a new test brief.']
+],
+[
+['Choose one niche','Define a product category, country and customer problem for research.'],
+['Search competitor creatives','Use available Ecom Search or other filters to capture a small relevant sample.'],
+['Inspect offers and pages','Check the ad promise, proof, shipping conditions and destination-page experience.'],
+['Plan an independent test','Write your own message, calculate realistic margins and measure results in your own campaign.']
+],
+[
+['Vendor marketing claims need verification','A tool’s claim to identify winning ads cannot establish third-party conversions or profits.'],
+['Historical data may not be complete','The exact current network, archive period and filters depend on the service and managed seat.']
+],
+[
+['What is AdvertSuite for?','It helps research advertising creatives, ecommerce products and competitor offers to inform marketing tests.'],
+['Does AdvertSuite have Ecom Search?','The official vendor site describes an Ecom Search feature. Verify it is actually accessible on the offered account.'],
+['Can it prove which ads are profitable?','No. Research data does not disclose reliable advertising spend, fulfillment costs or conversions.'],
+['Are Google and YouTube placements available?','Vendor promotional descriptions mention additional placements, but exact current coverage must be verified rather than promised here.'],
+['Do I get all filters and downloads at $5?','No specific search quota, network library, license tier or download rights have been verified for the shared session.']
+],
+[
+'Check whether Ecom Search and the necessary Meta creative dataset are enabled.',
+'Confirm currently available networks, placements, countries and date-window filters.',
+'Ask about searches, ad detail, downloads, saved reports and account history limits.',
+'Verify customer-data privacy and any use restrictions before importing or recording campaign information.'
+],
+[
+['Finding ecommerce offer angles','Search for a niche and compare a small selection of product claims, bundles and objections. Exclude offers that depend on unsupported health or earnings claims.'],
+['Comparing creatives by format','Group available images, videos and other formats by how they introduce the product and what is shown in the first seconds.'],
+['Reviewing campaign time windows','Compare recently observed ads with older examples to understand changes in offer language; do not treat continued visibility as a sales figure.'],
+['Examining landing-page alignment','Open a legitimate destination and verify advertised price, product description, shipping and checkout expectations.'],
+['Building a product viability checklist','Estimate landed cost, return handling, ad testing budget and customer support needs outside the research tool.'],
+['Writing an original Facebook ad test','Choose a real product benefit and create two distinct hooks with your own images, approved claims and audience targeting.'],
+['Checking current account coverage','Test a public niche and verify which Ecom Search filters, placements, dates and exports are present before planning a report.'],
+['Deciding on direct or managed research','Use personally controlled access where reliable archived history, private collections or account-specific features are essential.']
+]
 )
 };
