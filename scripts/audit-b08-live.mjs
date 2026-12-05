@@ -60,7 +60,7 @@ for(const product of products){
    if(!/\$\s*5/.test(d.price))fail.push('Expected original $5: '+d.price);
    if(d.overflow)fail.push('Horizontal overflow');
    if(d.broken.length)fail.push('Broken images '+d.broken.join(','));
-   const logoResponse=await page.request.get(base+'/assets/images/product-logos/'+product.slug+'.png');
+   const logoResponse=await page.request.get(base+'/assets/images/product-logos/'+product.slug+'.png',{timeout:9000});
    if(logoResponse.status()!==200||!String(logoResponse.headers()['content-type']).includes('image/png'))fail.push('Local PNG missing or wrong MIME');
    if(d.dead.length)fail.push('Dead jump links '+d.dead.join(','));
    if(d.missingSVG.length)fail.push('Missing SVG '+d.missingSVG.join(','));
@@ -107,7 +107,7 @@ try{
   await shop.waitForTimeout(350);
   const card=shop.locator('.stgb-tools-list-grid a[href="/'+product.slug+'/"]').first();
   const found=await card.count()>0;
-  const src=found?await card.locator('.stgb-related-card__media img').getAttribute('src').catch(()=>null):null;
+  const src=found?await card.locator('.stgb-related-card__media img').getAttribute('src',{timeout:1800}).catch(()=>null):null;
   const brief=found?await card.locator('.stgb-related-card__brief').textContent().catch(()=>''):'';
   const expected='/assets/images/product-logos/'+product.slug+'.png';
   const fail=[];
