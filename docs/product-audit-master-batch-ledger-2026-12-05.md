@@ -2,7 +2,7 @@
 
 Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pages are published, available or already audited. The exact product list is from the repository's `content/products/*.json` filenames. Each item's `status`, retirement state and payment route must be checked from its current JSON before its batch is approved.
 
-**Total product records:** 176. **Initial deep-audit exemplars:** Ahrefs and Semrush, both content-corrected but awaiting independent final public rendering parity. **Next queue:** 174 records across 35 batches. Prioritise the 30 core products in B01-B03, then review remaining records in groups of up to 5.
+**Total product records:** 176. **Initial deep-audit exemplars:** Ahrefs and Semrush, both content-corrected but awaiting independent final public rendering parity. **Next queue:** 174 records across 35 batches. Prioritise the 30 core products in B01-B06, then review remaining records in groups of up to 5.
 
 ## Every page's pass/fail tracking fields
 
@@ -63,7 +63,7 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ## Priority queue and per-record manifest
 
-**Priority:** B01-B03 are the 30 main products. Remaining batches are an inventory queue, not verified order of business value. Every row starts pending regardless of work in earlier redesign passes.
+**Priority:** B01-B06 are the 30 main products. Remaining batches are an inventory queue, not verified order of business value. Every row starts pending regardless of work in earlier redesign passes.
 
 ### B01: Priority products (5 records)
 
@@ -73,7 +73,7 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `moz` | Published; $5 monthly; durations now match live payment portal ($13/$25/$50) | Second-pass source and live-HTML audit; distinct advanced guides; see `docs/moz-main-product-second-pass-qa-2026-12-05.md` | Final deployment parity, mobile/desktop visuals and account features pending |
 | `ubersuggest` | Published; original pricing and checkout unchanged | 2nd-pass ZIP+GitHub audit; punctuation and generic copy fixed; 5/5 CI; see `docs/ubersuggest-second-pass-full-audit-2026-12-05.md` | **Pending** current live desktop/mobile parity and authentic logo |
 | `kwfinder` | Published; original prices and checkout untouched | Source ZIP inspected; 4 features, 4 audiences/workflows, 8 deep guides, 6 examples, 4 related; 5/5 CI on `2ef1dcb3`; see `docs/kwfinder-b01-product-four-source-audit-2026-12-05.md` | Pending latest live mobile/desktop and KWFinder-specific authentic logo |
-| `majestic` | Published-status check | Pending full re-audit | Pending |
+| `majestic` | Published/in-stock; original price and checkout untouched | Source ZIP read; 4 feature cards, 4 audiences/workflows, 8 detailed guides, 6 examples, four verified related; see `docs/majestic-b01-product-five-source-audit-2026-12-05.md` | **Source CI and actual live desktop/mobile verification pending** |
 
 ### B02: Priority products (5 records)
 
