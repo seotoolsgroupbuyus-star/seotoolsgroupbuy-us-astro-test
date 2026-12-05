@@ -58,7 +58,7 @@ const desc=entry.seoDescription||String(entry.excerpt||'').replace(/<[^>]+>/g,' 
 const products=load('products');
 const posts=load('posts');
 entry.content=repairLinkedProductImages(entry.content,products);
-const isShop=['shop','single-tools-list','tools'].includes(entry.slug);
+const isShop=['shop','single-tools-list'].includes(entry.slug);
 const isProduct=entry.type==='product';
 const isAccount=['cart','checkout','my-account'].includes(entry.slug);
 const clean=s=>String(s||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
