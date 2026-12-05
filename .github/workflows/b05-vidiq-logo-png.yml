@@ -24,7 +24,7 @@ jobs:
             assert src.exists()
             cairosvg.svg2png(bytestring=src.read_bytes(),write_to=str(out),output_width=640,output_height=640)
             b=out.read_bytes()
-            assert b[:8]==b'\\x89PNG\\r\\n\\x1a\\n'
+            assert b[:8]==b'\x89PNG\r\n\x1a\n'
             w,h=struct.unpack('>II',b[16:24])
             assert (w,h)==(640,640) and len(b)>1000,(slug,w,h,len(b))
             print('Rendered',slug,w,h,len(b))
