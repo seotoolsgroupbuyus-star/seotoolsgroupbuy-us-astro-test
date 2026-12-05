@@ -1,41 +1,11 @@
 export const prioritySixExtendedGuides={
   "ahrefs": [
-    [
-      "Using 50 credits carefully",
-      "Plan a small list of domains and queries before opening reports. A keyword cluster can start with one clear intent and a few closely related searches."
-    ],
-    [
-      "Checking competitor backlinks",
-      "Review referring domains and the context around a link. Prioritise relevant publications rather than treating every backlink as valuable."
-    ],
-    [
-      "Finding traffic loss causes",
-      "Compare affected pages and important queries across time. Check indexing and content changes before blaming one metric."
-    ],
-    [
-      "Working with shared account limits",
-      "Ask which Ahrefs features use credits and whether saved projects or exports are available. Avoid storing confidential client strategy in a shared seat."
-    ],
-    [
-      "What a referring domain tells you",
-      "A referring domain shows which website points to a page. Inspect relevance and link context before treating it as a promising outreach opportunity."
-    ],
-    [
-      "Read the top pages report",
-      "Compare a competitor's strongest search pages by topic. Note useful sections missing from your own site instead of copying their text."
-    ],
-    [
-      "Investigate local competitors",
-      "Choose businesses competing for the same region and service. Check intent and location before assuming a national keyword report describes your customers."
-    ],
-    [
-      "Understand link quality metrics",
-      "Domain and page metrics help compare prospects. They are not guarantees of ranking gains and should be read alongside actual relevance."
-    ],
-    [
-      "When shared access is unsuitable",
-      "Private client projects may require separate credentials and predictable saved reports. Confirm data visibility and project control before using shared access."
-    ]
+    ["Read the Top Pages report", "Identify a competitor's pages with sustained organic visibility and examine the topics those pages serve. Build a content brief around unanswered user questions instead of imitating their wording."],
+    ["Investigate competitors in your local market", "Compare businesses serving the same city or service area. A national keyword total may hide local intent, so check location-specific queries and actual search results before planning a landing page."],
+    ["Understand link quality metrics", "Use domain and page metrics to sort potential referring sites, then inspect the linking article, its audience and whether a link would be genuinely relevant. Scores are filters, not promises of ranking gains."],
+    ["Investigate anchor text patterns", "Review common phrases used in links to a competitor. Separate branded links from descriptive anchors and look for patterns that explain the surrounding content, rather than aiming to reproduce an exact anchor mix."],
+    ["Turn content research into a writing brief", "Start from a topic with relevant search demand, inspect the competing pages and list the subquestions a useful guide should answer. Combine closely related queries on one page where the search intent is shared."],
+    ["Check report freshness before acting", "Record the country, comparison period and data date used for each research finding. Keyword volumes and backlink indexes change, so recheck any critical assumption before making a site-wide decision."]
   ],
   "quillbot": [
     [
@@ -222,14 +192,8 @@ export const prioritySixExtendedGuides={
 };
 export const prioritySixExtraFaq={
   "ahrefs": [
-    [
-      "Why do some reports use credits?",
-      "Ahrefs can meter certain report actions. The listed daily allowance should be checked against the offered account."
-    ],
-    [
-      "Can I track every client project?",
-      "Not automatically. Managed access may restrict project creation, saved searches or scheduled audits."
-    ]
+    ["What does it mean when a competitor has many links from one domain?", "One website can link to a competitor from several pages. Check the individual linking pages and their context rather than counting each link as a separate referring website."],
+    ["Can I compare a competitor's older and newer pages?", "Compare their organic visibility and backlink history across the available time periods. Note changes to page content and search intent before deciding whether age alone explains performance."]
   ],
   "quillbot": [
     [
