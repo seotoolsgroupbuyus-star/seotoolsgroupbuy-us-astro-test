@@ -63,7 +63,7 @@ export const b06={
  ['Prompt to presentation','Turn an audience-specific outline into an initial deck of cards, then check the logic and source material.'],
  ['Document and webpage formats','Create visual reports or short shareable web pages instead of forcing every project into slides.'],
  ['Import and beautify','Bring in a PDF, DOCX or PPTX and test the current Import or Beautify modes while checking layout fidelity.'],
- ['Editable cards and exports','Refine cards, images and themes; check PowerPoint, PDF or PNG export permissions before delivery.']
+ ['Editable cards and exports','Refine cards, images and themes; test PowerPoint, PDF, PNG or Google Slides output against the intended audience.']
  ],
  'For a project proposal, write the key decision first, group evidence by section and import any approved existing notes. Generate a draft deck, edit each card for accuracy and export to the client’s preferred format. Preserved imported layouts and editable PPTX export are vendor capabilities, not confirmed managed-account entitlements.',
  [
@@ -92,7 +92,7 @@ export const b06={
  [
  'Confirm the available Create, Import, Beautify and card editing modes, including AI credits.',
  'Check maximum slides or cards, image generation rights and custom branding.',
- 'Test PDF, PPTX, PNG and webpage sharing/export options with a non-sensitive file.',
+ 'Test PDF, PPTX, PNG and Google Slides export or webpage sharing with a non-sensitive file; check if the active workspace permits each action.',
  'Verify whether personal projects, private links, workspaces and stored uploads are supported.'
  ],
  [
@@ -102,7 +102,7 @@ export const b06={
  ['Improving card hierarchy','Place one central message on each card, reduce text density and use a chart only where it reveals a real comparison.'],
  ['Testing visual themes for readability','Choose a high-contrast theme and inspect small text at presentation size. Avoid relying solely on automatic image suggestions.'],
  ['Building a client-ready proposal','Structure the deck around scope, milestones, deliverables and approval steps. Keep pricing and contract details from the signed proposal.'],
- ['Exporting to PPTX versus PDF','Export a short sample in both formats. Inspect editable text, image cropping, fonts and internal links before sending a final file.'],
+ ['Exporting to PPTX, PDF or Google Slides','Export a short sample in the required format. Inspect whether tables stay editable in PowerPoint, check fonts and image cropping, and remember that PDF output is static.'],
  ['Choosing direct access for sensitive content','A personally owned account may be required for confidential briefs, approved team sharing, asset management or dependable export credits.']
  ]
  ),
@@ -129,14 +129,14 @@ export const b06={
  ['Test a small project','Import the file into the intended software and inspect cuts, print quality and required attribution.']
  ],
  [
- ['A subscription is not blanket ownership','Marketplace licenses can depend on asset category, timing and subscription type.'],
+ ['Craft and font license terms differ','Under the official subscription terms, Crafts have continuing commercial rights after cancellation, while new saleable designs using Fonts or Graphics generally require active rights. A managed account may not grant you that license.'],
  ['File compatibility matters','A decorative SVG may require repairs before a clean cut or commercial print.']
  ],
  [
  ['Are Creative Fabrica fonts included?','Fonts are part of the vendor marketplace; exact download categories must be verified for this managed account.'],
  ['Can I use SVG files with Cricut?','Many craft files are provided as SVGs, but compatibility depends on the asset and the cutting software.'],
  ['Does the $5 listing give unlimited downloads?','No download allowance has been verified. Confirm permitted categories, limits and account restrictions.'],
- ['Can I sell products using downloaded assets?','Only if the relevant asset license permits your product and your access provides valid rights. Do not assume independent shared access includes a commercial license.'],
+ ['Can I sell products using downloaded assets?','Only if the asset category, subscription period and actual license permit the intended product. Creative Fabrica distinguishes Crafts from Fonts and Graphics for certain post-subscription rights; this reseller access alone does not establish a transferable commercial license.'],
  ['Is Creative Fabrica AI Studio included?','AI Studio and its coins or credits are distinct vendor offerings; they are not confirmed by this listing.']
  ],
  [
@@ -152,7 +152,7 @@ export const b06={
  ['Separating crafts from graphic elements','Check whether you need a layered cut file, high-resolution PNG or editable vector. Do not choose by preview appearance alone.'],
  ['Assessing a design bundle','Check that the bundle contains the exact formats and subject styles needed. Record which items you actually download and their license details.'],
  ['Composing an original pattern','Combine authorized motif elements into a new repeat and test seam alignment at the intended scale.'],
- ['Understanding subscription versus AI assets','Read the current vendor subscription and AI Studio terms separately. Their credits, output ownership and permitted resale workflows may differ.'],
+ ['Understanding Craft, Font and AI Studio rights','Review each download category separately. Under official subscription terms, craft files and Fonts/Graphics have different post-cancellation design rights; AI Studio uses its own credits and terms. Verify the account and license agreement first.'],
  ['Choosing personal licensing for a business','When proof of rights, ongoing file ownership or large-volume products matters, use an account and license agreement your business can document.']
  ]
  ),
@@ -202,7 +202,7 @@ export const b06={
  ['Selecting impact sound effects','Choose short effects for actual on-screen actions, set consistent levels and avoid distracting transitions.'],
  ['Choosing resolution for the timeline','Check HD or 4K source dimensions, frame rate and compression before committing a clip to a high-resolution sequence.'],
  ['Working with motion backgrounds','Check whether a loop repeats cleanly and whether overlays need alpha channels or a blend mode.'],
- ['Documenting commercial license coverage','Save the asset URL, download date, covered account and production details. Review release or editorial designations before advertising use.'],
+ ['Documenting commercial license coverage','Save the asset URL, download date, applicable account license and project context. Editorial-only media cannot simply be repurposed as advertising, and stock files cannot be redistributed or stockpiled as standalone assets.'],
  ['Choosing direct access for recurring production','A controlled company account may be needed for client licensing, team history, predictable download quotas and proof of usage rights.']
  ]
  ),
