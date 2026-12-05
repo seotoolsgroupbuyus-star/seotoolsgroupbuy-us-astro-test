@@ -197,68 +197,27 @@ export const prioritySixEditorial={
   },
   "quillbot": {
     "audiences": [
-      [
-        "Students",
-        "Students can review assignment clarity and grammar while keeping their own argument intact and citing the material they use."
-      ],
-      [
-        "Writers",
-        "Content writers can remove repetition and improve sentence flow without introducing new claims or changing the original message."
-      ],
-      [
-        "Freelancers",
-        "Freelancers can polish client drafts for tone and readability while keeping sensitive material away from unverified shared sessions."
-      ],
-      [
-        "Researchers",
-        "Researchers can summarise reading notes and organise references, then verify each important detail against the original source."
-      ]
+      ["University students", "Students can clarify their own draft paragraphs and check grammar before submission. Referenced ideas still need attribution and the institution's rules for AI-assisted editing still apply."],
+      ["Marketing copywriters", "Copywriters can tighten landing-page introductions or email copy while checking that every product benefit, price and condition still matches the original brief."],
+      ["Job seekers", "A job seeker can improve a cover letter for readability without inventing experience. Rewrite awkward sentences, then compare the finished document against the original CV."],
+      ["Researchers and educators", "Researchers can organise reading notes and format references. They should return to the original publications for quotations, statistics and caveats."]
     ],
     "workflow": [
-      [
-        "Paste a short passage",
-        "Paste a short passage after removing confidential information so the editor can focus on a manageable part of the draft."
-      ],
-      [
-        "Select a writing mode",
-        "Try the available rewriting modes and compare results with the original for accuracy, tone and sentence structure."
-      ],
-      [
-        "Review each change",
-        "Review each proposed change manually and correct any wording that weakens the meaning or introduces an inaccurate claim."
-      ],
-      [
-        "Finish the draft",
-        "Finish by checking grammar and references so the final document reads naturally and includes appropriate attribution."
-      ]
+      ["Mark what must not change", "Choose a paragraph you wrote and underline the names, facts and conditions that must stay exact. Keep the source draft available for comparison."],
+      ["Choose one editing task", "Use a suitable paraphrasing mode for awkward wording or the grammar checker for mechanical errors. Avoid rewriting sections that already communicate the idea clearly."],
+      ["Review meaning and tone", "Read the edited paragraph beside the original. Restore any changed figures, missing qualifications or overconfident statements. Keep terminology consistent with the rest of the document."],
+      ["Finish and verify sources", "Check the full draft for transitions and repeated ideas. Verify citations against the original sources before you submit or publish."]
     ],
     "insights": [
-      [
-        "Keep the meaning",
-        "A useful paraphrase keeps the original claim intact and improves clarity without relying on unnecessary synonym replacements or awkward formal language."
-      ],
-      [
-        "Respect sources",
-        "Rewriting a sourced passage does not remove the need for attribution, so every important quotation or research claim still requires checking."
-      ]
+      ["When not to paraphrase", "Definitions, legal conditions, technical instructions and direct quotations often need precise wording. Correct an obvious grammar issue without replacing the essential language."],
+      ["Keep editing accountable", "Save the original and revised drafts when you need a record of changes. If you borrowed a claim or idea, identify its real source even when the sentence has been rewritten."]
     ],
     "faq": [
-      [
-        "Does QuillBot rewrite complete articles?",
-        "QuillBot can help rewrite longer passages, but the amount of text processed and available modes depend on the active account."
-      ],
-      [
-        "Is plagiarism checking guaranteed?",
-        "Not necessarily. Plagiarism checks may be excluded from managed access and paraphrasing itself does not guarantee originality."
-      ],
-      [
-        "Can I use it for assignments?",
-        "It can support editing and grammar review, but students still need to write responsibly and acknowledge any borrowed material."
-      ],
-      [
-        "What is the listed starting price?",
-        "The existing product page lists access from $5 per month. Confirm the selected duration and functions before ordering."
-      ]
+      ["Which QuillBot mode should I try first?", "For a sentence that already says the right thing, start with the least disruptive available mode. Compare Standard and Fluency if both are enabled, then keep the version that preserves your meaning."],
+      ["Can QuillBot change technical terms or numbers?", "Yes. Automated editing can replace precise terms or remove qualifiers. Check names, measurements, dates and negations manually after paraphrasing."],
+      ["How do I edit a document longer than the input limit?", "Work in sections divided by headings. Reassemble the draft and inspect the transitions, repeated claims and consistent terminology afterwards."],
+      ["Does a paraphrase remove the need to cite a source?", "No. A borrowed idea still requires attribution where relevant. Sentence changes do not change the origin of the underlying research or argument."],
+      ["Can I use QuillBot with confidential client information?", "Use a suitably controlled private workspace for confidential work. Do not paste private client or personal data into an independently managed shared session without appropriate permission."]
     ]
   },
   "semrush-group-buy": {
@@ -530,22 +489,10 @@ export const prioritySixDeepDive={
     ["Keep a record of research decisions","Save each chosen URL with the country, observation date and the action it supports. A short note explaining why you selected a page is more useful to the next reviewer than an unexplained screenshot or exported metric."]
   ],
   "quillbot": [
-    [
-      "Paraphrasing modes",
-      "Test a short passage in Standard and Fluency or other available modes to see which version improves clarity without changing the original meaning."
-    ],
-    [
-      "Grammar review",
-      "Review grammar suggestions carefully because automatic corrections may mishandle names, technical terms or a sentence written for a particular audience."
-    ],
-    [
-      "Research summaries",
-      "Use summarisation to organise research notes but return to the original source whenever you need figures, caveats or precise quotations."
-    ],
-    [
-      "Citation workflow",
-      "Check author names, publication dates and source links before using generated citations in a final document or academic assignment."
-    ]
+    ["Match the mode to the purpose", "A revision for readability needs different language from a creative rewrite. Test one representative passage before applying a mode across the document. Inspect the result for changes to meaning and tone."],
+    ["Review terminology across sections", "A rewritten report may alternate between two names for the same product or concept. Make a short list of preferred terms and check the complete document after editing."],
+    ["Check summary omissions", "A concise summary can lose sample sizes, dates, exceptions and limitations. Use the summary to navigate the original reading, then copy any necessary evidence from the source accurately."],
+    ["Edit for the final reader", "A customer email should be clear and direct; an academic paragraph may need more careful qualifiers. Check vocabulary and structure against the intended reader rather than choosing the most complicated wording."]
   ],
   "semrush-group-buy": [
     ["Sort competing pages by search purpose","A service page, product category and informational article may all attract queries from the same subject. Classify the pages before comparing performance. Otherwise a large publisher's guide can distort the expectations for a small business service page."],
@@ -610,7 +557,7 @@ export const prioritySixDeepDive={
 };
 export const prioritySixOverview={
   "ahrefs": "Ahrefs combines a large link index with organic search and keyword research. Site Explorer helps uncover which competing pages attract search traffic, while referring domain reports reveal where important links originate. Keywords Explorer supports topic selection, demand comparisons and market-specific research. Instead of treating every metric as a verdict, use these reports to form questions about your own pages, then verify the findings against actual search performance.",
-  "quillbot": "QuillBot is a writing assistant for refining text you have already drafted. Its paraphrasing modes provide alternative sentence structures while grammar suggestions help identify mistakes in spelling and punctuation. Summaries can make lengthy reading material easier to review and citation tools can support reference formatting. The writer still needs to check that revised sentences retain their intended meaning and that sources are cited correctly. Available modes, word limits and plagiarism checking differ by plan and access arrangement, so the current features should be confirmed before using the tool for important work.",
+  "quillbot": "QuillBot is a writing and revision platform for working on text you have already drafted. Its paraphraser can offer different ways to express a difficult sentence. Grammar checking helps polish spelling and punctuation, while summarizing can turn long reading material into shorter notes. Citation tools may assist with bibliography formatting. These functions serve different tasks: rewriting improves expression, proofreading repairs errors, and summarizing reduces reading length. Choose the tool that matches your writing problem and review the output yourself.",
   "semrush-group-buy": "Semrush is a search marketing research platform that brings keyword discovery, competing domain research, backlink investigation and technical website checks into connected reports. The useful starting point is not to open every tool but to define a specific business question, such as which service page needs better coverage, where organic competitors are gaining visibility or whether an important page has a crawl problem. Different reports use different data sources and refresh cycles, so estimates require interpretation alongside your own site's evidence. The independently managed offer provides access to an account with its own permissions, which is not automatically equivalent to a personally licensed Semrush workspace.",
   "tools": "This page helps visitors compare software for SEO research, AI writing, design and marketing. A backlink tool answers a different question from a technical crawler, just as a stock image library serves a different purpose from a graphic editor. Begin with the task you need to complete, then review the named product pages and their actual usage limits. Some products may also appear in clearly defined bundles, but their presence in the catalog does not mean that one subscription includes every listed service. Use this page as a category guide rather than assuming it is an all access software plan.",
   "content-and-writing": "Content and Writing brings together several categories of software rather than a single application. Grammar editors help improve existing drafts while paraphrasing tools offer alternative sentence structures for clarity and tone. AI writing tools can support outlines or early drafts and research applications can help organise topics and citations. Each tool has different limits, supported formats and account features. Choose a named product based on the writing task you need to complete rather than assuming a general category includes every premium platform. Final work still needs editorial checking and proper attribution.",
