@@ -36,6 +36,7 @@ import {batchFourteenDistinctOverview,batchFourteenExtraFaq,batchFourteenSourceG
 import {batchFourteenBuyingGuidance,batchFourteenBuyingSteps,batchFourteenAccessOverview,batchFourteenComparison} from '../lib/product-batch-fourteen-buying.js';
 import {batchFifteenProfiles,batchFifteenEditorial,batchFifteenDeepDive,batchFifteenOverview,batchFifteenExtraFaq} from '../lib/product-batch-fifteen.js';
 import {batchFifteenIncludedVerified,batchFifteenExamplesVerified,batchFifteenSourceGapGuides} from '../lib/product-batch-fifteen-verified.js';
+import {batchFifteenBuyingGuidance,batchFifteenBuyingSteps,batchFifteenAccessOverview,batchFifteenComparison} from '../lib/product-batch-fifteen-buying.js';
 import {batchThirteenExpandedGuides,batchThirteenExtraFaq} from '../lib/product-batch-thirteen-expanded.js';
 import {batchThirteenIncludedVerified} from '../lib/product-batch-thirteen-included.js';
 import {batchThirteenDistinctOverview} from '../lib/product-batch-thirteen-overview.js';
@@ -129,11 +130,11 @@ const contactOnly=/\/contact\/?(?:[?#]|$)/i.test(buy||'');
 const portalOnly=Boolean(batchThirteenProfiles[entry.slug])&&!contactOnly;
 const guideSlugs=['step-by-step-guide-joining-a-group-buy-for-seo-tools','are-group-buy-seo-tools-safe','group-buy-vs-standard-subscriptions-for-seo-tools-which-is-right-for-you'];
 const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
-const buyerNotes=batchFourteenBuyingSteps(entry.slug,profile)||batchThirteenBuyingSteps(entry.slug,profile)||productStepNotes(entry.slug,profile);
-const limitations=batchFourteenBuyingGuidance(entry.slug)||batchThirteenBuyingGuidance(entry.slug,profile)||productBuyingGuidance(entry.slug,profile);
-const accessOverview=batchFourteenAccessOverview(entry.slug)||batchThirteenAccessCopy(entry.slug)||productAccessOverview(entry.slug,profile);
+const buyerNotes=batchFifteenBuyingSteps(entry.slug,profile)||batchFourteenBuyingSteps(entry.slug,profile)||batchThirteenBuyingSteps(entry.slug,profile)||productStepNotes(entry.slug,profile);
+const limitations=batchFifteenBuyingGuidance(entry.slug)||batchFourteenBuyingGuidance(entry.slug)||batchThirteenBuyingGuidance(entry.slug,profile)||productBuyingGuidance(entry.slug,profile);
+const accessOverview=batchFifteenAccessOverview(entry.slug)||batchFourteenAccessOverview(entry.slug)||batchThirteenAccessCopy(entry.slug)||productAccessOverview(entry.slug,profile);
 const whyCards=productWhyCards(entry.slug,profile);
-const comparisonNote=batchFourteenComparison(entry.slug)||batchThirteenComparison(entry.slug)||productComparisonNote(entry.slug,profile);
+const comparisonNote=batchFifteenComparison(entry.slug)||batchFourteenComparison(entry.slug)||batchThirteenComparison(entry.slug)||productComparisonNote(entry.slug,profile);
 const steps=[
 {name:'Review the listing',copy:buyerNotes.review},
 {name:portalOnly?'Open the member portal':contactOnly?'Contact about access':'Complete your order',copy:portalOnly?'The button opens the existing member payment portal. Confirm the specific tool listing, price and checkout details there before paying.':contactOnly?'Use the contact link to confirm payment and account availability before placing an order.':'Use the purchase button to proceed through the existing order route.'},
