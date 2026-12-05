@@ -1,32 +1,56 @@
-# Batch 7: researched scope and implementation ledger
+# Batch 7 implementation ledger
+Updated: December 5, 2026
+Internal project maintenance only. This document must not render on public product pages.
 
-Status: candidate selection and reference-page inventory completed; page authoring, QA, push/build/live checks not completed. This is internal maintenance documentation, not product-page content.
+## Corrected batch membership
+The earlier draft accidentally selected Frase and WordAI, both already present in Batch 1. They were excluded before implementing Batch 7. The completed Batch 7 list is:
+- spyhero ($10)
+- ad-ecommerce ($10)
+- invideo-io ($5)
+- youai ($5)
+- elevenlabs ($10)
+- adspy ($10)
+- ecomhunt ($5)
+- pictory ($5)
+- bigspy ($10)
+- vidiq ($5)
+All ten were verified as published and in-stock product JSON records at implementation time.
 
-## Selected published, in-stock products, absent from batch one through six profiles
-| Slug | Existing price | Research coverage in supplied December 4 reference ZIP | Product-specific topics to develop |
-| --- | --- | --- | --- |
-| spyhero | $10 | groupbuyseotools.org | advertising database, creative research, competitor landing pages, affiliate campaigns |
-| ad-ecommerce | $10 | groupbuyseotools.org | store and ecommerce ad discovery; verify exact current modules before claiming them |
-| invideo-io | $4.99 sale, $10 regular | digitavision.com; groupbuyseotools.org | text-to-video, script-based production, AI voiceover, editing and export restrictions |
-| youai | $4.99 sale, $10 regular | digitavision.com | clarify exact You.ai product, connected models, usage and data handling |
-| elevenlabs | $10 | faisalitebtools.com; groupbuyseotools.org | voice synthesis, voice design, dubbing, languages, generation quotas |
-| frase | $5 sale, $50 regular | digitavision.com; groupbuyseotools.org | SERP research, content briefs, optimization, topic analysis |
-| adspy | $10 | digitavision.com; groupbuyseotools.org | social ad intelligence, creative filters, competitor research and ad data limits |
-| ecomhunt | $4.99 (must correct to $5 minimum) | groupbuyseotools.org | curated product discovery, ecommerce validation, dropshipping signals |
-| pictory | $4.99 (must correct to $5 minimum) | digitavision.com; groupbuyseotools.org | script-to-video, long-form repurposing, captions, stock assets and export checks |
-| wordai | $5 | digitavision.com; groupbuyseotools.org | sentence rewriting, creativity controls, multiple variations, quality review |
+## Reference ZIP research, source distinction
+Upload: seogruopsbuy(20261204-235820).zip. Read actual HTML, not just filenames or headings.
+- SpyHero: groupbuyseotools.org feature/landing-page/filter research and workflows
+- Ad Ecommerce: groupbuyseotools.org older, sparse vendor-ambiguous product description. Do not infer AdPlexity inclusion, supported networks, unlimited data or specific filters.
+- InVideo: digitavision.com and toolcookies.com Studio descriptions. Studio and InVideo AI are different account products; do not promise AI credits.
+- You.ai: digitavision.com description as general conversational productivity assistant. Exact models and dashboard identity not verified.
+- ElevenLabs: toolcookies.com, faisalitebtools.com. Text-to-speech, voice selection, cloning, dubbing, voice editing; avoid guaranteeing advanced tier entitlements.
+- AdSpy: digitavision.com, toolcookies.com, groupbuyseotools.org. Social ad creative research, filters, examples, workflow.
+- Ecomhunt: seogroupsbuy.com and groupbuyseotools.org. Curated product ideas, targeting/ad insights, independent validation.
+- Pictory: digitavision.com and toolcookies.com. Scripts, video repurposing, captions, licensing and exports.
+- BigSpy: groupbuyseotools.org, research across several platforms, creative comparison and filter limits.
+- vidIQ: digitavision.com and toolcookies.com. YouTube keyword research, video ideas, channel analyses, credits and personal-account distinction.
+The original content is rewritten in independent prose. All competitor references remain in this internal ledger, not public copy. Do not import their price claims, external service guarantees or source names into product pages.
 
-## Safeguards and corrections required before release
-- Respect every higher existing price. InVideo and YouAI sale prices must be corrected to at least $5 without lowering $10 regular prices. Ecomhunt and Pictory also require the $5 floor in JSON and displayed descriptions.
-- Read each actual product HTML, not merely its headings. Reference pages are leads, not proof of present product entitlements. Independently check contemporary vendor capability where uncertain.
-- Preserve original slug, order destination, published status, existing useful data and approved compact hero/layout; no unrequested change to other products or homepage.
-- Produce distinct profiles, audiences, workflow examples, decision guidance, feature explanations, original metadata and FAQs for each of the 10. No mass-repeated formula sentences.
-- Do not incorporate competitor brand names, source references, editorial notes, copied promotions or invented claims into publicly rendered content or code comments.
-- Four curated published/in-stock related products each, matching semantic SVG IDs, legitimate non-watermarked logos; no fake initials/logo posters.
-- Confirm access limitations and provider terms, URLs, canonical, breadcrumb, heading hierarchy, alt text, price consistency, internal links, redirects and all quality checks.
-- Do not call the batch live or complete until main branch contains the full implementation, CI passes, and public desktop/mobile pages and purchase routes have been inspected.
+## Implementation
+- src/lib/product-batch-seven-a.js and -b.js contain ten distinctive profiles, feature lists, audiences, workflows, product insights, FAQs and deep-dive sections.
+- src/lib/product-batch-seven.js combines these and exposes the same export contract as prior completed batches.
+- src/lib/product-batch-seven-included-verified.js holds 40 distinct descriptions separate from the Feature card copy.
+- src/lib/product-batch-seven-overview.js holds ten standalone overviews to avoid repeating the hero.
+- src/lib/product-batch-seven-related.js curates four adjacent products each, rendered in a single Related Tools section.
+- src/components/BatchProductPage.astro renders all of these through the existing approved design with no new CSS or template style.
+- src/pages/[...slug].astro routes Batch 7 profiles through the shared product component.
+- src/lib/product-card-icons.js holds contextual feature icons using the existing local SVG sprite.
+- src/lib/product-page-buying-guidance.js provides category-aware limits, access explanation and purchasing help.
+- SEO titles and description fields, image alt text and natural product H1 labels adjusted for all ten published records. Original prices, slugs, publish status and external purchase destinations retained.
+- Wordmark fallback used for Batch 7 until legitimate original brand logos can be verified. Do not reuse third-party promotional posters.
 
-## Reference archive inventory
-Upload: seogruopsbuy(20261204-235820).zip. Nested archives inspected: competitor-audit-baseline.zip, digitavision.com-html.zip, faisalitebtools.com-html.zip, gfxtoolz.ai-html.zip, groupbuyseotools.org-html.zip, groupbuytools.org-html.zip, noxtools.com-html.zip, seogroupsbuy.com-html.zip, seogroupsbuy.zip, toolcookies.com-html.zip, toolspit.com-html.zip, toolzbuy.com-html.zip.
+## Product content and safety checks
+Ensure every product has:
+- One accurate hero, independent overview and four named features with matching icons.
+- Distinct What's Inside descriptions, four relevant audiences, four task steps, actual limits and buying steps.
+- Direct-versus-group access comparison, price and plans, practical guide and detailed tool-specific explanations.
+- Four relevant published related products and matched FAQs, without duplicated Related Tools sections.
+- No source or archive-name leakage, copied price/uptime claims, fake user reviews, unrelated marketing notes or made-up service entitlements.
+- No unnatural em/en dashes or invalid sub-$5 product prices. Preserve meaningful hyphens in names, URLs and technical terms.
 
-Use docs/product-page-batch-quality-gate.md as the mandatory completion checklist.
+## Verification signoff
+Automated GitHub Actions and site rendering must be confirmed on the final code commit. Official logo replacement and hands-on production desktop/mobile and payment flow checks are separate unfinished gates, unless separately evidenced.
