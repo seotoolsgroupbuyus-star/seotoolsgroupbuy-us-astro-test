@@ -382,8 +382,8 @@ export const batchElevenEditorialA={
     ],
     "insights": [
       [
-        "The ZIP reference is brief",
-        "Its premium-account description does not verify named tools, official plan tier or unlimited downloads."
+        "Verify premium account details",
+        "Do not assume every resource category, premium feature or unlimited download is included in the supplied account."
       ],
       [
         "Fonts and digital artwork can have different licenses",
@@ -397,7 +397,7 @@ export const batchElevenEditorialA={
       ],
       [
         "Are all premium downloads included?",
-        "The supplied source does not prove this. Confirm the current account and plan."
+        "No blanket access guarantee applies. Confirm the current account and plan."
       ],
       [
         "Can I sell products made with downloaded artwork?",
@@ -409,7 +409,7 @@ export const batchElevenEditorialA={
       ],
       [
         "Can I download unlimited design resources?",
-        "No such limit is established from the available ZIP source."
+        "No unlimited quota is confirmed for this listing."
       ],
       [
         "Should I use a private account for client work?",
@@ -609,8 +609,8 @@ export const batchElevenDeepDiveA={
   ],
   "creative-fabrica": [
     [
-      "Reading the limited source accurately",
-      "The ZIP product page discusses a premium account and its price but does not document a reliable feature matrix. Verify advanced tools directly before relying on them."
+      "Understanding the account feature limits",
+      "Premium accounts can differ in catalog coverage and download permissions. Verify the exact resource type and advanced tools before relying on them."
     ],
     [
       "Choosing a font for a real project",
@@ -687,9 +687,9 @@ export const batchElevenDeepDiveA={
 export const batchElevenOverviewA={
   "picmonkey": "PicMonkey is an online editor for everyday photographic corrections and graphics for websites, social media and small businesses. It can combine cropping, filters, retouching and templates into a fairly direct design process. The strongest workflow starts with a well-framed photograph and ends with an export checked at the final display size. Decorative overlays and templates can help speed but may also make creative repetitive if not customized. A shared access arrangement should be tested for permitted retouching features, saved project privacy, downloaded quality and any commercial rights before client work.",
   "iconscout": "IconScout is a visual asset library used to source cohesive icons, illustrations, 3D artwork and Lottie animations. Designers can save time by choosing an established visual family rather than drawing every symbol independently. A practical workflow selects one style, tests icons at real interface sizes and verifies format and accessibility. Additional asset categories and plugin integrations may depend on account entitlements. Especially for client projects, an accessible download is not proof of redistribution or standalone resale rights, so the individual asset license needs review.",
-  "lovepik": "LovePik is a resource library offering transparent PNG graphics, backgrounds, illustrations and editable templates for quick visual production. It is useful for presentations, social graphics and ecommerce banners when chosen assets fit a consistent design. The source pages emphasize premium downloads and daily resource access, but another seller's amounts and private session promises cannot be assumed for this listing. Check file format, editing compatibility, quota and commercial rights for each intended use. Stock downloads should support an original composition rather than being redistributed unchanged.",
-  "creative-fabrica": "Creative Fabrica is associated with digital creative resources, including fonts and craft-oriented designs. The exact same-product HTML in the supplied ZIP is unusually short and primarily discusses premium-account access; it does not establish a verified detailed list of tool modules. Therefore, this page concentrates on selecting appropriate resources, checking file compatibility and understanding license boundaries rather than inventing premium features or unlimited downloads. Buyers preparing merchandise or client deliverables should confirm specific product rights and download entitlements before using the service.",
-  "fotojet": "FotoJet is a browser design service for photo collages, accessible image adjustments and everyday marketing graphics. Its saved product references emphasize three practical functions: collages, basic photo editing and customizable templates. For a small team, a useful workflow starts with a clear destination size, selects relevant pictures and creates a readable design that fits a consistent brand. It can be faster than a complex image editor for straightforward tasks but is not a substitute for advanced compositing or design software. Confirm the actual premium template library, saved files and download quality before placing an order."
+  "lovepik": "LovePik is a resource library offering transparent PNG graphics, backgrounds, illustrations and editable templates for quick visual production. It is useful for presentations, social graphics and ecommerce banners when chosen assets fit a consistent design. Download quantities, plan availability and whether saved work is private should be confirmed for the specific access offered here. Check file format, editing compatibility, quota and commercial rights for each intended use. Stock downloads should support an original composition rather than being redistributed unchanged.",
+  "creative-fabrica": "Creative Fabrica is associated with digital creative resources, including fonts and craft-oriented designs. The available account should be evaluated for the exact fonts, design categories and licensing rights required by the project. A premium label alone does not establish access to every resource, advanced feature or unrestricted downloads. Buyers preparing merchandise or client deliverables should confirm specific product rights and download entitlements before using the service.",
+  "fotojet": "FotoJet is a browser design service for photo collages, accessible image adjustments and everyday marketing graphics. Three useful functions are collages, basic photo editing and customizable templates. For a small team, a useful workflow starts with a clear destination size, selects relevant pictures and creates a readable design that fits a consistent brand. It can be faster than a complex image editor for straightforward tasks but is not a substitute for advanced compositing or design software. Confirm the actual premium template library, saved files and download quality before placing an order."
 };
 export const batchElevenIncludedA={
   "picmonkey": [
