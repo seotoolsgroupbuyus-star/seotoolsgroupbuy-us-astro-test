@@ -22,6 +22,7 @@ const explicit = {
   'capcut-pro-group-buy':'capcut',
   'copy-ai-group-buy-unlock-creative-copywriting-solutions-at-lower-prices':'copyai',
   'invideo-io-group-buy':'invideo-io',
+  'murf-ai-group-buy':'murf-ai',
   'rytr-me-group-buy-affordable-access-to-ai-powered-content-writing':'rytr-me',
   'writesonic-group-buy-get-professional-ai-copywriting':'writesonic',
 };
