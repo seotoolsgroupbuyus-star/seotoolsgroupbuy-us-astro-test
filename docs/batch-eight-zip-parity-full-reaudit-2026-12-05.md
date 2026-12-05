@@ -44,3 +44,8 @@ A static check found zero exact duplicate FAQ questions between base and added b
 
 ## Signoff
 After the final public content commit, confirm all five GitHub Actions checks: Astro build, CMS integration, internal-link and crawl audit, offline readiness, and website verification. Log any future issues against the specific product slug rather than restarting the same generic content rewrite.
+
+## Additional live/content QA
+- Live URL sampling on /murf-ai/, /envato-elements/ and /vyond/ confirmed the approved hero/sections and listed $5 prices in retrieved public HTML.
+- The newly added Batch 8 guide headings did not yet appear in those retrieved public pages. Code and live deployment must be treated as separate gates; verify production deployment/caching before marking the newest guide text as visible.
+- Found awkward feature-name concatenation in the shared access note (multiple feature names containing the word 'and'). Updated src/lib/product-page-buying-guidance.js to use clear semicolon-delimited feature names and separate permission checks. This improvement applies to all completed batches without layout changes.
