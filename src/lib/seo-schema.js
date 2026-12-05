@@ -15,7 +15,7 @@ export function seoSchemaForEntry(entry,products=[]){
  const unavailableTools=new Set(['alexa','content-samurai','freshdrop','pipio','vidnami']);
  // Contact-confirmation listings are not confirmed direct checkout offers.
  const contactOnlyProducts=new Set(['authority-labs','doodly','marmalead','selleramp','lsigraph','keyword-eye','hashtagforlikes','picovico','snapied','wave-video','brandoverflow','advertsuite','pizap','helloscribe-ai','tuberanker']);
- if(entry.type==='product'&&unavailableTools.has(entry.slug)){
+ if(entry.type==='product'&&(unavailableTools.has(entry.slug)||contactOnlyProducts.has(entry.slug))){
   return [{'@context':'https://schema.org','@type':'WebPage',...common}];
  }
  if(entry.type==='product'){
@@ -23,7 +23,7 @@ export function seoSchemaForEntry(entry,products=[]){
   const regular=String(entry.price||entry.regularPrice||'').trim();
   const price=Number(sale||regular);
   const schema={'@context':'https://schema.org','@type':'Product',...common,
-   ...(!contactOnlyProducts.has(entry.slug)&&Number.isFinite(price)&&price>0?{offers:{'@type':'Offer',url:BASE+'/'+encodeURIComponent(entry.slug)+'/',price:price.toFixed(2),priceCurrency:'USD'}}:{})};
+   ...(Number.isFinite(price)&&price>0?{offers:{'@type':'Offer',url:BASE+'/'+encodeURIComponent(entry.slug)+'/',price:price.toFixed(2),priceCurrency:'USD'}}:{})};
   // No invented review counts, ratings, stock availability or official vendor endorsement.
   return [schema];
  }
