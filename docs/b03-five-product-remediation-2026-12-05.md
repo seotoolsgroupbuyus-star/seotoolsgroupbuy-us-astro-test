@@ -32,3 +32,7 @@ Opened matching real HTML captures in user-supplied nested ZIPs, including Group
 - The current public search index can show an older WordPress/previously deployed HTML representation. It is not reliable evidence that this newer default-branch revision has propagated.
 
 Status: **B03 source corrections implemented; FINAL RELEASE / LIVE VISUAL QA PENDING**. Previous completed batches B01/B02 and the owner's postponed cross-site generic-copy sweep remain out of scope.
+
+## Build regression caught and fixed
+
+The first post-FAQ release check at commit `31f2c719b159c1a831056b5eb102a3f3113ecf07` failed all five workflows because the shared Astro renderer contained one invalid JavaScript string expression in the conditional fallback FAQ array. Exact error: `Expected "]" but found "access"` in `src/components/BatchProductPage.astro`. Corrected the missing quote and pushed `7123227792074f6dfe937aadb545d23fdb80a746`. At the time of this note, Astro build, CMS integration, offline source and website verification have passed; internal-link crawl was still running. The previous five failures must not be confused with successful release QA. Fresh mobile/desktop and Cloudflare parity remain pending.
