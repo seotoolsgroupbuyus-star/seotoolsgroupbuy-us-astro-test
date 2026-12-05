@@ -1,0 +1,85 @@
+import {chromium} from 'playwright';
+import {mkdirSync,writeFileSync} from 'node:fs';
+const base='https://seotoolsgroupbuy.us';
+const products=[
+ {slug:'ai-content-labs',term:'Writing templates',guide:'Writing a useful product description'},
+ {slug:'aiseo-ai',term:'Article drafting',guide:'Writing from a reader question'},
+ {slug:'amztrackers',term:'Keyword rank monitoring',guide:'Choosing ranking keywords'},
+ {slug:'animoto',term:'Scene templates',guide:'Building a product teaser'}
+];
+const sizes=[['mobile',375,812],['tablet',768,1024],['desktop',1440,900]];
+mkdirSync('reports/b08-live',{recursive:true});
+const browser=await chromium.launch({headless:true});
+const report={batch:'B08',checkedAt:new Date().toISOString(),views:[],failures:[]};
+for(const product of products){
+ for(const [device,width,height] of sizes){
+  const page=await browser.newPage({viewport:{width,height},deviceScaleFactor:1});
+  const errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  const fail=[];
+  try{
+   const response=await page.goto(base+'/'+product.slug+'/',{waitUntil:'domcontentloaded',timeout:45000});
+   await page.waitForTimeout(650);
+   const d=await page.evaluate(()=>({
+    h1:[...document.querySelectorAll('h1')].map(x=>x.textContent.trim()),
+    canonical:document.querySelector('link[rel=canonical]')?.href||'',
+    description:document.querySelector('meta[name=description]')?.content||'',
+    features:document.querySelectorAll('#bp-features .qb-home-benefit-card').length,
+    guides:document.querySelectorAll('#bp-expert-guide .batch-deep-dive__article').length,
+    faqs:[...document.querySelectorAll('.qb-faq summary')].map(x=>x.textContent.trim()),
+    faqSchema:[...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(x=>{try{let y=JSON.parse(x.textContent);return [y,...(y['@graph']||[])].filter(z=>z['@type']==='FAQPage').flatMap(z=>(z.mainEntity||[]).map(q=>q.name))}catch{return []}}),
+    schemaTypes:[...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(x=>{try{let y=JSON.parse(x.textContent);return [y,...(y['@graph']||[])].map(z=>z['@type'])}catch{return ['BAD_JSON']}}),
+    related:[...document.querySelectorAll('#bp-alternatives a[href]')].map(x=>x.getAttribute('href')),
+    text:document.body.innerText,
+    buy:document.querySelector('#tzt-hero .tzt-hero-actions a.btn')?.href||'',
+    price:document.querySelector('#tzt-hero .tzt-hero-price')?.textContent||'',
+    overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+2,
+    broken:[...document.images].filter(x=>x.complete&&!x.naturalWidth).map(x=>x.src),
+    dead:[...document.querySelectorAll('.qb-jump a[href^="#"]')].map(x=>x.getAttribute('href')).filter(x=>!document.getElementById(x.slice(1))),
+    missingSVG:[...new Set([...document.querySelectorAll('.qb-page use[href^="#"]')].map(x=>x.getAttribute('href').slice(1)).filter(x=>!document.getElementById(x)))],
+    duplicateParagraphs:(()=>{let p=[...document.querySelectorAll('.qb-page p')].map(x=>x.textContent.trim().replace(/\s+/g,' ')).filter(x=>x.length>85);return p.filter((v,i)=>p.indexOf(v)!==i)})()
+   }));
+   if(response?.status()!==200)fail.push('HTTP '+response?.status());
+   if(d.h1.length!==1)fail.push('H1 count '+d.h1.length);
+   if(!d.canonical.endsWith('/'+product.slug+'/'))fail.push('Canonical mismatch');
+   if(!d.description)fail.push('Missing description');
+   if(!d.text.includes(product.term)||!d.text.includes(product.guide))fail.push('B08 specific content not deployed');
+   if(d.features!==4)fail.push('Feature count '+d.features);
+   if(d.guides!==8)fail.push('Guide count '+d.guides);
+   if(d.faqs.length!==5||JSON.stringify(d.faqs)!==JSON.stringify(d.faqSchema))fail.push('FAQ count or JSON-LD mismatch');
+   if(!d.schemaTypes.includes('Product')||!d.schemaTypes.includes('BreadcrumbList')||!d.schemaTypes.includes('FAQPage'))fail.push('Missing structured data');
+   if(d.related.length<4)fail.push('Related count '+d.related.length);
+   if(d.buy!=='https://pay.seotoolsgroupbuy.us/')fail.push('Original public checkout route mismatch: '+d.buy);
+   if(!/\$\s*5/.test(d.price))fail.push('Expected original $5: '+d.price);
+   if(d.overflow)fail.push('Horizontal overflow');
+   if(d.broken.length)fail.push('Broken images '+d.broken.join(','));
+   if(d.dead.length)fail.push('Dead jump links '+d.dead.join(','));
+   if(d.missingSVG.length)fail.push('Missing SVG '+d.missingSVG.join(','));
+   if(d.duplicateParagraphs.length)fail.push('Repeated paragraphs '+d.duplicateParagraphs.length);
+   if(errors.length)fail.push('Browser JS errors '+errors.join(';'));
+   await page.screenshot({path:'reports/b08-live/'+product.slug+'-'+device+'.png',fullPage:true,animations:'disabled'});
+   report.views.push({slug:product.slug,device,status:response?.status(),h1:d.h1,features:d.features,guides:d.guides,faqCount:d.faqs.length,related:d.related,price:d.price,checkout:d.buy,fail});
+   for(const message of fail)report.failures.push({slug:product.slug,device,message});
+   console.log(product.slug,device,fail.length?'FAIL '+fail.join('; '):'PASS');
+  }catch(e){report.failures.push({slug:product.slug,device,message:String(e.message||e)});}
+  await page.close();
+ }
+}
+const alexa=await browser.newPage();
+try{
+ const response=await alexa.goto(base+'/alexa/',{waitUntil:'domcontentloaded'});
+ const d=await alexa.evaluate(()=>({text:document.body.innerText,buttons:[...document.querySelectorAll('.stgb-product-detail a, .qb-page a')].map(x=>x.textContent.trim())}));
+ const fail=[];
+ if(response.status()!==200)fail.push('HTTP '+response.status());
+ if(!d.text.includes('discontinued')&&!d.text.includes('Discontinued'))fail.push('No discontinued notice');
+ if(d.buttons.some(x=>/Order Now|Buy Now/i.test(x)))fail.push('Discontinued listing has purchase CTA');
+ report.alexa={status:response.status(),fail};
+ for(const message of fail)report.failures.push({slug:'alexa',device:'desktop',message});
+ console.log('alexa',fail.length?'FAIL '+fail.join('; '):'PASS');
+}catch(e){report.failures.push({slug:'alexa',device:'desktop',message:String(e.message||e)});}
+await alexa.close();
+await browser.close();
+report.passed=report.failures.length===0;
+writeFileSync('reports/b08-live/report.json',JSON.stringify(report,null,2));
+console.log('B08',report.passed?'PASS':'FAIL',report.failures.length);
+if(!report.passed)process.exitCode=1;
