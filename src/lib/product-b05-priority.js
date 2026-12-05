@@ -171,4 +171,47 @@ guides:[
 },
 b05Buy:{review:'Confirm whether keyword search, competitor insights, daily ideas, Boost tools and personal channel connections are actually supported.',after:'Test a public video topic or competitor channel without signing into your own Google account; check available reports and AI limits.'}
 }
+,
+'midjourney':{
+profile:{name:'Midjourney',tagline:'Explore image concepts through prompts and visual references.',usage:'AI image generation, style exploration and visual ideation',description:'Midjourney creates imagery from prompts and visual references, with tools for variations, framing and edits. The available model, generation mode, GPU time and privacy settings depend on the supplied account.',features:[
+['Prompt-based image concepts','Describe subject, composition, atmosphere and aspect ratio to explore multiple art directions.'],
+['Image and style references','Use appropriate visual references to guide composition or style while respecting source ownership and privacy.'],
+['Variations and refinements','Compare generated alternatives, adjust wording and refine the concept rather than publishing the first result.'],
+['Editing and composition controls','Use edit, upscale or region controls when present in the supplied interface; inspect final resolution and usage rights.']]},
+overview:'Midjourney is a visual concept-generation tool for campaigns, illustrations and mood boards. Begin with a specific brief and choose the desired framing before generating options. Evaluate details, revise prompts and export permitted outputs. A group-buy listing is not confirmation of private image history, unrestricted GPU time or access to a named model version.',
+editorial:{
+audiences:[
+['Graphic designers','Explore art directions for client layouts before rebuilding final production assets.'],
+['Storyboarding teams','Create visual mood and composition studies for sequences or pitch decks.'],
+['Social content creators','Develop campaign concepts and select a consistent visual style across posts.'],
+['Product marketers','Prototype non-deceptive product scenes and choose realistic layouts for further editing.']],
+workflow:[
+['Write the visual brief','Specify the subject, framing, lighting, style direction and final use without uploading confidential files.'],
+['Generate initial directions','Test several concise prompts and compare which composition best matches the brief.'],
+['Refine a selected direction','Use available variations, reference controls or editing tools to correct framing and inconsistent details.'],
+['Validate deliverable rights','Inspect faces, hands, logos, text and image licences before publishing or handing the asset to a client.']],
+insights:[['Generation quotas may be metered','Fast/relax modes and GPU allowances are plan-dependent rather than unlimited by default.'],['Generated images require quality and rights review','Check for visual artifacts, trademarks, protected personal information and the terms of use.']],
+faq:[
+['Can Midjourney use image references?','Midjourney supports reference-based workflows, but the exact interface and account permissions need verification.'],
+['Can I adjust generated images?','Variations, edits and upscales are offered by the vendor; available controls depend on the account and active interface.'],
+['Is image generation unlimited?','No unlimited allowance is established by this listing. Confirm monthly usage and fast/relax permissions.'],
+['Will my images be private?','Private or stealth modes are plan-dependent. Do not assume independent managed access provides a private workspace.'],
+['What is the current listed price?','This listing is priced at $10. Confirm final billing and the account features before placing an order.']]},
+included:[
+'Confirm prompt-based image generation and permitted generation modes for the current session.',
+'Check whether style/image references, region edits, variations and upscaling are accessible.',
+'Ask for GPU usage, generation limits, model selection and export rights.',
+'Privacy controls, private galleries and commercial rights require separate plan and usage-terms verification.'],
+guides:[
+['Planning a coherent visual mood board','Define the project atmosphere, palette, subject and aspect ratios first. Generate several directions and select examples that can guide the actual final design without copying existing brand artwork.'],
+['Writing prompts that control composition','Specify subject placement, camera framing, lighting and background. Change one variable at a time to learn which detail actually affects the result.'],
+['Using an image as a visual reference','Use only images you may lawfully provide. Study whether the reference affects subject, palette or layout, then remove confidential imagery from shared workflows.'],
+['Exploring consistent character art','Document stable visual traits and a reference approach, compare versions and manually correct inconsistencies before using a character across multiple frames.'],
+['Fixing common generated-image errors','Inspect hands, text, objects, shadows and facial proportions. Use permitted edits or generate a new variant rather than hiding obvious mistakes.'],
+['Exporting usable image assets','Check permitted formats and output size. If the asset needs printing or large-screen use, examine pixel dimensions and quality before final delivery.'],
+['Checking commercial and privacy restrictions','Review vendor terms and the specific account arrangement. Do not assume private generation, exclusive artwork or unlimited commercial redistribution.'],
+['Choosing direct Midjourney access','Use a personally controlled subscription when you need dedicated job history, stealth privacy, predictable GPU quotas and a consistent model selection.']]
+},
+b05Buy:{review:'The approved price for this page is $10. Confirm current model availability, fast/relax credits, variations, exports and private generation rights.',after:'Test a harmless prompt with your intended aspect ratio. Confirm usage mode and account privacy before including private client images.'}
+}
 };
