@@ -13,7 +13,7 @@ export const productLogoAssets={
   "wordai": "/assets/images/product-logos/wordai.svg",
   "leonardo-ai": "/assets/images/product-logos/leonardo-ai.svg",
   "adobe-creative-cloud": "/assets/images/product-logos/adobe-creative-cloud.svg",
-  "ahrefs": "https://ahrefs.com/assets/esbuild/primary-light-S5ZNO3MC.png",
+  "ahrefs": "/assets/images/product-logos/ahrefs-official-local.png",
   "canva": "/assets/images/product-logos/canva.svg",
   "capcut": "/assets/images/product-logos/capcut.svg",
   "chatgpt": "/assets/images/hero-logos/chatgpt.png",
