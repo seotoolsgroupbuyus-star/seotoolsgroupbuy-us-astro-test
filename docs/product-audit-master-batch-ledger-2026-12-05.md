@@ -91,6 +91,8 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B03: Priority products (5 records)
 
+**Detailed five-product audit:** `docs/b03-five-product-detailed-audit-2026-12-05.md`. Audit complete, corrections NOT complete. Envato has P0 legacy-layout issue; ChatGPT has P0 user-facing internal copy issue; Canva source implemented; Grammarly/Freepik need source-depth improvements; all live visual sign-offs pending.
+
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
 | `canva` | Published/in-stock; original $5 and contact/Order Now link untouched | B03 Canva ZIP-backed, source-specific profile/editorial/guides implemented; QA pending; see `docs/b03-canva-first-product-source-audit-2026-12-05.md` | CI, logo, related links, live desktop/mobile and deployment parity pending |
