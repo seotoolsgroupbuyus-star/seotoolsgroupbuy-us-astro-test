@@ -8,7 +8,7 @@ const products=[
  {slug:'audio-block',term:'Stock music library',guide:'Choosing a soundtrack',tagline:'Understand legacy AudioBlocks access and current stock-audio licensing.',overview:'Start with a video edit'},
  {slug:'authority-labs',term:'Keyword rank history',guide:'Selecting rank keywords',tagline:'Monitor keyword positions across locations and reporting periods.',overview:'Track a short set of queries'}
 ];
-const verifiedBrandSlugs=new Set(['answerthepublic','article-forge','authority-labs']);
+const verifiedBrandSlugs=new Set(['answerthepublic','article-forge','authority-labs','audio-block']);
 const expectedRelated={
 'answerthepublic':['/keywordtool-io/','/ubersuggest/','/frase/','/semrush-group-buy/'],
 'article-builder':['/article-forge/','/wordai/','/quillbot/','/writesonic/'],
