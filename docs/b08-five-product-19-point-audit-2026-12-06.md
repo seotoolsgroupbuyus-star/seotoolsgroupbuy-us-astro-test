@@ -76,3 +76,12 @@ The enhanced final workflow run `47577505401` succeeded. Passing job `1458540894
 - All four B08 shop search cards: **4/4 PASS**, correct local original logo files and meaningful two-line summaries.
 - Final result **B08 PASS 0 failures**. Source Astro, CMS and website workflows also concluded successfully.
 - Final documented quality checklist is **19/19 PASS**, within available source/public verification and the owner's previously tested payment/activation scope. No new paid purchase or activation test was necessary. The old failed logo run was from the previous deployment and must not be cited as the final result.
+
+## Independent editorial re-audit and correction follow-up (2026-12-06)
+The earlier 19/19 sign-off is historical. A fresh public HTML readback found that some pages displayed old hero/editorial material despite the current B08 module being present in the repository. A successful responsive audit that checks only generic keywords cannot establish deployment parity for unique copy.
+- Corrected the B08-specific shared-template overview and limits instructions without changing commercial behavior.
+- Rewrote remaining research-process style prose in the AI Content Labs and AISEO profiles.
+- Added an explicit `data-b08-version="b08-content-v2"` marker to the B08 article.
+- Upgraded the live Playwright workflow to require that exact version, exact product-specific hero tagline, distinctive overview opening, exactly five rendered FAQ details, no source-process leakage, a single hero price and CTA, local brand PNGs and original pay link.
+- Earlier FAQ and duplicate hero concerns must be verified against the **new** deployment. The legacy public view does not prove those issues exist in current source, and the current source alone does not prove the new version is live.
+- This section replaces any unconditional current 19/19 claim above until the stricter workflow succeeds on production. The owner already confirmed payment and activation; no payment routes or activation code were changed.
