@@ -7,19 +7,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Stock photographs",
-        "Select editorial or campaign photos after checking releases, image size and the use permitted by the asset license."
+        "Choose photographs by subject, aspect ratio and visual composition, then confirm the selected file's size, release information and permitted editorial or commercial usage."
       ],
       [
         "Vectors and illustrations",
-        "Choose scalable icons or illustrations and confirm editing and redistribution conditions for the intended design."
+        "Illustrations and vectors can support interface icons, editorial graphics and scalable brand material. Confirm whether the file may be modified and included in a finished client design."
       ],
       [
         "Templates and video assets",
-        "Check whether the offered library tier includes design templates, motion footage or specific file formats."
+        "The library may contain media templates or footage suitable for a campaign. Check the actual subscription tier and download format before planning a project around an asset."
       ],
       [
         "License and download rights",
-        "Record the exact asset license and verify whether commercial client work and distribution are permitted."
+        "Maintain asset IDs and license records and distinguish download access from authorization to redistribute untouched stock files or share a named-user software account."
       ]
     ]
   },
@@ -31,19 +31,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Long-document review",
-        "Ask focused questions about the sections, assumptions and exceptions in an authorized brief."
+        "Review lengthy proposals or briefs by asking for exact obligations, exceptions and unanswered questions. Verify important findings against the original document rather than accepting a compressed summary."
       ],
       [
         "Content restructuring",
-        "Turn rough notes into a usable outline before writing final copy."
+        "Develop an outline from approved customer information, compare alternative structures and remove repetition. Do not invent statistics, customer testimonials or search-performance claims to complete the draft."
       ],
       [
         "Coding assistance",
-        "Explain a function, identify edge cases and suggest tests for a defined code change."
+        "Use a small code example to explore potential errors, propose tests and explain a failing condition. Inspect the generated patch before applying changes to a live application."
       ],
       [
         "Iterative editing",
-        "Compare revisions for audience fit, logic and missing information."
+        "Refine a draft over several targeted passes for clarity, audience fit and factual accuracy. Maintain a separate approved version so generated edits cannot silently alter important commitments."
       ]
     ]
   },
@@ -55,19 +55,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Software tutorials",
-        "Follow step-by-step lessons for design, productivity and development tools."
+        "Follow software lessons that match the installed application version and practice with an independent file. Record the steps required to complete the task without replaying the whole video."
       ],
       [
         "Business courses",
-        "Explore communication, project management and leadership lessons."
+        "Explore communication, management and productivity topics, then connect each lesson to a workplace exercise. Passive video completion is not equivalent to demonstrating the skill."
       ],
       [
         "Learning paths",
-        "Follow a sequence of courses rather than switching topics after every lesson."
+        "Choose prerequisite topics in a coherent order, completing an applied exercise before moving to advanced material. Verify whether saved progress belongs to your own learner profile."
       ],
       [
         "Progress and certificates",
-        "Confirm whether named completion records are supported by the actual account."
+        "Check the current platform's named certificate eligibility, progress tracking and offline rules instead of assuming features from older descriptions of the Lynda course service."
       ]
     ]
   },
@@ -79,19 +79,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Sold price comparisons",
-        "Review completed sales rather than treating asking prices as realized revenue."
+        "Compare completed eBay sales for the exact model, condition and marketplace. Use a realistic sold-price range rather than adopting a high asking price from an unsold listing."
       ],
       [
         "Listing activity",
-        "Compare number of listings, sale frequency and variations in offers."
+        "Review how many competing products are listed and how often genuinely comparable items sold during a defined period. Consider seasonal variation and the size of the data sample."
       ],
       [
         "Shipping and total cost",
-        "Account for delivery charges and fees when evaluating apparent margins."
+        "Calculate estimated profit only after factoring purchase cost, marketplace charges, shipping, packing and potential returns. A high historical sales rate does not guarantee a healthy margin."
       ],
       [
         "Category and timing clues",
-        "Explore category placement and listing patterns without assuming past results will repeat."
+        "Research the appropriate eBay marketplace and date window, then inspect category, format and variation differences. Seller Hub access should be checked before buying a duplicate research entitlement."
       ]
     ]
   },
@@ -103,19 +103,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "In-page keyword ideas",
-        "Explore related terms while researching Google and other supported platforms."
+        "Collect suggestions related to the question the user actually wants answered, then separate tutorial, comparison and purchase intents before deciding which page should target each phrase."
       ],
       [
         "Search volume and CPC",
-        "Compare paid metrics when credits and region coverage are available."
+        "Paid estimates such as search volume and CPC need the correct country and supported platform. Review credit consumption and remember that estimated metrics cannot predict traffic precisely."
       ],
       [
         "Bulk keyword analysis",
-        "Assess a list of phrases rather than reviewing one query at a time."
+        "Prepare a deduplicated list of relevant phrases before running paid bulk checks. Save the market, search platform and lookup date alongside the results to make later comparisons meaningful."
       ],
       [
         "Cross-platform context",
-        "Check where supported YouTube, Amazon or search data differs from standard web-search intent."
+        "Compare search patterns separately for web search, YouTube and ecommerce platforms. Similar phrase wording can represent different audience intentions and requires different content or video formats."
       ]
     ]
   },
@@ -127,19 +127,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Keyword discovery",
-        "Compare closely related phrases and identify the wording people actually use."
+        "Begin with a customer problem and review relevant related search phrases. Group genuine subquestions into useful page topics rather than making near-duplicate articles for slight wording differences."
       ],
       [
         "Country and time filters",
-        "Review market-specific or historical demand where supported."
+        "Compare keyword demand for the audience's country and a suitable time period. Seasonal or local wording can change the interpretation of an apparently popular global keyword."
       ],
       [
         "Saved lists and exports",
-        "Organize promising queries and confirm the current account's export entitlement."
+        "Organize shortlisted phrases by topic and project, then check whether the current plan supports exports and saved lists. Keep separate clients' research workspaces appropriately isolated."
       ],
       [
         "Ranking research",
-        "Track selected search targets where the subscribed tools provide that feature."
+        "Review the search results and any supported rank observations before choosing a topic. Validate the final page's performance with actual search impressions and clicks after publishing."
       ]
     ]
   },
@@ -151,19 +151,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Anime catalog",
-        "Browse licensed series and seasons for the viewer's country."
+        "Search for the exact series, season and language version in the viewer's country. Licensing arrangements can prevent a promoted title from being available in every location."
       ],
       [
         "Simulcasts",
-        "Find episodes released near their Japanese broadcast when licensed locally."
+        "Follow current release calendars for ongoing episodes and check whether subtitled and dubbed versions arrive at different times. A simulcast headline is not a worldwide schedule guarantee."
       ],
       [
         "Ad-free Premium viewing",
-        "Review whether the exact active tier supports the desired playback conditions."
+        "Compare the exact paid tier's supported devices, ads and offline-download conditions. A third-party browser-only seat may not provide the same functionality as a personal Premium subscription."
       ],
       [
         "Device and stream rules",
-        "Confirm supported apps, simultaneous streams and household/account permissions."
+        "Check apps, concurrent viewing and account terms separately. A larger advertised screen allowance does not automatically authorize credentials to be shared among unrelated households."
       ]
     ]
   },
@@ -175,19 +175,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Music discovery",
-        "Choose mood, pace and instrumentation that fit the actual edit."
+        "Search for music with the pace and instrumentation that support a scene, then mix it below spoken narration. Check both the actual audio preview and its commercial licensing."
       ],
       [
         "Sound effects",
-        "Find transitions, environment recordings and action cues for a scene."
+        "Choose ambient recordings and short action effects that reinforce real scene changes. Avoid overloading edits with repetitive impacts that distract from dialogue or the visual story."
       ],
       [
         "Audio loops",
-        "Build rhythmic or atmospheric beds without harsh repeating cuts."
+        "Review the start and end of rhythmic loops for seamless repeating sections. Use controlled crossfades to prevent sudden volume jumps in music beds and atmospheric backgrounds."
       ],
       [
         "License checks",
-        "Record which downloads and distribution uses are permitted by the active terms."
+        "Archive the asset name, license and permitted distribution context with each delivered project. A download alone is not evidence of rights to resell the original audio file."
       ]
     ]
   },
@@ -199,19 +199,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Video Marketing Blaster",
-        "Research a real YouTube query and improve titles, descriptions and packaging without treating keyword tags as a ranking guarantee."
+        "Identify relevant YouTube search topics and review actual competing results before choosing a title or description. Do not rely on repeated tags or historical optimization claims."
       ],
       [
         "Thumbnail Blaster",
-        "Make a readable video cover that reflects the actual episode, with strong subject contrast and a short headline."
+        "Build video covers with recognizable subjects, strong visual hierarchy and concise truthful text. Check whether the composition remains understandable when shown in a small mobile preview."
       ],
       [
         "Voiceover and caption tools",
-        "Check whether products such as Speechelo or Lingo Blaster are separately available and licensed in the offered suite."
+        "The historical suite mentions separate voiceover or caption products, but they may require different licenses. Verify application names and actual export access rather than assuming an all-in-one bundle."
       ],
       [
         "Legacy activation and export checks",
-        "Verify functioning app access, export rights, support and the exact modules included with the listing."
+        "Test a working login, specific software module and final file export. Older Blaster products may not be sold or supported in the same form described by historic marketing material."
       ]
     ]
   },
@@ -223,19 +223,19 @@ export const batchSeventeenProfiles={
     "features": [
       [
         "Publishing calendar",
-        "Coordinate drafted posts across channels when account connections are supported."
+        "Coordinate drafts, publishing dates and channel assignments in a single editorial calendar. Verify current API connections and the authority needed to schedule for each social account."
       ],
       [
         "Engagement review",
-        "Monitor responses and identify follow-up tasks for the team."
+        "Review audience questions, mentions and comments in a team queue. Distinguish requests requiring a private support response from routine community interaction or spam."
       ],
       [
         "Competitor comparisons",
-        "Look at public account activity without inferring another business's private results."
+        "Compare public competitor posting patterns and visible reactions cautiously. Such observations cannot disclose another brand's private advertising costs, full audience reach or conversion performance."
       ],
       [
         "Performance reports",
-        "Review visible post metrics and export permissions under the subscribed tier."
+        "Inspect current reporting fields, date ranges and export permissions. Historical dashboards described extensive social analytics that may have changed as networks updated their API access."
       ]
     ]
   }
@@ -864,64 +864,64 @@ export const batchSeventeenEditorial={
 };
 export const batchSeventeenIncluded={
   "adobe-creative-cloud": [
-    "Select the correct stock photo by composition, crop, resolution and model or property releases.",
-    "Keep the vector asset identifier and verify whether modifications and client deliverables are licensed.",
-    "Confirm whether the media tier covers the particular video footage, mockup or template you need.",
-    "Store license evidence and review commercial reuse and redistribution limits before delivery."
+    "Check the original stock photo at full resolution and note any model or property-release requirements before using it in a campaign. A preview's visual fit does not establish its license.",
+    "For a vector graphic, preserve the editable file and verify allowed transformations. If a client receives a logo-like asset, confirm that the chosen stock license supports its proposed usage.",
+    "Choose templates or footage only after confirming compatibility and whether the active Adobe Stock tier actually permits downloading the needed format. The editing application may be licensed separately.",
+    "Keep a project record of the asset identifier, license tier, download date and distribution channel. This helps review later reuse without assuming unrestricted redistribution."
   ],
   "claudeai": [
-    "Match each summary claim to a passage in the original approved document.",
-    "Separate audience needs, verified evidence and key objections when planning an outline.",
-    "Request edge cases and tests for suggested code changes before applying them.",
-    "Review meaning and tone after each revision rather than accepting every rewrite."
+    "Turn a long document into a table of key terms, exceptions and missing information. Compare each critical answer to the original source rather than trusting a generated overview.",
+    "Prepare a structured brief with the audience, known facts and desired action. Ask for a clearer outline, then check that every section is supported by approved information.",
+    "Ask for a failure scenario and a regression test around the function being reviewed. Run the tests in your own development environment before considering a change complete.",
+    "Use a separate pass to catch duplicated points, unsupported promises and awkward sentence structure. Preserve the original meaning when refining technical or contractual text."
   ],
   "lynda": [
-    "Practice tutorial steps against the correct version of the software.",
-    "Turn business lessons into a specific workplace exercise with feedback.",
-    "Follow prerequisites and finish one applied assignment before moving ahead.",
-    "Confirm whether an individual learner profile can retain verifiable progress."
+    "Select a course with clear prerequisites and current practice requirements. Work through the demonstration using the installed software rather than simply marking each lesson watched.",
+    "Use business training to prepare a real meeting agenda, process improvement or customer message. Compare the finished exercise with the objectives defined before starting the course.",
+    "Plan course order around a target skill and complete short practical milestones between lessons. Check whether the learning platform retains your progress across sessions.",
+    "If a course certificate matters, confirm it will be issued to your own approved learner identity. A legacy or shared account label does not prove credential eligibility."
   ],
   "terapeak": [
-    "Compare genuinely similar completed eBay transactions by condition and region.",
-    "Review sale counts alongside active listing competition over a defined period.",
-    "Subtract shipping, fees and returns before treating a sale price as a margin.",
-    "Check category placement and historic timing without assuming future sales."
+    "Filter sold items by exact specifications, condition and shipping region. A model sold with accessories should not be averaged with a bare unit when estimating market value.",
+    "Compare recent sale activity with current listing saturation. Use a defined research interval and resist treating historical demand as a permanent guarantee for new inventory.",
+    "Subtract fees, handling and shipping from a realistic completed-sale price, then allow for returns. Recalculate the margin for the lowest plausible price band before sourcing stock.",
+    "Within Seller Hub, review the product research controls and market filters already available to your seller account. Determine whether any outside listing adds genuine functionality."
   ],
   "keywords-everywhere": [
-    "Group related search phrases by intent before checking paid data.",
-    "Review regional volume and CPC alongside the actual competing search pages.",
-    "Deduplicate bulk keyword lists to limit unnecessary credit consumption.",
-    "Distinguish YouTube, Amazon and web-search behavior before planning content."
+    "Collect related phrases while researching a relevant question and remove those with a different audience intent. A suggestion list is a starting point, not an automatic article outline.",
+    "Check the supported browser and available paid credits before requesting volume or CPC figures. Note the region because estimates from one market may mislead another.",
+    "Deduplicate a research sheet before paid bulk lookup and keep useful phrases grouped by purpose. Track credits so repeated browsing does not consume the allowance unexpectedly.",
+    "Treat YouTube, Google and marketplace research as separate projects. Confirm the platform and then inspect real results to understand the kind of content people expect."
   ],
   "wordtracker": [
-    "Collect long-tail questions aligned with a single page purpose.",
-    "Set the relevant country and season before comparing keyword demand.",
-    "Organize saved lists so different pages are not assigned the same query.",
-    "Tie ranking observations to dates, locations and actual page performance."
+    "Use seed keyword research to identify reader questions about the same problem. Choose topics that can be answered with useful examples rather than producing a separate page for every phrase.",
+    "Compare research windows for seasonal topics and check country-specific demand. An apparent global trend may not match the audience of a local business.",
+    "Save lists in a project structure that records topic, search intent and intended destination page. Verify plan-level export restrictions before depending on the stored results.",
+    "Review current results and your site's search performance alongside keyword estimates. Use observations after publication to decide whether the page needs better explanations or a different intent."
   ],
   "crunchyroll": [
-    "Confirm a title's licensed seasons in the viewer's current country.",
-    "Check episode release schedules and language options for the desired series.",
-    "Compare the exact Premium tier's playback and offline conditions.",
-    "Verify device compatibility separately from simultaneous streaming permissions."
+    "Look for the intended title in your own regional catalog and confirm the available seasons and language tracks. A global promotion cannot establish local streaming rights.",
+    "Use the current episode schedule to follow ongoing releases and check whether the dub arrives separately. Release patterns may change for a particular series.",
+    "Verify the exact subscription tier's advertisements, streaming devices and offline options. Avoid assuming a desktop-only third-party session includes mobile app or television access.",
+    "Check whether several people are actually permitted to use the membership under the provider's account rules. Stream limits and household permissions are separate conditions."
   ],
   "audio-block": [
-    "Keep soundtrack volume and frequency balance suitable for clear voiceover.",
-    "Place environmental cues at scene changes instead of crowding every edit.",
-    "Trim and crossfade loops so repetition does not create an audible seam.",
-    "Store the audio file's permitted-use license with the final client project."
+    "Select music based on pace, tone and dialogue needs, and keep the audio bed below narration. Review the terms for commercial uploads before placing it in the final cut.",
+    "Use effects for concrete motion and environment cues, then review the mix for clutter. The best sound may be a subtle transition rather than a large cinematic impact.",
+    "Trim loops at appropriate musical points and test for audible seams. Save reusable edits independently of the original stock file so client revisions remain possible.",
+    "Document what a current license permits across video platforms, paid promotions and client delivery. An older AudioBlocks brand listing is not an active license certificate."
   ],
   "blaster-online": [
-    "Build video metadata from the actual topic and current search results, not keyword stuffing.",
-    "Create a phone-readable cover with a recognizable subject and honest video promise.",
-    "Check voice or caption app access separately; they are not implied by the main product name.",
-    "Test a current application launch and export before treating a historic bundle as available."
+    "Check a target search query and the actual videos currently answering it. Build an accurate title and description that support the finished material instead of relying on keyword stuffing.",
+    "Review the thumbnail at mobile size and remove details that disappear when scaled down. Keep the subject and headline connected to what viewers will actually watch.",
+    "Determine whether a voiceover or captioning application is separate from Thumbnail Blaster or Video Marketing Blaster. Request a working feature demonstration for the exact license.",
+    "Export a real test file from the active application and confirm the format, permissions and support status. Do not assume that legacy suite descriptions equal present-day functionality."
   ],
   "smhack": [
-    "Assign channel, deadline and approval owner to each planned post.",
-    "Give incoming comments a responsible responder and escalation process.",
-    "Compare visible competitor post activity without claiming private analytics.",
-    "Review campaign context and network-specific reporting permissions."
+    "Build a publication schedule with deadlines, owners and required approvals. Check that each connected network supports the intended posting action through the current app.",
+    "Assign incoming questions and comments to the team member who can respond accurately. Monitor urgent conversations without confusing interaction volume with customer satisfaction.",
+    "Benchmark public activity against similar accounts and record which post formats attract visible discussion. Do not infer sales, private reach or advertising return from public reactions.",
+    "Confirm current report availability, export access and network integration permissions. Preserve the reporting timeframe so a campaign is compared against a meaningful baseline."
   ]
 };
 export const batchSeventeenDeepDive={
