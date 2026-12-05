@@ -6,7 +6,7 @@ Date: 2026-12-06
 
 B11 contains five published, in-stock product records: `capcut`, `cbengine`, `chaupal-tv`, `claudeai`, `closerscopy`. The existing $5 prices were preserved for CapCut, CBEngine, Chaupal TV and ClosersCopy. Claude's original $10 price, $200 regular-price field and existing Order Now destination were preserved as stored. Other records retain $10 regular and $5 sale fields. No checkout, billing, activation, entitlement or subscription code has been edited. Payment and activation were previously tested by the owner and were not retried with a paid order.
 
-The only current attached research archive is not a full product-page record for this batch. This pass used directly readable product CMS descriptions and public vendor documentation for product facts rather than claiming an unavailable exact archived-page comparison. No attribution or research-process notes were added to customer-facing code.
+The nested supplied website archive was inspected directly for B11. It contains relevant product captures for all five records, alongside the original CMS and current vendor documentation. The archived pages confirm CapCut editing workflows, CBEngine's ClickBank rank/gravity history and recurring product research, Chaupal regional films and device viewing, Claude writing and document analysis, and ClosersCopy sales frameworks and specialized writing modes. Archive claims about unrestricted licenses, guaranteed performance, private shared sessions or instant activation were not adopted without proof. No attribution or research-process notes were added to customer-facing code.
 
 ## Page-specific quality and practical content
 
@@ -33,7 +33,7 @@ A dedicated source audit `scripts/audit-b11-editorial.mjs` verifies exact publis
 | Gate | Requirement | Status |
 |---|---|---|
 | 1 | Published status, original prices, routes | PASS source |
-| 2 | Original source research and unsupported-fact protection | PASS CMS/vendor documentation; original B11 archive comparison unavailable |
+| 2 | Original source research and unsupported-fact protection | PASS: relevant archived product captures reviewed individually |
 | 3 | Useful original facts preserved | PASS editorial source |
 | 4 | Natural, specific English | PASS editorial source |
 | 5 | Approved compact hero and layout | PENDING final browser |
@@ -53,3 +53,6 @@ A dedicated source audit `scripts/audit-b11-editorial.mjs` verifies exact publis
 | 19 | Action-driven English, product detail and original authoring | PASS source |
 
 **Do not mark final 19/19 approved until the current production browser run completes successfully.** Authentic logo provenance does not establish authorized access to a provider's service. In particular, Anthropic restricts sharing personal login credentials; the page describes safe authorized use without promising account sharing rights.
+
+## Archive-based feature crosscheck
+The current B11 content was checked against independently preserved product pages from the supplied nested archive. CapCut additionally describes background-removal and motion-tracking workflows, now covered as device-dependent features. CBEngine mentions recurring products and newly listed offers, now included as conditional research features. Chaupal also highlights series and regional music, with catalog caveats. Claude's lengthy document-review work is retained with a strong prohibition on exposing private material to unauthorized logins. ClosersCopy describes sales, blog and storytelling writing modes; those are explained as conditional on the enabled plan. Third-party pricing, savings, unlimited usage, refund, one-click access, licensing and uptime claims were not transferred. No source-site names were inserted into customer-visible code.
