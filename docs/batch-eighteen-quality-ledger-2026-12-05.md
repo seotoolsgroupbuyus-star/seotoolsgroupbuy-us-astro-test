@@ -35,3 +35,21 @@ Five distinct published catalog records were selected after excluding prior rede
 - Final Cloudflare deployment and per-page mobile and desktop rendering must be confirmed separately from GitHub Actions.
 - Confirm the actual product-specific checkout and account fulfillment before representing a payment route as a verified purchase path.
 - Authentic logo assets remain deferred for the approved final site-wide logo pass.
+
+## One by one source and content review after initial batch
+
+1. **Screaming Frog SEO Spider:** Matched archived page in the current uploaded ZIP. Core coverage includes the 500 URL free edition limit, response codes, broken links, redirects, metadata, internal linking, JavaScript rendering and licensed features. The previously reduced $5 CMS price contradicted the established $10 monthly offer, so the original $10 starting price was restored. Old CMS claims about guaranteed privacy, refunds, licensing and outdated plans were replaced with a concise factual article.
+2. **GPL Themes and Plugins:** Matched available archived WordPress resource pages. Retained themes, plugins, compatibility, updates and distribution versus vendor support. The copy does not claim that every paid service or activation key is part of a GPL download. Price remains $5.
+3. **Creator.ai:** Exact single product page was not found in the current ZIP. The older catalog also does not verify a specific active provider. The page retains its topic coverage but qualifies capabilities as demonstrations to request, not confirmed purchased features.
+4. **Rank Key Top SEO:** Exact active vendor and product page not established in the current ZIP. Content explains how to verify a real rank tracking service without inventing access to databases, tracking intervals or dashboards.
+5. **Pillbanana:** No exact current independent provider page established in the ZIP. The site's original article describes WordPress themes, plugins and downloadable creative resources, while old SEO metadata incorrectly mentioned Amazon FBA. Removed the contradictory Amazon direction from new content and repaired the underlying CMS article and metadata. Price remains $5.
+
+### Current structural audit
+
+- All five have four feature cards, four audiences, four workflow steps and four included items, plus eight detailed topics, six matched FAQs and three distinct buying-benefit cards.
+- In the authored batch modules, no body paragraphs under 15 words, no exact duplicate descriptions, no missing SVG symbols and no long typographic dash characters were found during the first checks.
+- All curated related slug identifiers exist in the product catalog.
+- Verified direct checkout or per-product entitlement is not established for these listings. The page retains its existing payment portal path and the content distinguishes the product from the seller supplied arrangement.
+- No unpublished competitor/source hostname was introduced into customer-facing content.
+- Logos remain part of the last site wide asset pass.
+- The public production deployment must be checked separately. Passing GitHub Actions proves the repository tests succeeded, not that Cloudflare has deployed the latest commit.
