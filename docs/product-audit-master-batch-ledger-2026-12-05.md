@@ -91,15 +91,15 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B03: Priority products (5 records)
 
-**Detailed five-product audit:** `docs/b03-five-product-detailed-audit-2026-12-05.md`. Audit complete, corrections NOT complete. Envato has P0 legacy-layout issue; ChatGPT has P0 user-facing internal copy issue; Canva source implemented; Grammarly/Freepik need source-depth improvements; all live visual sign-offs pending.
+**Detailed five-product audit:** `docs/b03-five-product-detailed-audit-2026-12-05.md`. **Correction follow-up:** `docs/b03-five-product-remediation-2026-12-05.md`. All five source-specific B03 profiles are implemented, including Envato compact-layout routing and ChatGPT editorial-leak correction. Final exact-SHA CI, live visual sign-offs and entitlement verification remain pending; do not mark the batch fully DONE.
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
 | `canva` | Published/in-stock; original $5 and contact/Order Now link untouched | B03 Canva ZIP-backed, source-specific profile/editorial/guides implemented; QA pending; see `docs/b03-canva-first-product-source-audit-2026-12-05.md` | CI, logo, related links, live desktop/mobile and deployment parity pending |
-| `envato-elements` | Published-status check | Pending full re-audit | Pending |
-| `grammarly` | Published-status check | Pending full re-audit | Pending |
-| `chatgpt` | Published-status check | Pending full re-audit | Pending |
-| `freepik` | Published-status check | Pending full re-audit | Pending |
+| `envato-elements` | Published/in-stock; $5 record and existing contact/Order Now route preserved | B03 source-specific profile, 4 features/audiences/steps, 8 guides, 5 FAQs implemented; see `docs/b03-five-product-remediation-2026-12-05.md` | Final CI SHA, authentic logo, managed entitlements, live desktop/mobile and Cloudflare parity pending |
+| `grammarly` | Published/in-stock; $5 record and existing contact/Order Now route preserved | B03 source-specific profile, 4 features/audiences/steps, 8 guides, 5 FAQs implemented; see `docs/b03-five-product-remediation-2026-12-05.md` | Final CI SHA, authentic logo, managed entitlements, live desktop/mobile and Cloudflare parity pending |
+| `chatgpt` | Published/in-stock; $5 record and existing contact/Order Now route preserved | B03 source-specific profile, 4 features/audiences/steps, 8 guides, 5 FAQs implemented; see `docs/b03-five-product-remediation-2026-12-05.md` | Final CI SHA, authentic logo, managed entitlements, live desktop/mobile and Cloudflare parity pending |
+| `freepik` | Published/in-stock; $5 record and existing contact/Order Now route preserved | B03 source-specific profile, 4 features/audiences/steps, 8 guides, 5 FAQs implemented; see `docs/b03-five-product-remediation-2026-12-05.md` | Final CI SHA, authentic logo, managed entitlements, live desktop/mobile and Cloudflare parity pending |
 
 ### B04: Priority products (5 records)
 
