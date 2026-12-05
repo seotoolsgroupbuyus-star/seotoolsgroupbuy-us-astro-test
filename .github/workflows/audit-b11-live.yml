@@ -5,6 +5,9 @@ on:
     paths:
       - scripts/audit-b11-live.mjs
       - scripts/audit-b11-editorial.mjs
+      - src/lib/product-b11-priority.js
+      - src/lib/product-logo-assets.js
+      - src/components/BatchProductHero.astro
       - .github/workflows/audit-b11-live.yml
 permissions:
   contents: read
