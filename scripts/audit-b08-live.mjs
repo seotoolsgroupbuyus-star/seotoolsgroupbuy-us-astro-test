@@ -32,6 +32,10 @@ for(const product of products){
     related:[...document.querySelectorAll('#bp-alternatives a[href]')].map(x=>x.getAttribute('href')),
     text:document.body.innerText,
     buy:document.querySelector('#tzt-hero .tzt-hero-actions a.btn')?.href||'',
+    heroPriceCount:document.querySelectorAll('#tzt-hero .tzt-hero-price').length,
+    heroOrderCount:document.querySelectorAll('#tzt-hero .tzt-hero-actions a.btn').length,
+    duplicateCardPrice:document.querySelectorAll('#tzt-hero .tzt-card-pricebox').length,
+    duplicateCardOrder:document.querySelectorAll('#tzt-hero .tzt-card-button').length,
     price:document.querySelector('#tzt-hero .tzt-hero-price')?.textContent||'',
     overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+2,
     broken:[...document.images].filter(x=>x.complete&&!x.naturalWidth).map(x=>x.src),
@@ -49,6 +53,7 @@ for(const product of products){
    if(d.faqs.length!==5||JSON.stringify(d.faqs)!==JSON.stringify(d.faqSchema))fail.push('FAQ count or JSON-LD mismatch');
    if(!d.schemaTypes.includes('Product')||!d.schemaTypes.includes('BreadcrumbList')||!d.schemaTypes.includes('FAQPage'))fail.push('Missing structured data');
    if(d.related.length<4)fail.push('Related count '+d.related.length);
+   if(d.heroPriceCount!==1||d.heroOrderCount!==1||d.duplicateCardPrice||d.duplicateCardOrder)fail.push('Duplicate hero price or Order Now action');
    if(d.buy!=='https://pay.seotoolsgroupbuy.us/')fail.push('Original public checkout route mismatch: '+d.buy);
    if(!/\$\s*5/.test(d.price))fail.push('Expected original $5: '+d.price);
    if(d.overflow)fail.push('Horizontal overflow');
