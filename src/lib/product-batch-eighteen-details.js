@@ -70,6 +70,24 @@ export const batchEighteenExtendedGuides={
       "Checking data ownership and trustworthy reporting",
       "A client project can reveal unpublished keyword targets, business plans and site performance. Before adding such information to a shared tool, verify who controls the account, which users can access saved projects and how exports are stored. Confirm that ranking measurements are repeatable under stable market and device settings. If there is no reliable current software identity or authorized plan, preserve the listing as an explanatory verification page rather than charging for a purported premium tracking service."
     ]
+  ],
+  "pillbanana": [
+    [
+      "Comparing an Amazon research product with a resource library",
+      "An Amazon seller tool should identify its supported marketplace, the origin of product data, relevant listing metrics and the settings used for a sample report. A WordPress resource service should instead have a concrete inventory of file names, versions, licenses and update methods. A seller cannot demonstrate both types of entitlement by showing only a generic membership dashboard. Ask which of these incompatible descriptions, if either, represents the real current Pillbanana service."
+    ],
+    [
+      "Checking the exact function before committing to a subscription",
+      "Decide which task matters. A marketplace seller may need a verified product research report that can be compared with public listing data, while a website developer may need a named plugin compatible with the current site. Request a harmless sample using the same interface that would be supplied after purchase. A promotional screenshot or unsupported claim of unlimited access should not be accepted in place of a working result."
+    ],
+    [
+      "Avoiding unsafe downloads and account connections",
+      "Installing unknown PHP files on a production website can create security risks, while granting seller-account access to an unidentified service can expose business data. Test software packages in an isolated staging environment and use non-sensitive public marketplace examples. Do not send passwords, API keys, private store reports or customer lists before confirming the provider's identity, current maintenance and approved data-handling terms."
+    ],
+    [
+      "What a credible access description must disclose",
+      "A clear listing should name the actual product, its current provider, the relevant user or account rights and any subscription limits. For a file library it should explain update frequency and whether official support is included. For a research platform it should disclose supported regions, data fields and export allowances. Until this information is verified, it is more accurate to describe Pillbanana as an unresolved legacy listing than to imply premium functionality is ready to use."
+    ]
   ]
 };
 export const batchEighteenExtraFaq={
@@ -127,6 +145,20 @@ export const batchEighteenExtraFaq={
     [
       "Is a screenshot of a ranking chart enough to verify access?",
       "No. Ask for the actual application, an authorized sample project, historical observations and an export. A static promotional image cannot establish a live data feed, working login or current subscription."
+    ]
+  ],
+  "pillbanana": [
+    [
+      "Why is the existing Pillbanana metadata inconsistent?",
+      "The imported record describes Amazon related functionality in some fields and WordPress resources in its article body. Those categories represent different services, and neither claim has enough reliable identification to establish a current active subscription."
+    ],
+    [
+      "Would a plugin download prove that the Amazon features work?",
+      "No. A plugin archive would demonstrate only that a particular file can be obtained. It would not establish marketplace data access, Amazon integrations, listing research or the existence of a related paid analytics platform."
+    ],
+    [
+      "What is the safest way to evaluate Pillbanana now?",
+      "Request the current vendor, product URL, one working sample and license conditions matching your use case. Avoid sending credentials or paying for an unspecified bundle. If the seller cannot clarify the identity, compare tools whose current functions can be demonstrated."
     ]
   ]
 };
