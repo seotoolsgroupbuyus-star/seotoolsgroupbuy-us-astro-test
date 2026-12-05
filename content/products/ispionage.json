@@ -11,14 +11,19 @@
   "featuredAlt": "iSpionage Group Buy product image",
   "categories": [
     {
-      "name": "external",
-      "slug": "external",
-      "domain": "product_type"
+      "name": "Marketing tools",
+      "slug": "marketing-tools",
+      "domain": "product_cat"
     },
     {
       "name": "SEO TOOLS",
       "slug": "seo-tools",
       "domain": "product_cat"
+    },
+    {
+      "name": "external",
+      "slug": "external",
+      "domain": "product_type"
     }
   ],
   "seoTitle": "iSpionage Group Buy | Search Ads and Competitor Research",
