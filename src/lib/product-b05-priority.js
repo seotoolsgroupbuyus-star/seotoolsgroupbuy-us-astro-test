@@ -85,4 +85,47 @@ guides:[
 },
 b05Buy:{review:'Identify whether you need product discovery, tracking or Keyword Scout, and confirm the exact enabled modules and permitted Amazon marketplaces.',after:'Start with a public ASIN or niche and check estimated demand, competition and any usage cap before proceeding.'}
 }
+,
+'buzzsumo':{
+profile:{name:'BuzzSumo',tagline:'Discover content topics, questions and influential publishers.',usage:'Content research, trend discovery and media monitoring',description:'BuzzSumo helps content and PR teams investigate highly engaged articles, current topics, questions and relevant authors. It is a research input for a content plan, not proof a topic will generate traffic.',features:[
+['Content Analyzer','Compare articles by topic and engagement signals; inspect what actually answers the audience’s question.'],
+['Trending content','Look for emerging discussions and check the timing before using them in a campaign.'],
+['Question and topic research','Explore common audience questions and turn distinct concerns into article or video angles.'],
+['Influencers and monitoring','Find authors or publishers connected to a subject; confirm which monitoring and outreach permissions are enabled.']]},
+overview:'Use BuzzSumo to decide which questions deserve research, which topics are timely and which publishers cover a market. Compare published examples, audience engagement and the usefulness of the source rather than repeating a competitor headline. Content discovery, monitoring and journalist or influencer databases may sit behind separate plan limits.',
+editorial:{
+audiences:[
+['Editorial strategists','Find underexplained reader questions and validate article angles before assigning writers.'],
+['PR teams','Identify journalists and publishers whose existing work matches a product announcement.'],
+['Social media researchers','Compare engagement patterns and locate timely discussions that suit their audience.'],
+['SEO content analysts','Study popular content formats and investigate why a competitor’s article attracted interest.']],
+workflow:[
+['Define the audience question','Choose the market, subject and time window instead of browsing generic trending topics.'],
+['Inspect proven discussions','Review Content Analyzer and trend data; compare article age, share patterns and topical relevance.'],
+['Find gaps and potential contacts','Choose distinct reader questions or credible publishers for further manual research.'],
+['Create a research-backed brief','Record sources, original examples, angle, outreach suitability and what still needs verification.']],
+insights:[['Engagement is not conversion','Shares do not show whether users purchased, subscribed or stayed on a site.'],['Publisher discovery is not permission to spam','Verify contact information and follow outreach requirements independently.']],
+faq:[
+['Can BuzzSumo identify trending articles?','It supports content research and trend discovery, though search windows and report access depend on the plan.'],
+['Does BuzzSumo replace a backlink tool?','No. It focuses on content engagement and topic or publisher research; specialist SEO platforms answer different link questions.'],
+['Are influencer and journalist databases included?','Access varies by plan. Confirm which discovery and contact modules are enabled in this managed session.'],
+['Does it guarantee viral posts?','No. Engagement signals help form hypotheses but do not guarantee reach or performance.'],
+['Can I set content monitoring alerts?','Monitoring is a vendor capability, but project storage and alert permissions must be checked before purchasing.']]},
+included:[
+'Confirm which Content Analyzer searches and filters are available per month.',
+'Check access to trending topics, question discovery and exportable reports.',
+'Ask whether journalist or influencer discovery is enabled and which data can be viewed.',
+'Verify monitoring alerts, stored projects, account history and request limits before planning a recurring campaign.'],
+guides:[
+['Researching an article topic with Content Analyzer','Search a specific subject, filter to a useful publication window and inspect articles for which format and angle attracted engagement. Read the original sources before writing your own outline.'],
+['Separating a passing trend from an evergreen topic','Compare recent mentions and older successful content. Choose a timely angle only when the story is still developing and supported by current evidence.'],
+['Turning audience questions into content ideas','Group similar queries and identify a distinct task for each article. Avoid creating multiple pages that answer the same question with a different title.'],
+['Building a PR publisher shortlist','Identify writers already covering the niche. Examine their recent work and preferred beats before considering a personalized outreach message.'],
+['Reviewing viral content without copying it','Note how a popular article structures its evidence and examples. Develop your own research, clearer answers and a unique perspective rather than paraphrasing the headline.'],
+['Comparing social content formats','Review several successful posts in the same niche, then test whether a checklist, data story or short video suits your own audience.'],
+['Using alerts responsibly','If the account supports monitoring, select a narrow brand or topic query. Remove irrelevant results and independently verify important mentions.'],
+['Choosing a personal research plan','Direct vendor billing may be preferable for private alerts, persistent projects, larger data windows or reliable journalist database access.']]
+},
+b05Buy:{review:'Check Content Analyzer, trends, journalist discovery and alert availability separately, including search windows and query limits.',after:'Test a non-sensitive topic and date filter to establish which reports, exports or monitoring features are enabled.'}
+}
 };
