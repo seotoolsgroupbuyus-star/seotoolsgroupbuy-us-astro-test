@@ -43,3 +43,16 @@ Use `BLOCKED` if essential commercial or product availability is unknown. `CONTE
 | 05 | Majestic | **NEXT**, one-by-one source research and implementation |
 
 **Sequence rule:** advance only after each product is independently source-audited and blockers recorded. A batch is not fully Done until all five pages have passed applicable release and visual checks.
+
+## Mandatory copy-quality checkpoint for all batches (2026-12-05)
+
+For **B01-B35 and Ahrefs/Semrush**, add an individually reported `ACTION-DRIVEN ENGLISH COPY` gate for each product, including previously source-audited records. This extends the existing 22-step SOP and does not replace the one-by-one five-record rule.
+
+1. Search all **rendered** page sections and their winning Astro data-source modules for generic promotional claims, passive fluff, repetitive lead-ins, and content that would fit any unrelated tool. Check legacy CMS HTML separately and note whether it actually renders.
+2. Verify named features, reports, tasks and restrictions against exact relevant product pages within the uploaded ZIP. Do not transfer unsupported official prices, credit limits, trial offers, replacement periods, service-level promises or competitor entitlements.
+3. Rewrite flagged English copy to answer what exact feature to use, what data to provide, what action to take, what to inspect and what decision follows, in natural product-specific phrasing.
+4. Run whole-page semantic dedup; maintain one authoritative section per fact, and preserve useful depth by replacing repeats with practical distinctive information. Check cards have meaningful two-line descriptions, not filler.
+5. Preserve approved hero/design, SEO, factual content, prices, durations, checkout, slug and redirects. Record `before -> after`, sources, code readback, CI, and live verification independently in each product report.
+6. Require `ACTION-DRIVEN ENGLISH COPY: PASS / FAIL / PENDING` for each product. Previous source-audited or batch-complete claims do **not** automatically satisfy this new check.
+
+Full rule: `docs/action-driven-english-copy-audit-2026-12-05.md`. Start from the existing batch order; do not create a second unordered product queue.
