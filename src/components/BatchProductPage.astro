@@ -2,7 +2,7 @@
 import BatchProductHero from './BatchProductHero.astro';
 import ProductIconSprite from './ProductIconSprite.astro';
 import {productCardIcon,productAudienceIcon} from '../lib/product-card-icons.js';
-import RelatedProducts from './RelatedProducts.astro';
+
 import '../styles/quillbot-product-page.css';
 import '../styles/quillbot-home-style.css';
 import '../styles/product-batch.css';
@@ -116,6 +116,6 @@ const topics=editorial.insights;
     <section class="qb-section" id="bp-alternatives"><div class="qb-section__heading"><span class="qb-kicker">Explore related tools</span><h2>Other products worth comparing</h2></div><div class="qb-card-grid qb-card-grid--four">{related.map(p=><a class="qb-tool" href={url(p.slug)}>{p.featuredImage&&<img src={p.featuredImage} alt="" width="56" height="56" loading="lazy"/>}<h3>{p.title}</h3><span>Explore tool ↗</span></a>)}</div>{guides.length>0&&<div class="qb-card-grid qb-card-grid--three batch-related-guides">{guides.map(p=><a href={url(p.slug)} class="qb-guide"><span>Helpful guide</span><h3>{p.title}</h3><span>Read guide ↗</span></a>)}</div>}</section>
     <section class="qb-section" id="bp-faq"><div class="qb-section__heading"><span class="qb-kicker">Common questions</span><h2>{profile.name} Group Buy FAQs</h2></div><div class="qb-faq">{[...editorial.faq,...(batchSixAdditionalFaq[entry.slug]||[]),['How much does '+profile.name+' access start at?', 'The current listed starting price is '+price+' per month. Confirm final order details before paying.'],['How do I order '+profile.name+' access?', 'Use the purchase link on this page and follow the access instructions supplied with your order.']].map(([q,a])=><details class="qb-faq__item"><summary>{q}<span class="tzl-chev"><svg aria-hidden="true"><use href="#tzt-chev"/></svg></span></summary><div><p>{a}</p></div></details>)}</div></section>
   </div>
-  <section class="qb-section qb-related"><RelatedProducts products={related}/></section>
+
   <section class="qb-final"><div class="stgb-container qb-final__inner"><div><span class="qb-kicker">Ready when you are</span><h2>Explore {profile.name} access for your next project.</h2><p>Review the offer, confirm account terms and choose what suits your workflow.</p></div><div class="qb-final__actions"><strong>{price} <small>/ month</small></strong>{buy&&<a href={buy} target="_blank" rel="noopener noreferrer">{contactOnly?'Ask about '+profile.name+' ↗':'Order '+profile.name+' ↗'}</a>}</div></div></section>
 </article>
