@@ -46,6 +46,13 @@ for(const slug of slugs){
      text:document.body.innerText,
      hrefs:[...document.querySelectorAll('a[href]')].map(el=>({text:el.innerText.slice(0,60),href:el.href})),
      heroLogo:document.querySelector('.tzt-card-brand-logo')?.getAttribute('src')||null,
+     heroPriceCount:document.querySelectorAll('#tzt-hero .tzt-hero-price').length,
+     heroOrderCount:document.querySelectorAll('#tzt-hero .tzt-hero-actions a.btn').length,
+     duplicateCardPrice:document.querySelectorAll('#tzt-hero .tzt-card-pricebox').length,
+     duplicateCardOrder:document.querySelectorAll('#tzt-hero .tzt-card-button').length,
+     howIntro:document.querySelector('#bp-how .qb-section__heading > p')?.textContent?.trim()||'',
+     usefulHabit:document.querySelector('#bp-how .qb-tip p')?.textContent?.trim()||'',
+     featureIntro:document.querySelector('#bp-features .qb-section__heading > p')?.textContent?.trim()||'',
      duplicateParagraphs:(()=>{
        const c={};
        for(const p of document.querySelectorAll('.qb-page p')){
@@ -74,6 +81,10 @@ for(const slug of slugs){
    if(!data.text.includes(expectedGuide[slug]))fail.push('Missing updated source guide');
    if(data.overflow)fail.push('Horizontal overflow '+data.width+'/'+data.viewport);
    if(data.images.filter(x=>!x.loaded).length)fail.push('Broken images '+data.images.filter(x=>!x.loaded).map(x=>x.src).join(';'));
+   if(data.heroPriceCount!==1||data.heroOrderCount!==1||data.duplicateCardPrice!==0||data.duplicateCardOrder!==0)fail.push('Hero should have exactly one price and purchase CTA: '+[data.heroPriceCount,data.heroOrderCount,data.duplicateCardPrice,data.duplicateCardOrder].join('/'));
+   if(!data.howIntro||data.howIntro.includes('Use the tool to support a clearly defined project'))fail.push('Generic How to use');
+   if(!data.usefulHabit||data.usefulHabit.includes('Start with a small test, verify the results'))fail.push('Generic useful habit');
+   if(!data.featureIntro||data.featureIntro.includes('Explore the tasks this tool can support'))fail.push('Generic feature introduction');
    if(data.duplicateParagraphs.length)fail.push('Repeated full paragraphs '+JSON.stringify(data.duplicateParagraphs).slice(0,300));
    if(data.duplicateFaqs.length)fail.push('Repeated FAQs '+data.duplicateFaqs.join('; '));
    if(data.missingIcons.length)fail.push('Missing SVG icon IDs '+data.missingIcons.join('; '));
@@ -86,7 +97,7 @@ for(const slug of slugs){
    if(data.seoSchemas.includes('INVALID_JSON'))fail.push('Malformed JSON-LD');
    if(errors.length)fail.push('JS errors '+errors.join(' | '));
    await page.screenshot({path:'reports/b04-live/'+slug+'-'+vp.name+'.png',fullPage:true,animations:'disabled'});
-   p.viewports.push({viewport:vp.name,status:response?.status(),h1:data.h1,h2:data.h2,canonical:data.canonical,description:data.description,faqCount:data.faqCount,featureCount:data.featureCount,guideCount:data.guideCount,related:data.related,images:data.images,seoSchemas:data.seoSchemas,overflow:data.overflow,heroLogo:data.heroLogo,duplicateParagraphs:data.duplicateParagraphs,duplicateFaqs:data.duplicateFaqs,missingIcons:data.missingIcons,deadJumpLinks:data.deadJumpLinks,errors,fail});
+   p.viewports.push({viewport:vp.name,status:response?.status(),h1:data.h1,h2:data.h2,canonical:data.canonical,description:data.description,faqCount:data.faqCount,featureCount:data.featureCount,guideCount:data.guideCount,related:data.related,images:data.images,seoSchemas:data.seoSchemas,overflow:data.overflow,heroLogo:data.heroLogo,heroPriceCount:data.heroPriceCount,heroOrderCount:data.heroOrderCount,duplicateCardPrice:data.duplicateCardPrice,duplicateCardOrder:data.duplicateCardOrder,howIntro:data.howIntro,usefulHabit:data.usefulHabit,featureIntro:data.featureIntro,duplicateParagraphs:data.duplicateParagraphs,duplicateFaqs:data.duplicateFaqs,missingIcons:data.missingIcons,deadJumpLinks:data.deadJumpLinks,errors,fail});
    for(const reason of fail)report.failures.push({slug,viewport:vp.name,reason});
    console.log(slug,vp.name,fail.length?'FAIL '+fail.join(' | '):'PASS');
   }catch(err){
@@ -128,6 +139,14 @@ try{
 }catch(err){report.failures.push({slug:'shop',viewport:'desktop',reason:String(err.message||err)})}
 finally{await shop.close()}
 await browser.close();
+const uniqueFields=['howIntro','usefulHabit','featureIntro'];
+for(const field of uniqueFields){
+ const sentences=report.pages.map(p=>({slug:p.slug,value:p.viewports.find(v=>v.viewport==='desktop')?.[field]}));
+ for(let i=0;i<sentences.length;i++)for(let j=i+1;j<sentences.length;j++){
+   if(sentences[i].value&&sentences[i].value===sentences[j].value)
+     report.failures.push({slug:sentences[j].slug,viewport:'cross-product',reason:'Identical '+field+' across '+sentences[i].slug+' and '+sentences[j].slug});
+ }
+}
 report.passed=report.failures.length===0;
 writeFileSync('reports/b04-live/report.json',JSON.stringify(report,null,2));
 console.log('B04 audit:',report.passed?'PASSED':'FAILED',report.failures.length,'issues');
