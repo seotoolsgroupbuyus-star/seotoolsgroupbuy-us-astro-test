@@ -13,6 +13,8 @@ export const productLogoAssets={
   "wordai": "/assets/images/product-logos/wordai.svg",
   "leonardo-ai": "/assets/images/product-logos/leonardo-ai.svg",
   "adobe-creative-cloud": "/assets/images/product-logos/adobe-creative-cloud.svg",
+  "adheart-me": "/assets/images/product-logos/adheart-me.png",
+  "adspy": "/assets/images/product-logos/adspy.png",
   "ahrefs": "/assets/images/product-logos/ahrefs-official-local.png",
   "canva": "/assets/images/product-logos/canva.svg",
   "capcut": "/assets/images/product-logos/capcut.svg",
