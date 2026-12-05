@@ -32,6 +32,8 @@ for(const slug of slugs){
      title:document.title,
      canonical:document.querySelector('link[rel="canonical"]')?.href||'',
      description:document.querySelector('meta[name="description"]')?.content||'',
+     ogImage:document.querySelector('meta[property="og:image"]')?.content||'',
+     productSchemaImage:[...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(el=>{try {const j=JSON.parse(el.textContent);return [j,...(j['@graph']||[])].filter(v=>v['@type']==='Product').map(v=>v.image||'')}catch{return []}})[0]||'',
      h1:[...document.querySelectorAll('h1')].map(el=>el.textContent.trim()),
      h2:[...document.querySelectorAll('h2')].map(el=>el.textContent.trim()),
      faqCount:document.querySelectorAll('.qb-faq details').length,
@@ -74,6 +76,13 @@ for(const slug of slugs){
    if(data.h1.length!==1)fail.push('Expected one H1, found '+data.h1.length);
    if(!data.canonical.endsWith('/'+slug+'/'))fail.push('Canonical mismatch '+data.canonical);
    if(!data.description)fail.push('Missing description');
+   const expectedBrandImage=BASE+'/assets/images/product-logos/'+slug+'.png';
+   if(data.ogImage!==expectedBrandImage)fail.push('Incorrect social image '+data.ogImage+' expected '+expectedBrandImage);
+   if(data.productSchemaImage!==expectedBrandImage)fail.push('Incorrect Product JSON-LD image '+data.productSchemaImage);
+   if(slug==='helium-10'&&!data.text.includes('Magnet into Cerebro'))fail.push('Missing official Helium 10 2026 Cerebro merger update');
+   if(slug==='buzzsumo'&&!data.text.includes('Tracing content backlinks'))fail.push('BuzzSumo backlink monitoring guide missing');
+   if(slug==='midjourney'&&!data.text.includes('image-to-video'))fail.push('Midjourney image-to-video use case missing');
+   if(slug==='vidiq'&&/Placeit-1-5\.jpg/i.test(data.ogImage+data.productSchemaImage))fail.push('Old Placeit featured image leaked into vidIQ metadata');
    if(slug==='midjourney'&&!data.text.includes('$10'))fail.push('Midjourney $10 price missing');
    if(data.featureCount!==4)fail.push('Feature count '+data.featureCount);
    if(data.guideCount!==8)fail.push('Guide count '+data.guideCount);
@@ -100,7 +109,7 @@ for(const slug of slugs){
    if(data.seoSchemas.includes('INVALID_JSON'))fail.push('Malformed JSON-LD');
    if(errors.length)fail.push('JS errors '+errors.join(' | '));
    await page.screenshot({path:'reports/b05-live/'+slug+'-'+vp.name+'.png',fullPage:true,animations:'disabled'});
-   p.viewports.push({viewport:vp.name,status:response?.status(),h1:data.h1,h2:data.h2,canonical:data.canonical,description:data.description,faqCount:data.faqCount,featureCount:data.featureCount,guideCount:data.guideCount,related:data.related,images:data.images,seoSchemas:data.seoSchemas,overflow:data.overflow,heroLogo:data.heroLogo,quickFactCount:data.quickFactCount,heroPriceCount:data.heroPriceCount,heroOrderCount:data.heroOrderCount,duplicateCardPrice:data.duplicateCardPrice,duplicateCardOrder:data.duplicateCardOrder,howIntro:data.howIntro,usefulHabit:data.usefulHabit,featureIntro:data.featureIntro,duplicateParagraphs:data.duplicateParagraphs,duplicateFaqs:data.duplicateFaqs,missingIcons:data.missingIcons,deadJumpLinks:data.deadJumpLinks,errors,fail});
+   p.viewports.push({viewport:vp.name,status:response?.status(),h1:data.h1,h2:data.h2,canonical:data.canonical,description:data.description,ogImage:data.ogImage,productSchemaImage:data.productSchemaImage,faqCount:data.faqCount,featureCount:data.featureCount,guideCount:data.guideCount,related:data.related,images:data.images,seoSchemas:data.seoSchemas,overflow:data.overflow,heroLogo:data.heroLogo,quickFactCount:data.quickFactCount,heroPriceCount:data.heroPriceCount,heroOrderCount:data.heroOrderCount,duplicateCardPrice:data.duplicateCardPrice,duplicateCardOrder:data.duplicateCardOrder,howIntro:data.howIntro,usefulHabit:data.usefulHabit,featureIntro:data.featureIntro,duplicateParagraphs:data.duplicateParagraphs,duplicateFaqs:data.duplicateFaqs,missingIcons:data.missingIcons,deadJumpLinks:data.deadJumpLinks,errors,fail});
    for(const reason of fail)report.failures.push({slug,viewport:vp.name,reason});
    console.log(slug,vp.name,fail.length?'FAIL '+fail.join(' | '):'PASS');
   }catch(err){
