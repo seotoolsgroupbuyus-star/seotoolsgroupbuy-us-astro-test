@@ -1,11 +1,11 @@
 export const b04={
 'jasper-ai':{
-profile:{name:'Jasper AI',tagline:'Write campaigns in a consistent brand voice.',usage:'Brand-focused marketing writing',description:'Jasper helps marketing teams prepare and revise campaigns, articles, email copy and advertisements. Brand Voice and team controls depend on the active plan and may not be available in independent managed access.',features:[
+profile:{name:'Jasper AI',tagline:'Write campaigns in a consistent brand voice.',usage:'Brand-focused marketing writing',description:'Jasper combines brand-governed marketing content and agent-based campaign workflows. Marketing teams use its campaign, research and messaging capabilities across multiple channels.',features:[
 ['Brand voice guidance','Compare a draft against an approved tone and sample messaging, where Brand Voice is enabled for the account.'],
 ['Campaign copy','Prepare related ads, landing-page messages and email drafts from a single campaign brief.'],
 ['Blog and long-form drafts','Build an article outline, develop sections from verified source facts and edit the result for accuracy.'],
 ['Templates and collaboration','Explore suitable writing templates; confirm whether brand knowledge, projects and team workspaces are enabled.']]},
-overview:'Jasper is an AI-assisted marketing writing platform for content that needs a consistent voice across channels. It can support ad copy, email sequences, articles and campaign messaging. Enter a clear brief and check every generated claim. This managed listing does not establish private brand knowledge, unlimited words or all official Jasper team features.',
+overview:'Start a Jasper campaign by documenting the audience segment, approved product evidence and required distribution channels. Draft the core message first, then adapt it into a landing-page headline, an email and several ad variants. Keep each deliverable aligned with a single factual campaign brief.',
 editorial:{audiences:[
 ['Brand marketers','Keep headlines, product benefits and campaign messages consistent across email and landing pages.'],
 ['Agency copywriters','Prepare variations for separate clients without mixing confidential brand guidance into a shared account.'],
@@ -41,12 +41,12 @@ guides:[
 ['Choosing direct Jasper for ongoing teams','A vendor-owned subscription is more appropriate if you require private brand knowledge, administrative permissions, workflow integration or predictable usage caps.']]
 },
 'wordai':{
-profile:{name:'WordAI',tagline:'Rewrite sentences while preserving their meaning.',usage:'Sentence, paragraph and article rewriting',description:'WordAI focuses on rewriting existing text at sentence and paragraph level. Creativity controls, bulk submissions, HTML handling and API access vary by plan and managed-session permissions.',features:[
+profile:{name:'WordAI',tagline:'Rewrite sentences while preserving their meaning.',usage:'Sentence, paragraph and article rewriting',description:'WordAI focuses on full-sentence and paragraph rewriting, offering alternate expressions of supplied copy rather than simply replacing individual words.',features:[
 ['Sentence-level rewriting','Compare alternate sentence structures rather than substituting random synonyms.'],
 ['Multiple variations','Generate alternative phrasings where supported and choose the version that retains the original claim.'],
 ['Creativity and readability','Adjust rewriting intensity if the active account supports it, then assess clarity and technical accuracy.'],
 ['Bulk and HTML workflows','Explore batch rewriting and markup preservation only if those options are enabled in this account.']]},
-overview:'WordAI is designed to produce alternative expressions of existing passages, including full sentences and articles. Start with original text you own, compare proposed variations and verify that dates, numbers, legal qualifiers and citations are unchanged. Bulk processing, HTML support and API tools cannot be assumed from the group buy name.',
+overview:'A WordAI editing pass begins with a document you own and permission to revise. Mark quotations, dates and protected product terms before generating alternatives. Compare sentence structure and readability, then assemble the chosen passages into one coherent article without creating near-duplicate pages.',
 editorial:{audiences:[
 ['Article editors','Refresh awkward passages without altering reporting, attributions or citations.'],
 ['SEO content teams','Improve clarity in an existing page while preserving search intent and distinct original material.'],
@@ -82,12 +82,12 @@ guides:[
 ['When a direct WordAI plan may be required','Dedicated API workflows, private project history or sustained bulk-processing needs should be checked against an individual subscription rather than assumed in managed access.']]
 },
 'copyai':{
-profile:{name:'Copy.ai',tagline:'Draft marketing messages from a structured brief.',usage:'Marketing copy and workflow drafting',description:'Copy.ai supports copywriting tasks such as product descriptions, advertising messages, email sequences and social captions. Workflow automation and team knowledge features may require specific subscription rights.',features:[
+profile:{name:'Copy.ai',tagline:'Draft marketing messages from a structured brief.',usage:'Marketing copy and workflow drafting',description:'Copy.ai combines marketing writing with vendor GTM workflow tools for messaging and repeatable sales or content processes. It can help shape drafts from product data and a defined audience.',features:[
 ['Product descriptions','Turn confirmed product attributes and customer use cases into clear editable listing copy.'],
 ['Sales and marketing emails','Draft subject lines and message variants that align with audience stage and truthful offers.'],
 ['Advertising and social text','Prepare concise headlines, captions and calls to action for distinct publishing channels.'],
 ['Workflows and brand context','Explore available templates and automated workflows without assuming account-owned team knowledge or integrations.']]},
-overview:'Copy.ai is an AI writing platform designed around marketing content and repeatable business-writing tasks. Give it a real audience, product facts and a desired outcome, then edit suggestions for accuracy, specificity and brand tone. Managed access may exclude private workflows, team permissions or automation integrations.',
+overview:'Begin with verified product specifications and the customer question your copy must answer. Build a distinct description for the product page, a shorter message for the ad, and an email version with the appropriate recipient context. Review each deliverable against the same original fact sheet before publication.',
 editorial:{audiences:[
 ['Ecommerce sellers','Draft product listings that distinguish actual features, sizes and customer benefits.'],
 ['Demand generation teams','Create coordinated email and advertisement messages for a defined offer.'],
@@ -123,12 +123,12 @@ guides:[
 ['Preventing copy-paste content duplication','Assign separate jobs to product details, objection handling, trust information and FAQs. Remove repeated benefits instead of generating filler to increase page length.']]
 },
 'frase':{
-profile:{name:'Frase',tagline:'Turn search results into focused content briefs.',usage:'SERP research and content optimization',description:'Frase supports content research, question discovery, brief preparation and editorial optimization based on search results. AI writing, document quotas and shared project rights depend on the active plan.',features:[
+profile:{name:'Frase',tagline:'Turn search results into focused content briefs.',usage:'SERP research and content optimization',description:'Frase is a search-led content research and optimization platform. It supports SERP and question research, structured content briefs and newer SEO/GEO-oriented editorial analysis.',features:[
 ['SERP topic research','Examine common subtopics and questions from pages ranking for a specific query.'],
 ['Content briefs','Organize search intent, headings, important questions and evidence into a writer-ready outline.'],
 ['Content optimization','Review a draft against research topics without treating an optimization score as a ranking promise.'],
 ['AI-assisted writing','Use generated suggestions where enabled, then confirm facts and remove repetitive passages.']]},
-overview:'Frase helps content teams research search-result pages, identify common questions and build focused briefs for an article. Research topics support an editorial decision, not a guarantee of ranking. The enabled Frase editor, AI tools and document/query limits must be verified for this managed offering.',
+overview:'For a new article, first check the results returned by its target query and identify the reader’s task. Map the most relevant questions to sections, attach reliable evidence and edit the draft against those gaps. Use scores to locate possible omissions, not as proof that search rankings or AI citations will increase.',
 editorial:{audiences:[
 ['SEO content strategists','Convert a query and SERP review into a brief with clear reader intent.'],
 ['Bloggers','Identify useful follow-up questions and gaps in an article plan before drafting.'],
@@ -164,12 +164,12 @@ guides:[
 ['Frase versus a direct private workspace','Choose direct access when you need owned documents, predictable query quotas, advanced AI allowances or controlled collaboration.']]
 },
 'writesonic':{
-profile:{name:'Writesonic',tagline:'Draft articles and marketing copy from a concrete brief.',usage:'Article writing, SEO content and marketing copy',description:'Writesonic supports AI-assisted articles, website messaging and promotional writing. Search visibility monitoring, AI SEO research and credit allowances may belong to separate plan tiers, so they are not guaranteed in managed access.',features:[
+profile:{name:'Writesonic',tagline:'Draft articles and marketing copy from a concrete brief.',usage:'Article writing, SEO content and marketing copy',description:'Writesonic offers AI content production and separate AI-search visibility workflows. Its article-writing interface and GEO-focused reporting serve different editorial and monitoring tasks.',features:[
 ['Article drafting','Develop a first draft from the audience, topic outline and confirmed source facts.'],
 ['Marketing templates','Prepare advertisements, landing text or product copy matched to a specific campaign.'],
 ['SEO and content workflows','Review article structure, search intent and editing tasks where content tools are enabled.'],
 ['AI search visibility features','Check separately whether AI search monitoring or GEO tools are available in this account.']]},
-overview:'Writesonic is an AI content platform for drafting and editing articles, marketing messages and website copy. Some official product tiers extend into AI search visibility monitoring and related SEO workflows; their availability is not implied by this group buy listing. Verify the available editor and credits before planning recurring work.',
+overview:'An article workflow starts with a specific reader question, source-backed outline and original examples. Review the resulting sections for factual mistakes and missing internal links. An AI visibility workflow instead tracks mentions and prompts over time, so decide which job you need before choosing the account.',
 editorial:{audiences:[
 ['Blog publishers','Turn an approved outline into a draft with original examples and fact checking.'],
 ['SEO marketers','Use content workflows to inspect intent and structure without assuming ranking gains.'],
