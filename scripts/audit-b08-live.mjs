@@ -65,19 +65,29 @@ for(const product of products){
   await page.close();
  }
 }
-const alexa=await browser.newPage();
-try{
- const response=await alexa.goto(base+'/alexa/',{waitUntil:'domcontentloaded'});
- const d=await alexa.evaluate(()=>({text:document.body.innerText,buttons:[...document.querySelectorAll('.stgb-product-detail a, .qb-page a')].map(x=>x.textContent.trim())}));
+for(const [device,width,height] of sizes){
+ const alexa=await browser.newPage({viewport:{width,height}});
  const fail=[];
- if(response.status()!==200)fail.push('HTTP '+response.status());
- if(!d.text.includes('discontinued')&&!d.text.includes('Discontinued'))fail.push('No discontinued notice');
- if(d.buttons.some(x=>/Order Now|Buy Now/i.test(x)))fail.push('Discontinued listing has purchase CTA');
- report.alexa={status:response.status(),fail};
- for(const message of fail)report.failures.push({slug:'alexa',device:'desktop',message});
- console.log('alexa',fail.length?'FAIL '+fail.join('; '):'PASS');
-}catch(e){report.failures.push({slug:'alexa',device:'desktop',message:String(e.message||e)});}
-await alexa.close();
+ try{
+  const response=await alexa.goto(base+'/alexa/',{waitUntil:'domcontentloaded',timeout:45000});
+  const d=await alexa.evaluate(()=>({
+   text:document.body.innerText,
+   h1:document.querySelectorAll('h1').length,
+   buyButtons:[...document.querySelectorAll('.stgb-product-detail a, .qb-page a')].filter(x=>/Order Now|Buy Now/i.test(x.textContent||'')).map(x=>x.href),
+   overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+2
+  }));
+  if(response.status()!==200)fail.push('HTTP '+response.status());
+  if(d.h1!==1)fail.push('Expected one H1');
+  if(!/discontinued/i.test(d.text))fail.push('No discontinued notice');
+  if(d.buyButtons.length)fail.push('Discontinued listing has purchase CTA');
+  if(d.overflow)fail.push('Horizontal overflow');
+  await alexa.screenshot({path:'reports/b08-live/alexa-'+device+'.png',fullPage:true,animations:'disabled'});
+  report.views.push({slug:'alexa',device,status:response.status(),fail});
+  for(const message of fail)report.failures.push({slug:'alexa',device,message});
+  console.log('alexa',device,fail.length?'FAIL '+fail.join('; '):'PASS');
+ }catch(e){report.failures.push({slug:'alexa',device,message:String(e.message||e)});}
+ finally{await alexa.close();}
+}
 await browser.close();
 report.passed=report.failures.length===0;
 writeFileSync('reports/b08-live/report.json',JSON.stringify(report,null,2));
