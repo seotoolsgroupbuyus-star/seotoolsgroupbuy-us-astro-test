@@ -97,25 +97,25 @@ export const batchEighteenProfiles={
   },
   "pillbanana": {
     "name": "Pillbanana",
-    "tagline": "Confirm the actual provider and product category before paying for legacy access.",
-    "usage": "legacy product identity and entitlement review",
-    "description": "The Pillbanana entry has conflicting descriptions: its title and metadata reference Amazon FBA software, while its older page describes downloadable website themes and plugins. Neither category should be advertised as a verified working subscription without a clear vendor identity.",
+    "tagline": "Review WordPress themes, plugins and downloads before choosing access.",
+    "usage": "WordPress themes and digital resource downloads",
+    "description": "The original Pillbanana product article describes WordPress plugins, themes and digital assets. Its old SEO metadata mentions Amazon tools, which does not match that article. The current library and included files still need verification.",
     "features": [
       [
-        "Product category verification",
-        "Request the live provider website and identify whether the actual product is an Amazon seller tool, a WordPress resource library or something else. The current record gives contradictory clues."
+        "Theme and plugin collection",
+        "The older listing describes WordPress themes and plugins for websites and online stores. Ask for an up to date file list before ordering."
       ],
       [
-        "Working service demonstration",
-        "Ask to view an actual feature from the offered account, with a safe example and the complete input to output process. Screenshots and broad marketing claims do not establish live access."
+        "Website design assets",
+        "Fonts, icons and stock graphics appear among the historical resource categories. Confirm which assets are included and how they may be used."
       ],
       [
-        "Update or data-feed requirements",
-        "If the service involves software files, examine version history and update channels. If it involves marketplace research, identify the data provider, supported market and reporting limits."
+        "Version updates",
+        "A useful resource library needs current files and clear update instructions. Check release dates and compatibility with your WordPress installation."
       ],
       [
-        "Subscription and permission checks",
-        "Verify who owns the account, which tools or files are licensed, how support operates and whether access may be used for the specific professional project intended."
+        "Installation and support",
+        "Downloadable files may not include original developer support or paid activation services. Confirm assistance and licensing before installing on a live website."
       ]
     ]
   }
@@ -125,7 +125,7 @@ export const batchEighteenEditorial={
     "audiences": [
       [
         "Technical SEO specialists",
-        "Use crawl exports to prioritize broken internal links, redirect chains, metadata errors and pages that search engines may struggle to discover. Compare crawler output with source templates and live server responses before filing a development ticket."
+        "Use crawl exports to prioritize broken internal links, redirect chains, metadata errors and pages that search engines may struggle to discover."
       ],
       [
         "Website developers",
@@ -137,7 +137,7 @@ export const batchEighteenEditorial={
       ],
       [
         "Agency auditors",
-        "Run an authorized crawl within agreed limits, capture the crawl date and settings, and present clients with prioritized findings. Protect private URLs and avoid running aggressive crawls against sites you do not control."
+        "Run an authorized crawl within agreed limits, capture the crawl date and settings and present clients with prioritized findings. Protect private URLs and avoid running aggressive crawls against sites you do not control."
       ]
     ],
     "workflow": [
@@ -179,7 +179,7 @@ export const batchEighteenEditorial={
       ],
       [
         "Can I crawl any website at maximum speed?",
-        "Only run authorized crawls and respect the target's capacity and applicable restrictions. Configure crawl speed, exclusions and authentication deliberately, and avoid overloading public sites."
+        "Only run authorized crawls and respect the target's capacity and applicable restrictions. Configure crawl speed, exclusions and authentication deliberately and avoid overloading public sites."
       ]
     ]
   },
@@ -372,62 +372,62 @@ export const batchEighteenEditorial={
   "pillbanana": {
     "audiences": [
       [
-        "Developers comparing resource libraries",
-        "Need an inventory of actual plugin or theme files, version dates and a reliable update process before treating an older website-resource listing as suitable for customer projects."
+        "WordPress developers",
+        "Explore theme and plugin options for a specific build. Check compatibility and test files on staging before adding them to a client website."
       ],
       [
-        "Amazon marketplace sellers",
-        "Should not assume the Pillbanana title grants FBA research, profit analysis or listing tools. They need evidence of an identifiable live seller platform with demonstrated marketplace coverage."
+        "WooCommerce store owners",
+        "Look for relevant shop features such as product display and checkout enhancements. Verify extensions individually and never test unknown files on a live store."
       ],
       [
-        "Agencies evaluating low-cost tools",
-        "Need a clear product identity, scope of supported features and authorized account type before promising the software to a client or including it in a service package."
+        "Designers and freelancers",
+        "Use templates and visual assets for website work only when the package includes the needed format and permits the intended client use."
       ],
       [
-        "Buyers researching historic subscriptions",
-        "Can use the conflicting listing as a caution to request a real product demonstration and license details. An archived category label cannot substitute for knowing the software delivered."
+        "Agencies managing websites",
+        "Track file versions and update sources for each project. An inexpensive archive is not useful if maintenance or security fixes cannot be verified."
       ]
     ],
     "workflow": [
       [
-        "Identify the actual provider",
-        "Ask for the current vendor name, working application domain and exact paid plan. Compare those details against the service being offered rather than relying on an old product title."
+        "Choose the resource",
+        "Identify the exact WordPress theme or plugin required. Do not select a large bundle solely because it advertises many files."
       ],
       [
-        "Establish the real category",
-        "Determine whether the tool serves WordPress downloads, marketplace research or another purpose. Request a specific feature list that can be demonstrated instead of accepting both unrelated descriptions."
+        "Confirm the library",
+        "Ask for the current file name and version. Check whether essential services require a separate vendor license or online subscription."
       ],
       [
-        "Test the relevant feature",
-        "For downloadable software, check a named file and its version in staging. For marketplace analytics, test a public example with a named marketplace and inspect whether the resulting data is meaningful."
+        "Test the download",
+        "Install the file on staging and check its behavior with your WordPress version. Keep a backup and review conflicts before production."
       ],
       [
-        "Verify rights and decide",
-        "Review account permissions, support, limits, updates and applicable commercial rights. If the actual product remains unclear, choose a separate verified tool rather than paying for unconfirmed capabilities."
+        "Maintain the website",
+        "Document the update method and license. Recheck the plugin after core WordPress or PHP changes to prevent avoidable problems."
       ]
     ],
     "insights": [
       [
-        "Conflicting category descriptions need resolving",
-        "The old record labels Pillbanana as an Amazon-related resource in one place and a WordPress plugin library elsewhere. These are different products that cannot both be assumed available from the same subscription."
+        "The article focuses on WordPress",
+        "Pillbanana's original page discusses themes, plugins, visual resources and website extensions. Its unrelated Amazon metadata should not be treated as evidence of an FBA product."
       ],
       [
-        "A feature list must be demonstrated",
-        "A current login, sample workflow and identifiable provider matter more than claims about unlimited downloads, seller analytics or instant support that may belong to unrelated services."
+        "File access and vendor services differ",
+        "Downloading a plugin does not always include automatic updates or activation based services. Verify the specific file and account terms before purchase."
       ]
     ],
     "faq": [
       [
-        "Does Pillbanana definitely offer Amazon FBA tools?",
-        "No verified current provider or Amazon research application can be established from the existing record. The metadata mentions FBA while the page body discusses WordPress resources. Confirm the real product before buying."
+        "Does Pillbanana include WordPress themes and plugins?",
+        "Those resources are described in the original catalog article. Current file availability and versions are not verified, so request the exact inventory first."
       ],
       [
-        "Are premium WordPress plugins included?",
-        "The older page contains those descriptions, but it does not verify which exact files are supplied now, their update status or any official vendor service entitlement. Request an actual inventory."
+        "Does a download include official developer support?",
+        "Not necessarily. Code files and vendor subscriptions can have different terms. Check support, updates and activation requirements for the selected product."
       ],
       [
-        "How can I choose if the identity is still unclear?",
-        "Ask for a working application or download example, exact vendor, current plan and permitted usage. If those details cannot be provided, avoid treating the listing as a confirmed subscription."
+        "Can I install the files directly on my live site?",
+        "Test unfamiliar packages on staging first. Review compatibility and security, keep a backup and confirm the licensing before deployment."
       ]
     ]
   }
@@ -458,10 +458,10 @@ export const batchEighteenIncluded={
     "Tracking should be connected to a specific URL and actual search performance instead of presented as a guaranteed ranking improvement."
   ],
   "pillbanana": [
-    "Verify the exact provider and current application address before accepting any tool category or feature claim from the older listing.",
-    "Use one safe working task to test real capability. The output should match the function being advertised, whether media, seller data or software files.",
-    "Any genuine file library needs an update history; an analytics system needs a known data source. Without these, the subscription cannot be evaluated reliably.",
-    "Confirm user rights, account isolation, supported outputs and refund or support terms before placing private business information into a managed system."
+    "The original article lists WordPress themes and plugins. Choose named files instead of assuming the entire historical library remains available.",
+    "Visual assets and templates may be relevant for design work. Check the included format and rights before publishing client material.",
+    "Regular file updates were advertised historically. Verify current versions and delivery methods rather than assuming an active update service.",
+    "Install and test downloads on staging. Developer support or premium service keys may not be included with redistributed files."
   ]
 };
 export const batchEighteenDeepDive={
@@ -539,29 +539,29 @@ export const batchEighteenDeepDive={
   ],
   "pillbanana": [
     [
-      "Why this listing needs a product identity check",
-      "An Amazon seller analytics dashboard and a WordPress plugin library have very different users, workflows, sources and licensing. Combining them on a sales page can lead to incorrect purchase expectations. The underlying provider must be identified before promising either entitlement."
+      "Choosing a suitable WordPress theme",
+      "Compare layout controls and responsive behavior with the site's actual requirements. Confirm the current theme version and test it with your plugins."
     ],
     [
-      "Testing a real marketplace product claim",
-      "If the vendor says the software supports Amazon sellers, ask to see the applicable marketplace, a safe public item and a current report. Review which figures are observations and which are estimates. No sales, profit or rank guarantee should be inferred."
+      "Understanding plugins and extensions",
+      "WordPress plugins can add forms, SEO functions and shop features. Check each package separately because unrelated files may have different dependencies."
     ],
     [
-      "Checking a downloadable website resource claim",
-      "If the service supplies website themes or plugins, request named files, present versions and update methods. Confirm whether a vendor API key, license-bound service or support subscription is separate from the downloadable code."
+      "Working with visual resources",
+      "Fonts, stock images and icons can support a website design. Inspect licensing before using downloaded media in a commercial client project."
     ],
     [
-      "Deciding when to reject an unclear offer",
-      "A buyer should be able to name the actual software, know what task it performs and confirm how access works. If an older listing cannot meet these basic checks, an established alternative with demonstrated capability is preferable."
+      "Keeping installed software current",
+      "Review updates and security notices for any theme or plugin you use. Keep backups and test changed versions before rolling them out."
     ]
   ]
 };
 export const batchEighteenOverview={
-  "screaming-frog-group-buy": "Screaming Frog SEO Spider audits a website by following links and collecting technical information about discovered URLs. Unlike a backlink database that estimates external references, the Spider examines a site's crawlable pages, responses and metadata. A practical audit starts with a narrow scope, records the crawler configuration and ends with a prioritized fix list. The older catalog page includes historical prices and broad licensing promises that should not be treated as confirmed current entitlements. A managed listing must demonstrate the real installed version and permission to use it.",
-  "gpl": "GPL WordPress resources are not a single software product. They are files, often themes and plugins, whose code may be licensed under the GNU General Public License. Website builders use such resources to add layouts and functionality, but running a reliable website requires more than installing a downloaded archive. The critical questions concern file integrity, update speed, compatibility, security and any service entitlement bundled by the original developer. This listing should be evaluated as an inventory of specific files rather than a promise of every premium WordPress product.",
-  "creator-ai": "Creator.ai is an ambiguous product name in this catalog. The older listing suggests a creative software subscription but does not identify a verified active product matching all its claims. Creative apps can offer script assistance, video generation, editing or design, yet these capabilities cannot be inferred from a generic creator label. The practical next step is identifying the provider and testing the specific function that a buyer actually needs. Until that can be done, this page is a product verification guide rather than a promise of working creative software.",
+  "screaming-frog-group-buy": "Screaming Frog SEO Spider audits a website by following links and collecting technical information about discovered URLs. Unlike a backlink database that estimates external references, the Spider examines a site's crawlable pages, responses and metadata. A practical audit starts with a narrow scope, records the crawler configuration and ends with a prioritized fix list. The older catalog page includes historical prices and broad licensing promises that should not be treated as confirmed current entitlements.",
+  "gpl": "GPL WordPress resources are not a single software product. They are files, often themes and plugins, whose code may be licensed under the GNU General Public License. Website builders use such resources to add layouts and functionality, but running a reliable website requires more than installing a downloaded archive. The critical questions concern file integrity, update speed, compatibility, security and any service entitlement bundled by the original developer.",
+  "creator-ai": "Creator.ai is an ambiguous product name in this catalog. The older listing suggests a creative software subscription but does not identify a verified active product matching all its claims. Creative apps can offer script assistance, video generation, editing or design, yet these capabilities cannot be inferred from a generic creator label. The practical next step is identifying the provider and testing the specific function that a buyer actually needs.",
   "rank-key-top-seo": "Rank Key Top SEO is an older catalog label without a clearly established active software provider. A name containing ranking keywords does not prove the existence of a current tracking dashboard, keyword database or crawler. An accurate listing should explain what a buyer needs to verify, including the official vendor, working login, location coverage, reporting history and account permissions. Until those details are demonstrated, treating this as a confirmed premium service would be misleading.",
-  "pillbanana": "Pillbanana appears as a legacy catalog listing with inconsistent product descriptions. One part of the record suggests Amazon seller tools, while another advertises a library of WordPress and digital resources. These are unrelated categories with different technical and licensing requirements. Until the current software provider is identified and a working feature is demonstrated, the page should help visitors verify what would actually be delivered rather than imply that either product family is available."
+  "pillbanana": "The older Pillbanana listing focuses on a collection of WordPress themes, plugins and digital resources. It discusses website design tools and extensions for WordPress sites. The imported SEO metadata mentions Amazon FBA, but that is not supported by the article itself. Before buying, ask which files are available today and how updates, support and licensing work."
 };
 export const batchEighteenBuyingFacts={
   "screaming-frog-group-buy": {
@@ -585,9 +585,9 @@ export const batchEighteenBuyingFacts={
     "rights": "There is no established direct subscription to compare until the current vendor and plan are verified. Do not advertise equivalent official entitlements based only on the legacy label."
   },
   "pillbanana": {
-    "review": "Request the current company or vendor, application URL, exact product category, working demonstration and authorized subscription terms. A price attached to conflicting historical descriptions does not establish a usable tool.",
-    "privacy": "Do not connect Amazon seller accounts, upload private store data or install downloadable code from an unidentified provider. Use public samples until the real product and data-handling practices have been verified.",
-    "rights": "Website resource file licenses, cloud APIs, marketplace databases and seller accounts each have different usage terms. None of these entitlements can be inferred from the older Pillbanana label without a confirmed provider."
+    "review": "Request a current catalog of the WordPress themes, plugins and design resources offered. Check versions and support terms before deciding on the listed access.",
+    "privacy": "Downloadable software can affect site security. Use a staging environment first and do not send WordPress admin credentials to an unverified provider.",
+    "rights": "GPL code and commercial assets do not always follow the same conditions. Verify each file's license and any separate vendor service or update entitlement."
   }
 };
 export const batchEighteenRelatedSlugs={
@@ -614,8 +614,8 @@ export const batchEighteenRelatedSlugs={
     "seobility"
   ],
   "pillbanana": [
-    "selleramp",
-    "jungle-scout",
-    "get-stencil"
+    "gpl",
+    "get-stencil",
+    "envato-elements"
   ]
 };
