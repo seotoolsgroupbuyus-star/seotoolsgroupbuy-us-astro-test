@@ -21,6 +21,7 @@ import {batchSixProfiles,batchSixEditorial,batchSixDeepDive} from '../lib/produc
 import {batchSevenProfiles,batchSevenEditorial,batchSevenDeepDive,batchSevenIncluded} from '../lib/product-batch-seven.js';
 import {batchSevenIncludedVerified} from '../lib/product-batch-seven-included-verified.js';
 import {batchSevenOverview} from '../lib/product-batch-seven-overview.js';
+import {batchSevenSourceGapGuides} from '../lib/product-batch-seven-source-gaps.js';
 import {batchSixAuditedEditorial} from '../lib/product-batch-six-audited.js';
 import {batchSixIncluded} from '../lib/product-batch-six-included.js';
 import {batchSixAdditionalDetails} from '../lib/product-batch-six-extra.js';
@@ -75,7 +76,7 @@ const editorial=batchSixNotes?{
 }:baseEditorial;
 const included=batchSevenIncludedVerified[entry.slug]||batchSevenIncluded[entry.slug]||batchSixIncluded[entry.slug] || batchFiveIncludedVerified[entry.slug] || (batchFiveProfiles[entry.slug]?batchFiveProfiles[entry.slug].features.map(f=>f[1]):batchFourIncludedAudited[entry.slug]||batchOneIncluded[entry.slug]||batchTwoIncluded[entry.slug]||batchThreeIncluded[entry.slug]||batchFourIncluded[entry.slug]||batchFiveIncluded[entry.slug]);
 const mainDeepDive=batchFiveAuditedDeepDive[entry.slug]||auditedGuide||batchFourAuditedDeepDive[entry.slug]||batchOneDeepDive[entry.slug]||batchTwoDeepDive[entry.slug]||batchThreeDeepDive[entry.slug]||batchFourDeepDive[entry.slug]||batchFiveDeepDive[entry.slug]||batchSixDeepDive[entry.slug]||batchSevenDeepDive[entry.slug];
-const deepDive=[...mainDeepDive,...(batchFourExtraTopics[entry.slug]||[]),...(batchFourLegacyRetained[entry.slug]||[]),...(batchFiveExtraSections[entry.slug]||[]),...(batchFiveMissingReferenceSections[entry.slug]||[]),...(batchTwoAdditionalDetails[entry.slug]||[]),...(batchOneAdditionalDetails[entry.slug]||[]),...(batchThreeAdditionalDetails[entry.slug]||[]),...(batchFourAdditionalDetails[entry.slug]||[]),...(batchFiveAdditionalDetails[entry.slug]||[]),...(batchSixAdditionalDetails[entry.slug]||[]),...(batchSixFeatureComplements[entry.slug]||[])];
+const deepDive=[...mainDeepDive,...(batchFourExtraTopics[entry.slug]||[]),...(batchFourLegacyRetained[entry.slug]||[]),...(batchFiveExtraSections[entry.slug]||[]),...(batchFiveMissingReferenceSections[entry.slug]||[]),...(batchTwoAdditionalDetails[entry.slug]||[]),...(batchOneAdditionalDetails[entry.slug]||[]),...(batchThreeAdditionalDetails[entry.slug]||[]),...(batchFourAdditionalDetails[entry.slug]||[]),...(batchFiveAdditionalDetails[entry.slug]||[]),...(batchSixAdditionalDetails[entry.slug]||[]),...(batchSixFeatureComplements[entry.slug]||[]),...(batchSevenSourceGapGuides[entry.slug]||[])];
 if(!profile||!editorial)throw new Error('Product-specific editorial material is missing');
 const deepDiveIcons=deepDive.reduce((chosen,[heading],i)=>{
   const icon=productCardIcon(entry.slug,heading,i,chosen,true);
