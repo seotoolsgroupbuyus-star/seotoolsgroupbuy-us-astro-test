@@ -79,13 +79,15 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B02: Priority products (5 records)
 
+**Source/copy QA implemented for all five independently. Live-production content parity and mobile/desktop visual QA remain pending.**
+
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
-| `serpstat` | Published-status check | Pending full re-audit | Pending |
-| `spyfu` | Published-status check | Pending full re-audit | Pending |
-| `similarweb` | Published-status check | Pending full re-audit | Pending |
-| `surfer-seo` | Published-status check | Pending full re-audit | Pending |
-| `seranking` | Published-status check | Pending full re-audit | Pending |
+| `serpstat` | Published/in-stock; price and checkout unchanged | 5 source sites; SEO/PPC, competitor, crawl and link workflows; 4 features, 4 audiences/workflows, 6 guides, 6 cases, 4 related; see `docs/b02-five-product-individual-source-audits-2026-12-05.md` | **Pending** latest live mobile/desktop parity and account permissions |
+| `spyfu` | Published/in-stock; price and checkout unchanged | 6 source sites; historical ads, Kombat keyword overlap and organic reports; 4 features, 4 audiences/workflows, 6 guides, 6 cases, 4 related; see `docs/b02-five-product-individual-source-audits-2026-12-05.md` | **Pending** latest live mobile/desktop parity and account permissions |
+| `similarweb` | Published/in-stock; price and checkout unchanged | 6 source sites; modeled traffic, channels and country comparisons; 4 features, 4 audiences/workflows, 6 guides, 6 cases, 4 related; see `docs/b02-five-product-individual-source-audits-2026-12-05.md` | **Pending** latest live mobile/desktop parity and account permissions |
+| `surfer-seo` | Published/in-stock; price and checkout unchanged | 2 direct product sites plus blogs; content editor/audit and AI limits; 4 features, 4 audiences/workflows, 6 guides, 6 cases, 4 related; see `docs/b02-five-product-individual-source-audits-2026-12-05.md` | **Pending** latest live mobile/desktop parity and account permissions |
+| `seranking` | Published/in-stock; price and checkout unchanged | 6 product source sites; rank monitoring, local devices/projects; 4 features, 4 audiences/workflows, 6 guides, 6 cases, 4 related; see `docs/b02-five-product-individual-source-audits-2026-12-05.md` | **Pending** latest live mobile/desktop parity and account permissions |
 
 ### B03: Priority products (5 records)
 
