@@ -596,6 +596,11 @@ export const prioritySixBuyingFacts={
   }
 };
 export const prioritySixRelatedSlugs={
+  "serpstat": ["semrush-group-buy","spyfu","seranking","ahrefs"],
+  "spyfu": ["semrush-group-buy","serpstat","similarweb","ahrefs"],
+  "similarweb": ["semrush-group-buy","spyfu","ubersuggest","seranking"],
+  "surfer-seo": ["frase","neuronwriter","writerzen","semrush-group-buy"],
+  "seranking": ["serpstat","semrush-group-buy","ubersuggest","seoptimer"],
   "majestic": ["ahrefs","moz","semrush-group-buy","spyfu"],
   "kwfinder": ["ubersuggest","semrush-group-buy","mangools","seranking"],
   "moz": ["ahrefs","semrush-group-buy","majestic","kwfinder"],
