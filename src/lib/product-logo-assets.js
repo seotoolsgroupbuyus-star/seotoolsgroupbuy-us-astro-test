@@ -1,5 +1,8 @@
 /** Existing product-matched logo files checked against the GitHub public asset tree. */
 export const productLogoAssets={
+  "answerthepublic": "/assets/images/product-logos/answerthepublic.png",
+  "article-forge": "/assets/images/product-logos/article-forge.png",
+  "authority-labs": "/assets/images/product-logos/authority-labs.png",
   "ai-content-labs": "/assets/images/product-logos/ai-content-labs.png",
   "aiseo-ai": "/assets/images/product-logos/aiseo-ai.png",
   "amztrackers": "/assets/images/product-logos/amztrackers.png",
