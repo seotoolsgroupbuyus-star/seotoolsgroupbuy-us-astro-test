@@ -2,91 +2,91 @@ export const batchEighteenExtendedGuides={
   "screaming-frog-group-buy": [
     [
       "Building a crawl plan for a real client site",
-      "Suppose a 2,000 page ecommerce catalog has been moved to a new category structure. Start by separating product, category, editorial and system URLs, then choose an authorized crawl scope. Export responses, canonicals and internal links with their source pages. Check whether redirects point to live equivalent pages instead of sending everything to the homepage. After developers adjust the routes, compare a second crawl with the original evidence to distinguish repaired navigation from newly discovered issues."
+      "Suppose a 2,000 page ecommerce catalog has been moved to a new category structure. Start by separating product, category, editorial and system URLs, then choose an authorized crawl scope. Export responses, canonicals and internal links with their source pages. Check whether redirects point to live equivalent pages instead of sending everything to the homepage."
     ],
     [
       "Reading indexability signals in context",
-      "A URL returning 200 can still be excluded from indexing because of a noindex directive or canonical pointing elsewhere. Conversely, a blocked URL may be deliberately hidden from a crawler while the page exists for authenticated users. Inspect response codes, robots rules, meta robots tags, HTTP headers and canonical targets together. Do not automatically call every nonindexable page an SEO error. The purpose and intended search visibility of the page determine whether a correction is needed."
+      "A URL returning 200 can still be excluded from indexing because of a noindex directive or canonical pointing elsewhere. Conversely, a blocked URL may be deliberately hidden from a crawler while the page exists for authenticated users. Inspect response codes, robots rules, meta robots tags, HTTP headers and canonical targets together. Do not automatically call every nonindexable page an SEO error."
     ],
     [
       "JavaScript rendering and resource limitations",
-      "A conventional HTML crawl may miss content inserted by JavaScript after the initial response. Rendering can reveal different links and page text but is more resource intensive and may require licensed configuration. Compare the HTML and rendered outcomes for a small set of problematic templates before changing the crawl settings for an entire large website. Confirm whether the actual account and execution environment support the required rendering and whether saved crawl data is visible to other users."
+      "A conventional HTML crawl may miss content inserted by JavaScript after the initial response. Rendering can reveal different links and page text but is more resource intensive and may require licensed configuration. Compare the HTML and rendered outcomes for a small set of problematic templates before changing the crawl settings for an entire large website."
     ],
     [
       "Communicating audit findings without noise",
-      "A useful technical audit connects each issue to the exact pages affected, supporting evidence and a proposed fix. Group problems by their cause: a defective menu template can create thousands of broken links while a single editorial typo affects one URL. Prioritize issues that prevent access to important pages, create redirect loops or send wrong canonical signals. Give the developer a reproducible test and recheck the changed output after deployment rather than only handing over an export with thousands of rows."
+      "A useful technical audit connects each issue to the exact pages affected, supporting evidence and a proposed fix. Group problems by their cause: a defective menu template can create thousands of broken links while a single editorial typo affects one URL. Prioritize issues that prevent access to important pages, create redirect loops or send wrong canonical signals."
     ]
   ],
   "gpl": [
     [
       "Checking plugin versions before adding them to a live site",
-      "A downloaded plugin may look complete yet be several releases behind the version required by a production WordPress site. Inspect its version, declared PHP and WordPress requirements and release history. Test it beside existing caching, commerce and security plugins on staging. Confirm that activation or cloud features are not silently disabled without a vendor key. Do not assume a redistributed package includes the developer's support subscription or an automatic update feed."
+      "A downloaded plugin may look complete yet be several releases behind the version required by a production WordPress site. Inspect its version, declared PHP and WordPress requirements and release history. Test it beside existing caching, commerce and security plugins on staging. Confirm that activation or cloud features are not silently disabled without a vendor key."
     ],
     [
       "Testing WooCommerce after a theme or plugin change",
-      "Store owners should rehearse a realistic checkout after updating a theme or extension. Add products with different shipping requirements, verify taxes and discount handling, place a test order and check confirmation email delivery. A visual inspection of the homepage does not demonstrate that checkout and account pages work. Keep backups and a rollback plan for unexpected payment or database issues. Repeat the relevant tests on the same versions that production uses."
+      "Store owners should rehearse a realistic checkout after updating a theme or extension. Add products with different shipping requirements, verify taxes and discount handling, place a test order and check confirmation email delivery. A visual inspection of the homepage does not demonstrate that checkout and account pages work. Keep backups and a rollback plan for unexpected payment or database issues."
     ],
     [
       "Understanding what the license actually covers",
-      "GPL licensed source code may be redistributed under its applicable license terms, but bundled imagery, fonts, trademarks and hosted online services are not automatically governed by identical permissions. If a plugin relies on a paid API or activation service, access to its PHP files does not promise that external functionality. For professional client work, record the plugin origin, current license, update channel and support responsibilities so no one incorrectly assumes all vendor services are included."
+      "GPL licensed source code may be redistributed under its applicable license terms, but bundled imagery, fonts, trademarks and hosted online services are not automatically governed by identical permissions. If a plugin relies on a paid API or activation service, access to its PHP files does not promise that external functionality."
     ],
     [
       "Choosing fewer dependable plugins",
-      "A large download collection can create pressure to install components simply because they are available. Instead, begin with the business requirement, check whether core WordPress already provides the capability and compare maintenance history of possible extensions. Each additional plugin may introduce database changes, scripts, compatibility constraints and security exposure. Fewer well-maintained components with clear updates and support are often easier to audit than an oversized stack of loosely sourced files."
+      "A large download collection can create pressure to install components simply because they are available. Instead, begin with the business requirement, check whether core WordPress already provides the capability and compare maintenance history of possible extensions. Each additional plugin may introduce database changes, scripts, compatibility constraints and security exposure."
     ]
   ],
   "creator-ai": [
     [
       "How to verify the exact current service",
-      "Start by matching the marketed product name with its official organization and actual live application. A similarly named domain, an archived screenshot or a reseller's broad feature list does not prove a consistent identity across time. Ask for the product's current landing page, pricing or documentation and an example of the working interface. If there is no reliable match, keep the older listing informational and choose a separately verified editor or generator rather than advertising a feature that has not been established."
+      "Start by matching the marketed product name with its official organization and actual live application. A similarly named domain, an archived screenshot or a reseller's broad feature list does not prove a consistent identity across time. Ask for the product's current landing page, pricing or documentation and an example of the working interface."
     ],
     [
       "Planning a small capability test",
-      "Before subscribing for a commercial project, select one harmless sample that represents the intended workflow. For scriptwriting, supply a short public topic and inspect the generated outline for coherence and factual errors. For video editing, attempt a short import, cut and export to the required format. For image generation, examine the resulting dimensions, watermark status and license. These tests are alternatives, not proof that Creator.ai includes all three functions."
+      "Before subscribing for a commercial project, select one harmless sample that represents the intended workflow. For scriptwriting, supply a short public topic and inspect the generated outline for coherence and factual errors. For video editing, attempt a short import, cut and export to the required format. For image generation, examine the resulting dimensions, watermark status and license."
     ],
     [
       "Protecting creative work and commercial rights",
-      "Creative platforms often store uploaded media, prompts, generated assets and account history. Check the current provider's file retention, privacy, team permissions and commercial licenses before bringing in unpublished customer material. An asset that can be downloaded may still have restrictions on resale, attribution or use as a trademark. The exact terms depend on the verified service and active seat, so this legacy product name alone cannot establish permission for paid client deliverables."
+      "Creative platforms often store uploaded media, prompts, generated assets and account history. Check the current provider's file retention, privacy, team permissions and commercial licenses before bringing in unpublished customer material. An asset that can be downloaded may still have restrictions on resale, attribution or use as a trademark."
     ],
     [
       "Making a purchase decision from evidence",
-      "A working demo should show the full journey from authorized login through input, editing or generation, and a usable file export. Confirm which features are locked to a higher tier, how usage limits are measured and what happens to saved projects if access is interrupted. If the seller can only provide a description of historic capabilities, the reliable option is to postpone this listing and compare verified software for the actual task. An attractive price cannot compensate for uncertainty over the product being delivered."
+      "A working demo should show the full journey from authorized login through input, editing or generation and a usable file export. Confirm which features are locked to a higher tier, how usage limits are measured and what happens to saved projects if access is interrupted."
     ]
   ],
   "rank-key-top-seo": [
     [
       "Designing a realistic rank tracking baseline",
-      "Choose a handful of search phrases relevant to one website and tie each to a specific target URL. Define the location, language, search engine and device before capturing the initial ranking. A broad country average may not describe how customers in a particular city see local results. Save dates and settings alongside each observation. When reviewing movement, compare the result with actual impressions and clicks in an authorized Search Console property rather than equating position with business growth."
+      "Choose a handful of search phrases relevant to one website and tie each to a specific target URL. Define the location, language, search engine and device before capturing the initial ranking. A broad country average may not describe how customers in a particular city see local results. Save dates and settings alongside each observation."
     ],
     [
       "What a convincing software demonstration should show",
-      "A live dashboard should allow the operator to select a project, add a test keyword and show the measurement conditions. Ask to view historical data over several observations and a report export with dates and target URLs. This is much stronger evidence than a static chart copied into a sales page. Without a verified provider and working application, features such as daily tracking, local packs and competitor comparisons remain possibilities of the general product category, not confirmed features of Rank Key Top SEO."
+      "A live dashboard should allow the operator to select a project, add a test keyword and show the measurement conditions. Ask to view historical data over several observations and a report export with dates and target URLs. This is much stronger evidence than a static chart copied into a sales page."
     ],
     [
       "Separating monitoring from technical diagnosis",
-      "A rank tracker measures the visibility of selected queries, while a website crawler detects URL and internal-link problems, and a backlink tool examines externally discovered references. These tools answer related but distinct questions. When a page loses traffic, review changes to demand, site access, content relevance and search results instead of assuming that a ranking dashboard alone can diagnose the cause. Buy the category of software that matches the actual investigation you need to perform."
+      "A rank tracker measures the visibility of selected queries, while a website crawler detects URL and internal-link problems and a backlink tool examines externally discovered references. These tools answer related but distinct questions. When a page loses traffic, review changes to demand, site access, content relevance and search results instead of assuming that a ranking dashboard alone can diagnose the cause."
     ],
     [
       "Checking data ownership and trustworthy reporting",
-      "A client project can reveal unpublished keyword targets, business plans and site performance. Before adding such information to a shared tool, verify who controls the account, which users can access saved projects and how exports are stored. Confirm that ranking measurements are repeatable under stable market and device settings. If there is no reliable current software identity or authorized plan, preserve the listing as an explanatory verification page rather than charging for a purported premium tracking service."
+      "A client project can reveal unpublished keyword targets, business plans and site performance. Before adding such information to a shared tool, verify who controls the account, which users can access saved projects and how exports are stored. Confirm that ranking measurements are repeatable under stable market and device settings."
     ]
   ],
   "pillbanana": [
     [
-      "Comparing an Amazon research product with a resource library",
-      "An Amazon seller tool should identify its supported marketplace, the origin of product data, relevant listing metrics and the settings used for a sample report. A WordPress resource service should instead have a concrete inventory of file names, versions, licenses and update methods. A seller cannot demonstrate both types of entitlement by showing only a generic membership dashboard. Ask which of these incompatible descriptions, if either, represents the real current Pillbanana service."
+      "Checking available WordPress resources",
+      "The original listing mentions WordPress plugins and themes. Check current file names, versions and release dates before ordering. A historical description cannot confirm that every advertised download still exists."
     ],
     [
-      "Checking the exact function before committing to a subscription",
-      "Decide which task matters. A marketplace seller may need a verified product research report that can be compared with public listing data, while a website developer may need a named plugin compatible with the current site. Request a harmless sample using the same interface that would be supplied after purchase. A promotional screenshot or unsupported claim of unlimited access should not be accepted in place of a working result."
+      "Choosing the right website extension",
+      "Identify the function required by the project. For a shop, confirm WooCommerce compatibility. For a portfolio, check the theme layout and responsive behavior. Avoid installing packages you do not need."
     ],
     [
-      "Avoiding unsafe downloads and account connections",
-      "Installing unknown PHP files on a production website can create security risks, while granting seller-account access to an unidentified service can expose business data. Test software packages in an isolated staging environment and use non-sensitive public marketplace examples. Do not send passwords, API keys, private store reports or customer lists before confirming the provider's identity, current maintenance and approved data-handling terms."
+      "Installing downloadable files safely",
+      "Keep a backup and use a staging copy before uploading plugins or themes. Check package integrity and test the result with existing tools. Never expose site credentials to an unknown download provider."
     ],
     [
-      "What a credible access description must disclose",
-      "A clear listing should name the actual product, its current provider, the relevant user or account rights and any subscription limits. For a file library it should explain update frequency and whether official support is included. For a research platform it should disclose supported regions, data fields and export allowances. Until this information is verified, it is more accurate to describe Pillbanana as an unresolved legacy listing than to imply premium functionality is ready to use."
+      "Reviewing updates and license terms",
+      "A theme or plugin package may not include vendor support or cloud services. Confirm how updates arrive and what rights apply to fonts, images and other bundled assets before publishing commercial work."
     ]
   ]
 };
@@ -122,7 +122,7 @@ export const batchEighteenExtraFaq={
   "creator-ai": [
     [
       "Which demonstration would confirm actual video editing?",
-      "A real editing demonstration should import an authorized clip, allow a visible change on the timeline or equivalent editor, and export a usable file. A generated static image or script is not evidence of video editing functionality."
+      "A real editing demonstration should import an authorized clip, allow a visible change on the timeline or equivalent editor and export a usable file. A generated static image or script is not evidence of video editing functionality."
     ],
     [
       "Is a similar sounding creative website sufficient proof?",
@@ -149,16 +149,16 @@ export const batchEighteenExtraFaq={
   ],
   "pillbanana": [
     [
-      "Why is the existing Pillbanana metadata inconsistent?",
-      "The imported record describes Amazon related functionality in some fields and WordPress resources in its article body. Those categories represent different services, and neither claim has enough reliable identification to establish a current active subscription."
+      "Are Elementor or other named plugins guaranteed?",
+      "The historical article mentions some popular WordPress products. It does not confirm current versions or active availability. Request the specific file inventory instead of assuming every named plugin is included."
     ],
     [
-      "Would a plugin download prove that the Amazon features work?",
-      "No. A plugin archive would demonstrate only that a particular file can be obtained. It would not establish marketplace data access, Amazon integrations, listing research or the existence of a related paid analytics platform."
+      "Are themes and plugins the same as an Amazon research tool?",
+      "No. Pillbanana's older article describes WordPress resources. Its imported Amazon metadata was inconsistent and should not be interpreted as an included FBA research subscription."
     ],
     [
-      "What is the safest way to evaluate Pillbanana now?",
-      "Request the current vendor, product URL, one working sample and license conditions matching your use case. Avoid sending credentials or paying for an unspecified bundle. If the seller cannot clarify the identity, compare tools whose current functions can be demonstrated."
+      "How should I use a downloaded WordPress plugin?",
+      "Check the license and current version. Install it on staging first and verify compatibility. Move it to production only after backing up the site and completing basic security tests."
     ]
   ]
 };
