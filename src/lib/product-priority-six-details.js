@@ -13,42 +13,16 @@ export const prioritySixExtendedGuides={
     ["Prepare a client-ready research handoff", "Present a short table of the finding, supporting page or domain, proposed action and confidence level. Distinguish third-party estimates from measured Search Console traffic and keep sensitive project records in storage controlled by the client."]
   ],
   "quillbot": [
-    [
-      "Choosing a paraphrasing mode",
-      "Standard and Fluency modes offer different kinds of revisions. Compare results for accuracy and avoid copying wording without checking meaning."
-    ],
-    [
-      "Grammar and punctuation",
-      "Grammar suggestions help catch mistakes but should be reviewed in context. Proper nouns and specialist terms sometimes need manual correction."
-    ],
-    [
-      "Summarising long passages",
-      "Use summaries for an overview, then read the source again for numbers, exceptions and nuanced conclusions."
-    ],
-    [
-      "Citation and originality checks",
-      "Use citation tools to organise references. A paraphrased passage still needs attribution and shared access may exclude plagiarism checks."
-    ],
-    [
-      "Standard and Fluency modes",
-      "Standard mode explores alternative language. Fluency is useful for smoother wording. Compare changes because the original message should stay intact."
-    ],
-    [
-      "Other editing modes",
-      "Additional modes can change tone or creativity. Check which modes the current account includes before planning a full editing workflow."
-    ],
-    [
-      "Free versus premium access",
-      "Compare text length limits and available rewriting modes. An independent seat should not be assumed equivalent to an official personal plan."
-    ],
-    [
-      "Checking for plagiarism",
-      "A plagiarism checker may be excluded from a shared package. Paraphrasing alone does not guarantee originality or proper attribution."
-    ],
-    [
-      "Troubleshooting writing access",
-      "If a mode is unavailable or a long paste fails, check account limits and try a smaller non-sensitive sample before contacting support."
-    ]
+    ["Control how much text is changed", "For a technical explanation, start with the editing mode that makes the fewest changes. Read the result against the original line by line. If a mode introduces details about the product or process that were not in the draft, restore the correct wording."],
+    ["Preserve names, numbers and quotations", "Before editing, highlight product names, figures, dates and direct quotations that must remain exact. Check those passages after any paraphrase. Do not assume an automatic rewrite recognises which words are legally or academically important."],
+    ["Choose when to summarize", "A summary is useful for planning your reading and organising notes. It is not a substitute for checking the full source when you need a method, exception, research limitation or exact quotation."],
+    ["Use citation tools carefully", "Enter bibliographic information from the original publication rather than from a pasted summary. After formatting, inspect the author, date, title, publisher and link. Follow the citation style your institution or client actually requests."],
+    ["Write in a consistent voice", "Pick a short paragraph that represents the final document's preferred tone. Edit other passages to that standard and review the joins between paragraphs. Combining outputs from different modes can make a single article sound like several authors."],
+    ["Decide between rewriting and proofreading", "Use grammar checking when the ideas and word choice already work. Use paraphrasing only when a sentence is awkward, unclear or repetitive. This avoids changing accurate wording merely because an alternative is available."],
+    ["Handle long documents in sections", "Break a long document at natural heading boundaries if the available input length is limited. Work through each section, then reread the whole draft for repeated ideas, inconsistent terminology and broken transitions."],
+    ["Avoid treating AI detection as a verdict", "AI detectors and humanizers may produce unreliable classifications and are not substitutes for responsible authorship. Maintain drafts and source notes when you need to explain how a document was created."],
+    ["Protect private client text", "Remove confidential names, credentials, unpublished commercial information and sensitive identifiers before using a shared workspace. Choose a privately licensed account when a contract requires dedicated access or controlled document history."],
+    ["Use free tools for a small editing job", "If you only need to correct a short sentence, a free writing tool may be sufficient. Compare the exact modes and length limits before choosing managed access for a repeated writing workload."]
   ],
   "semrush-group-buy": [
     ["Use Domain Overview for the first comparison", "Enter a domain to see the broad search visibility picture, then move to specific pages and queries before drawing conclusions. A domain-wide total cannot explain why one important service page is underperforming."],
