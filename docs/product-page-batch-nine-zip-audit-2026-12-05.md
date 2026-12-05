@@ -45,3 +45,8 @@ The user-uploaded `seogruopsbuy(20261204-235820).zip` was opened in the containe
 - Confirm actual account license/feature details before stating: Midjourney Relax/GPU, Leonardo specific models and motion, CapCut web versus desktop/mobile, Renderforest website/video tiers, Prezi Video, Udemy certificates/ownership, Skillshare projects, Coursera credentials, Scribd vs Everand catalog or LinkedIn profile-linked completion.
 - User-facing feature documentation should not copy other sellers' advertised discounts, portal names, private subscription status, refunds or fake reviews.
 - The official product logo verification remains a separate outstanding asset task.
+
+## Final CMS legacy-claim cleanup and live sample
+- A subsequent check found unsupported claims in old CapCut rich text about 100% safe access, all premium features, and universal desktop/mobile syncing. These were replaced with feature and payment verification guidance, preserving the page data.
+- Udemy legacy wording wrongly implied lifetime shared course ownership, guaranteed named certificates and a direct purchase refund policy for this seller. These statements were qualified or corrected.
+- The source-code rendering remains the new BatchProductPage component. Public URL retrieval of Midjourney, CapCut and Udemy still surfaced older layouts/content; the live deployment/caching gate is therefore not marked complete from CI alone.
