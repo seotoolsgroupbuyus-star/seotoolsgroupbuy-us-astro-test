@@ -124,7 +124,7 @@ const auditedGuide=batchThreeAuditedDeepDive[entry.slug];
 const batchFourNotes=batchFourAuditedEditorial[entry.slug];
 const batchFiveNotes=batchFiveAuditedEditorial[entry.slug];
 const batchSixNotes=batchSixAuditedEditorial[entry.slug];
-const editorial=b02[entry.slug]?baseEditorial:['canva','envato-elements','grammarly','chatgpt','freepik','jasper-ai','wordai','copyai','frase','writesonic','helium-10','jungle-scout','buzzsumo','vidiq','midjourney','quillbot','moz','ubersuggest','kwfinder','majestic','serpstat','spyfu','similarweb','surfer-seo','seranking'].includes(entry.slug)?baseEditorial:batchSixNotes?{
+const editorial=updatedProduct?baseEditorial:b02[entry.slug]?baseEditorial:['canva','envato-elements','grammarly','chatgpt','freepik','jasper-ai','wordai','copyai','frase','writesonic','helium-10','jungle-scout','buzzsumo','vidiq','midjourney','quillbot','moz','ubersuggest','kwfinder','majestic','serpstat','spyfu','similarweb','surfer-seo','seranking'].includes(entry.slug)?baseEditorial:batchSixNotes?{
   ...baseEditorial,
   audiences:baseEditorial.audiences.map(([heading,copy],i)=>[heading,batchSixNotes.audience[i]||copy]),
   workflow:baseEditorial.workflow.map(([heading,copy],i)=>[heading,batchSixNotes.workflow[i]||copy]),
