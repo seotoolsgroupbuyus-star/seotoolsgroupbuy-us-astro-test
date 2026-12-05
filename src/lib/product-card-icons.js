@@ -1,10 +1,10 @@
 export const featureIconSets={
   'ai-content-labs':["tzt-sparkles","tzt-filetext","tzt-layers","tzt-key"],
-  'designsai':["tzt-palette","tzt-image","tzt-film","tzt-chat"],
+  'designsai':["tzt-palette","tzt-image","tzt-film","tzt-audio"],
   'dreamart-image-ai':["tzt-pen","tzt-palette","tzt-image","tzt-gauge"],
   'nobuna':["tzt-layout","tzt-shield","tzt-filetext","tzt-download"],
   'peppercontent':["tzt-filetext","tzt-users","tzt-mail","tzt-check"],
-  'steven-ai':["tzt-film","tzt-image","tzt-play","tzt-chat"],
+  'steven-ai':["tzt-film","tzt-image","tzt-play","tzt-audio"],
   'textwizard':["tzt-filetext","tzt-pen","tzt-check","tzt-layout"],
   'theoptimizer':["tzt-target","tzt-chart","tzt-gauge","tzt-image"],
   'wrytly':["tzt-filetext","tzt-pen","tzt-layers","tzt-check"],
