@@ -10,6 +10,8 @@ const products=[
  {slug:'closerscopy',term:'Sales frameworks',guide:'Drafting an AIDA message',tagline:'Plan sales messages using copywriting frameworks and a structured editor.',overview:'For a landing page advertising'}
 ];
 const verifiedBrandSlugs=new Set(['capcut','chaupal-tv','closerscopy','claudeai','cbengine']);
+const logoMapContent=readFileSync('src/lib/product-logo-assets.js','utf8');
+for(const product of products){const count=(logoMapContent.match(new RegExp('\\"'+product.slug+'\\"\\s*:','g'))||[]).length;if(count!==1)throw Error('Duplicate or missing brand asset mapping: '+product.slug+' ('+count+')');}
 const expectedRelated={
 'capcut':['/invideo-io/','/pictory/','/animoto/','/canva/'],
 'cbengine':['/ecomhunt/','/jungle-scout/','/helium-10/','/bigspy/'],
