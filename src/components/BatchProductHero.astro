@@ -3,6 +3,7 @@ import '../styles/quillbot-product-hero.css';
 import {productLogoAsset} from '../lib/product-logo-assets.js';
 const {entry,price,buy,category,profile}=Astro.props;
 const name=profile.name;
+const streamlinedPrimaryPricing=['ahrefs','semrush-group-buy'].includes(entry.slug);
 const matchedLogo=productLogoAsset(entry.slug);
 const contactOnly=/\/contact\/?(?:[?#]|$)/i.test(buy||'');
 const batchSixLegacyGraphic=['aiseo-ai','bramework','copygenius','hyperwrite-ai','katteb-ai','nichess','smodin','stealthwriterai','hixai','topicmojo'].includes(entry.slug);
@@ -34,7 +35,7 @@ const whatsapp='https://wa.me/447845432224?text='+encodeURIComponent('Hi, I have
           <h1 id="tzt-product-heading">{entry.title}</h1>
           <p class="tzt-hero-tagline">{profile.tagline}</p>
           <p class="sub">{profile.description}</p>
-          <div class="tzt-hero-price"><span>{availabilityUnconfirmed?"Listed from":"Starts at"}</span><strong>{price}</strong><span>/month</span></div>
+          {!streamlinedPrimaryPricing&&<div class="tzt-hero-price"><span>{availabilityUnconfirmed?"Listed from":"Starts at"}</span><strong>{price}</strong><span>/month</span></div>}
           <div class="tzt-hero-actions">
             {buy&&<a class="btn" href={buy} target="_blank" rel="noopener noreferrer">Order Now <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>}
             <a class="btn-g" href={whatsapp} target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
