@@ -20,17 +20,17 @@ for(const size of sizes) {
    await page.waitForTimeout(400);
    await page.evaluate(async()=>{
     const delta=Math.max(350,window.innerHeight);
-    for(let y=0;y<Math.min(document.documentElement.scrollHeight,12000);y+=delta){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,55))}
+    for(let y=0;y<Math.min(document.documentElement.scrollHeight,50000);y+=delta){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,55))}
     window.scrollTo(0,0);
    });
-   await page.waitForTimeout(250);
+   await page.waitForTimeout(650);
    const data=await page.evaluate(()=>{
     const vw=document.documentElement.clientWidth,sw=document.documentElement.scrollWidth;
-    const imgs=[...document.images].filter(i=>i.currentSrc||i.src).map(i=>({src:i.currentSrc||i.src,alt:i.alt,loaded:i.complete&&i.naturalWidth>0,width:i.naturalWidth,visible:!!(i.offsetWidth||i.offsetHeight||i.getClientRects().length)}));
+    const imgs=[...document.images].filter(i=>i.currentSrc||i.src).map(i=>({src:i.currentSrc||i.src,alt:i.alt,complete:i.complete,loaded:i.complete&&i.naturalWidth>0,width:i.naturalWidth,visible:!!(i.offsetWidth||i.offsetHeight||i.getClientRects().length)}));
     const overflowing=[...document.querySelectorAll('body *')].filter(e=>{const r=e.getBoundingClientRect();const cs=getComputedStyle(e);return r.width>15&&r.right>vw+4&&cs.position!=='fixed'&&cs.visibility!=='hidden'}).slice(0,10).map(e=>({tag:e.tagName,cls:String(e.className||'').slice(0,70),right:Math.round(e.getBoundingClientRect().right)}));
     const canonical=document.querySelector('link[rel="canonical"]')?.href||'';
     const jsonLd=[...document.querySelectorAll('script[type="application/ld+json"]')].map(e=>{try{JSON.parse(e.textContent);return true}catch{return false}});
-    return {viewport:vw,scrollWidth:sw,overflow:sw>vw+2,overflowing,missingImages:imgs.filter(i=>!i.loaded&&i.visible).slice(0,30),imagesChecked:imgs.length,canonical,h1:document.querySelectorAll('h1').length,jsonLdValid:jsonLd.every(Boolean),jsonLdCount:jsonLd.length,hasMainNav:!!document.querySelector('nav'),batchSections:['bp-overview','bp-features','bp-inside','bp-audience','bp-how','bp-limits','bp-access','bp-compare','bp-plans','bp-faq'].filter(id=>!!document.getElementById(id)),contactCta:!!document.querySelector('a[href="/contact/"],a[href="https://seotoolsgroupbuy.us/contact/"]'),tables:[...document.querySelectorAll('table')].map(t=>({scrollWidth:t.scrollWidth,containerWidth:t.parentElement?.clientWidth||0})).slice(0,10)};
+    return {viewport:vw,scrollWidth:sw,overflow:sw>vw+2,overflowing,missingImages:imgs.filter(i=>i.visible&&i.complete&&!i.loaded).slice(0,30),pendingImages:imgs.filter(i=>i.visible&&!i.complete).slice(0,30),imagesChecked:imgs.length,canonical,h1:document.querySelectorAll('h1').length,jsonLdValid:jsonLd.every(Boolean),jsonLdCount:jsonLd.length,hasMainNav:!!document.querySelector('nav'),batchSections:['bp-overview','bp-features','bp-inside','bp-audience','bp-how','bp-limits','bp-access','bp-compare','bp-plans','bp-faq'].filter(id=>!!document.getElementById(id)),contactCta:!!document.querySelector('a[href="/contact/"],a[href="https://seotoolsgroupbuy.us/contact/"]'),tables:[...document.querySelectorAll('table')].map(t=>({scrollWidth:t.scrollWidth,containerWidth:t.parentElement?.clientWidth||0})).slice(0,10)};
    });
    if(batchFifteenRoutes.includes(route)&&size.name==='mobile') await page.screenshot({path:'reports/visual-health/'+route.replaceAll('/','_')+'-mobile.png',fullPage:true});
    if(data.overflow) {
