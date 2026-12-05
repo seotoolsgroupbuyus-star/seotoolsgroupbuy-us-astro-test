@@ -1,0 +1,58 @@
+# B08 five-product content and public QA report
+
+Reviewed: 2026-12-06. Status: implementation pushed, final live verification and authentic-logo coverage still under review.
+
+## Scope and protected commercial values
+- `ai-content-labs`: published and in stock, $5.
+- `aiseo-ai`: published and in stock, $5.
+- `alexa`: discontinued, out of stock, no price and no checkout link.
+- `amztrackers`: published and in stock, $5.
+- `animoto`: published and in stock, $5.
+- All existing slugs, amounts, regular/sale fields, stock flags, SKUs, purchase destinations, payment resolver and activation implementation preserved. Paid access and activation were previously tested and confirmed by the owner. They were not retested with a transaction during this audit.
+
+## Product-specific changes and source gap decisions
+- AI Content Labs: restored template tasks, external provider API-key requirements, long-form outlines, writing review. Excluded external seller rates, blanket provider entitlements and unsupported automatic ranking claims.
+- AISEO: article drafting, paraphrasing, readability and SEO topic planning; advanced AI visibility is conditional because available modules can change. Excluded external promotional pricing and unlimited credits.
+- Alexa Internet: retired website-rank service. Informational page only, with no order button. Excluded an outdated external sale listing and unrelated voice assistant information.
+- AMZ Trackers: Amazon rank trends, keyword baselines, marketplace filtering, competitor signals and listing experiments. Excluded other sellers' pricing, guarantees and unsupported current account quotas.
+- Animoto: scene templates, photo/video clips, captions, soundtrack rights and export restrictions. Excluded unsupported unlimited export, watermark removal or blanket media licensing claims.
+
+## Rendered source routing
+- Four active products use dedicated B08 records through the shared approved compact product template.
+- Each active product has four feature cards, four audiences, four sequential steps, two specific caveats, four included/access checks, eight guides and five FAQs.
+- FAQPage structured data uses the same five questions as the customer-facing FAQs.
+- Four curated relevant published/in-stock related product links per active page.
+- Four shop summaries and separate first-use instructions included.
+- Alexa remains a discontinued informational record without a purchase action.
+- Wrong original CMS images removed for Alexa (unrelated tool) and AMZ Trackers (unrelated tool), rather than mislabeling them as original logos.
+- Newly authored customer-facing English uses task-specific feature explanations and no long typographic dashes or external research attribution.
+
+## First real browser audit
+Initial workflow run `47575964725`: 12/12 viewport attempts for four active products plus desktop informational Alexa. Three active pages had 3/3 pass. AI Content Labs had 3/3 failures due to missing Product structured data; everything else in that automated audit passed. Removed AI Content Labs from an old schema exclusion list without modifying commercial routes.
+
+A follow-up 15-view browser workflow `.github/workflows/audit-b08-live.yml` now checks four published products and informational Alexa at mobile 375, tablet 768 and desktop 1440. Checks include canonical, one H1, SEO metadata, page-specific guide, four features, eight guides, five matching FAQs, Product/Breadcrumb/FAQ schema, four links, unchanged original public pay destination, $5 original amounts, responsive overflow, images, section anchors and SVG IDs. Alexa checks prohibit purchase links.
+
+## 19-point gate
+| # | Gate | Status |
+|---|---|---|
+| 1 | Publish/nonretired commercial selection and unchanged routes | PASS source |
+| 2 | Relevant actual HTML reviewed in supplied archive | PASS |
+| 3 | Valuable original CMS facts retained | PASS editorial source |
+| 4 | Original useful English without public research attribution | PASS authored modules |
+| 5 | Approved compact page structure | PASS code; fresh 15-view test pending |
+| 6 | Product-specific semantic deduplication | PASS initial editorial; independent latest live review pending |
+| 7 | Current features and retired classification | PASS with conditional account limits |
+| 8 | Authentic original local logos | PARTIAL: some missing or unverified |
+| 9 | Resolvable SVG card icons | PASS initial browser; final 15-view pending |
+| 10 | Four related active tools and unchanged checkout | PASS source and initial browser |
+| 11 | Original prices and no new contradictory sales text | PASS CMS/source |
+| 12 | Clean punctuation and no long dashes in authored content | PASS source |
+| 13 | One H1, canonical, SEO and structured data | FIXED: AI Content Labs Product schema; retest pending |
+| 14 | Exactly five FAQ questions matching FAQPage JSON-LD | PASS initial browser |
+| 15 | One-to-one product modules and routing | PASS source/initial browser |
+| 16 | Images/redirects/anchors/source names | PARTIAL until authentic branding and final live run |
+| 17 | All five CI checks on latest commit | PENDING exact final commit |
+| 18 | Fresh 15/15 public viewport verification | PENDING |
+| 19 | Action-driven English and semantic scope | PASS reviewed new source; final live readback pending |
+
+Do not present these pending or partial checks as PASS. Do not change checkout or activation implementation as part of further QA.
