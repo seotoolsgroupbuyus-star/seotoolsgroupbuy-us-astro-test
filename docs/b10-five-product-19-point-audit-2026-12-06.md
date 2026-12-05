@@ -23,11 +23,11 @@ Regular/sale amounts, pricing codes, canonical slugs, saved contact destinations
 Each product has four feature cards, four distinct audiences, four workflow steps, two limits, four account/feature checks, eight task-specific detailed guides and five question-answer FAQs. The published card summaries are product-specific and at least two lines of meaningful information. There are no intentionally repeated generic introductions, exaggerated performance, refund or uptime claims in the new editorial modules.
 
 ## Image audit and local assets
-Old CMS artwork was reviewed and found to contain unrelated or placeholder brand imagery. These references were removed without changing commercial fields. Vendor-hosted PNG icons for BigSpy, Bramework and BrandOverflow were fetched, visually inspected and saved locally. A historical product-family wordmark for Blaster Suite was independently identified and saved locally. BuzzStream's available third-party image was rejected as a generic placeholder and removed; a readable brand name remains until an authentic mark is confirmed. Never mark an invented icon as genuine. Temporary downloading workflows are not part of production.
+Old CMS artwork was reviewed and found to contain unrelated or placeholder brand imagery. These references were removed without changing commercial fields. Vendor-hosted PNG icons for BigSpy, Bramework and BrandOverflow were fetched, visually inspected and saved locally. A historical product-family wordmark for Blaster Suite was independently identified and saved locally. A generic BuzzStream placeholder was rejected and removed. A genuine bee-shaped BuzzStream brand logo was later found, visually checked and stored as a PNG. All five source assets are now mapped to the hero, shop and related cards. Never mark an invented icon as genuine. Temporary downloading workflows are not part of production.
 
 ## Additional QA
 - A dedicated B10 editorial source test checks real records, original $10 / $5 price distinctions, approved order labels and saved routes, metadata, unique headings, content coverage, practical wording and no source-attribution leakage. Its first run reported **B10 SOURCE PASS 0**.
-- The first browser test failed due to a syntax error in its own price assertion, not a demonstrated failure of the pages. That duplicate script tail was removed. Browser sign-off must use the latest corrected script and newest deployed build.
+- Early browser test scripts had a syntax error and were corrected. Later run `47582042009` passed the editorial source gate but detected old deployed FAQ/guide text on several pages and a stale BuzzStream logo reference. These are current deployment-parity failures, not final approval. Re-run the updated public build until the exact FAQ and guide heading checks pass.
 - A strict browser test should check exact B10 hero tagline/overview text, content version marker, 15 viewport pages, five shop cards, local icons or readable fallback, one hero CTA and price, real FAQs matched to structured data, four curated in-stock related products, canonical, SVGs and broken images.
 
 ## 19-point gate
@@ -40,7 +40,7 @@ Old CMS artwork was reviewed and found to contain unrelated or placeholder brand
 | 5 | Approved compact hero and section coverage | PASS source; fresh live check pending |
 | 6 | Distinct user actions and semantic deduplication | PASS editorial review; live pending |
 | 7 | Verified/conditional feature treatment and legacy status | PASS source |
-| 8 | Five authentic logos stored locally | PARTIAL: BuzzStream original logo pending |
+| 8 | Five authentic logos stored locally | PASS source: all five inspected local PNGs; current live parity must pass |
 | 9 | Appropriate icons and anchor references | PENDING latest browser |
 | 10 | Four relevant published, in-stock related tools | PASS source; live pending |
 | 11 | Prices and order destination unchanged | PASS CMS; browser pending |
@@ -48,9 +48,14 @@ Old CMS artwork was reviewed and found to contain unrelated or placeholder brand
 | 13 | SEO metadata, H1, canonical and schemas | PASS CMS/source; live pending |
 | 14 | Five distinct FAQs with matching structured data | PASS source routing; browser pending |
 | 15 | Readback and one-to-one product module mapping | PASS source |
-| 16 | Image URLs, redirects, name leakage, related links | PARTIAL until latest live run |
+| 16 | Image URLs, redirects, name leakage, related links | PENDING latest strict live-rendered content parity |
 | 17 | Astro, CMS, internal links, readiness, website jobs | PENDING final commit |
 | 18 | Mobile/tablet/desktop and shop rendering | PENDING corrected browser |
 | 19 | Action-driven practical English and genuine tool-specific content | PASS current editorial source; final live needed |
 
 **Do not mark B10 fully complete until verified newest browser evidence and remaining logo gate are closed.**
+
+## Page-level editorial readback and current delivery gate
+The most recent authored B10 content review removed repeated caveats from the BigSpy, BrandOverflow, Bramework and BuzzStream profiles while preserving meaningful usage limitations. BigSpy now separates campaign comparisons from ad profitability interpretation. BrandOverflow keeps one primary account-availability warning instead of restating it under every guide. BuzzStream's permission warning remains in its limits section while the workflows focus on outreach quality. Bramework's SEO FAQ now tells editors how to act on recommendations rather than repeating a ranking disclaimer.
+
+A stronger browser test imports the current B10 module and compares the **exact five visible FAQ questions** and **all eight detailed guide headings** for each product, along with exact hero and overview text, canonical, logo image, 4 relevant tools, FAQ JSON-LD, 1 hero price and CTA, and source/webpage metadata. This stricter test has uncovered a stale production build, so no unconditional final PASS is claimed until the newest live deployment passes.
