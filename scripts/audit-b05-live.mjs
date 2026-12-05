@@ -78,7 +78,7 @@ for(const slug of slugs){
    if(data.h1.length!==1)fail.push('Expected one H1, found '+data.h1.length);
    if(!data.canonical.endsWith('/'+slug+'/'))fail.push('Canonical mismatch '+data.canonical);
    if(!data.description)fail.push('Missing description');
-   const expectedBrandImage=BASE+'/assets/images/product-logos/'+slug+'.png';
+   const expectedBrandImage=BASE+'/assets/images/product-social/'+slug+'.png';
    if(data.ogImage!==expectedBrandImage)fail.push('Incorrect social image '+data.ogImage+' expected '+expectedBrandImage);
    if(data.productSchemaImage!==expectedBrandImage)fail.push('Incorrect Product JSON-LD image '+data.productSchemaImage);
    const imageResponse=await page.request.get(expectedBrandImage,{timeout:18000});
