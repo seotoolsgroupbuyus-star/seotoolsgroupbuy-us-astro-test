@@ -6,7 +6,7 @@ profile:{name:'Helium 10',tagline:'Research Amazon product demand before committ
 ['Cerebro reverse ASIN','Enter competitor ASINs to inspect search terms associated with their listings and identify relevant keyword opportunities.'],
 ['Cerebro keyword discovery','Enter a seed phrase in Cerebro (Plus Magnet) to find related Amazon searches, then filter by relevance and available demand metrics.'],
 ['Xray and listing analysis','Review product-level estimates and competitor listings; cross-check profitability and operational costs before ordering stock.']]},
-overview:'For a private-label launch, use Helium 10 to narrow a category to candidate products, study rival ASINs and group search terms for a listing. Treat estimated sales and keyword volumes as research signals, not verified revenue. Helium 10 merged Magnet into Cerebro in January 2026, combining keyword and reverse-ASIN discovery. Black Box, Xray, Listing Builder, alerts and the current Cerebro interface still require account-specific permission checks.',
+overview:'For a private-label launch, use Helium 10 to narrow a category to candidate products, study rival ASINs and group search terms for a listing. Helium 10 merged Magnet into Cerebro in January 2026, so seed-term discovery and reverse-ASIN analysis now share a keyword research interface. The resulting shortlist can inform listing and PPC research.',
 editorial:{
 audiences:[
 ['Private-label researchers','Compare niches and rank product ideas before paying for samples or inventory.'],
@@ -48,7 +48,7 @@ profile:{name:'Jungle Scout',tagline:'Evaluate Amazon opportunities using produc
 ['Opportunity Finder','Explore keyword-level product opportunities and compare their demand and competition indicators.'],
 ['Product Tracker','Follow selected products over time to inspect estimated sales and pricing patterns rather than one-day snapshots.'],
 ['Keyword Scout','Research search phrases for a product listing and decide which ones genuinely describe the item.']]},
-overview:'A Jungle Scout research project starts with a clear product category, target profit margin and sourcing constraints. Build a list of possible products, compare historical trends and competition, then collect keyword evidence for an eventual Amazon listing. Product Database, Opportunity Finder, Product Tracker, Keyword Scout, Supplier Database and other seller modules have different access requirements.',
+overview:'A Jungle Scout research project starts with a clear product category, target profit margin and sourcing constraints. Build a list of possible products, compare historical trends and competition, then collect keyword evidence for an eventual Amazon listing. Combine Product Database and Opportunity Finder for candidate selection, use Product Tracker to examine trends and prepare product-relevant listing terms with Keyword Scout.',
 editorial:{
 audiences:[
 ['New Amazon sellers','Evaluate an initial product niche before committing budget to samples and inventory.'],
@@ -90,7 +90,7 @@ profile:{name:'BuzzSumo',tagline:'Discover content topics, questions and influen
 ['Trending content','Look for emerging discussions and check the timing before using them in a campaign.'],
 ['Question and topic research','Explore common audience questions and turn distinct concerns into article or video angles.'],
 ['Influencers and monitoring','Find authors or publishers connected to a subject; confirm which monitoring and outreach permissions are enabled.']]},
-overview:'Use BuzzSumo to decide which questions deserve research, which topics are timely and which publishers cover a market. Compare published examples, audience engagement and the usefulness of the source rather than repeating a competitor headline. Content discovery, monitoring and journalist or influencer databases may sit behind separate plan limits.',
+overview:'Use BuzzSumo to decide which questions deserve research, which topics are timely and which publishers cover a market. Compare published examples, audience engagement and the usefulness of the source rather than repeating a competitor headline. Separate a short-lived news trend from a persistent reader question, then document the evidence and choose an appropriate content angle or publisher shortlist.',
 editorial:{
 audiences:[
 ['Editorial strategists','Find underexplained reader questions and validate article angles before assigning writers.'],
@@ -132,7 +132,7 @@ profile:{name:'vidIQ',tagline:'Research YouTube topics and improve video packagi
 ['Competitor channel insights','Inspect comparable videos and channels to understand their audience, publishing patterns and packaging.'],
 ['Daily ideas and trend discovery','Review topic suggestions and filter out ideas that do not fit your own channel niche.'],
 ['Title, SEO and AI Coach guidance','Check readable titles and thumbnail messages; use AI Coach for channel-aware suggestions if enabled, without treating its score as a view guarantee.']]},
-overview:'A vidIQ workflow begins with one audience and a video question, not a generic target for more views. Research competing YouTube videos, shortlist a relevant keyword, test title options and track the performance of the published video inside your own channel analytics. Premium research limits, AI credits and channel-linked permissions must be confirmed for this offer.',
+overview:'A vidIQ workflow begins with one audience and a video question, not a generic target for more views. Research competing YouTube videos, shortlist a relevant keyword, test title options and track the performance of the published video inside your own channel analytics. Use actual channel retention and click-through data after publishing to decide whether the next video needs a different hook, topic or thumbnail.',
 editorial:{
 audiences:[
 ['New YouTube creators','Validate whether a topic matches viewers before recording an initial video.'],
@@ -174,7 +174,7 @@ profile:{name:'Midjourney',tagline:'Explore image concepts through prompts and v
 ['Image and style references','Use appropriate visual references to guide composition or style while respecting source ownership and privacy.'],
 ['Variations and refinements','Compare generated alternatives, adjust wording and refine the concept rather than publishing the first result.'],
 ['Editing and animation tools','Use edit, upscale, region or image-to-video controls where enabled; inspect final quality, animation rights and usage limits.']]},
-overview:'Midjourney is a visual concept-generation tool for campaigns, illustrations and mood boards. Begin with a specific brief and choose the desired framing before generating options. Evaluate details, revise prompts and export permitted outputs. A group-buy listing is not confirmation of private image history, unrestricted GPU time or access to a named model version.',
+overview:'Midjourney is a visual concept-generation tool for campaigns, illustrations and mood boards. Begin with a specific brief and choose the desired framing before generating options. Evaluate details, revise prompts and export permitted outputs. For a multi-image project, save your chosen prompt structure and references outside the generation session so you can evaluate consistency between outputs.',
 editorial:{
 audiences:[
 ['Graphic designers','Explore art directions for client layouts before rebuilding final production assets.'],
