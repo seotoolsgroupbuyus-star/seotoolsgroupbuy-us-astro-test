@@ -1,4 +1,14 @@
 export const featureIconSets={
+  'chaupal-tv':["tzt-film","tzt-play","tzt-monitor","tzt-users"],
+  'semscoop':["tzt-search","tzt-gauge","tzt-layers","tzt-target"],
+  'epidemicsound':["tzt-search","tzt-mail","tzt-film","tzt-shield"],
+  'authority-labs':["tzt-trending","tzt-globe","tzt-chart","tzt-list"],
+  'animoto':["tzt-layout","tzt-film","tzt-type","tzt-download"],
+  'doodly':["tzt-image","tzt-pen","tzt-chat","tzt-download"],
+  'ispionage':["tzt-eye","tzt-globe","tzt-layout","tzt-filetext"],
+  'lsigraph':["tzt-search","tzt-gauge","tzt-layers","tzt-filetext"],
+  'marmalead':["tzt-search","tzt-eye","tzt-pen","tzt-chart"],
+  'selleramp':["tzt-package","tzt-chart","tzt-shield","tzt-users"],
   cbengine:['tzt-search','tzt-trending','tzt-target','tzt-filetext'],
   keywordrevealer:['tzt-search','tzt-gauge','tzt-chart','tzt-filetext'],
   pexda:['tzt-package','tzt-target','tzt-chart','tzt-shield'],
@@ -158,6 +168,16 @@ export function productCardIcon(slug,heading,index=0,used=[],preferHeading=false
   return [...set,...safeFallback].find(icon=>!used.includes(icon))||'tzt-filetext';
 }
 const batchTwelveAudienceIcons={
+  'chaupal-tv':["tzt-film","tzt-users","tzt-play","tzt-monitor"],
+  'semscoop':["tzt-search","tzt-filetext","tzt-target","tzt-briefcase"],
+  'epidemicsound':["tzt-film","tzt-chat","tzt-users","tzt-book"],
+  'authority-labs':["tzt-target","tzt-globe","tzt-search","tzt-chart"],
+  'animoto':["tzt-package","tzt-users","tzt-film","tzt-graduation"],
+  'doodly':["tzt-graduation","tzt-target","tzt-briefcase","tzt-film"],
+  'ispionage':["tzt-target","tzt-briefcase","tzt-layout","tzt-users"],
+  'lsigraph':["tzt-filetext","tzt-target","tzt-search","tzt-briefcase"],
+  'marmalead':["tzt-pen","tzt-image","tzt-search","tzt-briefcase"],
+  'selleramp':["tzt-package","tzt-truck","tzt-search","tzt-users"],
   cbengine:['tzt-graduation','tzt-book','tzt-target','tzt-briefcase'],
   keywordrevealer:['tzt-search','tzt-filetext','tzt-target','tzt-briefcase'],
   pexda:['tzt-package','tzt-briefcase','tzt-truck','tzt-palette'],
