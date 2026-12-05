@@ -1,8 +1,7 @@
-// B07 standalone product editorial. Prices and checkout links are owned by CMS records.
 const product=(name,tagline,usage,description,features,overview,audiences,workflow,insights,faq,included,guides)=>({profile:{name,tagline,usage,description,features},overview,editorial:{audiences,workflow,insights,faq},included,guides});
 export const b07={
 'ad-ecommerce':product(
-'Ad Ecommerce','Investigate competitor product offers and the landing pages behind their ads.','Ecommerce advertising research and offer analysis',
+'Ad Ecommerce','Study ecommerce product offers and the pages shoppers reach after clicking an ad.','Ecommerce advertising research and offer analysis',
 'Ad Ecommerce supports researching product ads, offers and destination pages in ecommerce markets. Start with a category and a specific buyer question; review what the public advertising evidence actually shows before deciding which product ideas deserve testing.',
 [
 ['Ecommerce creative discovery','Study ad examples within an ecommerce niche; note product presentation, offer text and the audience problem being addressed.'],
@@ -10,7 +9,7 @@ export const b07={
 ['Landing-page inspection','Follow available landing-page details and inspect product claims, shipping, proof, calls to action and checkout friction.'],
 ['Ad research filters','Narrow advertiser or product research by the available categories, dates or platform data; exact dataset and filters depend on access.']
 ],
-'An ecommerce advertiser can research one product category, record competing offers and check where each creative sends the shopper. Organize findings into a short test brief with customer objection, product claim, destination-page evidence and a proposed original angle. The service is an advertising research aid, not a source of verified competitor sales or a product profitability certificate.',
+'Choose one product category and gather ads that target the same customer problem. Open the destination pages to see whether the product details support each claim. Turn the findings into a test brief with one customer objection, an original message and a page improvement to measure.',
 [
 ['Shopify store researchers','Compare product angles and competitor offers before deciding what to source or test.'],
 ['Affiliate marketers','Check advertised landing pages and offer mechanics before proposing a compliant affiliate campaign.'],
@@ -60,7 +59,7 @@ export const b07={
 ['Format and CTA analysis','Separate video, image and story examples and inspect the advertised call to action where the dataset supports it.'],
 ['Saved research and mobile-app ads','Check whether saved searches, favorites or mobile-app ad research are enabled for the current account.']
 ],
-'For a new social campaign, Adheart can help locate recent Meta creatives about a product and compare advertiser positioning across target countries. Review ad launch dates, media format and offer text, then inspect landing destinations where available. Ad age and frequency are clues about continued testing, never verified conversions.',
+'Search a product phrase in Adheart and select the country your campaign serves. Separate image ads from videos and review how each advertiser presents the offer. Check the first-seen date and open any available destination page to see whether its claims match the ad.',
 [
 ['Meta media buyers','Research current creative directions before drafting an original set of Facebook or Instagram ads.'],
 ['Ecommerce founders','Compare product messages across the countries they can actually ship to.'],
@@ -160,7 +159,7 @@ export const b07={
 ['Country, date and format filtering','Narrow the available archive by geography, seen dates and media types before comparing campaigns.'],
 ['Affiliate and landing-page clues','Inspect available affiliate identifiers, page URLs or destination information where the vendor exposes them.']
 ],
-'For a new product campaign, start with two or three comparable brands and search their ad copy. Use comment search to identify questions the original creative does not answer, then inspect dates and landing pages for offer consistency. The dataset may not reveal exact budgets, conversions or profits.',
+'Search two competing advertisers in AdSpy, then use comment search to find questions their ads leave unanswered. Compare the messages with their destination pages. Use one recurring customer question to shape a fresh headline or product demonstration.',
 [
 ['Paid social researchers','Compare advertiser messages in a relevant market and propose evidence-led creative tests.'],
 ['Ecommerce sellers','Inspect product demos and shopper reactions before deciding which objections to address.'],
@@ -210,7 +209,7 @@ export const b07={
 ['Ad time-window and type filters','Check launch timing, media placement and the available campaign date range before comparing old and current offers.'],
 ['Advertiser and funnel analysis','Inspect available ad copy, calls to action and the destination-page steps that the customer actually sees.']
 ],
-'An AdvertSuite research project can begin with a product niche and a target customer complaint. Collect available ads, examine how offers are packaged and compare destination pages. Build a distinct testing plan around original creative and verified economics rather than repeating the vendor’s promotional success claims.',
+'Open Ecom Search for a specific product niche and inspect the offers shown. Note which ads lead to single-product pages and which lead to bundles. Check shipping and return terms on each page, then calculate your own product margins before testing a new offer.',
 [
 ['Ecommerce founders','Compare product positioning before deciding which offer could meet a real customer need.'],
 ['Meta ad researchers','Study creative styles and funnel entry points in a defined campaign category.'],
