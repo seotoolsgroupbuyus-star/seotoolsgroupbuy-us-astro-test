@@ -122,7 +122,7 @@ import {batchOneAdditionalDetails} from '../lib/product-batch-one-expanded.js';
     <section id="qb-access" class="qb-section qb-section--soft">
       <div class="qb-section__heading"><span class="qb-kicker">Access</span><h2>How to buy QuillBot Group Buy</h2><p>Three clear steps from product selection to setup.</p></div>
       <div class="qb-home-steps">{steps.map((f,i)=><article class="qb-home-step"><div class="qb-home-step-number" aria-hidden="true">{String(i+1).padStart(2,'0')}</div><div class="qb-home-step-row"><div class="qb-home-step-icon"><svg aria-hidden="true"><use href={["#tzt-key","#tzt-card","#tzt-check"][i]}/></svg></div><span class="qb-home-step-tag">{["DISCOVER","ORDER","GET STARTED"][i]}</span></div><h3>{f.name}</h3><p>{f.copy}</p></article>)}</div>
-      {buy&&<a class="qb-inline-link" href={buy} target="_blank" rel="noopener noreferrer">Continue to order <span aria-hidden="true">↗</span></a>}
+      {buy&&<a class="qb-inline-link" href={buy} target="_blank" rel="noopener noreferrer">Order Now <span aria-hidden="true">↗</span></a>}
     </section>
     <section id="qb-comparison" class="qb-section">
       <div class="qb-section__heading"><span class="qb-kicker">Compare access</span><h2>QuillBot direct subscription vs group buy</h2><p>Choose based on control, features and data handling—not price alone.</p></div>
@@ -137,7 +137,7 @@ import {batchOneAdditionalDetails} from '../lib/product-batch-one-expanded.js';
     <section id="qb-packs" class="qb-section qb-section--split">
       <div class="qb-section__heading"><span class="qb-kicker">Choose what fits</span><h2>Single-tool access or a broader toolkit?</h2><p>Compare the type of workflow you need before selecting any package.</p></div>
       <div class="qb-card-grid qb-card-grid--two">
-        <article class="qb-choice"><span class="qb-choice__tag">Focused writing</span><h3>QuillBot only</h3><p>Suitable when paraphrasing, grammar support and summarising are the main requirements.</p><strong>Best for one writing workflow</strong>{buy&&<a href={buy} target="_blank" rel="noopener noreferrer">View current offer ↗</a>}</article>
+        <article class="qb-choice"><span class="qb-choice__tag">Focused writing</span><h3>QuillBot only</h3><p>Suitable when paraphrasing, grammar support and summarising are the main requirements.</p><strong>Best for one writing workflow</strong>{buy&&<a href={buy} target="_blank" rel="noopener noreferrer">Order Now</a>}</article>
         <article class="qb-choice"><span class="qb-choice__tag">Multiple workflows</span><h3>Explore all available plans</h3><p>If you also need SEO research, design or other writing tools, compare available packages and confirm whether QuillBot is included.</p><strong>Best when several tools are required</strong><a href="/pricing-plans/">Explore plans ↗</a></article>
       </div>
     </section>
@@ -163,7 +163,7 @@ import {batchOneAdditionalDetails} from '../lib/product-batch-one-expanded.js';
     </section>
   </div>
   <section id="qb-related" class="qb-section qb-related"><RelatedProducts products={related}/></section>
-  <section class="qb-final"><div class="stgb-container qb-final__inner"><div><span class="qb-kicker">Ready when you are</span><h2>Make your next draft easier to refine.</h2><p>Check the current shared access conditions, then choose the QuillBot offer that fits your writing needs.</p></div><div class="qb-final__actions"><strong>{price} <small>/ month</small></strong>{buy&&<a href={buy} target="_blank" rel="noopener noreferrer">Order QuillBot <span aria-hidden="true">↗</span></a>}</div></div></section>
+  <section class="qb-final"><div class="stgb-container qb-final__inner"><div><span class="qb-kicker">Ready when you are</span><h2>Make your next draft easier to refine.</h2><p>Check the current shared access conditions, then choose the QuillBot offer that fits your writing needs.</p></div><div class="qb-final__actions"><strong>{price} <small>/ month</small></strong>{buy&&<a href={buy} target="_blank" rel="noopener noreferrer">Order Now <span aria-hidden="true">↗</span></a>}</div></div></section>
 </article>
 
 <style>
