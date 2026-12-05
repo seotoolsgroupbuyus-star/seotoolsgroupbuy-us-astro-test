@@ -65,7 +65,7 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 | `quillbot` | Published; $5 monthly. **P0: legacy duration prices disagree with portal** | Repeated guide cleanup and SEO/copy audit done; see `docs/quillbot-final-full-page-qa-2026-12-05.md` | **BLOCKED:** duration reconciliation + final live desktop/mobile sign-off |
 | `moz` | Published; $5 monthly; durations now match live payment portal ($13/$25/$50) | Second-pass source and live-HTML audit; distinct advanced guides; see `docs/moz-main-product-second-pass-qa-2026-12-05.md` | Final deployment parity, mobile/desktop visuals and account features pending |
 | `ubersuggest` | Published; original pricing and checkout unchanged | 2nd-pass ZIP+GitHub audit; punctuation and generic copy fixed; 5/5 CI; see `docs/ubersuggest-second-pass-full-audit-2026-12-05.md` | **Pending** current live desktop/mobile parity and authentic logo |
-| `kwfinder` | Published-status check | Pending full re-audit | Pending |
+| `kwfinder` | Published; original prices and checkout untouched | Source ZIP inspected; 4 features, 4 audiences/workflows, 8 deep guides, 6 examples, 4 related; 5/5 CI on `2ef1dcb3`; see `docs/kwfinder-b01-product-four-source-audit-2026-12-05.md` | Pending latest live mobile/desktop and KWFinder-specific authentic logo |
 | `majestic` | Published-status check | Pending full re-audit | Pending |
 | `serpstat` | Published-status check | Pending full re-audit | Pending |
 | `spyfu` | Published-status check | Pending full re-audit | Pending |
