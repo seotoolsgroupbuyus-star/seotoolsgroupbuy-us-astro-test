@@ -14,6 +14,7 @@ const batchFourteenUnverifiedLegacyGraphic=['keyword-eye','hashtagforlikes','pic
 const batchThirteenUnverifiedLegacyGraphic=['chaupal-tv','semscoop','epidemicsound','authority-labs','animoto','doodly','ispionage','lsigraph','marmalead','selleramp'].includes(entry.slug);
 const batchTwelveUnverifiedLegacyGraphic=['cbengine','keywordrevealer','pexda','unbounce','videoblocks','amztrackers','salehoo','buzzstream','prime-video','netflix'].includes(entry.slug);
 const batchThirteenPortalOnly=batchThirteenUnverifiedLegacyGraphic&&!contactOnly;
+const availabilityUnconfirmed=batchFifteenUnverifiedLegacyGraphic;
 const needsVerifiedLogo=batchFifteenUnverifiedLegacyGraphic || batchFourteenUnverifiedLegacyGraphic || batchThirteenUnverifiedLegacyGraphic || batchTwelveUnverifiedLegacyGraphic || batchElevenUnverifiedLegacyGraphic || batchTenUnverifiedLegacyGraphic || batchNineUnverifiedLegacyGraphic || batchEightUnverifiedLegacyGraphic || batchSevenUnverifiedLegacyGraphic || batchSixLegacyGraphic || (entry.slug==='prowritingaid' && /SEOPTIMER-13-10\.jpg/i.test(entry.featuredImage||'')) || (entry.slug==='serpstat' && /Heading-1-6\.jpg/i.test(entry.featuredImage||'')) || (entry.slug==='seositecheckup' && /seo-site-checkup-group-buy-affordable-se-logo-1\.png/i.test(entry.featuredImage||''));
 const whatsapp='https://wa.me/447845432224?text='+encodeURIComponent('Hi, I have a question about '+name+' group buy');
 ---
@@ -23,11 +24,11 @@ const whatsapp='https://wa.me/447845432224?text='+encodeURIComponent('Hi, I have
       <nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/shop/">Group Buy Tools</a><span aria-hidden="true">/</span><b>{entry.title}</b></nav>
       <div class="hg">
         <div class="tzt-hero-copy">
-          <div class="tzt-hero-badges"><span class="eyebrow">{category}</span><span class="tzt-access-pill"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4L19 6"/></svg>Shared access</span></div>
+          <div class="tzt-hero-badges"><span class="eyebrow">{category}</span><span class="tzt-access-pill"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4L19 6"/></svg>{availabilityUnconfirmed?"Check availability":"Shared access"}</span></div>
           <h1 id="tzt-product-heading">{entry.title}</h1>
           <p class="tzt-hero-tagline">{profile.tagline}</p>
           <p class="sub">{profile.description}</p>
-          <div class="tzt-hero-price"><span>Starts at</span><strong>{price}</strong><span>/month</span></div>
+          <div class="tzt-hero-price"><span>{availabilityUnconfirmed?"Listed from":"Starts at"}</span><strong>{price}</strong><span>/month</span></div>
           <div class="tzt-hero-actions">
             {buy&&<a class="btn" href={buy} target="_blank" rel="noopener noreferrer">{batchThirteenPortalOnly?'Open member portal':contactOnly?'Ask about '+name+' Access':'Get '+name+' Access'} <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>}
             <a class="btn-g" href={whatsapp} target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
@@ -39,14 +40,14 @@ const whatsapp='https://wa.me/447845432224?text='+encodeURIComponent('Hi, I have
             {needsVerifiedLogo?<span class="tzt-card-wordmark" aria-label={name}>{name}</span>:entry.featuredImage&&<img src={entry.featuredImage} alt={entry.featuredAlt||name+' logo'} width="184" height="96" loading="eager" decoding="async" />}
           </div>
           <div class="tzt-card-divider"></div>
-          <div class="tzt-card-pricebox"><span class="tzt-card-caption">Starting from</span><div class="tzt-card-amount">{price}<span>/ month</span></div></div>
+          <div class="tzt-card-pricebox"><span class="tzt-card-caption">{availabilityUnconfirmed?"Listed price, confirm first":"Starting from"}</span><div class="tzt-card-amount">{price}<span>/ month</span></div></div>
           <div class="tzt-card-facts">
             <div><span>Category</span><strong>{category}</strong></div>
-            <div><span>Access</span><strong>group buy</strong></div>
+            <div><span>Access</span><strong>{availabilityUnconfirmed?"Contact to confirm":"group buy"}</strong></div>
             <div><span>Primary use</span><strong>{profile.usage}</strong></div>
           </div>
           {buy&&<a class="btn tzt-card-button" href={buy} target="_blank" rel="noopener noreferrer">{batchThirteenPortalOnly?'Open member portal':contactOnly?'Ask about '+name:'Order '+name} <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>}
-          <p class="tzt-card-summary">Review the available features and account conditions before ordering.</p>
+          <p class="tzt-card-summary">{availabilityUnconfirmed?"Listed pricing does not confirm an active subscription. Ask support to verify the exact service before paying.":"Review the available features and account conditions before ordering."}</p>
         </aside>
       </div>
     </div>
