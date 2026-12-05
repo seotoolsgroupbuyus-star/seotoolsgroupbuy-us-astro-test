@@ -41,7 +41,7 @@ export function productComparisonNote(slug,profile){
   if(amazonResearchSlugs.has(slug))return 'Compare available Amazon marketplaces, product research tools, request limits, keyword databases and whether seller-account integrations are permitted.';
   if(ecommerceResearchSlugs.has(slug))return 'Compare product sources, store coverage, saved lists, export rights and whether store integrations require a personal account.';
   if(indexingSlugs.has(slug))return 'Compare submission quotas, available discovery methods and processing logs. Neither direct nor shared access can guarantee indexing.';
-  if(advertisingSlugs.has(slug))return 'Compare covered ad channels, search filters, data dates and '+parts+' in official versus shared access.';
+  if(advertisingSlugs.has(slug))return 'Compare the available ad channels, historical coverage, search filters, saved searches and export rights in the exact official and shared plans.';
   if(audioSlugs.has(slug))return 'Compare voice rights, generation credits, export quality and '+parts+' in the relevant subscription.';
   if(creativeSlugs.has(slug))return 'Compare asset rights, export formats and '+parts+' on the official plan with what is available in the offered shared session.';
   if(seoSlugs.has(slug))return 'Compare location settings, project quotas, data refresh and '+parts+' between the official plan and offered shared access.';
