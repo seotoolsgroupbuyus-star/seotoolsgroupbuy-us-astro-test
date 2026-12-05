@@ -1,7 +1,8 @@
 import { chromium } from 'playwright';
 import { mkdirSync, writeFileSync } from 'node:fs';
 const base='https://seotoolsgroupbuy.us';
-const routes=['/ahrefs/'];
+const batchFifteenRoutes=["/ai-content-labs/","/designsai/","/dreamart-image-ai/","/nobuna/","/peppercontent/","/steven-ai/","/textwizard/","/theoptimizer/","/wrytly/","/onlinetools-ai/"];
+const routes=['/ahrefs/',...batchFifteenRoutes];
 const sizes=[{name:'mobile',width:390,height:844},{name:'small-mobile',width:320,height:720},{name:'desktop',width:1440,height:900}];
 mkdirSync('reports/visual-health',{recursive:true});
 const browser=await chromium.launch({headless:true});
@@ -29,9 +30,9 @@ for(const size of sizes) {
     const overflowing=[...document.querySelectorAll('body *')].filter(e=>{const r=e.getBoundingClientRect();const cs=getComputedStyle(e);return r.width>15&&r.right>vw+4&&cs.position!=='fixed'&&cs.visibility!=='hidden'}).slice(0,10).map(e=>({tag:e.tagName,cls:String(e.className||'').slice(0,70),right:Math.round(e.getBoundingClientRect().right)}));
     const canonical=document.querySelector('link[rel="canonical"]')?.href||'';
     const jsonLd=[...document.querySelectorAll('script[type="application/ld+json"]')].map(e=>{try{JSON.parse(e.textContent);return true}catch{return false}});
-    return {viewport:vw,scrollWidth:sw,overflow:sw>vw+2,overflowing,missingImages:imgs.filter(i=>!i.loaded&&i.visible).slice(0,30),imagesChecked:imgs.length,canonical,h1:document.querySelectorAll('h1').length,jsonLdValid:jsonLd.every(Boolean),jsonLdCount:jsonLd.length,hasMainNav:!!document.querySelector('nav'),tables:[...document.querySelectorAll('table')].map(t=>({scrollWidth:t.scrollWidth,containerWidth:t.parentElement?.clientWidth||0})).slice(0,10)};
+    return {viewport:vw,scrollWidth:sw,overflow:sw>vw+2,overflowing,missingImages:imgs.filter(i=>!i.loaded&&i.visible).slice(0,30),imagesChecked:imgs.length,canonical,h1:document.querySelectorAll('h1').length,jsonLdValid:jsonLd.every(Boolean),jsonLdCount:jsonLd.length,hasMainNav:!!document.querySelector('nav'),batchSections:['bp-overview','bp-features','bp-inside','bp-audience','bp-how','bp-limits','bp-buy','bp-compare','bp-plans','bp-faq'].filter(id=>!!document.getElementById(id)),contactCta:!!document.querySelector('a[href="/contact/"],a[href="https://seotoolsgroupbuy.us/contact/"]'),tables:[...document.querySelectorAll('table')].map(t=>({scrollWidth:t.scrollWidth,containerWidth:t.parentElement?.clientWidth||0})).slice(0,10)};
    });
-   if(['/', '/shop/'].includes(route)&&size.name==='mobile') await page.screenshot({path:'reports/visual-health/'+route.replaceAll('/','_').replace(/^$/,'home')+'-mobile.png',fullPage:true});
+   if(batchFifteenRoutes.includes(route)&&size.name==='mobile') await page.screenshot({path:'reports/visual-health/'+route.replaceAll('/','_')+'-mobile.png',fullPage:true});
    if(data.overflow) {
     const suspects=await page.evaluate(()=>{
      const vw=document.documentElement.clientWidth;
@@ -64,7 +65,7 @@ for(const size of sizes) {
    }
    const ahrefsLogo=await page.evaluate(()=>{const img=document.querySelector('.stgb-product-detail__logo-img');if(!img)return null;const style=getComputedStyle(img);return {src:img.currentSrc,objectFit:style.objectFit,objectPosition:style.objectPosition,width:Math.round(img.getBoundingClientRect().width),height:Math.round(img.getBoundingClientRect().height),naturalWidth:img.naturalWidth,naturalHeight:img.naturalHeight,inline:img.getAttribute('style')}});
    if(ahrefsLogo)console.log('AHREFS_LOGO_COMPUTED',JSON.stringify({route,size:size.name,...ahrefsLogo}));
-   if(size.name==='desktop')await page.screenshot({path:'reports/visual-health/ahrefs-after-fix-desktop.png',fullPage:false});
+   if(size.name==='desktop'&&batchFifteenRoutes.includes(route))await page.screenshot({path:'reports/visual-health/'+route.replaceAll('/','_')+'-desktop.png',fullPage:false});
    const imageStatus=await page.evaluate(async (imgs)=>Promise.all(imgs.map(async i=>{try{const r=await fetch(i.src,{method:'HEAD',cache:'no-store'});return {src:i.src,status:r.status}}catch(e){return {src:i.src,error:String(e)}}})),data.missingImages);
    results.push({route,size:size.name,status,...data,imageStatus,jsErrors});
   }catch(e){error=String(e.message||e);results.push({route,size:size.name,status,error,jsErrors})}
