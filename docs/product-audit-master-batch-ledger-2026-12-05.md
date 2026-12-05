@@ -67,6 +67,8 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B01: Priority products (5 records)
 
+**B01 combined second-pass QA:** `docs/b01-five-product-combined-second-pass-qa-2026-12-05.md`. All 5 products source-audited; **live production content parity and mobile/desktop sign-off still blocked/unverified**. Do not mark B01 fully Done from green GitHub builds alone.
+
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
 | `quillbot` | Published; $5 monthly. **P0: legacy duration prices disagree with portal** | Repeated guide cleanup and SEO/copy audit done; see `docs/quillbot-final-full-page-qa-2026-12-05.md` | **BLOCKED:** duration reconciliation + final live desktop/mobile sign-off |
