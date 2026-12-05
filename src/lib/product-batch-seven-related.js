@@ -24,10 +24,10 @@ export const batchSevenRelatedSlugs={
     "hixai"
   ],
   "elevenlabs": [
-    "pictory",
-    "invideo-io",
-    "vidiq",
-    "canva"
+    "murf-ai",
+    "lovo-ai",
+    "play-ht",
+    "pictory"
   ],
   "adspy": [
     "bigspy",
