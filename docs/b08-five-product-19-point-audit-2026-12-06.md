@@ -85,3 +85,16 @@ The earlier 19/19 sign-off is historical. A fresh public HTML readback found tha
 - Upgraded the live Playwright workflow to require that exact version, exact product-specific hero tagline, distinctive overview opening, exactly five rendered FAQ details, no source-process leakage, a single hero price and CTA, local brand PNGs and original pay link.
 - Earlier FAQ and duplicate hero concerns must be verified against the **new** deployment. The legacy public view does not prove those issues exist in current source, and the current source alone does not prove the new version is live.
 - This section replaces any unconditional current 19/19 claim above until the stricter workflow succeeds on production. The owner already confirmed payment and activation; no payment routes or activation code were changed.
+
+## Final independent editorial remediation and strict production sign-off
+The independent re-audit detected an older deployed version after the first sign-off. Changes were made to the current repository's B08 product copy, B08-specific template instructions and production verification script, without changing payment/activation code or product commercial fields.
+
+- Natural English: eliminated research-process wording in the dedicated AI Content Labs and AISEO profiles, shortened awkward introductory phrasing, and retained product-specific examples without long dash typography or competitor names.
+- Template: simplified B08 overview, access and price explanatory text and added the stable `data-b08-version="b08-content-v2"` marker on B08 pages. The approved shared compact hero retains one primary price and one primary purchase CTA.
+- FAQ and content parity: the stronger script checks the exact new hero tagline and overview per product, five visible FAQs matched to JSON-LD, four features, eight detailed guides, no research-process phrases, duplicate paragraphs, broken SVGs or dead anchors. It rejects stale deployments rather than passing a generic feature keyword.
+- Related products: each B08 page has four exact curated product links. Three separate helpful article links are not counted as products; the first new selector mistakenly included them and was corrected.
+- Source CI build, CMS and website jobs passed on the final test revision. Original pay URL and $5 prices passed browser readback. Alexa has no purchase CTA.
+
+**LATEST FINAL LIVE RESULT:** GitHub Actions run `47578890378` passed at job `145858543930` with artifact `15956959026`. All five pages at 375px, 768px and 1440px passed (15/15), and all four /shop/ B08 cards passed (4/4). There were **zero failures** in the final strict test. An earlier 14/15 result was a transient old response for AI Content Labs, and an earlier 12-failure related-link run was a test-selector error, not broken product links. Neither is the final evidence.
+
+**Final sign-off: all 19 quality gates PASS within source, current public-rendering and owner-confirmed payment/activation scope.** This audit does not claim a new paid transaction or independently test account entitlements. No purchase links, prices, checkout, activation code or slugs were modified.
