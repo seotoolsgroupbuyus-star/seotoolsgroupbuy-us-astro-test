@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install requests pillow beautifulsoup4
+      - run: pip install requests pillow beautifulsoup4 cairosvg
       - name: Inspect Claude public logo and CBEngine owned artwork
         run: |
           python - <<'PY'
@@ -24,13 +24,18 @@ jobs:
           dest=pathlib.Path('public/assets/images/product-logos');dest.mkdir(parents=True,exist_ok=True)
           h={'User-Agent':'Mozilla/5.0','Accept':'image/png,image/jpeg,image/*'}
           urls=[
-           ('claudeai','https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Claude_AI_symbol.svg/512px-Claude_AI_symbol.svg.png'),
-           ('claudeai','https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Claude_AI_logo.svg/512px-Claude_AI_logo.svg.png')
+           ('claudeai','https://commons.wikimedia.org/wiki/Special:Redirect/file/Claude_AI_symbol.svg'),
+           ('claudeai','https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg'),
+           ('claudeai','https://commons.wikimedia.org/wiki/Special:Redirect/file/Claude_icon.png')
           ]
           for slug,url in urls:
            try:
             r=requests.get(url,headers=h,timeout=15);r.raise_for_status()
-            im=Image.open(io.BytesIO(r.content)).convert('RGBA')
+            if r.content.lstrip().startswith(b'<svg') or 'svg' in r.headers.get('content-type',''):
+             import cairosvg
+             raw=cairosvg.svg2png(bytestring=r.content,output_width=512,output_height=512)
+            else:raw=r.content
+            im=Image.open(io.BytesIO(raw)).convert('RGBA')
             if min(im.size)<80:continue
             canvas=Image.new('RGBA',(512,512),'white')
             fit=ImageOps.contain(im,(485,485),Image.Resampling.LANCZOS)
@@ -54,7 +59,7 @@ jobs:
             try:
              b=requests.get(url,headers=h,timeout=12);b.raise_for_status()
              im=Image.open(io.BytesIO(b.content)).convert('RGBA')
-             if im.width<100 or im.height<35:continue
+             if im.width<75 or im.height<20:continue
              canvas=Image.new('RGBA',(640,380),'white')
              fit=ImageOps.contain(im,(620,350),Image.Resampling.LANCZOS)
              canvas.alpha_composite(fit,((640-fit.width)//2,(380-fit.height)//2))
