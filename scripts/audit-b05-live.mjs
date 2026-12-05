@@ -154,5 +154,5 @@ for(const field of uniqueFields){
 }
 report.passed=report.failures.length===0;
 writeFileSync('reports/b05-live/report.json',JSON.stringify(report,null,2));
-console.log('B05 audit:,report.passed?'PASSED':'FAILED',report.failures.length,'issues');
+console.log('B05 audit:',report.passed?'PASSED':'FAILED',report.failures.length,'issues');
 if(!report.passed)process.exitCode=1;
