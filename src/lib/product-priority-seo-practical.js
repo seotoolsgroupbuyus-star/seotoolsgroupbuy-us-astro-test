@@ -175,4 +175,37 @@ export const prioritySeoPractical={
     ],
     note:"Ubersuggest's vendor feature catalogue and the reports enabled in the supplied managed access may differ. Confirm campaign creation, exports, rank tracking and limits before relying on them."
   },
+  "kwfinder":{
+    terms:[
+      ["KWFinder keyword suggestions","Research seed terms, variations and search questions where supported","Core tool research"],
+      ["Keyword Difficulty and volume","Compare the estimates against search intent and actual ranking URLs","Core tool research"],
+      ["Country and language settings","Investigate different markets where enabled; do not assume every filter is available","Check limits"],
+      ["SERP overview","Inspect competitor pages and the kind of content answering a search","Core tool research"],
+      ["Search queries and saved lists","Daily query caps, list history and saved projects are account-dependent","Confirm before buying"],
+      ["CSV exports and API","Download and developer privileges are not established by a shared group-buy listing","Not guaranteed"],
+      ["SERPChecker, LinkMiner, SERPWatcher, SiteProfiler","Other Mangools applications are not automatically part of KWFinder access","Not guaranteed"],
+      ["Login and privacy","A shared session is not equivalent to your own Mangools account or confidential project history","Managed access"],
+      ["Order and activation","Use the current order link and confirm the login method supplied by this seller","Confirm at checkout"]
+    ],
+    examples:[
+      ["Find searches for a local electrician","Start with a service phrase and set the town you actually serve. Review emergency call-out searches separately from DIY repair questions. Use one service landing page for closely related booking phrases."],
+      ["Build a content cluster for a camping blog","Research a broad topic such as tent waterproofing. Organize cleaning, repair and product comparison queries by intent. One detailed repair guide can cover several similar questions without making near-duplicate articles."],
+      ["Evaluate an attractive low-difficulty keyword","An estimated difficulty of 20 may appear inviting. Open the search results and check whether users want a store category, local service or video. Reject the keyword if your planned content cannot meet that intent."],
+      ["Choose keywords for an online shop category","Separate queries that suggest a ready-to-buy visitor from size guides and educational questions. Use relevant category phrases on product listings and link useful questions to supporting information pages."],
+      ["Check whether a location changes your strategy","Research the same service in two cities where account filters allow it. Compare the search-results mix and avoid assuming a term behaves identically across markets. Only create pages for locations you genuinely serve."],
+      ["Review rankings after publishing","Write down your updated URL and its intended queries. Monitor clicks and impressions in Search Console over a meaningful period. Compare those observations with the research estimates without describing them as guaranteed results."]
+    ],
+    comparisons:[
+      ["KWFinder","Focused long-tail ideas, local targeting and keyword difficulty","Useful for a specific keyword-to-page plan"],
+      ["Ubersuggest","Keyword ideas combined with domain and basic site research","Consider when you also need content and website health questions"],
+      ["Semrush","Broader competitive SEO and marketing research","Consider for multi-domain reports, subject to the exact available account"]
+    ],
+    access:[
+      ["Match the tool to the task","Decide whether you need keyword variations, location-specific demand or SERP review. Confirm those functions in this managed listing."],
+      ["Follow the original purchase route","Use Order Now and read the seller's current activation steps. Do not assume a direct Mangools username or an included bundle."],
+      ["Test a public search first","Begin with one non-sensitive seed keyword and the target location. Check which filters, search limits and export options are enabled."],
+      ["Handle limits without guessing","If an export or another Mangools app is unavailable, note its exact name and ask support about the current entitlement."]
+    ],
+    note:"KWFinder is part of the Mangools family, but its vendor catalogue and this managed offer are different things. Confirm separate app access, query allowances and exports before purchasing."
+  },
 };
