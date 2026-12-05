@@ -4,6 +4,7 @@ export const productLogoAssets={
   "bramework": "/assets/images/product-logos/bramework.png",
   "brandoverflow": "/assets/images/product-logos/brandoverflow.png",
   "blaster-online": "/assets/images/product-logos/blaster-online.png",
+  "buzzstream": "/assets/images/product-logos/buzzstream.png",
   "answerthepublic": "/assets/images/product-logos/answerthepublic.png",
   "article-forge": "/assets/images/product-logos/article-forge.png",
   "authority-labs": "/assets/images/product-logos/authority-labs.png",
