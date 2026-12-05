@@ -864,64 +864,64 @@ export const batchSeventeenEditorial={
 };
 export const batchSeventeenIncluded={
   "adobe-creative-cloud": [
-    "Photoshop editing is useful when the project has a defined outcome. List source assets, final file formats and whether the work is commercial.",
-    "Illustrator artwork is useful when the project has a defined outcome. Choose Photoshop for pixel work, Illustrator for vectors or Premiere for video.",
-    "Premiere Pro workflows is useful when the project has a defined outcome. Confirm named-user permissions, available apps, stock credits and cloud storage.",
-    "Stock asset licensing is useful when the project has a defined outcome. Review fonts, licensed assets and final file compatibility before delivery."
+    "Keep editable masks and layered source images so client revisions remain possible.",
+    "Export vectors with intact paths and suitable color settings for print or web.",
+    "Check codecs, aspect ratio and audio levels before delivering edited footage.",
+    "Document downloaded asset IDs and the license applicable to the finished project."
   ],
   "claudeai": [
-    "Long-document review is useful when the project has a defined outcome. Describe the audience, source material, desired output and what must remain unchanged.",
-    "Content restructuring is useful when the project has a defined outcome. Share only approved excerpts or safe sample data instead of confidential client information.",
-    "Coding assistance is useful when the project has a defined outcome. Ask for a comparison, outline, review checklist or numbered testing plan.",
-    "Iterative editing is useful when the project has a defined outcome. Check every quoted fact, generated code change and critical recommendation."
+    "Match each summary claim to a passage in the original approved document.",
+    "Separate audience needs, verified evidence and key objections when planning an outline.",
+    "Request edge cases and tests for suggested code changes before applying them.",
+    "Review meaning and tone after each revision rather than accepting every rewrite."
   ],
   "lynda": [
-    "Software tutorials is useful when the project has a defined outcome. Decide which skill or deliverable you want by the end of the course.",
-    "Business courses is useful when the project has a defined outcome. Check instructor, lesson level, software version and required tools.",
-    "Learning paths is useful when the project has a defined outcome. Repeat the demonstrated exercise with your own permitted files.",
-    "Progress and certificates is useful when the project has a defined outcome. Use an authorized personal learning profile if named certificates or history matter."
+    "Practice tutorial steps against the correct version of the software.",
+    "Turn business lessons into a specific workplace exercise with feedback.",
+    "Follow prerequisites and finish one applied assignment before moving ahead.",
+    "Confirm whether an individual learner profile can retain verifiable progress."
   ],
   "terapeak": [
-    "Sold price comparisons is useful when the project has a defined outcome. Use model, condition, size and region rather than a vague broad keyword.",
-    "Listing activity is useful when the project has a defined outcome. Compare sale prices, listing counts and timeframe for relevant transactions.",
-    "Shipping and total cost is useful when the project has a defined outcome. Subtract platform fees, shipping, returns and acquisition costs.",
-    "Category and timing clues is useful when the project has a defined outcome. Publish one accurate offer and monitor actual buyer response before scaling inventory."
+    "Compare genuinely similar completed eBay transactions by condition and region.",
+    "Review sale counts alongside active listing competition over a defined period.",
+    "Subtract shipping, fees and returns before treating a sale price as a margin.",
+    "Check category placement and historic timing without assuming future sales."
   ],
   "keywords-everywhere": [
-    "In-page keyword ideas is useful when the project has a defined outcome. Confirm whether Chrome, Edge or Firefox is supported on the current desktop.",
-    "Search volume and CPC is useful when the project has a defined outcome. Set the relevant country and platform before interpreting metrics.",
-    "Bulk keyword analysis is useful when the project has a defined outcome. Group related queries by user intent and remove unrelated variants.",
-    "Cross-platform context is useful when the project has a defined outcome. Avoid unnecessary repeated paid lookups and export useful lists when allowed."
+    "Group related search phrases by intent before checking paid data.",
+    "Review regional volume and CPC alongside the actual competing search pages.",
+    "Deduplicate bulk keyword lists to limit unnecessary credit consumption.",
+    "Distinguish YouTube, Amazon and web-search behavior before planning content."
   ],
   "wordtracker": [
-    "Keyword discovery is useful when the project has a defined outcome. Choose a phrase tied to a genuine customer question.",
-    "Country and time filters is useful when the project has a defined outcome. Select the country and timeframe relevant to the intended page.",
-    "Saved lists and exports is useful when the project has a defined outcome. Compare relevance, ranking competition and content intent.",
-    "Ranking research is useful when the project has a defined outcome. Assign distinct groups to useful pages and track results after publication."
+    "Collect long-tail questions aligned with a single page purpose.",
+    "Set the relevant country and season before comparing keyword demand.",
+    "Organize saved lists so different pages are not assigned the same query.",
+    "Tie ranking observations to dates, locations and actual page performance."
   ],
   "crunchyroll": [
-    "Anime catalog is useful when the project has a defined outcome. Find the title and season before considering a subscription.",
-    "Simulcasts is useful when the project has a defined outcome. Confirm the television, console, browser or mobile app that will be used.",
-    "Ad-free Premium viewing is useful when the project has a defined outcome. Check streams, offline access and advertisements on the actual official tier.",
-    "Device and stream rules is useful when the project has a defined outcome. Avoid assuming an unrelated reseller can provide authorized personal streaming privileges."
+    "Confirm a title's licensed seasons in the viewer's current country.",
+    "Check episode release schedules and language options for the desired series.",
+    "Compare the exact Premium tier's playback and offline conditions.",
+    "Verify device compatibility separately from simultaneous streaming permissions."
   ],
   "audio-block": [
-    "Music discovery is useful when the project has a defined outcome. Mark speech, ambience and transition points on the timeline.",
-    "Sound effects is useful when the project has a defined outcome. Choose music tempo or effects according to what the listener should notice.",
-    "Audio loops is useful when the project has a defined outcome. Verify project use, client distribution and any restrictions before downloading.",
-    "License checks is useful when the project has a defined outcome. Adjust levels under speech and keep the required attribution or license record."
+    "Keep soundtrack volume and frequency balance suitable for clear voiceover.",
+    "Place environmental cues at scene changes instead of crowding every edit.",
+    "Trim and crossfade loops so repetition does not create an audible seam.",
+    "Store the audio file's permitted-use license with the final client project."
   ],
   "blaster-online": [
-    "Thumbnail templates is useful when the project has a defined outcome. Write the one accurate idea a viewer should understand instantly.",
-    "Headline composition is useful when the project has a defined outcome. Keep the focal object distinct from background clutter.",
-    "Image arrangement is useful when the project has a defined outcome. Test a subject-led image against a concise text-led version.",
-    "Export checks is useful when the project has a defined outcome. Inspect the image at phone size before publication."
+    "Keep the focal object readable in a thumbnail-sized phone preview.",
+    "Use a short truthful phrase rather than copying the entire video title.",
+    "Separate subject and background to establish a strong visual hierarchy.",
+    "Inspect the platform's crop and final image quality after exporting."
   ],
   "smhack": [
-    "Publishing calendar is useful when the project has a defined outcome. Confirm which networks still permit official connected publishing.",
-    "Engagement review is useful when the project has a defined outcome. Match each post to campaign objective, audience and creative file.",
-    "Competitor comparisons is useful when the project has a defined outcome. Check who can edit, publish or respond using connected accounts.",
-    "Performance reports is useful when the project has a defined outcome. Review engagement quality, inquiries and campaign results rather than raw counts alone."
+    "Assign channel, deadline and approval owner to each planned post.",
+    "Give incoming comments a responsible responder and escalation process.",
+    "Compare visible competitor post activity without claiming private analytics.",
+    "Review campaign context and network-specific reporting permissions."
   ]
 };
 export const batchSeventeenDeepDive={
