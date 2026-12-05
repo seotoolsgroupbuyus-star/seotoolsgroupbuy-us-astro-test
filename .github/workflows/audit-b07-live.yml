@@ -1,0 +1,29 @@
+name: B07 live browser responsive SEO audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/audit-b07-live.mjs
+      - .github/workflows/audit-b07-live.yml
+permissions:
+  contents: read
+jobs:
+  b07-public-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Check five B07 pages at 375, 768, 1440 and 5 searched shop cards
+        run: node scripts/audit-b07-live.mjs
+      - name: Upload full page screenshots and report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b07-live-browser-audit
+          path: reports/b07-live/
+          if-no-files-found: warn
