@@ -1,0 +1,29 @@
+name: B03 live browser responsive SEO audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/audit-b03-live.mjs
+      - .github/workflows/audit-b03-live.yml
+permissions:
+  contents: read
+jobs:
+  b03-viewport-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Inspect all five public pages at 375, 768 and 1440 px
+        run: node scripts/audit-b03-live.mjs
+      - name: Upload 15 screenshots and per-page audit details
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b03-live-browser-audit
+          path: reports/b03-live/
+          if-no-files-found: warn
