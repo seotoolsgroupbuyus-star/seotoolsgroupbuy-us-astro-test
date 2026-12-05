@@ -1,0 +1,37 @@
+name: B12 source and production quality audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/audit-b12-editorial.mjs
+      - scripts/audit-b12-live.mjs
+      - .github/workflows/audit-b12-live.yml
+      - src/lib/product-b12-priority.js
+      - src/lib/product-logo-assets.js
+      - src/components/BatchProductHero.astro
+permissions:
+  contents: read
+jobs:
+  b12-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Verify B12 content and commercial source
+        run: node scripts/audit-b12-editorial.mjs
+      - name: Verify B12 nine responsive pages and three shop cards
+        run: node scripts/audit-b12-live.mjs
+      - name: Archive B12 screenshots and QA
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b12-product-quality
+          path: |
+            reports/b12-source/
+            reports/b12-live/
+          if-no-files-found: warn
