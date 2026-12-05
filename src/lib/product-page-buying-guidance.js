@@ -1,12 +1,16 @@
 const writingSlugs=new Set(['grammarly','wordai','writesonic','copyai','frase','jasper-ai','rytr-me','wordhero','article-forge','prowritingaid','peppertype','closerscopy','wordtune','spinrewriter','quetext','turnitin','jenni-ai','copymatic-ai','smartcopy','article-builder','texta-ai','chatgpt','neuronwriter','aiseo-ai','bramework','copygenius','hyperwrite-ai','katteb-ai','nichess','smodin','stealthwriterai','hixai','youai']);
-const creativeSlugs=new Set(['canva','freepik','gamma-ai','invideo-io','pictory','storyblocks','envato-elements','placeit','vecteezy','vyond','motionarray','graphicstock','midjourney','leonardo-ai','capcut','renderforest','prezi','picmonkey','iconscout','lovepik','creative-fabrica','fotojet','pixteller','get-stencil','slidebean','lumen5','picsart']);
+const creativeSlugs=new Set(['canva','freepik','gamma-ai','invideo-io','pictory','storyblocks','envato-elements','placeit','vecteezy','vyond','motionarray','graphicstock','midjourney','leonardo-ai','capcut','renderforest','prezi','picmonkey','iconscout','lovepik','creative-fabrica','fotojet','pixteller','get-stencil','slidebean','lumen5','picsart','videoblocks']);
 const advertisingSlugs=new Set(['spyhero','ad-ecommerce','adspy','bigspy','ecomhunt','adheart-me']);
-const amazonResearchSlugs=new Set(['helium-10','jungle-scout','viral-launch']);
-const ecommerceResearchSlugs=new Set(['niche-scraper','sellthetrend','findniche']);
+const amazonResearchSlugs=new Set(['helium-10','jungle-scout','viral-launch','amztrackers']);
+const ecommerceResearchSlugs=new Set(['niche-scraper','sellthetrend','findniche','pexda','salehoo']);
+const streamingSlugs=new Set(['prime-video','netflix']);
+const outreachSlugs=new Set(['buzzstream']);
+const landingSlugs=new Set(['unbounce']);
+const affiliateSlugs=new Set(['cbengine']);
 const indexingSlugs=new Set(['indexification']);
 const audioSlugs=new Set(['elevenlabs','murf-ai','lovo-ai','play-ht']);
 const learningSlugs=new Set(['udemy','skillshare','coursera','linkedin-learning','scribd']);
-const seoSlugs=new Set(['spamzilla','exploding-topics','frase','surfer-seo','kwfinder','moz','writerzen','serpstat','spyfu','majestic','similarweb','buzzsumo','answerthepublic','ubersuggest','mangools','seoptimer','seoscout','woorank','keywordtool-io','seranking','seobility','seositecheckup','topicmojo']);
+const seoSlugs=new Set(['keywordrevealer','spamzilla','exploding-topics','frase','surfer-seo','kwfinder','moz','writerzen','serpstat','spyfu','majestic','similarweb','buzzsumo','answerthepublic','ubersuggest','mangools','seoptimer','seoscout','woorank','keywordtool-io','seranking','seobility','seositecheckup','topicmojo']);
 
 export function productBuyingGuidance(slug,profile){
   const name=profile.name;
@@ -15,7 +19,11 @@ export function productBuyingGuidance(slug,profile){
   const second=feature[1]||'additional features';
   const third=feature[2]||'reporting';
   let outputCopy;
-  if(learningSlugs.has(slug)) outputCopy='Confirm course or document availability, personal learner identity, progress history, download rights and certificate eligibility. Shared access does not establish course ownership or verified credentials.';
+  if(streamingSlugs.has(slug)) outputCopy='Confirm legal account and household permissions, regional title availability, supported devices, watch history privacy and any download restrictions. The service provider can restrict shared access.';
+  else if(outreachSlugs.has(slug)) outputCopy='Do not connect a private email account or upload customer contact records to an unverified shared CRM. Follow applicable outreach and privacy rules.';
+  else if(landingSlugs.has(slug)) outputCopy='Do not store real lead data or attach a production domain to a pooled workspace until privacy, publishing and integration permissions are verified.';
+  else if(affiliateSlugs.has(slug)) outputCopy='Affiliate popularity and commission indicators are not confirmed conversions or profit. Verify offer quality, program restrictions and real campaign economics.';
+  else if(learningSlugs.has(slug)) outputCopy='Confirm course or document availability, personal learner identity, progress history, download rights and certificate eligibility. Shared access does not establish course ownership or verified credentials.';
   else if(amazonResearchSlugs.has(slug)) outputCopy='Use marketplace figures as research estimates. Confirm seller fees, supplier reliability and actual search intent, and do not connect a private Seller Central account without explicit permission.';
   else if(ecommerceResearchSlugs.has(slug)) outputCopy='Product popularity or store spying is not proof of sales. Verify suppliers, shipping, margins, paid-ad rights and any store connection before acting.';
   else if(indexingSlugs.has(slug)) outputCopy='A processed submitted URL does not guarantee Google indexing. Inspect live links, their crawlability and content quality separately.';
@@ -37,6 +45,10 @@ export function productBuyingGuidance(slug,profile){
 export function productComparisonNote(slug,profile){
   const [first,second]=profile.features.map(x=>x[0]);
   const parts=[first,second].filter(Boolean).join(' and ');
+  if(streamingSlugs.has(slug))return 'Compare permitted household and device use, country libraries, playback quality, private profiles and download entitlements. A third-party seat is not automatically a lawful personal subscription.';
+  if(outreachSlugs.has(slug))return 'Compare prospect research, permitted email integration, private contact records, CRM history and collaboration rights before placing client communications in the account.';
+  if(landingSlugs.has(slug))return 'Compare publishing domains, conversion test allowances, lead collection rights, integrations and project privacy in the exact subscription.';
+  if(affiliateSlugs.has(slug))return 'Compare ClickBank research history, product filters, saved lists and export allowances. Treat affiliate demand scores as estimates, not earnings proof.';
   if(learningSlugs.has(slug))return 'Compare the exact course or document catalog, learner identity, ownership of progress, certificate eligibility and download rights. Check the two main product functions separately: '+first+'; '+second+'.';
   if(amazonResearchSlugs.has(slug))return 'Compare available Amazon marketplaces, product research tools, request limits, keyword databases and whether seller-account integrations are permitted.';
   if(ecommerceResearchSlugs.has(slug))return 'Compare product sources, store coverage, saved lists, export rights and whether store integrations require a personal account.';
@@ -59,6 +71,10 @@ export function productStepNotes(slug,profile){
 
 export function productAccessOverview(slug,profile){
   const names=profile.features.slice(0,2).map(f=>f[0].toLowerCase()).join('; ');
+  if(streamingSlugs.has(slug))return 'This independent access listing does not prove an official personal streaming subscription. Verify regional title availability, permitted account sharing, device access, household rules and support before payment.';
+  if(outreachSlugs.has(slug))return 'This outreach research access is independently supplied. Check prospecting functions and CRM data isolation, and avoid adding private contacts or connecting inboxes until access is authorized.';
+  if(landingSlugs.has(slug))return 'This landing-page access is offered independently. Confirm which editor and testing modules are active and whether domains, personal leads and integrations can be handled privately.';
+  if(affiliateSlugs.has(slug))return 'This is independent ClickBank offer research access, not an affiliate earnings guarantee. Confirm historical data, export limits, sharing rules and applicable promotion policies.';
   if(learningSlugs.has(slug))return 'This listing provides learning or reading access through an independent seller, not a guaranteed personal enrollment. Review these functions: '+names+'. Confirm exactly which course or catalog is included, how private progress is stored and whether certificates or downloads are available under the learner\'s own identity.';
   if(amazonResearchSlugs.has(slug))return 'This listing provides Amazon research access through an independent seller. Confirm the marketplace, available modules, project limits and whether seller account connections are disabled.';
   if(ecommerceResearchSlugs.has(slug))return 'This independent listing is for ecommerce research access, not a guaranteed private store account. Confirm available product sources, export quotas and any store integration rules.';
