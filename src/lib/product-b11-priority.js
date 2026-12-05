@@ -16,7 +16,7 @@ export const b11={
         ],
         [
           "Background and effects",
-          "Use available cutouts, transitions and effects without assuming every asset is licensed."
+          "Check background removal, motion tracking and creative effects in the version actually enabled on your device."
         ],
         [
           "Export settings",
@@ -163,8 +163,8 @@ export const b11={
           "Inspect recorded product-ranking trends where enabled."
         ],
         [
-          "Offer evaluation",
-          "Check vendor pages and current terms before deciding what to promote."
+          "New and recurring offers",
+          "Inspect newly listed and recurring products where the marketplace filters support them, then check each vendor's current offer."
         ]
       ]
     },
@@ -272,7 +272,7 @@ export const b11={
       ],
       [
         "Keeping research current",
-        "Recheck active products before publishing content based on historical figures."
+        "Recheck active offers, recurring-billing terms and newly listed products before publishing research based on older figures."
       ],
       [
         "Avoiding unsupported profit projections",
@@ -300,7 +300,7 @@ export const b11={
         ],
         [
           "Series and originals",
-          "Find episodic productions and exclusive programming where available."
+          "Find episodic productions, originals and regional music content where the current catalog provides them."
         ],
         [
           "Playback on devices",
@@ -548,7 +548,7 @@ export const b11={
       ],
       [
         "Organizing a long document",
-        "Use only appropriately authorized files and request a section-by-section summary."
+        "Use only appropriately authorized files. Ask focused follow-up questions about evidence, implications and differences between document sections."
       ],
       [
         "Evaluating a code patch",
@@ -580,7 +580,7 @@ export const b11={
       "name": "ClosersCopy",
       "tagline": "Plan sales messages using copywriting frameworks and a structured editor.",
       "usage": "Sales pages, advertising hooks, marketing emails and custom writing frameworks",
-      "description": "ClosersCopy supports sales-focused writing with template frameworks and custom workflows. The value comes from applying a relevant structure to a real offer. Generated wording still needs fact checking and editing, and available framework or export allowances depend on the account.",
+      "description": "ClosersCopy supports sales-focused writing through frameworks and custom workflows. Its product materials describe SalesAI, BlogAI and StoryAI modes, but the active account must confirm which are enabled. Generated copy still needs factual editing and available writing allowances depend on the plan.",
       "features": [
         [
           "Sales frameworks",
