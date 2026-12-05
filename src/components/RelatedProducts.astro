@@ -4,6 +4,7 @@ import {productCategoryName,productPrice,formatProductPrice} from '../lib/catalo
 import labels from '../lib/site-default-copy.json';
 import {productLogoData} from '../lib/legacy-render.js';
 import {productLogoAsset} from '../lib/product-logo-assets.js';
+import {b04CardSummary} from '../lib/product-b04-copy-quality.js';
 const {products=[]}=Astro.props;
 ---
 {products.length>0&&<section class="stgb-product-detail__related">
@@ -16,7 +17,7 @@ const {products=[]}=Astro.props;
       {products.map(p=>{const price=productPrice(p);const logo=productLogoData(p.title);const b04Logo=['jasper-ai','wordai','copyai','frase','writesonic'].includes(p.slug)?productLogoAsset(p.slug):null;return <a class="stgb-related-card stgb-product-card" href={url(p.slug)}><div class="stgb-related-card__inner">
         <div class="stgb-related-card__media">{b04Logo?<img class="stgb-related-card__img" src={b04Logo} alt={p.title+" logo"} width="247" height="296" loading="lazy" decoding="async" style="object-fit:contain;padding:18px"/>:p.featuredImage?<img class="stgb-related-card__img" src={p.featuredImage} alt={p.featuredAlt||p.title} loading="lazy" decoding="async"/>:<div class="stgb-related-card__fallback" style={`background-color:${logo.color}`}>{logo.initials}</div>}</div>
         <div class="stgb-related-card__divider"></div><div class="stgb-related-card__body">
-          <span class="stgb-related-card__category">{productCategoryName(p)}</span><h3 class="stgb-related-card__name">{p.title}</h3>
+          <span class="stgb-related-card__category">{productCategoryName(p)}</span><h3 class="stgb-related-card__name">{p.title}</h3>{b04CardSummary[p.slug]&&<p class="stgb-related-card__brief" style="font-size:12px;line-height:1.45;min-height:34px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">{b04CardSummary[p.slug]}</p>}
           <div class="stgb-related-card__pricing"><div class="stgb-related-card__price-wrap"><span class="stgb-related-card__price">{p.stockStatus==='outofstock'?'Unavailable':price.current?formatProductPrice(price.current):'Contact us'}</span>{p.stockStatus!=='outofstock'&&<span class="stgb-related-card__per">{labels.price_suffix_card||'/mo'}</span>}</div>{price.onSale&&<span class="stgb-related-card__old">{formatProductPrice(price.regular)}</span>}</div>
           <span class="stgb-related-card__cta">{labels.related_view_details}</span></div>
       </div></a>})}
