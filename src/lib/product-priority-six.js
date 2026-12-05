@@ -149,37 +149,37 @@ export const prioritySixEditorial={
     "audiences": [
       [
         "SEO specialists",
-        "Compare backlink profiles and prepare useful technical audits."
+        "SEO specialists can compare competitor backlink profiles and search pages, then use their findings to prioritise specific client improvements."
       ],
       [
         "Content teams",
-        "Research keyword clusters and pages that answer real searches."
+        "Content teams can investigate search demand before choosing article topics, while checking whether existing pages already answer the same questions."
       ],
       [
         "Freelancers",
-        "Review clients' competitors while managing the credit allowance."
+        "Freelancers can plan focused research sessions for each client and avoid exhausting daily credits on unrelated reports."
       ],
       [
         "Website owners",
-        "Find content gaps and identify pages worth improving."
+        "Website owners can identify realistic opportunities by comparing their pages with competitors that attract the same audience."
       ]
     ],
     "workflow": [
       [
         "Start with one question",
-        "Choose a domain and the specific research task first."
+        "Choose one website and a clear research question before opening reports so that every search serves a specific SEO decision."
       ],
       [
         "Inspect competing pages",
-        "Review organic results and the pages attracting relevant searches."
+        "Review the strongest competing pages and their referring domains to understand what attracts traffic or relevant links."
       ],
       [
         "Find useful opportunities",
-        "Compare keyword intent and referring domains before selecting priorities."
+        "Compare research findings with your own content and choose a few useful improvements instead of chasing every possible keyword."
       ],
       [
         "Save the findings",
-        "Record actionable evidence and avoid unnecessary credit use."
+        "Record the relevant reports and next actions while monitoring how many credits remain in the current daily allowance."
       ]
     ],
     "insights": [
@@ -215,37 +215,37 @@ export const prioritySixEditorial={
     "audiences": [
       [
         "Students",
-        "Improve clarity in assignments while preserving attribution."
+        "Students can review assignment clarity and grammar while keeping their own argument intact and citing the material they use."
       ],
       [
         "Writers",
-        "Revise repetitive paragraphs and improve readability."
+        "Content writers can remove repetition and improve sentence flow without introducing new claims or changing the original message."
       ],
       [
         "Freelancers",
-        "Polish client copy with consistent tone and grammar."
+        "Freelancers can polish client drafts for tone and readability while keeping sensitive material away from unverified shared sessions."
       ],
       [
         "Researchers",
-        "Summarise notes and organise citations for checking."
+        "Researchers can summarise reading notes and organise references, then verify each important detail against the original source."
       ]
     ],
     "workflow": [
       [
         "Paste a short passage",
-        "Remove sensitive material before using the editor."
+        "Paste a short passage after removing confidential information so the editor can focus on a manageable part of the draft."
       ],
       [
         "Select a writing mode",
-        "Test the available paraphrasing styles and word limits."
+        "Try the available rewriting modes and compare results with the original for accuracy, tone and sentence structure."
       ],
       [
         "Review each change",
-        "Check names, meaning and technical claims against the original."
+        "Review each proposed change manually and correct any wording that weakens the meaning or introduces an inaccurate claim."
       ],
       [
         "Finish the draft",
-        "Check grammar and citations before sharing the final text."
+        "Finish by checking grammar and references so the final document reads naturally and includes appropriate attribution."
       ]
     ],
     "insights": [
@@ -281,37 +281,37 @@ export const prioritySixEditorial={
     "audiences": [
       [
         "SEO consultants",
-        "Build competitor research and technical action plans."
+        "SEO consultants can research competing websites and prepare keyword briefs that lead to clear recommendations for client pages."
       ],
       [
         "Bloggers",
-        "Choose useful content topics around real search questions."
+        "Small business teams can discover questions relevant to their services and avoid creating content around unrelated high volume searches."
       ],
       [
         "Agencies",
-        "Compare permitted projects and prepare client reports."
+        "Content strategists can compare competing articles and organise topics around reader intent before assigning new drafts."
       ],
       [
         "Website owners",
-        "Identify search opportunities and technical issues."
+        "Agencies can prepare technical priorities and domain comparisons while observing the account's active project and reporting limits."
       ]
     ],
     "workflow": [
       [
         "Select your market",
-        "Choose a domain and the country relevant to its audience."
+        "Start with the target domain and country because keyword opportunities depend on the actual market and intended audience."
       ],
       [
         "Research keywords",
-        "Use Keyword Magic to group queries by intent."
+        "Use Keyword Magic Tool to group related phrases by topic and plan content that satisfies each searcher's purpose."
       ],
       [
         "Compare competitors",
-        "Check organic pages and topic gaps worth addressing."
+        "Review competing websites and identify useful information your pages could add without copying another publisher's content."
       ],
       [
         "Audit the website",
-        "Confirm technical warnings before making changes."
+        "Inspect Site Audit warnings and confirm the important problems on the live site before recommending changes."
       ]
     ],
     "insights": [
@@ -347,37 +347,37 @@ export const prioritySixEditorial={
     "audiences": [
       [
         "Freelancers",
-        "Choose tools that directly support paid project work."
+        "Freelancers can select a small collection of applications that directly supports the deliverables they regularly produce for clients."
       ],
       [
         "Agencies",
-        "Compare individual tools and confirmed access bundles."
+        "Agencies can compare individual listings and bundles before deciding whether a plan includes every tool required by the team."
       ],
       [
         "Students",
-        "Find writing and research software for specific tasks."
+        "Students can find suitable writing and research software for a particular assignment rather than choosing by the number of available products."
       ],
       [
         "Small businesses",
-        "Prioritise the tools needed for current marketing work."
+        "Small businesses can begin with one marketing goal and compare relevant research or design tools before purchasing access."
       ]
     ],
     "workflow": [
       [
         "Identify your task",
-        "Choose keyword research, writing, design or another category."
+        "Choose the main task first, such as backlink research, writing improvement or visual design, before comparing software subscriptions."
       ],
       [
         "Compare named products",
-        "Read their actual features and access limitations."
+        "Open the named tool pages and check which capabilities are directly relevant to the outcome you need."
       ],
       [
         "Check the listing",
-        "Review the product price and published plan details."
+        "Review product prices and account limits individually rather than assuming a general catalog entry provides every premium service."
       ],
       [
         "Select a suitable option",
-        "Choose one tool or an explicitly confirmed bundle."
+        "Select a suitable individual tool or an explicitly confirmed bundle once the included products and access conditions are clear."
       ]
     ],
     "insights": [
@@ -413,37 +413,37 @@ export const prioritySixEditorial={
     "audiences": [
       [
         "Content writers",
-        "Find tools that support research and revisions."
+        "Content writers can separate research, first drafts and editing into clear stages, then choose applications suited to each part of the process."
       ],
       [
         "Students",
-        "Use grammar and citation aids with appropriate attribution."
+        "Students can use grammar and citation tools to improve their writing while following academic rules about originality and attribution."
       ],
       [
         "Marketing teams",
-        "Choose drafting tools suited to real campaigns."
+        "Marketing teams can prepare campaign drafts with writing software and verify every product claim before publishing promotional material."
       ],
       [
         "Editors",
-        "Compare clarity, tone and revision workflows."
+        "Editors can compare rewriting tools on the same passage to assess tone, clarity and how closely each result preserves the author's voice."
       ]
     ],
     "workflow": [
       [
         "Choose a writing goal",
-        "Decide whether you need drafting, editing or research."
+        "Decide whether the job needs research, drafting, rewriting or final editing before selecting a writing application."
       ],
       [
         "Compare individual tools",
-        "Review the actual features of relevant products."
+        "Compare the available features of named tools using a short example from the type of content you usually produce."
       ],
       [
         "Check available access",
-        "Confirm writing limits and account restrictions."
+        "Check text length limits and project privacy conditions before opening lengthy drafts or uploading confidential documents."
       ],
       [
         "Review the output",
-        "Verify claims, references and voice before publishing."
+        "Review the final wording, factual statements and citations manually before giving a draft to a client or publishing it."
       ]
     ],
     "insights": [
@@ -479,37 +479,37 @@ export const prioritySixEditorial={
     "audiences": [
       [
         "Web designers",
-        "Choose imagery suited to landing pages and layouts."
+        "Web designers can choose stock images that fit their page layouts and leave adequate space for headlines and interface elements."
       ],
       [
         "Social marketers",
-        "Find campaign visuals and adapt them to brand guidelines."
+        "Social marketers can select a consistent visual style across campaign images while checking the usage rights of each asset."
       ],
       [
         "Bloggers",
-        "Illustrate articles with relevant licensed assets."
+        "Bloggers can illustrate articles with relevant photographs or graphics rather than adding decorative visuals that distract from the topic."
       ],
       [
         "Agencies",
-        "Manage asset selection and usage records for clients."
+        "Agencies can organise image downloads by client and maintain records of the license covering each finished design."
       ]
     ],
     "workflow": [
       [
         "Set the visual brief",
-        "Define the project, audience and required image type."
+        "Prepare an image brief that defines the subject, intended placement, dimensions and audience before searching for stock media."
       ],
       [
         "Search suitable assets",
-        "Check composition, dimensions and media formats."
+        "Compare candidate images for composition and usable space while ensuring the file format suits the design project."
       ],
       [
         "Verify the license",
-        "Review the exact permitted usage and download rights."
+        "Check licensing and download restrictions for the chosen asset before using it in advertising or client deliverables."
       ],
       [
         "Prepare the design",
-        "Adapt crop and styling without violating the asset terms."
+        "Store the original asset identifier and the relevant license with the completed design for future reference."
       ]
     ],
     "insights": [
@@ -544,40 +544,40 @@ export const prioritySixEditorial={
 };
 export const prioritySixIncluded={
   "ahrefs": [
-    "Site Explorer for backlink and organic competitor research.",
-    "Backlink Checker for examining links and referring domains.",
-    "Keywords Explorer for keyword ideas, search demand and difficulty.",
-    "Exports within the available daily credits. Rank Tracker and API are excluded."
+    "Use Site Explorer to review competitor pages and organic visibility where the managed account permits those reports.",
+    "Use Backlink Checker to examine linking websites and compare relevant opportunities without relying only on raw backlink counts.",
+    "Explore keyword ideas and difficulty estimates in Keywords Explorer to plan useful articles and service pages.",
+    "Export the reports supported by the account while staying within 50 listed daily credits. Rank Tracker and API are excluded."
   ],
   "quillbot": [
-    "Paraphrasing modes for sentence and paragraph revision.",
-    "Grammar suggestions that still need editorial review.",
-    "Summarisation tools for longer notes where supported.",
-    "Citation support; plagiarism checks are not guaranteed in shared access."
+    "Use the available paraphrasing modes to compare sentence alternatives and improve flow while preserving the writer's meaning.",
+    "Review grammar suggestions in their original context because technical language and proper names may require manual judgement.",
+    "Summarise long notes to identify important points, then confirm details and exceptions using the original document.",
+    "Use available citation features for reference formatting. Plagiarism checks and word limits require separate confirmation."
   ],
   "semrush-group-buy": [
-    "Keyword Magic Tool and keyword research where enabled.",
-    "Domain Overview and Organic Research for competitor comparisons.",
-    "Site Audit reports within the account's project limits.",
-    "Position tracking and export options require confirmation."
+    "Explore keyword ideas using Keyword Magic Tool when the current account allows the necessary reports and searches.",
+    "Use Domain Overview and Organic Research to compare relevant competitors and investigate their ranking pages.",
+    "Review Site Audit reports and confirm important technical warnings before asking a developer to make changes.",
+    "Check whether position tracking and exports are enabled because saved projects and download allowances may be restricted."
   ],
   "tools": [
-    "SEO listings such as Ahrefs, Semrush and keyword research tools.",
-    "AI and writing listings for drafting and text improvement.",
-    "Design and stock asset listings with varying license conditions.",
-    "Marketing and ecommerce tools grouped by their main purpose."
+    "Browse dedicated SEO products for keyword research, backlink analysis and technical crawling according to the task at hand.",
+    "Compare AI writing and editing tools for outlining, rewriting and grammar review rather than treating them as interchangeable.",
+    "Review design editors and stock libraries separately because creating a graphic and licensing an asset require different tools.",
+    "Find advertising and ecommerce research products, then confirm what each named listing actually provides before choosing access."
   ],
   "content-and-writing": [
-    "Editing and grammar categories with named product choices.",
-    "Paraphrasing options for sentence and paragraph revisions.",
-    "AI drafting tools for outlines, articles and marketing copy.",
-    "Research and citation assistance when available in a selected product."
+    "Compare grammar and style editors when the main objective is improving text that has already been written.",
+    "Use paraphrasing tools for sentence revisions while preserving the original meaning and respecting source attribution.",
+    "Explore drafting applications for outlines and early content, then check all product facts before publishing a final version.",
+    "Review research and citation applications by their actual features instead of assuming they are included in one general package."
   ],
   "graphic-stock": [
-    "Photos and visual search associated with historical GraphicStock.",
-    "Vectors and illustrations where supported by the current library.",
-    "Design resources for websites and campaign visuals.",
-    "Download allowances and commercial rights require confirmation."
+    "Explore the types of stock photographs associated with the historical GraphicStock library and verify present availability.",
+    "Find vectors and illustrations suited to digital design when they are included in the available collection.",
+    "Choose images that work in websites and marketing layouts by reviewing composition, size and file format.",
+    "Confirm the current download allowance and commercial license before using any assets in a client project."
   ]
 };
 export const prioritySixDeepDive={
