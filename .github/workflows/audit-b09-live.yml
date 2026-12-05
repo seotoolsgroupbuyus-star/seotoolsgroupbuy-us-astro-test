@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - scripts/audit-b09-live.mjs
+      - scripts/audit-b09-editorial.mjs
       - .github/workflows/audit-b09-live.yml
 permissions:
   contents: read
@@ -18,6 +19,8 @@ jobs:
           node-version: '22'
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
+      - name: Verify B09 complete product and editorial source quality
+        run: node scripts/audit-b09-editorial.mjs
       - name: Verify B09 five pages, preserved checkout routes and shop cards
         run: node scripts/audit-b09-live.mjs
       - name: Upload B09 screenshots and result
@@ -25,5 +28,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: b09-live-audit
-          path: reports/b09-live/
+          path: |
+            reports/b09-live/
+            reports/b09-source/
           if-no-files-found: warn
