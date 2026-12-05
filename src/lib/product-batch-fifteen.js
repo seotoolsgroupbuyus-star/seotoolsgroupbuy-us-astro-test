@@ -959,14 +959,6 @@ export const batchFifteenDeepDive={
     [
       "Protecting model credentials",
       "Shared seats create a real risk if API keys are reused or visible to other users. Prefer authorized private connections or avoid connecting sensitive accounts."
-    ],
-    [
-      "Provider keys may be required",
-      "A subscription to the editor does not automatically include model API usage"
-    ],
-    [
-      "Review original meaning",
-      "Generated text still needs factual checks, human editing and publication-rights review"
     ]
   ],
   "designsai": [
@@ -985,14 +977,6 @@ export const batchFifteenDeepDive={
     [
       "Checking speech and audio rights",
       "Synthetic voice and audio generation involve different permissions from design files. Verify consent and commercial use before release."
-    ],
-    [
-      "The interface has evolved",
-      "The older Logomaker and Videomaker labels may not map one-to-one to today's product"
-    ],
-    [
-      "Generated brand work needs review",
-      "Examine trademarks, originality and commercial licenses"
     ]
   ],
   "dreamart-image-ai": [
@@ -1011,14 +995,6 @@ export const batchFifteenDeepDive={
     [
       "Reviewing generation limits",
       "Establish the provider, monthly credits and storage before committing to a project that depends on repeated image generation."
-    ],
-    [
-      "Legacy identity is uncertain",
-      "Confirm the actual generator, domain and login rather than relying on an old title"
-    ],
-    [
-      "Credits may limit output",
-      "Do not promise unrestricted or unlimited generation"
     ]
   ],
   "nobuna": [
@@ -1037,14 +1013,6 @@ export const batchFifteenDeepDive={
     [
       "Planning future maintenance",
       "Ask who delivers vulnerability patches, updates and developer support, since owning a download is not the same as owning vendor services."
-    ],
-    [
-      "GPL does not guarantee vendor services",
-      "Downloads and official product support are separate rights"
-    ],
-    [
-      "Legacy shop status is uncertain",
-      "Confirm an active provider before purchase"
     ]
   ],
   "peppercontent": [
@@ -1063,14 +1031,6 @@ export const batchFifteenDeepDive={
     [
       "Approving final content",
       "Use a review stage for dates, product claims, copyright and brand voice instead of relying on a promised conversion or ROI outcome."
-    ],
-    [
-      "Peppertype is not automatically included",
-      "A separate legacy AI writer may have changed or ended"
-    ],
-    [
-      "Managed briefs may contain private information",
-      "Verify workspace data separation and permissions"
     ]
   ],
   "steven-ai": [
@@ -1089,14 +1049,6 @@ export const batchFifteenDeepDive={
     [
       "Finishing the video sound",
       "Test subtitle placement, narration timing, soundtrack permissions and export resolution on the actual account."
-    ],
-    [
-      "Text-to-video is not fully automatic quality",
-      "Generated imagery needs review for accuracy and continuity"
-    ],
-    [
-      "Voice and stock rights differ",
-      "Check model, soundtrack and avatar permissions"
     ]
   ],
   "textwizard": [
@@ -1115,14 +1067,6 @@ export const batchFifteenDeepDive={
     [
       "Checking integrations",
       "The product identity must be established before assuming plugins, editor connections or unrelated text-commerce functions."
-    ],
-    [
-      "Old source mixes different companies",
-      "Text commerce features are not proof of TextWizard writing capabilities"
-    ],
-    [
-      "Current product availability unverified",
-      "Confirm live editor, price and permissions"
     ]
   ],
   "theoptimizer": [
@@ -1141,14 +1085,6 @@ export const batchFifteenDeepDive={
     [
       "Managing creative variants",
       "Group ad assets by actual experiment and preserve change history so an analyst can tell what was modified."
-    ],
-    [
-      "Automation can spend or pause real ads",
-      "Never connect production ad accounts to unverified shared access"
-    ],
-    [
-      "Rules have plan limits",
-      "Verify network compatibility, reporting and action quotas"
     ]
   ],
   "wrytly": [
@@ -1167,14 +1103,6 @@ export const batchFifteenDeepDive={
     [
       "Reviewing output for publication",
       "Check facts, citations, originality and tone in an editor-controlled document before releasing AI-assisted prose."
-    ],
-    [
-      "SEO rankings are not guaranteed",
-      "Generated text alone does not establish search quality"
-    ],
-    [
-      "Current service status uncertain",
-      "Confirm application, credentials and quota"
     ]
   ],
   "onlinetools-ai": [
@@ -1193,14 +1121,6 @@ export const batchFifteenDeepDive={
     [
       "Understanding shared data",
       "Determine whether other users can see tasks, saved files or account details. Do not enter private information before this is known."
-    ],
-    [
-      "Original listing lacks feature evidence",
-      "Specific AI/SEO tools are not asserted without proof"
-    ],
-    [
-      "Current service not established",
-      "A commercial listing is not proof of an operational product"
     ]
   ]
 };
