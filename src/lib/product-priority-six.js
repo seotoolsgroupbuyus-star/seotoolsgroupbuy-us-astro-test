@@ -190,8 +190,8 @@ export const prioritySixEditorial={
     ],
     "faq": [
       [
-        "How many credits come with access?",
-        "The existing listing states 50 daily credits. Ask which reports consume them and whether your intended workflow fits the available allowance."
+        "What should I do if a report does not load?",
+        "Check whether other reports open and note the exact error and report name. Contact support with those details rather than repeatedly refreshing the same request."
       ],
       [
         "Is this the same as an official Ahrefs account?",
