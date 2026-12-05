@@ -1,0 +1,29 @@
+name: B09 live page and responsive audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/audit-b09-live.mjs
+      - .github/workflows/audit-b09-live.yml
+permissions:
+  contents: read
+jobs:
+  b09-public-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Verify B09 five pages, preserved checkout routes and shop cards
+        run: node scripts/audit-b09-live.mjs
+      - name: Upload B09 screenshots and result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b09-live-audit
+          path: reports/b09-live/
+          if-no-files-found: warn
