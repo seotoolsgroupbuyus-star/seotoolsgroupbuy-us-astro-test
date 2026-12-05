@@ -3,7 +3,7 @@ export const prioritySixProfiles={
     "name": "Ahrefs",
     "tagline": "Explore backlinks, competing pages and keyword opportunities.",
     "usage": "Backlink analysis and SEO research",
-    "description": "Ahrefs helps SEO teams study referring domains, keyword demand and competing pages. This listing states 50 daily credits and $20 monthly access. Rank Tracker and API are not included.",
+    "description": "Ahrefs helps SEO teams investigate referring domains, keyword demand and competing pages before planning SEO improvements.",
     "features": [
       [
         "Site Explorer",
@@ -19,7 +19,7 @@ export const prioritySixProfiles={
       ],
       [
         "Report Exports",
-        "Save the reports available in the current account and record findings carefully so the listed daily credit allowance is not wasted on duplicate searches."
+        "Export available research findings into a working spreadsheet, then record the page, domain and date behind each conclusion so the research stays actionable."
       ]
     ]
   },
@@ -157,7 +157,7 @@ export const prioritySixEditorial={
       ],
       [
         "Freelancers",
-        "Freelancers can plan focused research sessions for each client and avoid exhausting daily credits on unrelated reports."
+        "Freelancers can use competitor comparisons to prepare focused proposals, with a clear distinction between observed data and estimated search performance."
       ],
       [
         "Website owners",
@@ -179,14 +179,10 @@ export const prioritySixEditorial={
       ],
       [
         "Save the findings",
-        "Record the relevant reports and next actions while monitoring how many credits remain in the current daily allowance."
+        "Turn the findings into a shortlist of pages to improve, broken links to repair and outreach prospects to assess."
       ]
     ],
     "insights": [
-      [
-        "Credit limits matter",
-        "A small research plan helps preserve the listed daily credits and gives every opened report a clear purpose tied to a real SEO decision."
-      ],
       [
         "Estimates need context",
         "Backlink and traffic estimates can help compare opportunities, but the final recommendation should also consider page relevance and first party site data."
