@@ -11,18 +11,18 @@
   "featuredAlt": "Prime Video Group Buy",
   "categories": [
     {
-      "name": "external",
-      "slug": "external",
-      "domain": "product_type"
-    },
-    {
       "name": "Streaming",
       "slug": "streaming",
       "domain": "product_cat"
+    },
+    {
+      "name": "external",
+      "slug": "external",
+      "domain": "product_type"
     }
   ],
-  "seoTitle": "Affordable Prime Video Group Buy – Save on Subscription Costs!",
-  "seoDescription": "Prime Video group buy and enjoy unlimited access to movies, TV shows, and exclusive content at a fraction of the price.",
+  "seoTitle": "Prime Video Group Buy | Regional Streaming Access",
+  "seoDescription": "Explore Prime Video movies and series from $5. Confirm your country, included titles, lawful account access and device limits.",
   "focusKeyword": "Prime Video Group Buy",
   "price": "5",
   "regularPrice": "10",
