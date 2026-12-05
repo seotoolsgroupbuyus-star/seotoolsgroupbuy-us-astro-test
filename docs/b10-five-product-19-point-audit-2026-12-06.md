@@ -37,21 +37,21 @@ Old CMS artwork was reviewed and found to contain unrelated or placeholder brand
 | 2 | Actual relevant product reference pages reviewed | PASS |
 | 3 | Existing meaningful CMS information retained | PASS |
 | 4 | Natural original English without public source references | PASS newly authored module |
-| 5 | Approved compact hero and section coverage | PASS source; fresh live check pending |
-| 6 | Distinct user actions and semantic deduplication | PASS editorial review; live pending |
+| 5 | Approved compact hero and section coverage | PASS source and final strict live |
+| 6 | Distinct user actions and semantic deduplication | PASS editorial review and strict live |
 | 7 | Verified/conditional feature treatment and legacy status | PASS source |
 | 8 | Five authentic logos stored locally | PASS source: all five inspected local PNGs; current live parity must pass |
-| 9 | Appropriate icons and anchor references | PENDING latest browser |
-| 10 | Four relevant published, in-stock related tools | PASS source; live pending |
-| 11 | Prices and order destination unchanged | PASS CMS; browser pending |
+| 9 | Appropriate icons and anchor references | PASS final strict browser 47582324227 |
+| 10 | Four relevant published, in-stock related tools | PASS source and strict live |
+| 11 | Prices and order destination unchanged | PASS CMS and strict live |
 | 12 | Natural punctuation without excessive long dashes | PASS new module |
-| 13 | SEO metadata, H1, canonical and schemas | PASS CMS/source; live pending |
-| 14 | Five distinct FAQs with matching structured data | PASS source routing; browser pending |
+| 13 | SEO metadata, H1, canonical and schemas | PASS CMS, source and live |
+| 14 | Five distinct FAQs with matching structured data | PASS source routing and live FAQ matching |
 | 15 | Readback and one-to-one product module mapping | PASS source |
-| 16 | Image URLs, redirects, name leakage, related links | PENDING latest strict live-rendered content parity |
-| 17 | Astro, CMS, internal links, readiness, website jobs | PENDING final commit |
-| 18 | Mobile/tablet/desktop and shop rendering | PENDING corrected browser |
-| 19 | Action-driven practical English and genuine tool-specific content | PASS current editorial source; final live needed |
+| 16 | Image URLs, redirects, name leakage, related links | PASS latest source/render parity |
+| 17 | Astro, CMS, internal links, readiness, website jobs | PASS five CI checks and latest browser |
+| 18 | Mobile/tablet/desktop and shop rendering | PASS 15/15 viewports and 5/5 shop |
+| 19 | Action-driven practical English and genuine tool-specific content | PASS current editorial and exact live content |
 
 **Do not mark B10 fully complete until verified newest browser evidence and remaining logo gate are closed.**
 
@@ -76,3 +76,16 @@ All five brand PNGs have now been inspected and locally stored. BigSpy, Bramewor
 An independent editorial refinement removed repeated profitability claims from BigSpy, repeated uncertainty wording in BrandOverflow and repeated account privacy cautions in BuzzStream. The main limits and privacy sections retain necessary distinctions; practical guides now focus on different tasks. The protected payment/activation implementation was never edited.
 
 Strict browser testing now checks **all eight guide headings and all five FAQ questions** against the exact current source module. A previous live attempt reported three BrandOverflow failures because the test still expected the old guide heading after an editorial change. The fixture has now been corrected to the new approved heading. Final sign-off depends on the subsequent run, not this earlier test.
+
+## Final strict public content and functional QA
+GitHub Actions run `47582324227` completed successfully. It records **B10 SOURCE PASS 0** and **B10 PASS 0** with 15/15 responsive product-page checks (5 pages x 3 viewports) and 5/5 shop cards. The B10 source and public checks validate:
+- Exact approved hero tagline, overview, all eight detailed guide headings and all five FAQ question texts per page
+- Visible FAQs matched to FAQPage schema, plus Product/WebPage and BreadcrumbList schema
+- One H1, current canonical and SEO meta description
+- Four valid curated product links, working jump anchors, SVG references, and no broken images or horizontal overflow
+- Correct original price for BigSpy ($10) and other four products ($5), plus unchanged public pay destination
+- Locally stored hero/shop PNG images and current product-page source version
+
+The earlier browser failures were either a malformed test assertion, a stale deployment during logo upload, or a test fixture that used the previous BrandOverflow guide heading. They are **not** the final evidence. The separate independent BrandOverflow brand-identity check is still in progress. If its favicon cannot be established as an authentic company mark, its logo gate remains partial despite the image loading correctly.
+
+Five source workflows (Astro, CMS, website, internal linking/crawl and offline readiness) passed on source commit `6334510cfff38904cf2fb303ab987c2a71980308`. No payment code or purchase/activation implementation was changed. The owner-confirmed payment/activation test remains prior evidence, not a new transaction.
