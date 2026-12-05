@@ -32,6 +32,7 @@ import {batchTenRelatedSlugs} from '../lib/product-batch-ten-related.js';
 import {batchElevenRelatedSlugs} from '../lib/product-batch-eleven-related.js';
 import {batchTwelveRelatedSlugs} from '../lib/product-batch-twelve-related.js';
 import {batchThirteenRelatedSlugs} from '../lib/product-batch-thirteen-related.js';
+import {batchFourteenRelatedSlugs} from '../lib/product-batch-fourteen-related.js';
 import ContextualProductLinks from '../components/ContextualProductLinks.astro';
 import labels from '../lib/site-default-copy.json';
 import {productPrice,formatProductPrice,productCategoryName,relatedProducts} from '../lib/catalog.js';
@@ -61,7 +62,7 @@ const buy=isProduct&&batchThirteenContactOnly.has(entry.slug)?'/contact/':purcha
 const category=productCategoryName(entry).toUpperCase();
 const pricing=productPrice(entry);
 const isRetiredProduct=isProduct&&(entry.slug==='alexa'||entry.stockStatus==='outofstock');
-const curated=batchThirteenRelatedSlugs[entry.slug]||batchTwelveRelatedSlugs[entry.slug]||batchElevenRelatedSlugs[entry.slug]||batchTenRelatedSlugs[entry.slug]||batchNineRelatedSlugs[entry.slug]||batchEightRelatedSlugs[entry.slug]||batchSevenRelatedSlugs[entry.slug]||batchSixRelatedSlugs[entry.slug]||batchFiveRelatedSlugs[entry.slug]||batchFourRelatedSlugs[entry.slug];
+const curated=batchFourteenRelatedSlugs[entry.slug]||batchThirteenRelatedSlugs[entry.slug]||batchTwelveRelatedSlugs[entry.slug]||batchElevenRelatedSlugs[entry.slug]||batchTenRelatedSlugs[entry.slug]||batchNineRelatedSlugs[entry.slug]||batchEightRelatedSlugs[entry.slug]||batchSevenRelatedSlugs[entry.slug]||batchSixRelatedSlugs[entry.slug]||batchFiveRelatedSlugs[entry.slug]||batchFourRelatedSlugs[entry.slug];
 const related=isProduct?(curated?curated.map(slug=>products.find(p=>p.slug===slug&&p.status==='publish'&&p.stockStatus!=='outofstock')).filter(Boolean).slice(0,4):relatedProducts(entry,products,4)):[];
 const breadcrumbData=breadcrumbSchemaForEntry(entry);
 const batchNineUnverifiedMedia=new Set(["midjourney","leonardo-ai","prezi","udemy","coursera","scribd","linkedin-learning","picmonkey","get-stencil","slidebean","lumen5","keywordrevealer","amztrackers"]);
