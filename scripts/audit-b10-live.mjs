@@ -1,5 +1,6 @@
 import {chromium} from 'playwright';
 import {mkdirSync,writeFileSync} from 'node:fs';
+import {b10} from '../src/lib/product-b10-priority.js';
 const base='https://seotoolsgroupbuy.us';
 const products=[
  {slug:'bigspy',term:'Multi-network ad search',guide:'Finding a product angle',tagline:'Research ad creatives and offers across supported advertising networks.',overview:'Search a specific product'},
@@ -40,6 +41,7 @@ for(const product of products){
     description:document.querySelector('meta[name=description]')?.content||'',
     features:document.querySelectorAll('#bp-features .qb-home-benefit-card').length,
     guides:document.querySelectorAll('#bp-expert-guide .batch-deep-dive__article').length,
+    guideHeadings:[...document.querySelectorAll('#bp-expert-guide .batch-deep-dive__article h3')].map(x=>x.textContent.trim()),
     faqs:[...document.querySelectorAll('.qb-faq summary')].map(x=>x.textContent.trim()),
     faqSchema:[...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(x=>{try{let y=JSON.parse(x.textContent);return [y,...(y['@graph']||[])].filter(z=>z['@type']==='FAQPage').flatMap(z=>(z.mainEntity||[]).map(q=>q.name))}catch{return []}}),
     schemaTypes:[...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(x=>{try{let y=JSON.parse(x.textContent);return [y,...(y['@graph']||[])].map(z=>z['@type'])}catch{return ['BAD_JSON']}}),
@@ -76,7 +78,9 @@ for(const product of products){
    }else if(!d.brandText)fail.push('Readable brand wordmark missing');
    if(d.features!==4)fail.push('Feature count '+d.features);
    if(d.guides!==8)fail.push('Guide count '+d.guides);
+   if(JSON.stringify(d.guideHeadings)!==JSON.stringify(b10[product.slug].guides.map(g=>g[0])))fail.push('Eight current guide headings not deployed');
    if(d.faqs.length!==5||JSON.stringify(d.faqs)!==JSON.stringify(d.faqSchema))fail.push('FAQ count or JSON-LD mismatch');
+   if(JSON.stringify(d.faqs)!==JSON.stringify(b10[product.slug].editorial.faq.map(item=>item[0])))fail.push('FAQ text differs from current B10 module');
    if(!(d.schemaTypes.includes('Product')||d.schemaTypes.includes('WebPage'))||!d.schemaTypes.includes('BreadcrumbList')||!d.schemaTypes.includes('FAQPage'))fail.push('Missing structured data');
    if(d.related.length!==4||JSON.stringify([...d.related].sort())!==JSON.stringify([...expectedRelated[product.slug]].sort()))fail.push('Curated related tools mismatch: '+d.related.join(', '));
    if(d.heroPriceCount!==1||d.heroOrderCount!==1||d.duplicateCardPrice||d.duplicateCardOrder)fail.push('Duplicate hero price or Order Now action');
