@@ -64,5 +64,39 @@ export const prioritySeoPractical={
       ["Troubleshoot missing reports","Check whether the feature is present in the provided session, record the missing menu or error and contact support. Do not attempt to create a new paid account or connect a private client property to an unverified shared workspace."]
     ],
     note:"The available durations and prices are those shown at checkout. No export or project quota is guaranteed here."
-  }
+  },
+
+  "quillbot":{
+    terms:[
+      ["Starting price","The current listing starts at $5 per month. Check the selected billing period and final amount before ordering","Listed"],
+      ["Paraphraser","Use the modes enabled in the supplied workspace to revise draft sentences","Listed; available modes vary"],
+      ["Grammar Checker","Review punctuation and grammar suggestions on text you have written","Listed"],
+      ["Summarizer","Condense notes or articles where the active account provides the required input allowance","Listed; text length varies"],
+      ["Citation Generator","Format bibliographic details, then verify the references against the actual source","Listed; verify availability"],
+      ["Premium modes and word allowances","The number of writing modes and characters that can be processed may differ by account","Confirm before buying"],
+      ["Plagiarism Checker, AI Detector and Humanizer","These are separate functions. Do not assume every module or premium allowance is included in managed access","Not guaranteed"],
+      ["Private workspace and document history","Shared access is different from a personally licensed account. Do not upload confidential client or unpublished research material without appropriate permission","Shared-access limitation"],
+      ["Activation and device access","Use the checkout and setup method provided for this listing. Do not assume a competitor's device or extension rules apply here","Confirm at checkout"]
+    ],
+    examples:[
+      ["Choose Standard or Fluency for a rough paragraph","Take an awkward paragraph from your own draft. Run it through Standard mode to see alternative phrasing, then try Fluency if available. Compare both versions against the original meaning. Keep the sentence that improves readability without adding a claim you never made."],
+      ["Repair an overly formal sentence without changing facts","Consider a support article that says a refund is available under specific conditions. A rewritten version must keep those conditions intact. Check product names, amounts, dates and negations manually. A smoother sentence is not useful if a restriction disappears."],
+      ["Summarize a long article into research notes","Divide a long source into manageable sections if the current input limit requires it. Summarize each section, then create a short outline of the main ideas. Return to the original document for quoted wording, dates and statistics before citing anything."],
+      ["Edit a client email in two separate passes","First check the email for grammar and punctuation. Next revise only the sentences whose tone sounds too abrupt or unclear. Read the final email aloud. Keep the client's product promises, dates and contact details exactly as supplied."],
+      ["Prepare a citation without inventing source details","Gather the author, title, publication date and URL from the real publication. Use a citation formatter if available, then compare the output to the required academic style. Missing author information should not be invented to fill a field."],
+      ["Check a paraphrase for originality and accuracy","After rewriting, compare the new text with the source for meaning and distinctive wording. Cite the source where required. A change of synonyms is not evidence that plagiarism rules have been satisfied, and a tool's AI or originality score is not a guarantee."]
+    ],
+    comparisons:[
+      ["QuillBot","Paraphrasing modes, grammar review, summaries and source formatting","Choose it when an existing draft needs a controlled rewrite"],
+      ["Grammarly","Grammar, tone and readability feedback","Choose it when proofreading and editing consistency are the main tasks"],
+      ["Wordtune","Alternative phrasing and concise writing suggestions","Compare sentence-level rewriting options for everyday communication"]
+    ],
+    access:[
+      ["Before you buy","Match your actual writing task to the modes and text allowance of the offered workspace. The name Premium by itself does not establish that every tool is enabled."],
+      ["Open the purchased access","Use the existing Order Now link and follow the activation method delivered with the order. The account may be managed rather than a private personal login."],
+      ["Test with your own short draft","Begin with a non-sensitive paragraph. Select an available paraphrasing mode, compare the result and check whether the grammar or summarizer functions you need can be opened."],
+      ["If a mode is unavailable","Record the exact feature name and the displayed message. Check whether the session or plan permits it, then ask support rather than repeatedly submitting the same text."]
+    ],
+    note:"QuillBot's official product features and the modules enabled in this independently managed listing may differ. Confirm the modes and limits that matter before paying."
+  },
 };
