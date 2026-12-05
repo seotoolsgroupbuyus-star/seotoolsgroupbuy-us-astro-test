@@ -42,4 +42,47 @@ guides:[
 },
 'b05Buy':{review:'Confirm your Amazon marketplace and which of Black Box, Cerebro, Magnet and Xray are actually enabled, including daily query and export limits.',after:'Test one public ASIN or seed product keyword; verify the selected marketplace and account limits before larger research.'}
 }
+,
+'jungle-scout':{
+profile:{name:'Jungle Scout',tagline:'Evaluate Amazon opportunities using product and market research.',usage:'Amazon product research and keyword planning',description:'Jungle Scout offers Amazon-oriented product discovery, demand estimates, competitor tracking and keyword research. Use it to validate a business idea, not to predict guaranteed marketplace profits.',features:[
+['Product Database','Filter Amazon categories by estimated units sold, price and competitor signals to find potential product niches.'],
+['Opportunity Finder','Explore keyword-level product opportunities and compare their demand and competition indicators.'],
+['Product Tracker','Follow selected products over time to inspect estimated sales and pricing patterns rather than one-day snapshots.'],
+['Keyword Scout','Research search phrases for a product listing and decide which ones genuinely describe the item.']]},
+overview:'A Jungle Scout research project starts with a clear product category, target profit margin and sourcing constraints. Build a list of possible products, compare historical trends and competition, then collect keyword evidence for an eventual Amazon listing. Product Database, Opportunity Finder, Product Tracker, Keyword Scout, Supplier Database and other seller modules have different access requirements.',
+editorial:{
+audiences:[
+['New Amazon sellers','Evaluate an initial product niche before committing budget to samples and inventory.'],
+['Private-label teams','Compare competing product categories and plan differentiation around real buyer needs.'],
+['Listing and keyword analysts','Identify relevant Amazon phrases and evaluate how competing listings serve them.'],
+['Marketplace researchers','Track a small set of ASINs and distinguish estimated trends from actual business results.']],
+workflow:[
+['Set a product brief','Specify category, target selling price, size, expected margin and prohibited product risks.'],
+['Explore opportunities','Use the Product Database or Opportunity Finder, if available, to select a manageable shortlist.'],
+['Validate demand','Inspect competitors in Product Tracker and check seasonality, reviews and estimated sales trends.'],
+['Plan listing keywords','Use Keyword Scout to map relevant terms, then test fees and supplier pricing before buying stock.']],
+insights:[['Sales estimates are not financial results','Do not infer exact competitor profit or reliable future sales from software models.'],['Supplier records need independent confirmation','Verify legitimacy, lead time, compliance and terms with the actual supplier.']],
+faq:[
+['What is the difference between Product Database and Opportunity Finder?','Product Database filters product listings, while Opportunity Finder helps explore demand and competition in potential niches.'],
+['Does Jungle Scout include Keyword Scout?','Keyword Scout is a vendor feature, but access and research limits must be confirmed for this managed seat.'],
+['Are estimates guaranteed sales numbers?','No. Estimates provide a directional research signal and should be checked against other evidence.'],
+['Can I connect a private Amazon seller account?','Never assume connected seller-account access is permitted in an independently managed session. Verify permissions and privacy first.'],
+['Is Supplier Database always enabled?','No account-specific permission is established by this product listing; ask what exact modules are accessible.']]},
+included:[
+'Confirm Product Database and Opportunity Finder permissions and their applicable search allowance.',
+'Ask if Product Tracker can save projects or follow ASINs between sessions.',
+'Verify Keyword Scout keyword searches, exports and marketplace coverage.',
+'Check whether Supplier Database, extension, rank tracking or sales analytics are available before relying on them.'],
+guides:[
+['Building a shortlist in Product Database','Start from size, weight, price and review-level constraints. Select only products with a plausible differentiation opportunity and note any apparent seasonality.'],
+['Finding opportunities by niche rather than guessing products','Use Opportunity Finder to inspect themes that match your sourcing experience. Consider competing brands, customer complaints and the likely difficulty of launching a similar item.'],
+['Validating sales trends with Product Tracker','Track several ASINs through more than one observation window. Compare price changes and estimated sales, remembering that software estimates are imperfect.'],
+['Planning listing phrases with Keyword Scout','Enter a relevant seed phrase and compare terms by shopping intent. Group compatible variants rather than stuffing unrelated keywords into a listing.'],
+['Examining customer complaints','Read product reviews and questions for recurring problems such as sizing or durability. Decide whether a supplier could address those problems with a better product.'],
+['Checking basic Amazon unit economics','Estimate landed cost, referral and fulfillment fees, ads, refunds and operating expenses. Confirm all amounts with real quotations before placing inventory orders.'],
+['Considering Supplier Database leads','If a supplier-research module is available, treat its results as leads. Independently confirm certifications, samples, payment terms and company identity.'],
+['Selecting a direct account for ongoing operations','Consider direct vendor access if you need personal tracked projects, approved seller-account connections, saved history or dependable query allowances.']]
+},
+b05Buy:{review:'Identify whether you need product discovery, tracking or Keyword Scout, and confirm the exact enabled modules and permitted Amazon marketplaces.',after:'Start with a public ASIN or niche and check estimated demand, competition and any usage cap before proceeding.'}
+}
 };
