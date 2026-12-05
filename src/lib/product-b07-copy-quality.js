@@ -1,7 +1,6 @@
-// B07 five distinct practical-intro and buyer-check entries.
 export const b07CopyQuality={
  'ad-ecommerce':{
- howIntro:'Choose a product niche and buyer problem, then compare several ads with the actual offers and destination pages.',
+ howIntro:'Search one ecommerce niche. Open a few ads and inspect their offers and destination pages.',
  usefulHabit:'Save the ad promise beside its current landing-page claim. A visible offer is not a verified profitable campaign.',
  guideIntro:'Eight ecommerce research tasks spanning product shortlists, ad offers, landing pages, campaign tests and affiliate rules.',
  featureIntro:'Use visible offers, product messages and available destination data to build a focused ecommerce testing brief.',
@@ -9,7 +8,7 @@ export const b07CopyQuality={
  after:'Search a public product term and inspect one available offer and destination. Verify search allowances before building a report.'
  },
  'adheart-me':{
- howIntro:'Enter one Meta product phrase or advertiser name, then select the geography, format and publication period.',
+ howIntro:'Search a Meta advertiser or product phrase. Narrow the results to your target country and media format.',
  usefulHabit:'Compare different creatives for the same customer problem; ad duration is not a reliable proxy for return on spend.',
  guideIntro:'Eight Meta research tasks covering GEO filters, creative format, hooks, mobile-app ads, landing pages and reuse rights.',
  featureIntro:'Search Facebook and Instagram examples using the geo, language, launch-date and format controls actually available.',
@@ -25,7 +24,7 @@ export const b07CopyQuality={
  after:'Check the actual accessible Adobe app and version with a non-sensitive file; do not upload private client assets into an unverified shared account.'
  },
  adspy:{
- howIntro:'Start with an advertiser or a product claim, then narrow the Facebook and Instagram ad archive to a relevant market.',
+ howIntro:'Search an advertiser name or specific ad claim. Use the country filter to focus the results.',
  usefulHabit:'Read real ad comments in context and compare the current destination; neither likes nor repeat ads prove profit.',
  guideIntro:'Eight AdSpy research tasks covering copy, comments, advertiser records, affiliate identifiers and landing pages.',
  featureIntro:'Search ad text, comments and advertiser data, then use the filters that match a specific customer research question.',
@@ -33,7 +32,7 @@ export const b07CopyQuality={
  after:'Test a public brand name and a related comment phrase, then check which fields and search quotas the account exposes.'
  },
  advertsuite:{
- howIntro:'Pick an ecommerce niche, inspect available Ecom Search examples and compare the offers behind a few ads.',
+ howIntro:'Open Ecom Search for one product category and examine the offers attached to relevant ads.',
  usefulHabit:'Check supplier costs and landing-page claims outside the platform before calling any product worth testing.',
  guideIntro:'Eight AdvertSuite research tasks covering Ecom Search, ad formats, dates, funnel pages, margins and campaign hypotheses.',
  featureIntro:'Examine the vendor’s ecommerce ad and creative research tools without treating labels like winning as verified ROI.',
