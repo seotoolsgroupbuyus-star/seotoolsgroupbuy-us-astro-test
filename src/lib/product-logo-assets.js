@@ -1,5 +1,8 @@
 /** Existing product-matched logo files checked against the GitHub public asset tree. */
 export const productLogoAssets={
+  "copygenius": "/assets/images/product-logos/copygenius.png",
+  "copymatic-ai": "/assets/images/product-logos/copymatic-ai.png",
+  "coursera": "/assets/images/product-logos/coursera.png",
   "capcut": "/assets/images/product-logos/capcut.png",
   "chaupal-tv": "/assets/images/product-logos/chaupal-tv.png",
   "closerscopy": "/assets/images/product-logos/closerscopy.png",
@@ -37,7 +40,6 @@ export const productLogoAssets={
   "ahrefs": "/assets/images/product-logos/ahrefs-official-local.png",
   "canva": "/assets/images/product-logos/canva.svg",
   "chatgpt": "/assets/images/hero-logos/chatgpt.png",
-  "coursera": "/assets/images/product-logos/coursera.svg",
   "creative-fabrica": "/assets/images/product-logos/creative-fabrica.svg",
   "crunchyroll": "/assets/images/product-logos/crunchyroll.svg",
   "elevenlabs": "/assets/images/product-logos/elevenlabs.svg",
