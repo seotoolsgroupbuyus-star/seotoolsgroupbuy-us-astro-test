@@ -72,20 +72,33 @@ All related source JSON records checked as published + in stock. No redirects or
 | 2 | Matching actual archived product HTML read | PASS: five actual pages found |
 | 3 | Original CMS valuable fact parity | PASS specific source comparison, Adobe mislabel corrected |
 | 4 | Original natural accurate language and no competitor notes | PASS new source modules |
-| 5 | Compact approved hero and required sections | Source wired, awaiting final live readback |
-| 6 | Distinct data/examples and semantic dedup | PASS editorial source audit; live exact repeated paragraph test pending |
+| 5 | Compact approved hero and required sections | PASS: 15/15 real responsive public views of approved hero, overview, features, limits, eight guides and FAQs |
+| 6 | Distinct data/examples and semantic dedup | PASS: editorial source review plus 15 browser checks for long exact repeated paragraphs and five distinct intros |
 | 7 | Vendor feature currency and active products | PASS checked current official docs; unknown reseller entitlements conditional |
 | 8 | Local genuine logo and visual inspection | **PARTIAL**: official Adheart, recognized AdSpy, Adobe A; honest text fallback pending actual verified Ad Ecommerce + AdvertSuite logos |
-| 9 | SVG feature and audience icons resolve | Pending live |
-| 10 | 4 related published/in-stock, checkout unchanged | PASS source; awaiting live |
-| 11 | Correct original $5/$10 amounts, no contradictions | PASS source; awaiting live |
+| 9 | SVG feature and audience icons resolve | PASS: no missing SVG IDs on 15 public views |
+| 10 | 4 related published/in-stock, checkout unchanged | PASS: four live related links each, original public payment CTA unchanged |
+| 11 | Correct original $5/$10 amounts, no contradictions | PASS: exact original four pricing fields untouched and public hero $10/$5/$10/$10/$5 |
 | 12 | Natural punctuation, no unusual dash | PASS B07-specific source |
-| 13 | SEO H1/H2, canonical, breadcrumb/Product/FAQ schema, images | Source wired, awaiting live |
-| 14 | FAQ uniqueness/privacy/terms | 5 matched per product; awaiting live schema parity |
-| 15 | One-to-one JSON/editorial/guides route | PASS source; awaiting live |
-| 16 | Assets, schema, redirects, source leaks | Source verified, awaiting live |
-| 17 | Five CI checks | Must be confirmed on current source SHA |
-| 18 | Live mobile/desktop and public buying route | Must be confirmed on fresh site, actual paid transaction not attempted |
-| 19 | Action-driven English and page-level semantic scope | PASS source + before/after; live exact-duplicate proof pending |
+| 13 | SEO H1/H2, canonical, breadcrumb/Product/FAQ schema, images | PASS: 15 views with one H1, canonical, metadata, verified live OG/Product 1200x630 PNG, three JSON-LD types and loaded assets |
+| 14 | FAQ uniqueness/privacy/terms | PASS: five B07 FAQs per page, visible question labels exactly match FAQPage schema |
+| 15 | One-to-one JSON/editorial/guides route | PASS: all five live pages with 4 features, 8 detailed guides, 5 FAQs and 4 related records |
+| 16 | Assets, schema, redirects, source leaks | PASS scoped B07: correct social PNG HTTP, functional page assets, icons, internal anchors, no competitor/source leaks in new copy, redirects unchanged |
+| 17 | Five CI checks | PASS: code commit `93c2112e5799b1853aec9f335cc28d9a63cb20ae` 5/5 CI success |
+| 18 | Live mobile/desktop and public buying route | PASS: 15/15 at 375px/768px/1440px and verified original public `https://pay.seotoolsgroupbuy.us/` link; actual paid transaction owner-confirmed only |
+| 19 | Action-driven English and page-level semantic scope | PASS: five task-specific modules and before/after examples, no exact full-paragraph repetitions in 15 live views, unique guide intro/workflow copy |
 
-**Status cannot be 19/19 independently PASS while two official brand marks remain unverified and latest production screenshots/CI run have not succeeded.** When browser evidence is available update this report and the master batch ledger. User-confirmed payment/activation is kept separate from an independently executed paid transaction.
+**FINAL B07 STATUS: 18/19 quality gates PASS within public/source/owner-confirmed scope, gate #8 PARTIAL** because no authentic official Ad Ecommerce or AdvertSuite icon could be substantiated; those cases safely use readable brand-name fallback rather than fabricated initials. Public technical build/browser tests all PASS. User-confirmed payment/activation is not an independently completed transaction.
+
+
+## Final verified GitHub Actions and full-screen evidence
+
+- **Source five-check CI:** `93c2112e5799b1853aec9f335cc28d9a63cb20ae` passed Astro build, website verification, Pages CMS integration, internal linking/crawl and offline source readiness **5/5 SUCCESS**. First browser run demonstrated 12/15 good page views but caught Adobe's legacy `batchSeventeenUnverifiedMedia` suppressing its new legitimate social image and an automated test assuming all shop-brand fallbacks must be `img` tags.
+- **Fix:** Removed Adobe from old hidden-image set only after the local verified brand PNG was present. Updated the browser auditor to inspect authentic images for Adheart, AdSpy and Adobe, and actual readable brand-name text for Ad Ecommerce and AdvertSuite. No fake initials were accepted.
+- **Latest successful B07 browser audit:** workflow run **47571723072**, **second attempt** job **145836870553**, conclusion **SUCCESS**. All five pages x three viewport widths (375, 768, 1440) = **15/15 PASS**. All five live `/shop/` search cards with matching local image or readable brand text, correct two-line summaries and links = **5/5 PASS**. Report: **0 failures**.
+- **Exactly correct passing artifact:** `b07-live-browser-audit` ID **15953759115**, created 2026-12-05 21:38:28 UTC. Earlier failed attempt artifact **15954692336** must NOT be quoted as passing. Downloaded the passing artifact and directly read its `report.json` (returned `passed:true`, `failures:[]`) plus counted **15 full-page screenshots**.
+- **Actual per-product desktop readback:** Ad Ecommerce $10, Adheart.me $5, Adobe Creative Cloud $10, AdSpy $10, AdvertSuite $5; **each with 4 features, 8 guides, exactly 5 FAQs, 4 related pages, one H1, canonical slug, correct OG/Product PNG, no broken images/anchors/icons and no mobile horizontal overflow.**
+- **Original public checkout destination remains** `https://pay.seotoolsgroupbuy.us/` on every primary Order Now button. Actual customer activation/account entitlements were previously confirmed by the owner, but no paid transaction was attempted here.
+- **Remaining external logo gate:** There is no authoritative original vendor logo found for Ad Ecommerce or AdvertSuite. Both currently display legible brand names on hero and shop, and matching clean 1200x630 social images. To close quality gate #8 strictly, locate and visually validate authoritative vendor artwork and update only those two asset mappings; do not assign an arbitrary icon an official brand identity.
+
+Final passing workflow: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47571723072
