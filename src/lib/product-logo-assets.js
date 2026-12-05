@@ -1,5 +1,17 @@
 /** Existing product-matched logo files checked against the GitHub public asset tree. */
 export const productLogoAssets={
+  "surfer-seo": "/assets/images/product-logos/surfer-seo.svg",
+  "quillbot": "/assets/images/product-logos/quillbot.svg",
+  "copyai": "/assets/images/product-logos/copyai.svg",
+  "quetext": "/assets/images/product-logos/quetext.svg",
+  "kwfinder": "/assets/images/product-logos/kwfinder.svg",
+  "buzzsumo": "/assets/images/product-logos/buzzsumo.svg",
+  "jungle-scout": "/assets/images/product-logos/jungle-scout.svg",
+  "writesonic": "/assets/images/product-logos/writesonic.svg",
+  "frase": "/assets/images/product-logos/frase.svg",
+  "spyfu": "/assets/images/product-logos/spyfu.svg",
+  "wordai": "/assets/images/product-logos/wordai.svg",
+  "leonardo-ai": "/assets/images/product-logos/leonardo-ai.svg",
   "adobe-creative-cloud": "/assets/images/product-logos/adobe-creative-cloud.svg",
   "ahrefs": "/assets/images/product-logos/ahrefs.svg",
   "canva": "/assets/images/product-logos/canva.svg",
