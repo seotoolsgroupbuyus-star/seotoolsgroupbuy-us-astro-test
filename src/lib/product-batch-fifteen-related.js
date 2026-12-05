@@ -18,10 +18,7 @@ export const batchFifteenRelatedSlugs={
     "designsai"
   ],
   "nobuna": [
-    "gpl",
-    "canva",
-    "envato-elements",
-    "graphicstock"
+    "gpl"
   ],
   "peppercontent": [
     "copyai",
@@ -53,10 +50,5 @@ export const batchFifteenRelatedSlugs={
     "copyai",
     "textwizard"
   ],
-  "onlinetools-ai": [
-    "ai-content-labs",
-    "designsai",
-    "semrush-group-buy",
-    "canva"
-  ]
+  "onlinetools-ai": []
 };
