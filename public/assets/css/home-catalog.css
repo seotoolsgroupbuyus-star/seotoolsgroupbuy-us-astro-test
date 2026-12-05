@@ -66,3 +66,14 @@ body.home .us-s2-info{min-width:0;overflow:hidden}
  body.home .us-s2-logo{width:52px;height:52px;flex-basis:52px;padding:5px}
  body.home .us-s2-logo img{width:42px!important;height:42px!important;max-width:100%;max-height:100%;object-fit:contain}
 }
+
+
+/* Brand wordmarks have wider natural ratios than square product marks. */
+body.home .us-s2-identity--wide{grid-template-columns:112px minmax(0,1fr)}
+body.home .us-s2-identity--wide .us-s2-logo{width:112px;flex-basis:112px;height:68px;padding:6px}
+body.home .us-s2-identity--wide .us-s2-logo img{width:100px;height:56px;max-width:100%;max-height:100%;object-fit:contain}
+@media(max-width:680px){
+ body.home .us-s2-identity--wide{grid-template-columns:52px minmax(0,1fr)}
+ body.home .us-s2-identity--wide .us-s2-logo{width:52px;flex-basis:52px;height:52px;padding:4px}
+ body.home .us-s2-identity--wide .us-s2-logo img{width:44px!important;height:44px!important;object-fit:contain}
+}
