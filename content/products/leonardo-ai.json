@@ -11,6 +11,11 @@
   "featuredAlt": "Leonardo AI Group Buy official product features",
   "categories": [
     {
+      "name": "Ai tools",
+      "slug": "ai-tools",
+      "domain": "product_cat"
+    },
+    {
       "name": "designing tools",
       "slug": "designing-tools",
       "domain": "product_cat"
