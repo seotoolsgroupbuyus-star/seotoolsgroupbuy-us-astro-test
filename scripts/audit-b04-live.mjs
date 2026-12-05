@@ -108,19 +108,21 @@ try{
    frase:'/assets/images/product-logos/frase.svg',
    writesonic:'/assets/images/product-logos/writesonic.svg'
  };
- const cards=await shop.evaluate((expected)=>Object.entries(expected).map(([slug,src])=>{
-   const link=document.querySelector('.stgb-tools-list-grid a[href="/'+slug+'/"]');
-   const image=link?.querySelector('.stgb-related-card__media img');
-   return {slug,expected:src,actual:image?.getAttribute('src')||null,found:!!link};
- }),expected);
- const shopInventory=await shop.evaluate(()=>({
-   count:document.querySelectorAll('.stgb-tools-list-grid .stgb-product-card-item').length,
-   b04Links:[...document.querySelectorAll('.stgb-tools-list-grid a[href]')].filter(a=>/jasper|wordai|copyai|frase|writesonic/i.test((a.getAttribute('href')||'')+' '+(a.innerText||''))).map(a=>({title:a.querySelector('h3')?.textContent?.trim()||'',href:a.getAttribute('href'),image:a.querySelector('img')?.getAttribute('src')||null}))
- }));
- report.shopCards={status:response?.status(),cards,inventory:shopInventory};
- console.log('SHOP_INVENTORY',JSON.stringify(shopInventory));
+ const originalCount=await shop.locator('.stgb-tools-list-grid .stgb-product-card-item').count();
+ const cards=[];
+ const terms={'jasper-ai':'Jasper AI',wordai:'WordAI',copyai:'Copy AI',frase:'Frase',writesonic:'Writesonic'};
+ for(const [slug,src] of Object.entries(expected)){
+   await shop.locator('[data-static-search]').fill(terms[slug]);
+   await shop.waitForTimeout(450);
+   const item=shop.locator('.stgb-tools-list-grid a[href="/'+slug+'/"]');
+   const found=(await item.count())>0;
+   const actual=found?await item.first().locator('.stgb-related-card__media img').getAttribute('src'):null;
+   cards.push({slug,expected:src,actual,found,search:terms[slug],resultCount:await shop.locator('.stgb-tools-list-grid .stgb-product-card-item').count()});
+ }
+ report.shopCards={status:response?.status(),initialCardCount:originalCount,cards};
+ console.log('SHOP_SEARCH_INVENTORY',JSON.stringify(report.shopCards));
  for(const c of cards){
-   if(!c.found||c.actual!==c.expected)report.failures.push({slug:c.slug,viewport:'shop-desktop',reason:'Shop logo expected '+c.expected+'; saw '+c.actual});
+   if(!c.found||c.actual!==c.expected)report.failures.push({slug:c.slug,viewport:'shop-search',reason:'Shop search expected '+c.expected+'; found='+c.found+'; saw '+c.actual});
  }
  console.log('Shop card local-logo verification:',cards.map(c=>c.slug+':'+(c.actual===c.expected?'PASS':'FAIL')).join(', '));
 }catch(err){report.failures.push({slug:'shop',viewport:'desktop',reason:String(err.message||err)})}
