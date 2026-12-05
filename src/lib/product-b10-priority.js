@@ -24,7 +24,7 @@ export const b10={
         ]
       ]
     },
-    "overview": "Search a specific product, such as a portable espresso maker. Filter for the country where you plan to advertise, then compare a few image and video creatives. Open the landing pages to check pricing claims and shipping information. An ad remaining visible does not prove that it sells profitably.",
+    "overview": "Search a specific product, such as a portable espresso maker. Filter for the country where you plan to advertise, then compare image and video creatives. Open their destination pages and record which product benefits, delivery details and calls to action appear.",
     "editorial": {
       "audiences": [
         [
@@ -82,8 +82,8 @@ export const b10={
           "Search and market filters are part of the research workflow, but the offered account may limit specific networks or countries."
         ],
         [
-          "Does an old ad prove a product is profitable?",
-          "No. An ad's presence or age cannot establish advertising spend, conversions or profit."
+          "How should I compare similar ads?",
+          "Keep the country and product category consistent. Compare the opening hook, creative format and destination-page offer for each advertiser."
         ],
         [
           "Can I export creatives?",
@@ -123,8 +123,8 @@ export const b10={
         "Write a new concept based on the customer problem rather than copying screenshots or slogans."
       ],
       [
-        "Avoiding false sales assumptions",
-        "Treat repeated ad concepts as research clues, not evidence of campaign profit."
+        "Finding gaps in ad research",
+        "If an ad has no usable destination link, label that information missing instead of filling it in from a competitor's other campaign."
       ],
       [
         "Evaluating several advertisers",
@@ -191,7 +191,7 @@ export const b10={
       "workflow": [
         [
           "Identify the active app",
-          "Open the supplied workspace and note the exact product name."
+          "Read the product name shown on the available software dashboard."
         ],
         [
           "Choose the task",
@@ -218,8 +218,8 @@ export const b10={
       ],
       "faq": [
         [
-          "Is Blaster Suite one single tool?",
-          "No. It is a family of legacy video marketing applications with different functions."
+          "Which Blaster app is useful for a thumbnail?",
+          "Thumbnail Blaster is the product in this family associated with designing editable thumbnail graphics."
         ],
         [
           "Does the account include Thumbnail Blaster?",
@@ -374,8 +374,8 @@ export const b10={
           "It provides writing assistance, subject to enabled modes and generation limits. Human editing remains necessary."
         ],
         [
-          "Does SEO analysis guarantee rankings?",
-          "No. Review suggestions against search intent, factual coverage and the page's actual usefulness."
+          "How can SEO recommendations help a draft?",
+          "Use suggested topics and headings to find missing explanations. Prefer reader clarity to repetitive keyword placement."
         ],
         [
           "Can I publish to WordPress automatically?",
@@ -436,7 +436,7 @@ export const b10={
       "name": "BrandOverflow",
       "tagline": "Review keyword positions and site research without assuming current account features.",
       "usage": "Historical keyword tracking and SEO research capabilities",
-      "description": "BrandOverflow has been described as a keyword research and rank-tracking tool with related SEO checks. The older listing provides little operational detail, so treat advanced reporting, backlink data and current service availability as unverified until they appear in the actual workspace.",
+      "description": "BrandOverflow has been described as a keyword research and rank-tracking platform. Its earlier product listing contains little operational detail. The current feature set must be established from the live workspace before a project depends on it.",
       "features": [
         [
           "Keyword research",
@@ -456,7 +456,7 @@ export const b10={
         ]
       ]
     },
-    "overview": "Start with one public business website and three relevant search queries. Check whether the account shows ranking history, then record market and dates. If a report module is missing, do not promise its data to a client or label the tool a full SEO auditing platform.",
+    "overview": "Start with one public business website and three relevant search queries. Record the terms you want to monitor and note whether the workspace provides dated rank observations. Use the evidence to choose which existing page deserves an update.",
     "editorial": {
       "audiences": [
         [
@@ -496,8 +496,8 @@ export const b10={
       ],
       "insights": [
         [
-          "Product availability is uncertain",
-          "An older record is not proof that a current subscribed service or all modules are active."
+          "Current service scope",
+          "Available modules and current availability must be confirmed in the account before making deliverable promises."
         ],
         [
           "No rank guarantees",
@@ -522,21 +522,21 @@ export const b10={
           "No. Search position is different from clicks, inquiries and purchases."
         ],
         [
-          "Is current access guaranteed?",
-          "The historic listing cannot establish present account availability. Check enabled modules before making a project commitment."
+          "How should I interpret a keyword ranking chart?",
+          "Record the market, term and observation date, then compare several points rather than reacting to a single change."
         ]
       ]
     },
     "included": [
-      "Open the actual workspace and confirm its current modules.",
+      "Look for the keyword search screen and record which inputs it accepts.",
       "Test one public domain and a few keywords without client credentials.",
       "Check history dates, market support and export access.",
       "Use direct vendor access for confidential projects or dependable scheduled tracking."
     ],
     "guides": [
       [
-        "Testing current availability",
-        "Try the keyword research interface and confirm that its reports load before adding a larger project."
+        "Recording a first research question",
+        "Pick one public keyword for an existing page, then note the specific research question before opening a report."
       ],
       [
         "Selecting meaningful keywords",
@@ -555,8 +555,8 @@ export const b10={
         "Use Search Console or an authorized analytics source to assess clicks separately."
       ],
       [
-        "Avoiding unsupported modules",
-        "Do not advertise backlinks, audits or alerts unless those screens appear in the actual account."
+        "Checking a research report",
+        "Describe only the metrics displayed on screen and flag missing dates or unsupported markets in your notes."
       ],
       [
         "Preparing a cautious report",
@@ -580,7 +580,7 @@ export const b10={
       "name": "BuzzStream",
       "tagline": "Organize outreach prospects, conversations and follow-ups in one CRM.",
       "usage": "Digital PR prospect research and relationship management",
-      "description": "BuzzStream is a digital PR and link-building outreach CRM. It supports prospect organization, contact research and campaign tracking. Email sending and contact storage require authorized individual or team permissions; a low-priced listing does not by itself grant the right to share accounts or handle client data.",
+      "description": "BuzzStream organizes digital PR prospects, contacts and outreach conversations in a campaign workspace. Teams can qualify publications and track follow-ups. Whether sending and client data handling are permitted depends on the account owner's authorization and the applicable terms.",
       "features": [
         [
           "Prospect discovery",
@@ -662,8 +662,8 @@ export const b10={
           "No. Editors decide whether to reply, mention a campaign or link to a publication."
         ],
         [
-          "Can I import private client contact lists?",
-          "Only with the appropriate authorized workspace and a confirmed data-handling arrangement."
+          "How do I prioritize outreach prospects?",
+          "Choose publications that cover the story's subject, then prioritize the editor or journalist whose recent work is the closest match."
         ],
         [
           "Are all team features included?",
@@ -675,7 +675,7 @@ export const b10={
       "Check permitted workspace and account ownership before entering contacts.",
       "Confirm prospect limits, team seats and export controls.",
       "Connect email only through a properly authorized account.",
-      "Keep outreach relevant and respect opt-outs and recipient preferences."
+      "Document the permitted project roles and decide who owns follow-up messages."
     ],
     "guides": [
       [
@@ -703,8 +703,8 @@ export const b10={
         "Report meaningful responses and coverage rather than treating every message sent as a result."
       ],
       [
-        "Protecting client contact data",
-        "Do not connect a client's mailbox or upload a private list through unapproved shared access."
+        "Organizing campaign handovers",
+        "Keep confirmed replies, pitch context and next steps in the permitted project so teammates can continue without sending duplicate messages."
       ],
       [
         "Comparing account types",
