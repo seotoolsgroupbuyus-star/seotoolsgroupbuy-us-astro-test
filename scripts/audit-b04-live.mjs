@@ -49,13 +49,13 @@ for(const slug of slugs){
      duplicateParagraphs:(()=>{
        const c={};
        for(const p of document.querySelectorAll('.qb-page p')){
-         const t=(p.textContent||'').trim().replace(/\\s+/g,' ');
+         const t=(p.textContent||'').trim().replace(/\s+/g,' ');
          if(t.length>=85)c[t]=(c[t]||0)+1;
        }
        return Object.entries(c).filter(([,n])=>n>1).map(([text,n])=>({text,n}));
      })(),
      duplicateFaqs:(()=>{
-       const a=[...document.querySelectorAll('.qb-faq summary')].map(el=>el.textContent.toLowerCase().replace(/\\s+/g,' ').trim());
+       const a=[...document.querySelectorAll('.qb-faq summary')].map(el=>el.textContent.toLowerCase().replace(/\s+/g,' ').trim());
        return a.filter((x,i)=>a.indexOf(x)!==i);
      })(),
      missingIcons:[...new Set([...document.querySelectorAll('.qb-page use[href^="#"]')].map(el=>el.getAttribute('href').slice(1)).filter(id=>!document.getElementById(id)))],
