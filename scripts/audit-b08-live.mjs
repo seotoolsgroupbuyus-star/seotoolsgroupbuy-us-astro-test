@@ -40,7 +40,7 @@ for(const product of products){
     faqs:[...document.querySelectorAll('.qb-faq summary')].map(x=>x.textContent.trim()),
     faqSchema:[...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(x=>{try{let y=JSON.parse(x.textContent);return [y,...(y['@graph']||[])].filter(z=>z['@type']==='FAQPage').flatMap(z=>(z.mainEntity||[]).map(q=>q.name))}catch{return []}}),
     schemaTypes:[...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(x=>{try{let y=JSON.parse(x.textContent);return [y,...(y['@graph']||[])].map(z=>z['@type'])}catch{return ['BAD_JSON']}}),
-    related:[...document.querySelectorAll('#bp-alternatives a[href]')].map(x=>x.getAttribute('href')),
+    related:[...document.querySelectorAll('#bp-alternatives a.qb-tool[href]')].map(x=>x.getAttribute('href')),
     text:document.body.innerText,
     buy:document.querySelector('#tzt-hero .tzt-hero-actions a.btn')?.href||'',
     heroPriceCount:document.querySelectorAll('#tzt-hero .tzt-hero-price').length,
