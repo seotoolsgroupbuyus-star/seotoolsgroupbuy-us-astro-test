@@ -11,19 +11,14 @@
   "featuredAlt": "Skillshare Group Buy official product features",
   "categories": [
     {
+      "name": "online courses tools",
+      "slug": "online-courses-tools",
+      "domain": "product_cat"
+    },
+    {
       "name": "external",
       "slug": "external",
       "domain": "product_type"
-    },
-    {
-      "name": "SEO TOOLS",
-      "slug": "seo-tools",
-      "domain": "product_cat"
-    },
-    {
-      "name": "Streaming",
-      "slug": "streaming",
-      "domain": "product_cat"
     }
   ],
   "seoTitle": "Skillshare Group Buy | Creative Online Classes",
