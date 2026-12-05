@@ -3,7 +3,7 @@ import '../styles/quillbot-product-hero.css';
 import {productLogoAsset} from '../lib/product-logo-assets.js';
 const {entry,price,buy,category,profile}=Astro.props;
 const name=profile.name;
-const streamlinedPrimaryPricing=['ahrefs','semrush-group-buy','quillbot'].includes(entry.slug);
+const streamlinedPrimaryPricing=['ahrefs','semrush-group-buy','quillbot','moz'].includes(entry.slug);
 const matchedLogo=productLogoAsset(entry.slug);
 const contactOnly=/\/contact\/?(?:[?#]|$)/i.test(buy||'');
 const batchSixLegacyGraphic=['aiseo-ai','bramework','copygenius','hyperwrite-ai','katteb-ai','nichess','smodin','stealthwriterai','hixai','topicmojo'].includes(entry.slug);
@@ -44,7 +44,7 @@ const whatsapp='https://wa.me/447845432224?text='+encodeURIComponent('Hi, I have
         </div>
         <aside class="pc tzt-hero-card" aria-label="Purchase summary">
           <div class="tzt-card-product tzt-card-product--logo">
-            {entry.slug==='quillbot'&&matchedLogo?<img class="tzt-card-brand-logo" src={matchedLogo} alt="QuillBot official-style wordmark" width="184" height="96" loading="eager" decoding="async" />:needsVerifiedLogo?<span class="tzt-card-wordmark" aria-label={name}>{name}</span>:entry.featuredImage?<img src={entry.featuredImage} alt={entry.featuredAlt||name+" logo"} width="184" height="96" loading="eager" decoding="async" />:matchedLogo&&<img class="tzt-card-brand-logo" src={matchedLogo} alt={name+" logo"} width="184" height="96" loading="eager" decoding="async" />}
+            {['quillbot','moz'].includes(entry.slug)&&matchedLogo?<img class="tzt-card-brand-logo" src={matchedLogo} alt={name+" logo"} width="184" height="96" loading="eager" decoding="async" />:needsVerifiedLogo?<span class="tzt-card-wordmark" aria-label={name}>{name}</span>:entry.featuredImage?<img src={entry.featuredImage} alt={entry.featuredAlt||name+" logo"} width="184" height="96" loading="eager" decoding="async" />:matchedLogo&&<img class="tzt-card-brand-logo" src={matchedLogo} alt={name+" logo"} width="184" height="96" loading="eager" decoding="async" />}
           </div>
           <div class="tzt-card-divider"></div>
           <div class="tzt-card-pricebox"><span class="tzt-card-caption">{availabilityUnconfirmed?"Listed price, confirm first":"Starting from"}</span><div class="tzt-card-amount">{price}<span>/ month</span></div></div>
