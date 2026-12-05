@@ -75,7 +75,7 @@ export const batchFifteenProfiles={
     "name": "Nobuna",
     "usage": "WordPress theme and plugin sourcing",
     "tagline": "Evaluate license and update rights instead of assuming GPL files include support.",
-    "description": "Nobuna has been associated with WordPress theme and plugin discount references, but it also mixes unrelated fictional character descriptions. Only the possible WordPress extension sourcing use case is relevant here; the current shop, license terms and update access have not been verified.",
+    "description": "Nobuna is associated with WordPress theme and plugin sourcing. The current shop, downloadable catalog, licenses and update access are not independently confirmed. Check the actual software provider and file provenance before installing anything.",
     "features": [
       [
         "Theme catalog review",
@@ -123,7 +123,7 @@ export const batchFifteenProfiles={
     "name": "Steven AI",
     "usage": "Script-to-video and animated explainers",
     "tagline": "Review script-to-video workflows while confirming the actual application offered.",
-    "description": "Steven AI has been described with script-led video creation, animated explainers and marketing clips, but it also mixes in features of unrelated writing software. Verify the precise provider and video application before relying on any present-day export or editing capability. Do not assume this account grants access to a similarly named video service.",
+    "description": "Steven AI is associated with script-led video creation, animated explainers and marketing clips. Its exact application and provider have not been confirmed. Verify the video editor and export options before assuming access to any similarly named service.",
     "features": [
       [
         "Script-to-video",
@@ -147,7 +147,7 @@ export const batchFifteenProfiles={
     "name": "TextWizard",
     "usage": "Writing assistance and revision workflow",
     "tagline": "Review writing features carefully because similarly named products may offer different functions.",
-    "description": "TextWizard has been described with AI-assisted drafting, revision and proofreading, but also includes an unrelated text-commerce platform called Wizard. The actual current writing application and integrations have not been established, so verify the service before purchasing.",
+    "description": "TextWizard is associated with drafting and proofreading, but similarly named text-commerce software is a different service. The current writing editor, provider and integrations must be verified before paying.",
     "features": [
       [
         "Drafting assistance",
@@ -195,7 +195,7 @@ export const batchFifteenProfiles={
     "name": "Wrytly",
     "usage": "AI writing, drafting and proofreading",
     "tagline": "Draft and revise useful copy without assuming ranking guarantees.",
-    "description": "Wrytly is described in the previous product description as an AI writing assistant for content generation, proofreading and SEO-related articles. Claims of ranking and productivity gains that are not independently established; current editor features and licensing require confirmation.",
+    "description": "Wrytly has been presented as an AI assistant for drafting, proofreading and planning articles. Its current editor and licensing need confirmation, and using a writing assistant does not guarantee search rankings or measurable productivity gains.",
     "features": [
       [
         "Draft generation",
