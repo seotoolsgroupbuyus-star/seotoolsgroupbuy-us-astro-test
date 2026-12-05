@@ -1,5 +1,6 @@
 /** Existing product-matched logo files checked against the GitHub public asset tree. */
 export const productLogoAssets={
+  "jasper-ai": "/assets/images/hero-logos/jasper-ai.png",
   "surfer-seo": "/assets/images/product-logos/surfer-seo.svg",
   "quillbot": "/assets/images/product-logos/quillbot.svg",
   "copyai": "/assets/images/product-logos/copyai.svg",
