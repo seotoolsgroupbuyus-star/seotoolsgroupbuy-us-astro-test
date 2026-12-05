@@ -27,7 +27,7 @@ export const prioritySixProfiles={
     "name": "QuillBot",
     "tagline": "Rewrite sentences, check grammar and summarise lengthy drafts.",
     "usage": "Paraphrasing and writing revision",
-    "description": "QuillBot supports rewriting, grammar checking and summarising. Its different writing modes are useful for clarity, but users should preserve meaning and verify references.",
+    "description": "Use QuillBot to improve a paragraph you have already written, check its grammar and turn longer reading into concise notes. Review each edit so the facts and meaning stay intact.",
     "features": [
       [
         "Paraphraser",
