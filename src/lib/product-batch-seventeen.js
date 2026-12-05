@@ -263,19 +263,19 @@ export const batchSeventeenEditorial={
     "workflow": [
       [
         "Define deliverables",
-        "List source assets, final file formats and whether the work is commercial."
+        "List the visual deliverables and required file formats before choosing any asset. A photograph for a homepage hero needs different composition, release documentation and pixel dimensions from a scalable icon or a printed brochure."
       ],
       [
         "Match the application",
-        "Choose Photoshop for pixel work, Illustrator for vectors or Premiere for video."
+        "Search for the exact stock media type and review the preview rather than assuming Photoshop or Illustrator is included. For template or footage downloads, check compatibility with the editing software you already have."
       ],
       [
         "Check account entitlement",
-        "Confirm named-user permissions, available apps, stock credits and cloud storage."
+        "Inspect the actual stock tier, download limits, permitted usage and whether the named account is authorized for your organization. If you need an Adobe editing application, verify that separately from Stock access."
       ],
       [
         "Export responsibly",
-        "Review fonts, licensed assets and final file compatibility before delivery."
+        "Save the chosen asset identifiers and licensed-use terms with the design project. Check final dimensions, crop, releases and distribution channels before sending a deliverable to a client or publishing an advertisement."
       ]
     ],
     "insights": [
@@ -325,19 +325,19 @@ export const batchSeventeenEditorial={
     "workflow": [
       [
         "Set the task",
-        "Describe the audience, source material, desired output and what must remain unchanged."
+        "Describe the exact question, intended audience and known constraints. For a coding task, include expected output and a safe minimal example; for a document review, identify the clauses or sections that need attention."
       ],
       [
         "Provide bounded context",
-        "Share only approved excerpts or safe sample data instead of confidential client information."
+        "Provide only material you are authorized to share. Replace credentials and customer identifiers with dummy values, and separate background context from facts the assistant must preserve verbatim."
       ],
       [
         "Request a structured result",
-        "Ask for a comparison, outline, review checklist or numbered testing plan."
+        "Ask for a structured artifact such as a decision table, outlined argument or test plan. Request unresolved assumptions explicitly, then compare the answer against the supplied document or actual code behavior."
       ],
       [
         "Validate and refine",
-        "Check every quoted fact, generated code change and critical recommendation."
+        "Check key claims, run suggested tests and read the final text as the intended user. Revise any unsupported assertion or misplaced confidence before sending work to a client or deploying a software change."
       ]
     ],
     "insights": [
@@ -387,19 +387,19 @@ export const batchSeventeenEditorial={
     "workflow": [
       [
         "Choose one outcome",
-        "Decide which skill or deliverable you want by the end of the course."
+        "Choose a skill that results in a concrete task, such as editing a video sequence or debugging a simple application. This creates a standard against which course progress can be tested."
       ],
       [
         "Inspect the syllabus",
-        "Check instructor, lesson level, software version and required tools."
+        "Read the syllabus for prerequisites, practice files and the software version used by the instructor. A popular course may teach an older interface that requires adaptation on a current machine."
       ],
       [
         "Practice independently",
-        "Repeat the demonstrated exercise with your own permitted files."
+        "Complete the demonstrated exercise with your own project files before advancing. Make notes of the decisions, keyboard actions and common mistakes instead of recording only how many minutes you watched."
       ],
       [
         "Record progress safely",
-        "Use an authorized personal learning profile if named certificates or history matter."
+        "If the course matters for a CV or employer requirement, confirm that the learner profile can retain progress and issue credentials in your name. A shared login may not satisfy those conditions."
       ]
     ],
     "insights": [
@@ -449,19 +449,19 @@ export const batchSeventeenEditorial={
     "workflow": [
       [
         "Identify the precise item",
-        "Use model, condition, size and region rather than a vague broad keyword."
+        "Identify an exact item by model, specification and condition. For the glue-gun example, note power rating, included accessories and whether the product is new, refurbished or used."
       ],
       [
         "Inspect sold results",
-        "Compare sale prices, listing counts and timeframe for relevant transactions."
+        "Search completed transactions in the appropriate eBay marketplace and timeframe. Compare actual sold prices and shipping rather than relying on active listings that have not attracted buyers."
       ],
       [
         "Estimate true margin",
-        "Subtract platform fees, shipping, returns and acquisition costs."
+        "Estimate net contribution after purchase cost, fees, packaging, delivery and a realistic allowance for returns. Check the lower end of the sold-price range before committing to inventory."
       ],
       [
         "Test a listing",
-        "Publish one accurate offer and monitor actual buyer response before scaling inventory."
+        "Publish a small, accurate test listing and observe the response. Revisit the Seller Hub research data as conditions change, rather than treating an older sales rate as a permanent demand forecast."
       ]
     ],
     "insights": [
@@ -511,19 +511,19 @@ export const batchSeventeenEditorial={
     "workflow": [
       [
         "Install supported extension",
-        "Confirm whether Chrome, Edge or Firefox is supported on the current desktop."
+        "Check that the extension is installed from its legitimate browser listing and that its permissions fit the intended workflow. Set the relevant marketplace or country before using paid keyword metrics."
       ],
       [
         "Choose a market",
-        "Set the relevant country and platform before interpreting metrics."
+        "Enter a seed phrase from a real product or reader question. Compare related phrases on the correct platform instead of mixing search, shopping and video queries into one undifferentiated list."
       ],
       [
         "Collect keyword ideas",
-        "Group related queries by user intent and remove unrelated variants."
+        "Remove duplicates and irrelevant phrases before requesting bulk metrics. Track which paid lookups consume keyword credits and record the research date alongside the results."
       ],
       [
         "Watch credit usage",
-        "Avoid unnecessary repeated paid lookups and export useful lists when allowed."
+        "Group selected queries by user intent, inspect current search results and assign each cluster to a helpful existing or proposed page. After publication, use your own search performance to refine the choices."
       ]
     ],
     "insights": [
@@ -573,19 +573,19 @@ export const batchSeventeenEditorial={
     "workflow": [
       [
         "Enter a seed topic",
-        "Choose a phrase tied to a genuine customer question."
+        "Begin with a concrete customer problem instead of a broad one-word category. Record the page or business outcome the keyword research should ultimately support."
       ],
       [
         "Set the market",
-        "Select the country and timeframe relevant to the intended page."
+        "Select the intended market and compare semantically related phrases, including the questions that indicate a different stage of the customer's decision process."
       ],
       [
         "Evaluate opportunities",
-        "Compare relevance, ranking competition and content intent."
+        "Review competition and the types of pages visible in search results. Group terms that belong in one useful article and distinguish those that need separate product or comparison pages."
       ],
       [
         "Build a page map",
-        "Assign distinct groups to useful pages and track results after publication."
+        "Document the chosen page map and revisit it after publishing. Use real impressions and clicks to identify gaps, and ensure saved research belongs to the correct client or team workspace."
       ]
     ],
     "insights": [
@@ -635,19 +635,19 @@ export const batchSeventeenEditorial={
     "workflow": [
       [
         "Check your country catalog",
-        "Find the title and season before considering a subscription."
+        "Search the catalog for the specific anime, season and language you want to watch in your location. A series shown in another country's promotional page may be unavailable locally."
       ],
       [
         "Review device support",
-        "Confirm the television, console, browser or mobile app that will be used."
+        "Check playback compatibility with the intended device, whether that is a PC browser, phone application or television. Desktop-only arrangements may not support the other devices."
       ],
       [
         "Compare plan features",
-        "Check streams, offline access and advertisements on the actual official tier."
+        "Compare the official Premium tiers for advertisements, simultaneous streams and downloads. Verify the current account-sharing terms separately from the advertised number of screens."
       ],
       [
         "Verify account legitimacy",
-        "Avoid assuming an unrelated reseller can provide authorized personal streaming privileges."
+        "Before payment, confirm the region, exact access method and what happens if the session is interrupted. Do not assume that a third-party shared seat provides your own named Crunchyroll membership."
       ]
     ],
     "insights": [
@@ -697,19 +697,19 @@ export const batchSeventeenEditorial={
     "workflow": [
       [
         "Map the sound requirements",
-        "Mark speech, ambience and transition points on the timeline."
+        "Listen to the narration and mark where a music bed, environmental sound or short transition cue would actually improve the edit. Avoid choosing effects simply to fill silence."
       ],
       [
         "Search by purpose",
-        "Choose music tempo or effects according to what the listener should notice."
+        "Search by mood, duration and instrumentation for music, or by specific action for effects. Check the sound's length and whether clean loop points are available."
       ],
       [
         "Check licensing",
-        "Verify project use, client distribution and any restrictions before downloading."
+        "Verify the current audio library and license associated with the offer, particularly for a monetized upload, a paid client campaign or a project with distributed source files."
       ],
       [
         "Mix and export",
-        "Adjust levels under speech and keep the required attribution or license record."
+        "Mix effects under speech, test on ordinary headphones and small speakers, and save the track identifiers and license records with the final export for later revisions."
       ]
     ],
     "insights": [
@@ -759,19 +759,19 @@ export const batchSeventeenEditorial={
     "workflow": [
       [
         "Identify the video promise",
-        "Write the one accurate idea a viewer should understand instantly."
+        "Write down the actual viewer question and the single idea your video will answer. The search keyword and thumbnail promise should match the finished footage or instruction."
       ],
       [
         "Select a composition",
-        "Keep the focal object distinct from background clutter."
+        "Check whether the working application is Video Marketing Blaster, Thumbnail Blaster or another component. Research, design, captioning and voiceover features are not interchangeable entitlements."
       ],
       [
         "Build two variants",
-        "Test a subject-led image against a concise text-led version."
+        "Create a readable title and test thumbnail composition at small preview size. Review video description and chapter information without relying on repeated keywords or excessive tags."
       ],
       [
         "Export and review",
-        "Inspect the image at phone size before publication."
+        "Publish a truthful version, then inspect impressions, click-through rate and retention. Compare alternative packaging only after collecting meaningful data, and verify that any legacy export workflow still functions."
       ]
     ],
     "insights": [
@@ -821,19 +821,19 @@ export const batchSeventeenEditorial={
     "workflow": [
       [
         "Audit supported channels",
-        "Confirm which networks still permit official connected publishing."
+        "Inventory the social accounts, team roles and required network integrations. Before connecting credentials, confirm the current app is operational and has authorized access to those channels."
       ],
       [
         "Build a weekly calendar",
-        "Match each post to campaign objective, audience and creative file."
+        "Build a weekly publishing calendar with draft ownership, asset links and approval deadlines. Specify who can edit, schedule or release each post to avoid accidental publication."
       ],
       [
         "Set approval responsibilities",
-        "Check who can edit, publish or respond using connected accounts."
+        "Use participation or monitoring views to follow real audience questions and route complicated requests to the responsible person. Do not assume all older network features still expose the same metrics."
       ],
       [
         "Measure useful outcomes",
-        "Review engagement quality, inquiries and campaign results rather than raw counts alone."
+        "Review campaigns by content format, relevant engagements and actual business inquiries. Compare public competitor activity cautiously and document integration outages or reporting limits."
       ]
     ],
     "insights": [
