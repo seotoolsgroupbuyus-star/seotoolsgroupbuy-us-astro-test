@@ -163,12 +163,12 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B09: Remaining catalog (5 records)
 
-**B09 implemented and independently audited:** Five full product profiles, unique introductions, 4 features/audiences/workflows, 8 guides, 5 matching FAQs, official/legacy logo improvements, metadata and natural English updates. Final production run `47579972694` (artifact `15957986610`) reports **15/15 mobile/tablet/desktop PASS, 5/5 shop cards PASS, 0 failures**. Source CI 5/5 PASS. **19-point checklist: 18 PASS, 1 PARTIAL** because no verified Article Builder logo was available; readable brand-name fallback retained. Original checkout destinations, payment/activation code, prices and slugs unchanged. Detail: `docs/b09-five-product-19-point-audit-2026-12-06.md`.
+**B09 implemented and independently audited:** Five full product profiles, unique introductions, 4 features/audiences/workflows, 8 guides, 5 matching FAQs, official/legacy logo improvements, metadata and natural English updates. Earlier production run `47579972694` passed 15/15 responsive views and 5/5 shop cards before the final Article Builder logo correction. Source CI 5/5 PASS. **19-point checklist: 19/19 PASS.** Article Builder's authentic product wordmark is now locally stored and live-verified. Latest strict source and browser run `47580640935` (artifact `15958735821`) passed 15/15 responsive views, 5/5 shop cards and five source editorial records, with zero audit failures. Original checkout destinations, payment/activation code, prices and slugs unchanged. Detail: `docs/b09-five-product-19-point-audit-2026-12-06.md`.
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
 | `answerthepublic` | Published | PASS: content, metadata and official PNG | PASS mobile/tablet/desktop |
-| `article-builder` | Published | PASS: content, metadata; logo text fallback | PASS mobile/tablet/desktop |
+| `article-builder` | Published | PASS: content, metadata and verified local PNG | PASS mobile/tablet/desktop |
 | `article-forge` | Published | PASS: content, metadata and official PNG | PASS mobile/tablet/desktop |
 | `audio-block` | Published | PASS: legacy licensing and historic identity | PASS mobile/tablet/desktop |
 | `authority-labs` | Published | PASS: tracking, metadata and official PNG | PASS mobile/tablet/desktop |
