@@ -11,9 +11,9 @@
   "featuredAlt": "TubeRanker Group Buy product illustration",
   "categories": [
     {
-      "name": "external",
-      "slug": "external",
-      "domain": "product_type"
+      "name": "Youtube tools",
+      "slug": "youtube-tools",
+      "domain": "product_cat"
     },
     {
       "name": "Marketing tools",
@@ -26,9 +26,9 @@
       "domain": "product_cat"
     },
     {
-      "name": "Youtube tools",
-      "slug": "youtube-tools",
-      "domain": "product_cat"
+      "name": "external",
+      "slug": "external",
+      "domain": "product_type"
     }
   ],
   "seoTitle": "TubeRanker Group Buy | YouTube Keyword Research",
