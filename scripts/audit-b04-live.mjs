@@ -113,7 +113,12 @@ try{
    const image=link?.querySelector('.stgb-related-card__media img');
    return {slug,expected:src,actual:image?.getAttribute('src')||null,found:!!link};
  }),expected);
- report.shopCards={status:response?.status(),cards};
+ const shopInventory=await shop.evaluate(()=>({
+   count:document.querySelectorAll('.stgb-tools-list-grid .stgb-product-card-item').length,
+   b04Links:[...document.querySelectorAll('.stgb-tools-list-grid a[href]')].filter(a=>/jasper|wordai|copyai|frase|writesonic/i.test((a.getAttribute('href')||'')+' '+(a.innerText||''))).map(a=>({title:a.querySelector('h3')?.textContent?.trim()||'',href:a.getAttribute('href'),image:a.querySelector('img')?.getAttribute('src')||null}))
+ }));
+ report.shopCards={status:response?.status(),cards,inventory:shopInventory};
+ console.log('SHOP_INVENTORY',JSON.stringify(shopInventory));
  for(const c of cards){
    if(!c.found||c.actual!==c.expected)report.failures.push({slug:c.slug,viewport:'shop-desktop',reason:'Shop logo expected '+c.expected+'; saw '+c.actual});
  }
