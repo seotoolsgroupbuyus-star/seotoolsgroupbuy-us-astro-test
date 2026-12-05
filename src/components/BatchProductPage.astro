@@ -164,7 +164,7 @@ const unverifiedRelatedImages=new Set(['midjourney','leonardo-ai','prezi','udemy
 const price=formatProductPrice(pricing.current);
 const contactOnly=/\/contact\/?(?:[?#]|$)/i.test(buy||'');
 const portalOnly=Boolean(batchThirteenProfiles[entry.slug])&&!contactOnly;
-const availabilityUnconfirmed=Boolean(updatedProduct||prioritySixProfiles[entry.slug]||batchFifteenProfiles[entry.slug]||batchSixteenProfiles[entry.slug]||batchSeventeenProfiles[entry.slug]||batchEighteenProfiles[entry.slug]);
+const availabilityUnconfirmed=Boolean((updatedProduct&&!b08[entry.slug])||prioritySixProfiles[entry.slug]||batchFifteenProfiles[entry.slug]||batchSixteenProfiles[entry.slug]||batchSeventeenProfiles[entry.slug]||batchEighteenProfiles[entry.slug]);
 const deferRelatedImages=Boolean(updatedProduct||b02[entry.slug]||['moz','ubersuggest','kwfinder','majestic','serpstat','spyfu','similarweb','surfer-seo','seranking'].includes(entry.slug)||prioritySixProfiles[entry.slug]||batchFifteenProfiles[entry.slug]||batchSixteenProfiles[entry.slug]||batchSeventeenProfiles[entry.slug]||batchEighteenProfiles[entry.slug]);
 const guideSlugs=['step-by-step-guide-joining-a-group-buy-for-seo-tools','are-group-buy-seo-tools-safe','group-buy-vs-standard-subscriptions-for-seo-tools-which-is-right-for-you'];
 const guides=guideSlugs.map(slug=>posts.find(p=>p.slug===slug)).filter(Boolean);
