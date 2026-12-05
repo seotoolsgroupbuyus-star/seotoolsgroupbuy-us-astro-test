@@ -596,6 +596,7 @@ export const prioritySixBuyingFacts={
   }
 };
 export const prioritySixRelatedSlugs={
+  "majestic": ["ahrefs","moz","semrush-group-buy","spyfu"],
   "kwfinder": ["ubersuggest","semrush-group-buy","mangools","seranking"],
   "moz": ["ahrefs","semrush-group-buy","majestic","kwfinder"],
   "ahrefs": [
