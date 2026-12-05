@@ -11,6 +11,11 @@
   "featuredAlt": "Keyword Eye Group Buy product illustration",
   "categories": [
     {
+      "name": "keyword tools",
+      "slug": "keyword-tools",
+      "domain": "product_cat"
+    },
+    {
       "name": "Backlink Analysis Tools",
       "slug": "backlink-analysis-tools",
       "domain": "product_cat"
@@ -18,16 +23,6 @@
     {
       "name": "Backlink Tools",
       "slug": "backlink-tools",
-      "domain": "product_cat"
-    },
-    {
-      "name": "external",
-      "slug": "external",
-      "domain": "product_type"
-    },
-    {
-      "name": "keyword tools",
-      "slug": "keyword-tools",
       "domain": "product_cat"
     },
     {
@@ -39,6 +34,11 @@
       "name": "Writing Tools",
       "slug": "writing-tools",
       "domain": "product_cat"
+    },
+    {
+      "name": "external",
+      "slug": "external",
+      "domain": "product_type"
     }
   ],
   "seoTitle": "Keyword Eye Group Buy | Visual Keyword Research",
