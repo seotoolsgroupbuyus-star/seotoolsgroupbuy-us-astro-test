@@ -44,7 +44,7 @@ jobs:
               canvas=Image.new('RGBA',(420,420),'white')
               resized=ImageOps.contain(img,(390,390),Image.Resampling.LANCZOS)
               canvas.alpha_composite(resized,((420-resized.width)//2,(420-resized.height)//2))
-              p=pathlib.Path('reports/b10-brand-check/independent-brand.png')
+              p=pathlib.Path('public/assets/images/product-logos/brandoverflow-candidate.png')
               p.parent.mkdir(parents=True,exist_ok=True)
               canvas.save(p,optimize=True)
               print('SAVED_CANDIDATE',alt,img.size,asset)
@@ -54,9 +54,15 @@ jobs:
            except Exception as e:print('SITE_FAILED',url,str(e)[:130])
           if not saved:print('NO_INDEPENDENT_ICON')
           PY
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: b10-independent-logo-check
-          path: reports/b10-brand-check/
-          if-no-files-found: ignore
+      - name: Commit comparison asset only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f public/assets/images/product-logos/brandoverflow-candidate.png ]; then
+            git add public/assets/images/product-logos/brandoverflow-candidate.png
+            if ! git diff --cached --quiet; then
+              git commit -m "Stage BrandOverflow identity comparison artwork"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+          fi
