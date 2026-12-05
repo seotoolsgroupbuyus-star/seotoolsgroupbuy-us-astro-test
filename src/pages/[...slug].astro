@@ -117,7 +117,7 @@ const curated=b07Related[entry.slug]||b06Related[entry.slug]||b05Related[entry.s
 const related=isProduct?(curated?curated.map(slug=>products.find(p=>p.slug===slug&&p.status==='publish'&&p.stockStatus!=='outofstock')).filter(Boolean).slice(0,4):relatedProducts(entry,products,4)):[];
 const breadcrumbData=breadcrumbSchemaForEntry(entry);
 const batchNineUnverifiedMedia=new Set(["leonardo-ai","prezi","udemy","coursera","scribd","linkedin-learning","picmonkey","get-stencil","slidebean","lumen5","keywordrevealer","amztrackers"]);
-const batchSeventeenUnverifiedMedia=new Set(['adobe-creative-cloud','claudeai','lynda','terapeak','keywords-everywhere','wordtracker','crunchyroll','audio-block','blaster-online','smhack']);
+const batchSeventeenUnverifiedMedia=new Set(['claudeai','lynda','terapeak','keywords-everywhere','wordtracker','crunchyroll','audio-block','blaster-online','smhack']);
 const prioritySixUnverifiedMedia=new Set(['ahrefs','quillbot','semrush-group-buy','tools','content-and-writing','graphic-stock']);
 const batchEighteenUnverifiedMedia=new Set(['screaming-frog-group-buy','gpl','creator-ai','rank-key-top-seo','pillbanana']);
 const schemaEntry=(batchNineUnverifiedMedia.has(entry.slug)||batchSeventeenUnverifiedMedia.has(entry.slug)||batchEighteenUnverifiedMedia.has(entry.slug)||prioritySixUnverifiedMedia.has(entry.slug))?{...entry,featuredImage:""}:entry;
