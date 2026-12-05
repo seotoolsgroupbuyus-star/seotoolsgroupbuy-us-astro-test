@@ -142,7 +142,7 @@ export const batchSevenSourceGapGuides={
     ],
     [
       "Benefits and limitations of a broad ad library",
-      "Cross-platform examples can reveal how an offer changes with format and audience. The limits include uncertain performance, potential missing markets, out-of-date results and restricted saved searches or exports. Do not turn third-party editorial ratings into factual performance scores."
+      "Cross-platform examples can reveal how an offer changes with format and audience. The limits include uncertain performance, potential missing markets, out-of-date results and restricted saved searches or exports. Do not treat numerical marketing ratings as verified performance measurements."
     ],
     [
       "A comparison for store owners and agencies",
@@ -168,7 +168,7 @@ export const batchSevenSourceGapGuides={
     ],
     [
       "AI ideas and credits need separate verification",
-      "AI title, thumbnail or idea-generation functions may use quotas or require a particular plan. Some shared arrangements exclude personal credits entirely. Ask for the exact functions available here instead of using another seller's plan details or promising unlimited suggestions."
+      "AI title, thumbnail or idea-generation functions may use quotas or require a particular plan. Some shared arrangements exclude personal credits entirely. Ask for the exact functions available with this access instead of assuming a private plan or unlimited suggestions."
     ]
   ]
 };
