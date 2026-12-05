@@ -79,6 +79,9 @@ const buy=isProduct?purchaseLink(entry.externalUrl,siteSettings.paymentBaseUrl):
 const category=productCategoryName(entry).toUpperCase();
 const pricing=productPrice(entry);
 const isRetiredProduct=isProduct&&(entry.slug==='alexa'||entry.stockStatus==='outofstock');
+const b08Related={
+ 'ai-content-labs':['aiseo-ai','copyai','writesonic','frase']
+};
 const b07Related={
  'ad-ecommerce':['adheart-me','adspy','advertsuite','bigspy'],
  'adheart-me':['ad-ecommerce','adspy','advertsuite','bigspy'],
@@ -114,7 +117,7 @@ const b03Related={
   'chatgpt':['claudeai','jasper-ai','copyai','writesonic'],
   'freepik':['canva','envato-elements','creative-fabrica','adobe-creative-cloud']
 };
-const curated=b07Related[entry.slug]||b06Related[entry.slug]||b05Related[entry.slug]||b04Related[entry.slug]||b03Related[entry.slug]||prioritySixRelatedSlugs[entry.slug]||batchEighteenRelatedSlugs[entry.slug]||batchSeventeenRelatedSlugs[entry.slug]||batchSixteenRelatedSlugs[entry.slug]||batchFifteenRelatedSlugs[entry.slug]||batchFourteenRelatedSlugs[entry.slug]||batchThirteenRelatedSlugs[entry.slug]||batchTwelveRelatedSlugs[entry.slug]||batchElevenRelatedSlugs[entry.slug]||batchTenRelatedSlugs[entry.slug]||batchNineRelatedSlugs[entry.slug]||batchEightRelatedSlugs[entry.slug]||batchSevenRelatedSlugs[entry.slug]||batchSixRelatedSlugs[entry.slug]||batchFiveRelatedSlugs[entry.slug]||batchFourRelatedSlugs[entry.slug];
+const curated=b08Related[entry.slug]||b07Related[entry.slug]||b06Related[entry.slug]||b05Related[entry.slug]||b04Related[entry.slug]||b03Related[entry.slug]||prioritySixRelatedSlugs[entry.slug]||batchEighteenRelatedSlugs[entry.slug]||batchSeventeenRelatedSlugs[entry.slug]||batchSixteenRelatedSlugs[entry.slug]||batchFifteenRelatedSlugs[entry.slug]||batchFourteenRelatedSlugs[entry.slug]||batchThirteenRelatedSlugs[entry.slug]||batchTwelveRelatedSlugs[entry.slug]||batchElevenRelatedSlugs[entry.slug]||batchTenRelatedSlugs[entry.slug]||batchNineRelatedSlugs[entry.slug]||batchEightRelatedSlugs[entry.slug]||batchSevenRelatedSlugs[entry.slug]||batchSixRelatedSlugs[entry.slug]||batchFiveRelatedSlugs[entry.slug]||batchFourRelatedSlugs[entry.slug];
 const related=isProduct?(curated?curated.map(slug=>products.find(p=>p.slug===slug&&p.status==='publish'&&p.stockStatus!=='outofstock')).filter(Boolean).slice(0,4):relatedProducts(entry,products,4)):[];
 const breadcrumbData=breadcrumbSchemaForEntry(entry);
 const batchNineUnverifiedMedia=new Set(["leonardo-ai","prezi","udemy","coursera","scribd","linkedin-learning","picmonkey","get-stencil","slidebean","lumen5","keywordrevealer","amztrackers"]);
