@@ -87,7 +87,7 @@ export const batchEighteenProfiles={
       ],
       [
         "Reporting and frequency review",
-        "Inspect whether reports include dates, ranking method, saved projects and export features. A single screenshot cannot prove ongoing monitoring."
+        "Ask for reports that identify observation dates, search location, the measured page and tracking method. A static screenshot cannot prove that a live system records consistent recurring results."
       ],
       [
         "Evidence against real search performance",
@@ -319,7 +319,7 @@ export const batchEighteenEditorial={
       ],
       [
         "Agencies reporting search progress",
-        "Must preserve keyword sets, research dates and project separation while avoiding unverified shared seats for sensitive customer data."
+        "Agencies need repeatable keyword observations, clear date and location settings and reports clients can independently understand. Confidential domain strategies should remain out of an unverified shared workspace."
       ],
       [
         "Site owners considering a technical audit",
@@ -452,9 +452,9 @@ export const batchEighteenIncluded={
     "Service maintenance and access continuity matter when considering an older listing. Require a working demonstration rather than a promotional screenshot."
   ],
   "rank-key-top-seo": [
-    "A verified vendor identity is necessary before treating position tracking as an included product feature.",
-    "Country, device and engine controls determine whether a ranking number is relevant to a real business audience.",
-    "Saved reports and recurring observations matter more than isolated screenshots. Confirm quotas and export permissions.",
+    "Before accepting a product listing as a real rank tracker, identify its current vendor, authorized account and live ranking interface with a reproducible test.",
+    "Search engine, location, language and device settings affect measured positions, so review these controls rather than reporting an unexplained ranking number.",
+    "A useful reporting feature stores dated observations and allows an export that can be examined later. Ask for the actual account allowance and retention period.",
     "Tracking should be connected to a specific URL and actual search performance instead of presented as a guaranteed ranking improvement."
   ],
   "pillbanana": [
