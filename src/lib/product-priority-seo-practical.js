@@ -100,6 +100,7 @@ export const prioritySeoPractical={
     note:"QuillBot's official product features and the modules enabled in this independently managed listing may differ. Confirm the modes and limits that matter before paying."
   },
   "moz":{
+    overview:"Moz Pro combines tools for researching keywords, linking websites and technical website issues. Keyword Explorer helps you evaluate what people search for and how difficult those searches may be. Link Explorer identifies referring domains and the links behind them. Moz also publishes its own Domain Authority and Page Authority metrics for comparative research; those scores are not Google's ranking scores. Site Crawl, on-page optimisation and campaign tracking can support further investigations when they are available to your account. Use each report to answer a defined question and confirm important findings against the real pages and first-party search data.",
     terms:[
       ["Listed starting price","Moz Pro access is listed from $5 per month. Review the final offer and its duration at checkout","Listed"],
       ["Keyword Explorer","Discover related phrases and compare search demand, difficulty and intent","Research capability; check available reports"],
