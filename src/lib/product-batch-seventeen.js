@@ -207,7 +207,7 @@ export const batchSeventeenProfiles={
       ],
       [
         "Voiceover and caption tools",
-        "The historical suite mentions separate voiceover or caption products. But they may require different licenses. Verify application names and actual export access rather than assuming an all-in-one bundle."
+        "The historical suite mentions separate voiceover or caption products, but they may require different licenses. Verify application names and actual export access rather than assuming an all-in-one bundle."
       ],
       [
         "Legacy activation and export checks",
@@ -245,11 +245,11 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "Graphic designers",
-        "Designers selecting campaign photographs need consistent dimensions, crop flexibility and documentation of any people or property releases. A licensed image may help a visual brief. But Adobe Stock access should not be confused with permission to use editing applications."
+        "Designers selecting campaign photographs need consistent dimensions, crop flexibility and documentation of any people or property releases."
       ],
       [
         "Video editors",
-        "Video editors looking for B-roll or motion graphics should confirm which footage resolutions, templates and file types the current library tier makes available. Keep the selected clips linked to the project and check rights before publishing to commercial channels."
+        "Video editors looking for B-roll or motion graphics should confirm which footage resolutions, templates and file types the current library tier makes available."
       ],
       [
         "Marketing teams",
@@ -257,7 +257,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Students and freelancers",
-        "Freelancers delivering design work to clients should distinguish stock download rights from software licenses and client ownership. Record asset IDs, terms and the final usage context so a later website, print or advertising adaptation can be reviewed."
+        "Freelancers delivering design work to clients should distinguish stock download rights from software licenses and client ownership."
       ]
     ],
     "workflow": [
@@ -267,11 +267,11 @@ export const batchSeventeenEditorial={
       ],
       [
         "Match the application",
-        "Search for the exact stock media type and review the preview rather than assuming Photoshop or Illustrator is included. For template or footage downloads, check compatibility with the editing software you already have."
+        "Search for the exact stock media type and review the preview rather than assuming Photoshop or Illustrator is included."
       ],
       [
         "Check account entitlement",
-        "Inspect the actual stock tier, download limits, permitted usage and whether the named account is authorized for your organization. If you need an Adobe editing application, verify that separately from Stock access."
+        "Inspect the actual stock tier, download limits, permitted usage and whether the named account is authorized for your organization."
       ],
       [
         "Export responsibly",
@@ -281,7 +281,7 @@ export const batchSeventeenEditorial={
     "insights": [
       [
         "Creative Cloud versus Adobe Stock",
-        "Adobe Stock offers licensed creative assets. While Creative Cloud applications are separately licensed software. A listing with a broad Adobe title must explain which library or app entitlement actually comes with the purchase."
+        "Adobe Stock offers licensed creative assets, while Creative Cloud applications are separately licensed software. A listing with a broad Adobe title must explain which library or app entitlement actually comes with the purchase."
       ],
       [
         "Shared-account licensing",
@@ -291,11 +291,11 @@ export const batchSeventeenEditorial={
     "faq": [
       [
         "Does Adobe Stock include Photoshop or Illustrator?",
-        "Not automatically. Adobe Stock is an asset library. While Photoshop, Illustrator and Premiere Pro are editing applications licensed under separate arrangements. A listing that uses the general Adobe name must identify the exact subscription and account before anyone should expect individual Creative Cloud applications."
+        "Not automatically. Adobe Stock is an asset library, while Photoshop, Illustrator and Premiere Pro are editing applications licensed under separate arrangements."
       ],
       [
         "Can a downloaded stock file be used in a client campaign?",
-        "Commercial client work may be permitted under the correct stock license. But individual assets and license tiers can have different restrictions. Review the applicable permission, asset releases, redistribution terms and whether the account is authorized for your organization. Keep the asset identifier with the project record."
+        "Commercial client work may be permitted under the correct stock license, but individual assets and license tiers can have different restrictions."
       ],
       [
         "Can several unrelated users share one Adobe account?",
@@ -307,11 +307,11 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "Content editors",
-        "Editors handling a long content brief can use Claude to locate contradictions, organize reader questions and compare revision options. The final copy still needs verification against the company's real product data and an independent review of important claims."
+        "Editors handling a long content brief can use Claude to locate contradictions, organize reader questions and compare revision options."
       ],
       [
         "Developers",
-        "Developers can submit a small, safe code sample to explore edge cases, error messages and unit tests. They should compare suggested changes to existing application behavior rather than trusting generated patches or exposing credentials from a production repository."
+        "Developers can submit a small, safe code sample to explore edge cases, error messages and unit tests."
       ],
       [
         "Researchers",
@@ -347,21 +347,21 @@ export const batchSeventeenEditorial={
       ],
       [
         "Projects, models and limits",
-        "When AI responses are used for client decisions, check the exact document or code from which the answer was derived. A fluent summary can omit exceptions and should not replace independent verification."
+        "When AI responses are used for client decisions, check the exact document or code from which the answer was derived."
       ]
     ],
     "faq": [
       [
         "Is Claude the same as a dedicated SEO crawler?",
-        "No. Claude can help interpret a verified SEO brief, analyze data you provide and improve a content plan. But it does not automatically become a live site crawler or a trustworthy keyword-volume database. Use appropriate specialized research tools and validate each important conclusion."
+        "No. Claude can help interpret a verified SEO brief, analyze data you provide and improve a content plan, but it does not automatically become a live site crawler or a trustworthy keyword-volume database."
       ],
       [
         "Can I upload confidential client files?",
-        "That cannot be assumed from a reseller listing. Verify whether the login is shared, how requests and attachments are stored, who can view conversation history and whether private projects exist. Do not upload client contracts, credentials or private code until the account arrangement has been independently checked."
+        "That cannot be assumed from a reseller listing. Verify whether the login is shared, how requests and attachments are stored, who can view conversation history and whether private projects exist."
       ],
       [
         "Are all Claude models included?",
-        "No exact model or subscription tier can be promised without checking the active account. Claude offerings can differ in model access, project features, usage limits and attached tools. Confirm the current tier and test the capability you actually need before payment."
+        "No exact model or subscription tier can be promised without checking the active account. Claude offerings can differ in model access, project features, usage limits and attached tools."
       ]
     ]
   },
@@ -373,15 +373,15 @@ export const batchSeventeenEditorial={
       ],
       [
         "Designers",
-        "Creative professionals may study image editing, typography or video workflows without receiving the commercial software demonstrated in the lessons. Confirm required apps, practice assets and hardware before committing to a course."
+        "Creative professionals may study image editing, typography or video workflows without receiving the commercial software demonstrated in the lessons."
       ],
       [
         "Career changers",
-        "Career changers should select a sequence tied to a specific target role, then complete independent exercises demonstrating the skill. A collection of watched videos is weaker evidence than a small finished project."
+        "Career changers should select a sequence tied to a specific target role, then complete independent exercises demonstrating the skill."
       ],
       [
         "Workplace learners",
-        "Employers evaluating training for staff need to know whose learner profile holds the progress record, whether the course is included and what certificate rules apply. A shared login is not equivalent to a properly assigned workplace seat."
+        "Employers evaluating training for staff need to know whose learner profile holds the progress record, whether the course is included and what certificate rules apply."
       ]
     ],
     "workflow": [
@@ -399,7 +399,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Record progress safely",
-        "If the course matters for a CV or employer requirement, confirm that the learner profile can retain progress and issue credentials in your name. A shared login may not satisfy those conditions."
+        "If the course matters for a CV or employer requirement, confirm that the learner profile can retain progress and issue credentials in your name."
       ]
     ],
     "insights": [
@@ -415,11 +415,11 @@ export const batchSeventeenEditorial={
     "faq": [
       [
         "Does Lynda.com still operate as a separate course library?",
-        "The older Lynda.com learning business became part of LinkedIn Learning. A page still called Lynda can describe that history. But it should not imply the old standalone library or every historical course is still sold. Check the current course catalog and login route for the exact lesson."
+        "The older Lynda.com learning business became part of LinkedIn Learning. A page still called Lynda can describe that history, but it should not imply the old standalone library or every historical course is still sold."
       ],
       [
         "Are certificates included?",
-        "That depends on whether the learner is properly enrolled under a plan that supports named completion records. A shared training account may not provide an independently verifiable certificate in your name. Confirm credential eligibility before relying on a course for a CV or employer requirement."
+        "That depends on whether the learner is properly enrolled under a plan that supports named completion records. A shared training account may not provide an independently verifiable certificate in your name."
       ],
       [
         "Can I download lessons offline?",
@@ -481,11 +481,11 @@ export const batchSeventeenEditorial={
       ],
       [
         "Does high sell-through guarantee profit?",
-        "No. Historical sale frequency can reveal a useful pattern. But condition, shipping terms, marketplace region, competition and season can change. Estimate likely revenue conservatively, then subtract item cost, marketplace fees, postage, returns and handling before deciding whether inventory is worth acquiring."
+        "No. Historical sale frequency can reveal a useful pattern, but condition, shipping terms, marketplace region, competition and season can change."
       ],
       [
         "Can I research another country?",
-        "Begin with the item acquisition price and subtract seller fees, packing materials, shipping and expected returns from a realistic completed-sale price. Depending on the business, also account for tax, storage, advertising and time spent inspecting or preparing the product."
+        "Begin with the item acquisition price and subtract seller fees, packing materials, shipping and expected returns from a realistic completed-sale price."
       ]
     ]
   },
@@ -493,7 +493,7 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "SEO specialists",
-        "SEO specialists can use browser suggestions to assemble a list of search questions tied to a client's actual offering. Paid metrics are more useful when filtered for the correct country and compared with the pages currently ranking."
+        "SEO specialists can use browser suggestions to assemble a list of search questions tied to a client's actual offering."
       ],
       [
         "Content planners",
@@ -505,7 +505,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Marketplace sellers",
-        "Ecommerce researchers may test product-related queries on supported platforms. But marketplace demand is not identical to informational web traffic. Record the platform, product variation and timing before interpreting keyword metrics."
+        "Ecommerce researchers may test product-related queries on supported platforms, but marketplace demand is not identical to informational web traffic. Record the platform, product variation and timing before interpreting keyword metrics."
       ]
     ],
     "workflow": [
@@ -523,7 +523,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Watch credit usage",
-        "Group selected queries by user intent, inspect current search results and assign each cluster to a helpful existing or proposed page. After publication, use your own search performance to refine the choices."
+        "Group selected queries by user intent, inspect current search results and assign each cluster to a helpful existing or proposed page."
       ]
     ],
     "insights": [
@@ -539,11 +539,11 @@ export const batchSeventeenEditorial={
     "faq": [
       [
         "Is the extension completely paid?",
-        "The browser extension offers some free suggestions and workflows. While paid keyword metrics such as search volume or CPC may require credits. The precise features and credit allocation depend on the active account; a reseller listing should not imply an unlimited paid balance."
+        "The browser extension offers some free suggestions and workflows, while paid keyword metrics such as search volume or CPC may require credits."
       ],
       [
         "Does it work on mobile browsers?",
-        "Some keyword ideas and helper features can be explored without paid metric requests. But fetching paid volume or related datasets can consume credits. Check extension settings, the current allowance and whether automatic lookups will run as you browse search pages."
+        "Some keyword ideas and helper features can be explored without paid metric requests, but fetching paid volume or related datasets can consume credits."
       ],
       [
         "Does a group listing include my own credit balance?",
@@ -555,7 +555,7 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "SEO consultants",
-        "SEO consultants can use keyword lists to group closely related problems and identify which existing page should answer them. They should review current results and client priorities before suggesting a new URL for every term."
+        "SEO consultants can use keyword lists to group closely related problems and identify which existing page should answer them."
       ],
       [
         "Blog editors",
@@ -591,25 +591,25 @@ export const batchSeventeenEditorial={
     "insights": [
       [
         "Search data is not a ranking promise",
-        "Even a phrase labeled relatively easy can require a useful and credible page that matches the searcher's intention. Publishing a thin keyword-targeted page is not a substitute for answering a real question."
+        "Even a phrase labeled relatively easy can require a useful and credible page that matches the searcher's intention."
       ],
       [
         "Saved research and Search Console",
-        "Some research tools support saved lists and integrations with site-performance data. But permissions depend on the active subscription. Verify account access before importing confidential client projects."
+        "Some research tools support saved lists and integrations with site-performance data, but permissions depend on the active subscription. Verify account access before importing confidential client projects."
       ]
     ],
     "faq": [
       [
         "Can Wordtracker find keywords for another market?",
-        "No. A phrase with high demand may also be very competitive or poorly matched to your intended audience. Evaluate what the current results answer, whether your page can serve that intent and how relevant the query is to a real customer need."
+        "No. A phrase with high demand may also be very competitive or poorly matched to your intended audience."
       ],
       [
         "Can I export keyword lists?",
-        "Historical comparisons and geographic filters may be available. But their coverage and retention depend on the current product and plan. Select the appropriate market and research window before interpreting apparent seasonal increases or declines."
+        "Historical comparisons and geographic filters may be available, but their coverage and retention depend on the current product and plan. Select the appropriate market and research window before interpreting apparent seasonal increases or declines."
       ],
       [
         "Does Wordtracker write complete articles?",
-        "No. Wordtracker-style keyword research estimates demand and helps organize target topics. While Search Console reports the actual searches and impressions associated with your verified website. Use both in their appropriate roles rather than treating estimates as measured outcomes."
+        "No. Wordtracker-style keyword research estimates demand and helps organize target topics, while Search Console reports the actual searches and impressions associated with your verified website."
       ]
     ]
   },
@@ -617,7 +617,7 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "Anime viewers",
-        "Anime viewers choosing a streaming option should search for the exact show, season and audio language available in their country. A title advertised in one region may not be part of the library shown elsewhere."
+        "Anime viewers choosing a streaming option should search for the exact show, season and audio language available in their country."
       ],
       [
         "Simulcast followers",
@@ -667,7 +667,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Are offline downloads available?",
-        "No. Premium plans can differ in the number of screens, offline downloads and other viewing capabilities. A third-party desktop-only arrangement may be more limited than the official tier being referenced. Verify the precise offer instead of inferring features from a general Premium label."
+        "No. Premium plans can differ in the number of screens, offline downloads and other viewing capabilities. A third-party desktop-only arrangement may be more limited than the official tier being referenced."
       ],
       [
         "Does a reseller listing grant an authorized family seat?",
@@ -679,7 +679,7 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "Video editors",
-        "Video editors often need a restrained music bed, a handful of motivated effects and a clear handoff license. They should check whether each chosen track can legally accompany a monetized or client-owned production."
+        "Video editors often need a restrained music bed, a handful of motivated effects and a clear handoff license."
       ],
       [
         "Podcasters",
@@ -725,11 +725,11 @@ export const batchSeventeenEditorial={
     "faq": [
       [
         "Can I buy an independent AudioBlocks account today?",
-        "AudioBlocks was an older stock-audio brand associated with the service that became part of Storyblocks. A historical product record does not establish a separately operating subscription today. Confirm the live media library, account and applicable rights before considering purchase."
+        "AudioBlocks was an older stock-audio brand associated with the service that became part of Storyblocks. A historical product record does not establish a separately operating subscription today."
       ],
       [
         "Can I resell the original audio files?",
-        "No. Royalty-free licensing does not mean permission to repackage or resell the original music and sound files. Each license can set restrictions for redistribution, client transfers and other uses, even when a finished video may contain the track."
+        "No. Royalty-free licensing does not mean permission to repackage or resell the original music and sound files."
       ],
       [
         "Can I monetize a video using downloaded music?",
@@ -741,7 +741,7 @@ export const batchSeventeenEditorial={
     "audiences": [
       [
         "YouTube creators",
-        "YouTube creators can use video research and thumbnail concepts to make the value of an episode clear before it is published. They should not expect any legacy optimization module to guarantee ranking or views."
+        "YouTube creators can use video research and thumbnail concepts to make the value of an episode clear before it is published."
       ],
       [
         "Video editors",
@@ -749,7 +749,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Channel managers",
-        "Channel managers can test how changes to title and image affect audience expectations while monitoring impressions and watch behavior. Current access to individual Blaster applications must be verified before relying on them in production."
+        "Channel managers can test how changes to title and image affect audience expectations while monitoring impressions and watch behavior."
       ],
       [
         "Education channels",
@@ -787,15 +787,15 @@ export const batchSeventeenEditorial={
     "faq": [
       [
         "Does Blaster Suite include every application?",
-        "The Blaster Suite name has covered several products with different purposes, including Video Marketing Blaster, Thumbnail Blaster and tools associated with caption or voice work. The existing listing cannot establish that every component is active or included. Confirm each application separately."
+        "The Blaster Suite name has covered several products with different purposes, including Video Marketing Blaster, Thumbnail Blaster and tools associated with caption or voice work. The existing listing cannot establish that every component is active or included."
       ],
       [
         "Can it automatically rank a YouTube video?",
-        "No. A video research or thumbnail tool may help improve packaging, clarity and discoverability. But search placement depends on the platform, content relevance, viewer behavior and other factors. Do not treat a historic software claim as a ranking guarantee."
+        "No. A video research or thumbnail tool may help improve packaging, clarity and discoverability, but search placement depends on the platform, content relevance, viewer behavior and other factors."
       ],
       [
         "Are the older products still supported?",
-        "Support depends on the exact legacy application and license. Ask to see a current working interface, functioning output or export and any relevant activation route before purchasing. If these cannot be demonstrated, the content should remain informational rather than promising active access."
+        "Support depends on the exact legacy application and license. Ask to see a current working interface, functioning output or export and any relevant activation route before purchasing."
       ]
     ]
   },
@@ -807,15 +807,15 @@ export const batchSeventeenEditorial={
       ],
       [
         "Agency coordinators",
-        "Agency coordinators may compare client campaigns and produce engagement reports. But client credentials and analytics must be isolated appropriately. A legacy dashboard's historical support list does not prove today's integrations work."
+        "Agency coordinators may compare client campaigns and produce engagement reports, but client credentials and analytics must be isolated appropriately."
       ],
       [
         "Small business owners",
-        "Small business owners can use participation and monitoring views to identify questions from customers and keep follow-up responsibilities clear. The value is in improving response quality, not only posting more frequently."
+        "Small business owners can use participation and monitoring views to identify questions from customers and keep follow-up responsibilities clear."
       ],
       [
         "Community teams",
-        "Community teams reviewing comments need to distinguish urgent support requests, ordinary discussion and spam. Historical SMHack tools covered engagement and monitoring. But current network permissions should be tested first."
+        "Community teams reviewing comments need to distinguish urgent support requests, ordinary discussion and spam. Historical SMHack tools covered engagement and monitoring, but current network permissions should be tested first."
       ]
     ],
     "workflow": [
@@ -843,7 +843,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Competitor metrics have limits",
-        "Competitor reporting can compare visible publishing and engagement patterns. But private reach, ad expenditure and sales outcomes cannot be recovered from public social posts."
+        "Competitor reporting can compare visible publishing and engagement patterns, but private reach, ad expenditure and sales outcomes cannot be recovered from public social posts."
       ]
     ],
     "faq": [
@@ -853,7 +853,7 @@ export const batchSeventeenEditorial={
       ],
       [
         "Does it reveal competitor ad performance?",
-        "No. Public competitor posts may show visible comments, likes and publishing patterns. But not the full private reach, advertising spend, conversion value or sales generated. Use these observations to plan original tests and verify their performance with your own reporting."
+        "No. Public competitor posts may show visible comments, likes and publishing patterns, but not the full private reach, advertising spend, conversion value or sales generated."
       ],
       [
         "Can several clients share one connected login safely?",
@@ -928,15 +928,15 @@ export const batchSeventeenDeepDive={
   "adobe-creative-cloud": [
     [
       "Photoshop files and revisions",
-      "Layered design files make it possible to adjust a crop, mask or composite without starting from a flat export. That workflow requires suitable editing software in addition to licensed stock imagery. Check which software is genuinely available before planning a client revision process."
+      "Layered design files make it possible to adjust a crop, mask or composite without starting from a flat export. That workflow requires suitable editing software in addition to licensed stock imagery."
     ],
     [
       "Illustrator for print and web",
-      "For a design that will appear on both a website and printed material, decide whether the stock vector can be modified and exported in the required format. Record the license rather than assuming every illustration can be repurposed as an exclusive brand mark."
+      "For a design that will appear on both a website and printed material, decide whether the stock vector can be modified and exported in the required format."
     ],
     [
       "Video editing handoff",
-      "Stock footage may be useful in an editor's timeline. But video resolution, codecs and rights must match the final distribution. A media library listing cannot guarantee access to a particular editing application or unrestricted commercial reuse."
+      "Stock footage may be useful in an editor's timeline, but video resolution, codecs and rights must match the final distribution. A media library listing cannot guarantee access to a particular editing application or unrestricted commercial reuse."
     ],
     [
       "Choosing the correct Adobe plan",
@@ -946,7 +946,7 @@ export const batchSeventeenDeepDive={
   "claudeai": [
     [
       "Analyzing proposals",
-      "An editor reviewing a supplier agreement can extract dates, obligations and unresolved terms into a structured table. Each important statement still needs to be checked against the actual clause so an omitted exception cannot change the meaning of the agreement."
+      "An editor reviewing a supplier agreement can extract dates, obligations and unresolved terms into a structured table."
     ],
     [
       "Improving an article brief",
@@ -1008,7 +1008,7 @@ export const batchSeventeenDeepDive={
     ],
     [
       "Comparing platforms",
-      "A tutorial query on YouTube often needs a demonstration. While a product question on a marketplace may require specifications and comparison details. Analyze what the platform displays before deciding which content format will serve the user."
+      "A tutorial query on YouTube often needs a demonstration, while a product question on a marketplace may require specifications and comparison details. Analyze what the platform displays before deciding which content format will serve the user."
     ],
     [
       "Credit and extension security",
@@ -1026,7 +1026,7 @@ export const batchSeventeenDeepDive={
     ],
     [
       "Integrating ranking observations",
-      "Use a website's actual Search Console queries and impressions to verify how published content performs. A third-party difficulty estimate is useful for screening. But it does not fully describe your site's current topical authority."
+      "Use a website's actual Search Console queries and impressions to verify how published content performs. A third-party difficulty estimate is useful for screening, but it does not fully describe your site's current topical authority."
     ],
     [
       "Managing multiple client projects",
@@ -1040,7 +1040,7 @@ export const batchSeventeenDeepDive={
     ],
     [
       "Comparing premium tiers",
-      "Choose a subscription based on the devices you actually use, whether you need offline playback and the expected number of viewers. An advertised Premium label from an independent seller may not provide the same features as a personal official account."
+      "Choose a subscription based on the devices you actually use, whether you need offline playback and the expected number of viewers."
     ],
     [
       "Watching on several devices",
@@ -1080,7 +1080,7 @@ export const batchSeventeenDeepDive={
     ],
     [
       "Maintaining a visual series",
-      "Maintain a consistent channel identity with typography, contrast and framing. But vary the actual subject of each episode. The strongest visual packaging reflects content differences rather than making every cover identical."
+      "Maintain a consistent channel identity with typography, contrast and framing, but vary the actual subject of each episode. The strongest visual packaging reflects content differences rather than making every cover identical."
     ],
     [
       "Evaluating performance",
@@ -1107,16 +1107,16 @@ export const batchSeventeenDeepDive={
   ]
 };
 export const batchSeventeenOverview={
-  "adobe-creative-cloud": "A stock library is most useful when the asset brief is clear before downloading. Teams may need commercial photographs, vectors that remain sharp on large displays or footage that matches the look of an existing campaign. Adobe Stock focuses on finding and licensing those materials. While software such as Photoshop and Illustrator is a different entitlement. This existing product record had mixed the two descriptions, so a buyer should confirm the exact catalog, seat and permitted use rather than assuming every Adobe application is included.",
-  "claudeai": "A useful Claude session begins with an explicit task and supporting material that may safely be shared. For example, an editor can ask for conflicting requirements in a proposal. While a developer can request tests around a small failing function. The assistant may organize information or suggest revisions. But it cannot validate facts or execute quality assurance on its own. The active subscription's model access, request limits, attachment permissions and privacy arrangement matter just as much as the general capabilities described by the tool.",
-  "lynda": "Learners searching for Lynda usually want structured video courses in software, professional skills or creative production. The name comes from the historical Lynda.com library that later became LinkedIn Learning. For someone learning a new application, the real value lies in selecting the appropriate level, practicing along with the lessons and preserving progress. An older group-buy listing needs careful interpretation: course inclusion and a personal completion certificate are not established merely by showing the familiar Lynda brand.",
-  "terapeak": "Researching marketplace demand is different from looking at advertised prices. Terapeak's historic product-research workflows centered on examining transactions, market activity and practical seller decisions, such as comparing a specific glue-gun model by condition and shipping cost. This capability now relates to Product Research within eBay Seller Hub. Sellers should first inspect the tools already available to their eBay accounts, then evaluate whether they need additional help interpreting the figures. Historic sales can guide research but cannot guarantee future profit.",
-  "keywords-everywhere": "Keywords Everywhere is designed to bring keyword suggestions and optional paid metrics into an active browsing workflow. Rather than switching repeatedly between a search result and a separate spreadsheet, researchers can collect relevant phrases, compare supported demand estimates and build a topical shortlist. The important distinction is between free exploration and metric requests that consume credits. A workable SEO plan still needs search-intent review, actual results-page inspection and careful monitoring of how any shared account or extension is configured.",
-  "wordtracker": "Wordtracker's primary use is researching search language and organizing possible topics before committing to content. A consultant might begin with a product category, compare related questions by country and then decide which queries belong on an existing service page versus a distinct article. This requires judging search intent and relevance as well as numerical estimates. Research saved in a managed account should be checked for access, export options and separation from other client projects; it is not a substitute for verified website performance data.",
-  "crunchyroll": "Crunchyroll is primarily a place to watch licensed anime series and releases, so a useful purchase decision starts with the viewer's own catalog and device requirements. A subscriber looking for a specific dubbed season may find a different selection from someone following the newest subtitled episodes. Paid tiers can also differ in downloads and simultaneous playback. Listings from independent sellers may impose additional desktop or session restrictions and no description should imply that regional licenses or account-sharing rules disappear.",
-  "audio-block": "AudioBlocks refers to an older stock-audio library name associated with the Storyblocks media business. Editors may encounter the historic name while looking for background music, cinematic sound effects or repeatable loops. Those media types serve different purposes in a finished mix and each has usage and redistribution terms. A buyer should verify the current library identity and licensing before relying on an archived AudioBlocks offer. A similar-sounding stock-music brand is not interchangeable with this product.",
-  "blaster-online": "Blaster Suite Online is better understood as a collection of historically marketed YouTube and video-production applications than as one simple thumbnail editor. Video Marketing Blaster targeted research and metadata workflows, Thumbnail Blaster focused on visual packaging and related products addressed voice or captions. These capabilities affect different stages of production. Old descriptions can explain the product family but do not demonstrate that every component remains available, licensed or supported within one current listing.",
-  "smhack": "SMHack's older social management workflow combined planning, publishing, audience participation, reporting and competitor comparison in one interface. For an agency, this structure could support a calendar, response ownership and periodic performance review. Its historical descriptions mention several social networks. But platform APIs and data permissions have changed over time. That makes an active integration test essential: a useful tool needs functioning account connections and trustworthy metrics, not simply an impressive list of past dashboard features."
+  "adobe-creative-cloud": "A stock library is most useful when the asset brief is clear before downloading. Teams may need commercial photographs, vectors that remain sharp on large displays or footage that matches the look of an existing campaign. Adobe Stock focuses on finding and licensing those materials, while software such as Photoshop and Illustrator is a different entitlement.",
+  "claudeai": "A useful Claude session begins with an explicit task and supporting material that may safely be shared. For example, an editor can ask for conflicting requirements in a proposal, while a developer can request tests around a small failing function. The assistant may organize information or suggest revisions, but it cannot validate facts or execute quality assurance on its own.",
+  "lynda": "Learners searching for Lynda usually want structured video courses in software, professional skills or creative production. The name comes from the historical Lynda.com library that later became LinkedIn Learning. For someone learning a new application, the real value lies in selecting the appropriate level, practicing along with the lessons and preserving progress.",
+  "terapeak": "Researching marketplace demand is different from looking at advertised prices. Terapeak's historic product-research workflows centered on examining transactions, market activity and practical seller decisions, such as comparing a specific glue-gun model by condition and shipping cost. This capability now relates to Product Research within eBay Seller Hub.",
+  "keywords-everywhere": "Keywords Everywhere is designed to bring keyword suggestions and optional paid metrics into an active browsing workflow. Rather than switching repeatedly between a search result and a separate spreadsheet, researchers can collect relevant phrases, compare supported demand estimates and build a topical shortlist. The important distinction is between free exploration and metric requests that consume credits.",
+  "wordtracker": "Wordtracker's primary use is researching search language and organizing possible topics before committing to content. A consultant might begin with a product category, compare related questions by country and then decide which queries belong on an existing service page versus a distinct article. This requires judging search intent and relevance as well as numerical estimates.",
+  "crunchyroll": "Crunchyroll is primarily a place to watch licensed anime series and releases, so a useful purchase decision starts with the viewer's own catalog and device requirements. A subscriber looking for a specific dubbed season may find a different selection from someone following the newest subtitled episodes. Paid tiers can also differ in downloads and simultaneous playback.",
+  "audio-block": "AudioBlocks refers to an older stock-audio library name associated with the Storyblocks media business. Editors may encounter the historic name while looking for background music, cinematic sound effects or repeatable loops. Those media types serve different purposes in a finished mix and each has usage and redistribution terms. A buyer should verify the current library identity and licensing before relying on an archived AudioBlocks offer.",
+  "blaster-online": "Blaster Suite Online is better understood as a collection of historically marketed YouTube and video-production applications than as one simple thumbnail editor. Video Marketing Blaster targeted research and metadata workflows, Thumbnail Blaster focused on visual packaging and related products addressed voice or captions. These capabilities affect different stages of production.",
+  "smhack": "SMHack's older social management workflow combined planning, publishing, audience participation, reporting and competitor comparison in one interface. For an agency, this structure could support a calendar, response ownership and periodic performance review. Its historical descriptions mention several social networks, but platform APIs and data permissions have changed over time."
 };
 export const batchSeventeenBuyingFacts={
   "adobe-creative-cloud": {
@@ -1132,7 +1132,7 @@ export const batchSeventeenBuyingFacts={
   "lynda": {
     "review": "Search for the exact course, instructor and software version in the current LinkedIn Learning library before choosing an offer labeled Lynda. Confirm lesson access, learner identity, saved progress and certificate eligibility if training records matter.",
     "privacy": "Practice files and learning history may be associated with the account holder instead of you. Do not submit private employer exercises or rely on shared progress until profile ownership and authorized enrollment are clear.",
-    "rights": "An individually assigned learning account may support a named course history and certificate. While a shared login may not. Confirm whether the intended training and credential rules are satisfied by the actual enrollment route."
+    "rights": "An individually assigned learning account may support a named course history and certificate, while a shared login may not. Confirm whether the intended training and credential rules are satisfied by the actual enrollment route."
   },
   "terapeak": {
     "review": "Before paying for Terapeak, inspect Product Research in your own eBay Seller Hub account. Determine whether the seller provides any separate, legitimate service, then test the exact marketplace, research window and completed-transaction filters you need.",

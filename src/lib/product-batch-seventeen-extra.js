@@ -144,11 +144,11 @@ export const batchSeventeenAdditionalFaq={
   "adobe-creative-cloud": [
     [
       "Can I share one Adobe individual license with unrelated users?",
-      "An individual Adobe software license is subject to named-user and organizational conditions. It cannot be assumed that unrelated buyers may share a single login. Ask precisely what type of authorized media access is being offered and do not upload private project files until permissions are clear."
+      "An individual Adobe software license is subject to named-user and organizational conditions. It cannot be assumed that unrelated buyers may share a single login."
     ],
     [
       "Is Adobe Stock the same as Photoshop?",
-      "No. Adobe Stock supplies licensed media assets, while Photoshop is an editing application. You may use a Stock image within a Photoshop project if you already have appropriate software access, but an asset download alone does not unlock the editor."
+      "No. Adobe Stock supplies licensed media assets, while Photoshop is an editing application."
     ],
     [
       "Should I upload active client projects before confirming access?",
@@ -158,7 +158,7 @@ export const batchSeventeenAdditionalFaq={
   "claudeai": [
     [
       "Can Claude generate a complete marketing strategy from a single prompt?",
-      "Claude can propose directions and compare assumptions, but it cannot create a trustworthy campaign strategy from missing customer data. Supply a real offer, audience, evidence and budget constraints, then validate any claims and recommendations against your actual business situation."
+      "Claude can propose directions and compare assumptions, but it cannot create a trustworthy campaign strategy from missing customer data."
     ],
     [
       "Is Claude conversation history private on this listing?",
@@ -176,7 +176,7 @@ export const batchSeventeenAdditionalFaq={
     ],
     [
       "Do legacy course titles guarantee access to today's catalog?",
-      "No. Course titles can be renamed, updated or retired, and an archived page may describe a library that has changed. Check the specific instructor, training date, lesson level and current platform before committing to a course plan."
+      "No. Course titles can be renamed, updated or retired and an archived page may describe a library that has changed. Check the specific instructor, training date, lesson level and current platform before committing to a course plan."
     ],
     [
       "Can an unrelated shared learner account issue my personal certificate?",
@@ -186,11 +186,11 @@ export const batchSeventeenAdditionalFaq={
   "terapeak": [
     [
       "What is the difference between a sold price and a listed price?",
-      "A completed sold listing records a transaction within the selected research period. An active listing shows an asking price and may never sell. Compare like-for-like sold results, including model, condition and shipping, before estimating what buyers have actually paid."
+      "A completed sold listing records a transaction within the selected research period. An active listing shows an asking price and may never sell."
     ],
     [
       "Can I use a competitor's sale ratio as a forecast?",
-      "No. A competitor's historical sale ratio describes observed transactions in a previous period. Your inventory condition, seller reputation, pricing and shipping may be different, and future demand can change. Use it as a screening signal, not a forecast."
+      "No. A competitor's historical sale ratio describes observed transactions in a previous period. Your inventory condition, seller reputation, pricing and shipping may be different and future demand can change."
     ],
     [
       "What costs should I subtract from an eBay sale?",
@@ -256,7 +256,7 @@ export const batchSeventeenAdditionalFaq={
   "blaster-online": [
     [
       "Does a thumbnail tool replace video editing software?",
-      "No. Some tools in the historic Blaster family focus on thumbnail design, others on video search or voice-related production. The offered application and license must be confirmed; a thumbnail tool should not be described as a full editing suite."
+      "No. Some tools in the historic Blaster family focus on thumbnail design, others on video search or voice-related production."
     ],
     [
       "Can misleading imagery improve channel quality?",
