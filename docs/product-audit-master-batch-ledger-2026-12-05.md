@@ -167,11 +167,11 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
-| `answerthepublic` | Published-status check | Pending full re-audit | Pending |
-| `article-builder` | Published-status check | Pending full re-audit | Pending |
-| `article-forge` | Published-status check | Pending full re-audit | Pending |
-| `audio-block` | Published-status check | Pending full re-audit | Pending |
-| `authority-labs` | Published-status check | Pending full re-audit | Pending |
+| `answerthepublic` | Published | PASS: content, metadata and official PNG | PASS mobile/tablet/desktop |
+| `article-builder` | Published | PASS: content, metadata; logo text fallback | PASS mobile/tablet/desktop |
+| `article-forge` | Published | PASS: content, metadata and official PNG | PASS mobile/tablet/desktop |
+| `audio-block` | Published | PASS: legacy licensing and historic identity | PASS mobile/tablet/desktop |
+| `authority-labs` | Published | PASS: tracking, metadata and official PNG | PASS mobile/tablet/desktop |
 
 ### B10: Remaining catalog (5 records)
 
