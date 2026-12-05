@@ -31,8 +31,8 @@ export const batchElevenExtraFaq={
   ],
   "creative-fabrica": [
     [
-      "Does the archived Creative Fabrica product page prove unlimited design downloads?",
-      "No. The exact saved page is brief and does not verify quota or a specific premium tier."
+      "Does Creative Fabrica premium access mean unlimited downloads?",
+      "Not necessarily. Confirm the download allowance and specific premium tier offered."
     ],
     [
       "Can I use Creative Fabrica fonts in an app or a logo?",
@@ -66,7 +66,7 @@ export const batchElevenExtraFaq={
     ],
     [
       "Is the Get Stencil library size guaranteed to match old advertised numbers?",
-      "No. The archive contains old stock and template counts, not current subscription entitlements."
+      "No. Previously advertised stock and template numbers may not match the current subscription."
     ]
   ],
   "slidebean": [
