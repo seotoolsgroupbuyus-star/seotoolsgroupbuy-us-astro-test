@@ -15,6 +15,7 @@ export const productLogoAssets={
   "gamma-ai": "/assets/images/product-logos/gamma-ai.svg",
   "grammarly": "/assets/images/product-logos/grammarly.svg",
   "helium-10": "/assets/images/product-logos/helium-10.svg",
+  "lynda": "/assets/images/product-logos/lynda.svg",
   "majestic": "/assets/images/product-logos/majestic.svg",
   "mangools": "/assets/images/product-logos/mangools.svg",
   "midjourney": "/assets/images/product-logos/midjourney.svg",
