@@ -29,3 +29,9 @@ Use this checklist for every new 10-product batch before considering it complete
 18. Independently verify mobile and desktop public page rendering and buying flows where access is available. Do not state those are complete based on GitHub checks alone.
 
 If any check is incomplete, report it as pending rather than claiming the batch is fully approved.
+
+## Supplemental required gate (added 2026-12-05)
+
+19. **Action-driven English instead of generic filler (retroactive and prospective).** Audit **all rendered copy** on every previously redesigned and new product, not only JSON/legacy text. Reject unsubstantiated "best", "powerful", "fast reliable", "amazing results" sales filler and empty generic SEO advice. Replace it with fact-checked, named tool modules, actionable input -> feature -> report -> buyer decision or real support/purchase instructions. Use product-specific natural English and real matching ZIP sources; never adopt a screenshot's illustrative prices, trial or SLA without verified account data. Remove repeated meanings across all sections without cutting useful unique detail. Preserve all approved commercial fields, slugs and design. Each page needs before/after examples, an explicit `ACTION-DRIVEN ENGLISH: PASS/FAIL/PENDING`, and source/build/live proof. See `docs/action-driven-english-copy-audit-2026-12-05.md`.
+
+This supplemental item extends the original 18-point checklist; previous sign-offs are not automatic evidence of passing item 19.
