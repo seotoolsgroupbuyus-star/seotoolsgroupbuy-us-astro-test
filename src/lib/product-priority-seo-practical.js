@@ -26,9 +26,9 @@ export const prioritySeoPractical={
       ["Majestic","Explore link graph characteristics such as citation and topical trust signals","Useful as a second opinion when judging where a backlink comes from"]
     ],
     access:[
-      ["Browser and setup","The older product record describes access through a managed Chrome extension on a desktop or laptop. Follow the activation instructions supplied with your actual order and ask support if the current method differs."],
-      ["Research access","The original listing identifies Site Explorer, Backlink Checker, Keywords Explorer and exports as its primary research activities. Other Ahrefs modules described in official materials or third-party articles must be checked individually before planning work around them."],
-      ["Account ownership","The provided session is not an individually owned Ahrefs account. Keep your own client files and notes separate, and do not expect access to user administration or private account settings."],
+      ["Browser and setup","The existing product record specifies a Chrome extension on a computer. Open the setup details delivered with your order. If the extension behaves differently, contact support for the current instructions."],
+      ["Research access","For a backlink question, begin with Site Explorer and enter the competing domain. For a topic question, open Keywords Explorer with the target country selected. Make the first report answer one specific research question."],
+      ["Account ownership","Copy useful URLs and observations into a document you control. Your client notes should remain accessible even after the research session ends."],
       ["When a report fails","Record the report URL or name, the time and any error message. Test a different non-sensitive report once; then contact the listed support channel with the details rather than opening the same request repeatedly."]
     ],
     note:"The individual listing describes a shared browser workflow, not a private provider subscription. Availability and support procedures should be confirmed against the live order terms."
@@ -58,9 +58,9 @@ export const prioritySeoPractical={
       ["SE Ranking","Keyword monitoring, audits and reporting for a focused ongoing SEO workflow","Evaluate available project tracking and reporting needs separately"]
     ],
     access:[
-      ["Select the useful report first","The original Semrush listing describes keyword analysis, organic competitor research, backlink checks and basic site-audit tasks. Those examples describe the product's intended uses, not an entitlement to every module."],
-      ["Access and activation","Select the listed offer and complete its existing checkout flow. Follow the actual activation information you receive rather than assuming that a competitor's extension, private credentials or dashboard process is identical."],
-      ["Saved work and exports","If your work depends on monitoring projects, custom PDF reports, saved campaigns or bulk exports, have support confirm the active account's permissions before accepting a deadline from a client."],
+      ["Select the useful report first","For a content gap, begin with the domain and its competing search pages. For a technical problem, write down the affected URL first. A clear question helps you choose the correct report."],
+      ["Access and activation","Use the existing checkout link for your selected offer. After payment, follow its activation instructions. If sign-in or a tool menu fails, send the exact error to support."],
+      ["Saved work and exports","Pair each client finding with its affected URL and a proposed next step. State whether the supporting number is an estimate or a measured result so the report is useful without a Semrush login."],
       ["Troubleshoot missing reports","Check whether the feature is present in the provided session, record the missing menu or error and contact support. Do not attempt to create a new paid account or connect a private client property to an unverified shared workspace."]
     ],
     note:"The source product record lists several subscription durations, but this page's live checkout is the authority for which periods and prices are actually offered. No export or project quota is guaranteed here."
