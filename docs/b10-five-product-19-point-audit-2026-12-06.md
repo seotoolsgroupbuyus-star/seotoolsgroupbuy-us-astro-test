@@ -59,3 +59,20 @@ Old CMS artwork was reviewed and found to contain unrelated or placeholder brand
 The most recent authored B10 content review removed repeated caveats from the BigSpy, BrandOverflow, Bramework and BuzzStream profiles while preserving meaningful usage limitations. BigSpy now separates campaign comparisons from ad profitability interpretation. BrandOverflow keeps one primary account-availability warning instead of restating it under every guide. BuzzStream's permission warning remains in its limits section while the workflows focus on outreach quality. Bramework's SEO FAQ now tells editors how to act on recommendations rather than repeating a ranking disclaimer.
 
 A stronger browser test imports the current B10 module and compares the **exact five visible FAQ questions** and **all eight detailed guide headings** for each product, along with exact hero and overview text, canonical, logo image, 4 relevant tools, FAQ JSON-LD, 1 hero price and CTA, and source/webpage metadata. This stricter test has uncovered a stale production build, so no unconditional final PASS is claimed until the newest live deployment passes.
+
+## Individual before-and-after editorial evidence
+Earlier wording belongs to stored legacy CMS fields, not necessarily the previously rendered page. New content comes from the active B10 profile and short-description records.
+
+| Product | Earlier issue | Current customer-facing replacement |
+|---|---|---|
+| BigSpy | Old short description carried unverified duration packages, instant access and refund/privacy claims | "Search supported ad networks by keyword, market and format. Compare advertisers, creative ideas and landing-page offers." |
+| Blaster Suite Online | Legacy page narrowed a multi-tool product family mainly to thumbnail work and used another seller's artwork | "First identify which Blaster application is enabled, then choose the matching video task." |
+| Bramework | Old duration list and 24-hour refund/privacy promises with no entitlement proof | "Research a reader question, build an article outline and draft one section at a time." |
+| BrandOverflow | A very short older product overview with almost no actionable workflow | "Start with one public business website and three relevant search queries" followed by dated observations and specific next steps |
+| BuzzStream | Vague promotional claims and legacy artwork with a watermark | "Define a genuine PR campaign, qualify publications and track personalized outreach in an authorized workspace." |
+
+All five brand PNGs have now been inspected and locally stored. BigSpy, Bramework and BrandOverflow come from their site icons. Blaster Suite is the actual historic family wordmark. BuzzStream is the recognizable original yellow-and-black bee emblem; the rejected gray placeholder is deleted. Images are stored in `public/assets/images/product-logos/` and referenced through the shared logo mapping instead of external image links.
+
+An independent editorial refinement removed repeated profitability claims from BigSpy, repeated uncertainty wording in BrandOverflow and repeated account privacy cautions in BuzzStream. The main limits and privacy sections retain necessary distinctions; practical guides now focus on different tasks. The protected payment/activation implementation was never edited.
+
+Strict browser testing now checks **all eight guide headings and all five FAQ questions** against the exact current source module. A previous live attempt reported three BrandOverflow failures because the test still expected the old guide heading after an editorial change. The fixture has now been corrected to the new approved heading. Final sign-off depends on the subsequent run, not this earlier test.
