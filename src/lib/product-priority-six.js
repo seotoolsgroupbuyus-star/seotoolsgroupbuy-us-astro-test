@@ -185,29 +185,29 @@ export const prioritySixEditorial={
     "insights": [
       [
         "Credit limits matter",
-        "Research a shortlist of domains and queries before opening reports."
+        "A small research plan helps preserve the listed daily credits and gives every opened report a clear purpose tied to a real SEO decision."
       ],
       [
         "Estimates need context",
-        "Compare tool estimates with actual site performance before decisions."
+        "Backlink and traffic estimates can help compare opportunities, but the final recommendation should also consider page relevance and first party site data."
       ]
     ],
     "faq": [
       [
         "How many credits come with access?",
-        "The existing listing states 50 daily credits. Confirm current limits and which reports consume them."
+        "The existing listing states 50 daily credits. Ask which reports consume them and whether your intended workflow fits the available allowance."
       ],
       [
         "Is this the same as an official Ahrefs account?",
-        "No. Managed access may restrict projects, exports or account control."
+        "No. This is managed access rather than an official individual subscription, so account control and available functions may differ."
       ],
       [
         "Can I perform backlink research?",
-        "Ahrefs offers backlink data. Check which reports work in the offered access."
+        "Ahrefs supports backlink research through relevant reports. Confirm the current access permits the specific backlink checks you need."
       ],
       [
         "Are all advanced Ahrefs tools available?",
-        "No. The current listing excludes Rank Tracker and API access. Site Explorer, Backlink Checker, Keywords Explorer and exports are listed within the credit allowance."
+        "No. The current listing excludes Rank Tracker and API. Check which Site Explorer, Keywords Explorer and export actions are enabled."
       ]
     ]
   },
@@ -251,29 +251,29 @@ export const prioritySixEditorial={
     "insights": [
       [
         "Keep the meaning",
-        "Rewriting should clarify the text, not change its underlying claim."
+        "A useful paraphrase keeps the original claim intact and improves clarity without relying on unnecessary synonym replacements or awkward formal language."
       ],
       [
         "Respect sources",
-        "Paraphrasing does not remove the need for proper citations."
+        "Rewriting a sourced passage does not remove the need for attribution, so every important quotation or research claim still requires checking."
       ]
     ],
     "faq": [
       [
         "Does QuillBot rewrite complete articles?",
-        "It can assist with rewriting text. Limits vary by active plan and session."
+        "QuillBot can help rewrite longer passages, but the amount of text processed and available modes depend on the active account."
       ],
       [
         "Is plagiarism checking guaranteed?",
-        "No. Confirm that feature independently before purchasing shared access."
+        "Not necessarily. Plagiarism checks may be excluded from managed access and paraphrasing itself does not guarantee originality."
       ],
       [
         "Can I use it for assignments?",
-        "Yes for editing support, subject to academic integrity and citation rules."
+        "It can support editing and grammar review, but students still need to write responsibly and acknowledge any borrowed material."
       ],
       [
         "What is the listed starting price?",
-        "The existing product record starts at $5 per month."
+        "The existing product page lists access from $5 per month. Confirm the selected duration and functions before ordering."
       ]
     ]
   },
@@ -317,29 +317,29 @@ export const prioritySixEditorial={
     "insights": [
       [
         "Focus on intent",
-        "A search term only matters when your page answers the user's need."
+        "Search intent is more important than an isolated high volume number because a page needs to address the actual problem behind the query."
       ],
       [
         "Verify results",
-        "Compare third party estimates with first party website data."
+        "Use reports as a starting point and verify important recommendations against website behaviour, search data and the user's real business goals."
       ]
     ],
     "faq": [
       [
         "What does the Semrush listing cost?",
-        "The current record starts at $5 per month. Check the selected duration."
+        "The current page lists a starting price of $5 per month. Check which duration and reports are offered at that rate."
       ],
       [
         "Are all Semrush features included?",
-        "No exact current entitlement has been confirmed. Ask about project and report limits."
+        "No. Project creation and advanced reports can be restricted, so confirm the exact current features before planning a campaign."
       ],
       [
         "Can it support keyword research?",
-        "Keyword Magic and Organic Research are core Semrush workflows."
+        "Keyword Magic and Organic Research support keyword discovery. Check whether the relevant reports are enabled on the offered account."
       ],
       [
         "Does it guarantee rankings?",
-        "No tool can guarantee better organic search positions."
+        "No SEO platform can guarantee search positions or traffic. Use its data to guide improvements and verify the real results."
       ]
     ]
   },
@@ -383,29 +383,29 @@ export const prioritySixEditorial={
     "insights": [
       [
         "Choose by the job",
-        "Buying more tools does not automatically improve a workflow."
+        "Start with the job that needs doing rather than the size of a catalog, then compare only products that can actually help."
       ],
       [
         "Verify a bundle",
-        "An item appearing in the catalog is not proof it belongs to a plan."
+        "A tool appearing in a listing does not prove that it belongs to a particular bundle, so confirm every intended inclusion."
       ]
     ],
     "faq": [
       [
         "Does this listing unlock all tools?",
-        "No. Choose a named tool or a bundle with confirmed inclusions."
+        "No. This is a catalog for comparing individual applications and bundles, not proof that one payment unlocks every listed tool."
       ],
       [
         "Where can I find individual prices?",
-        "Open the specific product page to see its current listed price."
+        "Open the named product page and review its listed price and conditions, since different applications have different entitlements."
       ],
       [
         "Are all accounts shared?",
-        "Access methods differ. Check the details of each listing."
+        "Access varies by application and provider. Review the account type on the specific page rather than assuming one arrangement for everything."
       ],
       [
         "Should I choose a combo?",
-        "Compare a bundle only when it actually includes the products you need."
+        "A combo can be useful if it includes the named applications you need. Check the current bundle list before making a decision."
       ]
     ]
   },
@@ -449,29 +449,29 @@ export const prioritySixEditorial={
     "insights": [
       [
         "Pick one clear function",
-        "A good grammar editor may not provide strong research or drafting tools."
+        "A dedicated grammar editor may suit a nearly complete draft better than generating new text that still needs substantial correction."
       ],
       [
         "Review every draft",
-        "AI text can introduce claims and citations that need manual checking."
+        "AI generated sentences and citations can contain errors, so a final editorial review remains necessary even after using several writing tools."
       ]
     ],
     "faq": [
       [
         "Is Content and Writing one application?",
-        "No. This page organises a category of separate tools."
+        "No. Content and Writing is a category covering several separate applications for grammar, research, drafting and editing."
       ],
       [
         "Does one payment include every writer?",
-        "No. Select a named application or a confirmed bundle."
+        "No. A category page cannot establish that one subscription includes every writing platform. Confirm the exact named product or bundle."
       ],
       [
         "Which tool is best for grammar?",
-        "Compare Grammarly and ProWritingAid for editing needs."
+        "Grammarly and ProWritingAid are relevant starting points for grammar and style editing, depending on your preferred workflow."
       ],
       [
         "Which tool supports paraphrasing?",
-        "QuillBot and Wordtune are relevant products to compare."
+        "QuillBot and Wordtune are useful comparisons for rewriting. Test how each handles your typical sentences before choosing."
       ]
     ]
   },
@@ -515,29 +515,29 @@ export const prioritySixEditorial={
     "insights": [
       [
         "Licenses are essential",
-        "A downloadable image is not automatically cleared for every commercial use."
+        "Before using a stock asset commercially, confirm that the applicable license covers the project, client and method of distribution."
       ],
       [
         "Search with a brief",
-        "Specific subject and composition searches produce more useful results."
+        "Search with a specific creative brief so the chosen photographs or illustrations genuinely support the page instead of becoming decoration."
       ]
     ],
     "faq": [
       [
         "Is GraphicStock a separate current service?",
-        "GraphicStock became part of the Storyblocks brand family."
+        "GraphicStock became associated with Storyblocks. The historical brand name does not establish a separate current subscription."
       ],
       [
         "Are vectors and images relevant?",
-        "Those are the main visual categories associated with the original service."
+        "Photographs and vector artwork were key parts of the historical collection, but current availability should be verified before purchasing."
       ],
       [
         "Can I use stock assets in client work?",
-        "Only when the applicable license and access arrangement permit that use."
+        "Only if the applicable license permits the intended commercial or client use. Keep the relevant license details with your project."
       ],
       [
         "Does this include Storyblocks video and audio?",
-        "Do not assume so. Confirm the specific collections included."
+        "Do not assume video and audio are included. Confirm the collections available in the actual account before relying on those formats."
       ]
     ]
   }
@@ -584,109 +584,109 @@ export const prioritySixDeepDive={
   "ahrefs": [
     [
       "Competitor link gap",
-      "Find sites linking to competitors and evaluate relevant editorial outreach."
+      "Use Site Explorer to compare relevant competitor backlink sources with your own site, then assess the editorial context before deciding whether a link opportunity is worth pursuing."
     ],
     [
       "Keyword clustering",
-      "Group related queries by purpose instead of making thin duplicate pages."
+      "Choose related keyword phrases with the same search purpose and organise them under one useful page instead of creating several weak articles."
     ],
     [
       "Traffic decline research",
-      "Check affected pages and ranking changes alongside Search Console data."
+      "Review the pages losing search visibility and compare changes in content, indexing and competitors against actual Search Console observations before drawing conclusions."
     ],
     [
       "Broken link opportunities",
-      "Inspect useful dead resources and offer genuinely relevant replacements."
+      "Check pages linking to outdated resources and offer a genuinely relevant alternative where appropriate, without treating every broken link as an outreach prospect."
     ]
   ],
   "quillbot": [
     [
       "Paraphrasing modes",
-      "Compare Standard and Fluency or other available modes on one passage."
+      "Test a short passage in Standard and Fluency or other available modes to see which version improves clarity without changing the original meaning."
     ],
     [
       "Grammar review",
-      "Check corrections carefully because context can change the intended meaning."
+      "Review grammar suggestions carefully because automatic corrections may mishandle names, technical terms or a sentence written for a particular audience."
     ],
     [
       "Research summaries",
-      "Read important exceptions in the source before trusting a condensed version."
+      "Use summarisation to organise research notes but return to the original source whenever you need figures, caveats or precise quotations."
     ],
     [
       "Citation workflow",
-      "Verify author names, dates and publication details before submitting."
+      "Check author names, publication dates and source links before using generated citations in a final document or academic assignment."
     ]
   ],
   "semrush-group-buy": [
     [
       "Keyword topic planning",
-      "Build one useful page around related searches with the same intent."
+      "Start with a seed term in Keyword Magic Tool and group connected searches by intent so one helpful page addresses a clear topic."
     ],
     [
       "Organic competitor analysis",
-      "Study competing ranking pages to spot missing useful information."
+      "Compare organic competitor pages to discover useful subjects your website could cover better with accurate information and practical examples."
     ],
     [
       "Technical issue triage",
-      "Prioritise broken links and crawl problems before cosmetic warnings."
+      "Review Site Audit findings and confirm broken links, redirect issues or indexing problems directly on the affected website before assigning fixes."
     ],
     [
       "Performance review",
-      "Track changes alongside Search Console impressions and clicks."
+      "Compare any ranking changes with Search Console impressions and clicks, since a movement in one keyword does not guarantee business results."
     ]
   ],
   "tools": [
     [
       "Keyword and backlink research",
-      "Compare Ahrefs, Semrush and keyword tools for different research tasks."
+      "Use Ahrefs or Semrush for competing pages and backlinks, then compare dedicated keyword tools when the task requires narrower research."
     ],
     [
       "Writing and content",
-      "Use dedicated grammar and drafting tools according to your needs."
+      "Choose a grammar editor for revising text or a writing assistant for a first draft, because those tools support different stages."
     ],
     [
       "Design and video",
-      "Check asset types, editing functions and usage permissions separately."
+      "Compare a stock media library with a design editor before buying, and check the rights attached to any downloadable creative assets."
     ],
     [
       "Selecting plans",
-      "Look at named inclusions and duration rather than assuming universal access."
+      "Review the exact tools included in each advertised plan and choose a bundle only when its functions match the work you actually perform."
     ]
   ],
   "content-and-writing": [
     [
       "Grammar and style",
-      "Use Grammarly or ProWritingAid to examine clarity and sentence structure."
+      "Use Grammarly or ProWritingAid to identify unclear passages and grammatical issues in an existing document before changing the author's preferred style."
     ],
     [
       "Paraphrasing",
-      "Compare QuillBot and Wordtune for revisions while keeping the meaning."
+      "Compare QuillBot and Wordtune on the same sample paragraph and inspect how each alternative preserves the message and intended tone."
     ],
     [
       "Content research",
-      "Use tools such as Frase to build structured content briefs."
+      "Use a content research application to organise search questions and build an outline before drafting a long article or guide."
     ],
     [
       "First drafts",
-      "Draft marketing content with a suitable AI writer and verify final claims."
+      "Give a writing assistant accurate product details and a clear audience, then check all factual statements before publishing its output."
     ]
   ],
   "graphic-stock": [
     [
       "Choosing good stock photographs",
-      "Match lighting, subject and cropping space to the intended design."
+      "Choose photographs that fit the subject and provide enough cropping space for your website's text and interface elements without losing important details."
     ],
     [
       "Using scalable vector assets",
-      "Check format compatibility before editing icons or illustrations."
+      "Check whether downloaded vector files support your design editor and retain the resolution needed for large or small output sizes."
     ],
     [
       "Keeping visual consistency",
-      "Use compatible style and color choices across a campaign."
+      "Keep the style and composition of selected visuals consistent across pages so a campaign feels cohesive rather than assembled from unrelated images."
     ],
     [
       "Recording commercial rights",
-      "Keep the asset identifier and applicable license with the project."
+      "Record the image identifier and applicable usage terms with each project, especially when the final design will be delivered to a client."
     ]
   ]
 };
