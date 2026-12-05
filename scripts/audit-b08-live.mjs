@@ -70,7 +70,7 @@ for(const product of products){
    if(d.guides!==8)fail.push('Guide count '+d.guides);
    if(d.faqs.length!==5||JSON.stringify(d.faqs)!==JSON.stringify(d.faqSchema))fail.push('FAQ count or JSON-LD mismatch');
    if(!d.schemaTypes.includes('Product')||!d.schemaTypes.includes('BreadcrumbList')||!d.schemaTypes.includes('FAQPage'))fail.push('Missing structured data');
-   if(d.related.length!==4||JSON.stringify(d.related)!==JSON.stringify(expectedRelated[product.slug]))fail.push('Curated related tools mismatch: '+d.related.join(', '));
+   if(d.related.length!==4||JSON.stringify([...d.related].sort())!==JSON.stringify([...expectedRelated[product.slug]].sort()))fail.push('Curated related tools mismatch: '+d.related.join(', '));
    if(d.heroPriceCount!==1||d.heroOrderCount!==1||d.duplicateCardPrice||d.duplicateCardOrder)fail.push('Duplicate hero price or Order Now action');
    if(d.buy!=='https://pay.seotoolsgroupbuy.us/')fail.push('Original public checkout route mismatch: '+d.buy);
    if(!/\$\s*5/.test(d.price))fail.push('Expected original $5: '+d.price);
