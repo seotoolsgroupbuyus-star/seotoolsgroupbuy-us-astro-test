@@ -100,5 +100,55 @@ export const b07={
 ['Checking mobile app campaign coverage','If app-ad research is enabled, inspect app category, store destination and creative format. Do not assume mobile-app data exists in a basic Meta search.'],
 ['Deciding whether direct access is needed','Use a controlled personal seat if your work depends on private favorites, persistent filters, custom exports or reliable research history.']
 ]
+),
+'adobe-creative-cloud':product(
+'Adobe Creative Cloud','Plan professional design, photo and video work in the correct Adobe application.','Creative Cloud design, photography, video and document apps',
+'Adobe Creative Cloud offers apps such as Photoshop, Illustrator, Premiere Pro, After Effects and Acrobat under different official subscription tiers. Adobe Stock is a separate licensing service; a Creative Cloud app subscription does not automatically grant premium Stock assets.',
+[
+['Photoshop and photo editing','Prepare image composites, retouching and layered artwork in a supported Photoshop environment.'],
+['Illustrator and vector graphics','Develop scalable logos, icons or illustrations with editable paths and brand-safe export settings.'],
+['Premiere Pro and After Effects','Build video edits or motion graphics with compatible desktop applications, media dependencies and export formats.'],
+['Acrobat and Creative Cloud services','Work on supported PDF review and creative files; check exact apps, Firefly credits and cloud storage separately.']
+],
+'An Adobe project may start with a product photo, a brand illustration and a short promotional video. Choose Photoshop for raster edits, Illustrator for vector assets and Premiere Pro for timeline work, then verify each final export. Access to every Adobe app, Firefly generative credits, installed software and Adobe Stock licensing depends on an actual entitled Adobe account, not merely the group-buy page name.',
+[
+['Brand and graphic designers','Build editable identity materials in Illustrator and check image reproduction in Photoshop.'],
+['Photographers','Process still images and prepare optimized web and print exports.'],
+['Video editors','Cut video in Premiere Pro and use After Effects for selected compositions or motion.'],
+['Document teams','Review PDFs and coordinate file handoffs using approved Acrobat tools and rights.']
+],
+[
+['Identify the deliverable','Choose the required desktop or web app, final file format and client licensing needs.'],
+['Verify app access','Check actual installed or accessible Adobe applications before uploading project assets.'],
+['Create with editable files','Keep layered or source project files, check linked media and test expected output quality.'],
+['Review permissions and export','Confirm document privacy, storage, font licenses and any Stock asset entitlement before client delivery.']
+],
+[
+['Creative Cloud and Adobe Stock are different','An apps plan is not proof of paid Adobe Stock image or footage download rights.'],
+['Personal Adobe accounts require suitable licensing','Application activation, cloud files and generative credits can be restricted by plan and account ownership.']
+],
+[
+['Is Adobe Creative Cloud the same as Adobe Stock?','No. Creative Cloud provides apps and services; Adobe Stock licenses separate premium creative assets. A stock subscription is not implied by this listing.'],
+['Can I install Photoshop and Premiere Pro?','These are official Adobe apps, but the actual desktop-installation rights and plan tier of this managed offer must be verified.'],
+['Are Firefly generative AI credits included?','Adobe plans have different generative-credit allowances. Do not assume an unlimited allowance or access to every AI feature.'],
+['Can I use a personal Adobe ID?','Private Adobe ID, cloud library and workspace access require specific authorization; shared access does not guarantee personal storage or activation.'],
+['Does $10 include every Creative Cloud app?','The listing price is $10, but it does not independently verify Adobe Creative Cloud Pro, all-app entitlement, premium Stock licensing or individual software installations.']
+],
+[
+'Confirm the exact Adobe apps included and whether installation, sign-in and activation are supported.',
+'Ask about app versions, Acrobat services, Firefly credits and available file formats.',
+'Verify cloud-storage privacy, project ownership and any access to Creative Cloud Libraries.',
+'Confirm that Adobe Stock images, fonts, premium templates and extended commercial licenses are not assumed.'
+],
+[
+['Choosing Photoshop for a photo-editing job','Start with a licensed original photo, identify the retouching or composite goal, maintain layers and export a small proof at its final color space and size.'],
+['Building a scalable logo in Illustrator','Create artwork with vector paths and compare SVG, PDF and PNG outputs. Check whether requested fonts may be outlined or redistributed.'],
+['Editing a short video in Premiere Pro','Create a sequence matching footage frame rate, trim the story into scenes and confirm the correct media codecs before sending a render.'],
+['Using After Effects for a motion element','Animate a title or logo in a short composition. Verify fonts, plugins and dynamic-link compatibility before moving the result into the edit.'],
+['Reviewing an Acrobat PDF handoff','Check comments, links, page order and accessibility before using permitted export or signing functions.'],
+['Separating Stock licensing from app use','If a design needs a Stock photograph, confirm the exact paid image license and permitted distribution. A Creative Cloud app itself does not grant premium asset rights.'],
+['Checking Firefly credits and restrictions','Run a non-sensitive supported test only if AI tools are enabled. Record available credits, permitted models and commercial-use conditions before project planning.'],
+['Selecting a private direct Adobe plan','Choose an individually controlled official subscription when desktop activation, personal cloud files, enterprise compliance or dependable licensed Stock assets are required.']
+]
 )
 };
