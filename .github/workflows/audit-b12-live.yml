@@ -5,6 +5,9 @@ on:
     paths:
       - scripts/audit-b12-editorial.mjs
       - scripts/audit-b12-live.mjs
+      - scripts/audit-b12-special.mjs
+      - src/pages/[...slug].astro
+      - src/components/ToolsMarketplace.astro
       - .github/workflows/audit-b12-live.yml
       - src/lib/product-b12-priority.js
       - src/lib/product-logo-assets.js
@@ -26,6 +29,8 @@ jobs:
         run: node scripts/audit-b12-editorial.mjs
       - name: Verify B12 nine responsive pages and three shop cards
         run: node scripts/audit-b12-live.mjs
+      - name: Verify B12 category and retired product never offer purchases
+        run: node scripts/audit-b12-special.mjs
       - name: Archive B12 screenshots and QA
         if: always()
         uses: actions/upload-artifact@v4
@@ -34,4 +39,5 @@ jobs:
           path: |
             reports/b12-source/
             reports/b12-live/
+            reports/b12-special/
           if-no-files-found: warn
