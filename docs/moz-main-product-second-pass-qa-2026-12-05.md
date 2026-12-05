@@ -19,7 +19,7 @@ Scope: `/moz/`. This report supplements `docs/moz-main-product-22-step-source-au
 | Generic prompts | Shared page boilerplate said 'start with a small test' and 'work on a defined project' | Moz-specific crawl/DA and Search Console guidance replaces these in this page only | Source fixed |
 | Old legacy claims | HTML excerpts claimed instant activation, 24-hour refunds and complete data privacy without current verification | Removed unsupported promises from excerpt/short description; source price and contract links preserved | Source fixed, policy confirmation still needed |
 | Meta description | Old description implied rank tracking and called offer 'perfect' | Rewritten with Keyword Explorer/backlinks/DA focus, $5 and availability caveat | Source fixed |
-| Headings and pricing | Live had one H1 and listed $5 in hero/CTA; original JSON has longer duration prices | Preserve original data, avoid changing live billing claims without current portal comparison | Partially verified |
+| Headings and pricing | Live had one H1 and $5 monthly. Payment portal explicitly lists Moz at $5 monthly, $13 quarterly, $25 per 6 months and $50 yearly; old CMS listed $12/$20/$35 for longer terms | Updated only legacy duration labels to match active linked checkout; monthly $5 and route preserved | Price copy reconciled to portal; checkout behavior still not tested |
 | CTA | Live Order Now resolves to the known payment portal | Existing external URL untouched | Source/live link confirmed, checkout selection not tested |
 | Related product availability | Ahrefs, Semrush, Majestic, KWFinder have published in-stock records | Explicit four-related mapping | Source checked |
 | Schema | Route passes product and breadcrumb schema helpers and canonical URL | Check exact emitted JSON-LD and FAQ parity after deploy | Pending independent rendered inspection |
@@ -40,3 +40,7 @@ Scope: `/moz/`. This report supplements `docs/moz-main-product-22-step-source-au
 
 ## Completion rule
 Source-level completion can be recorded when all five GitHub workflows on the *latest content SHA* pass. **Full live Done remains pending** until fresh actual production HTML matches the last source revision, mobile/desktop layout and logo are inspected, and service/checkout features are confirmed.
+
+## Payment-portal reconciliation addendum
+
+The public Order Now route leads to `https://pay.seotoolsgroupbuy.us/` and offers Moz monthly $5, three months $13, six months $25 and twelve months $50 as of the live check on December 5, 2026. The legacy CMS had $12/$20/$35 for the longer terms. Updated `excerpt` and `shortDescription` to use the linked portal's labels, leaving the base product price at $5 and preserving checkout. This is **not** a test purchase or proof of processing/payment completion. No pricing from competitor ZIPs was adopted.
