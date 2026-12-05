@@ -11,24 +11,19 @@
   "featuredAlt": "",
   "categories": [
     {
-      "name": "Ai video maker",
-      "slug": "ai-video-maker",
+      "name": "Animations tools",
+      "slug": "animations-tools",
       "domain": "product_cat"
     },
     {
-      "name": "Animations tools",
-      "slug": "animations-tools",
+      "name": "Ai video maker",
+      "slug": "ai-video-maker",
       "domain": "product_cat"
     },
     {
       "name": "designing tools",
       "slug": "designing-tools",
       "domain": "product_cat"
-    },
-    {
-      "name": "external",
-      "slug": "external",
-      "domain": "product_type"
     },
     {
       "name": "Graphic Designing tools",
@@ -39,6 +34,11 @@
       "name": "Writing Tools",
       "slug": "writing-tools",
       "domain": "product_cat"
+    },
+    {
+      "name": "external",
+      "slug": "external",
+      "domain": "product_type"
     }
   ],
   "seoTitle": "Doodly Group Buy | Whiteboard Animation Videos",
