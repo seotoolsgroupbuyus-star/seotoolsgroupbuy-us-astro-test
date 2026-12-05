@@ -1,4 +1,14 @@
 export const featureIconSets={
+  'ad-ecommerce':["tzt-search","tzt-image","tzt-layout","tzt-target"],
+  'deepflush':["tzt-search","tzt-link","tzt-filetext","tzt-lock"],
+  'graphicstock':["tzt-image","tzt-palette","tzt-search","tzt-shield"],
+  'spyhero':["tzt-search","tzt-image","tzt-layout","tzt-gauge"],
+  'youai':["tzt-search","tzt-filetext","tzt-pen","tzt-sparkles"],
+  'exploding-topics':["tzt-trending","tzt-chart","tzt-layers","tzt-refresh"],
+  'prezi':["tzt-layout","tzt-zap","tzt-palette","tzt-download"],
+  'coursera':["tzt-book","tzt-graduation","tzt-check","tzt-shield"],
+  'elevenlabs':["tzt-audio","tzt-gauge","tzt-film","tzt-lock"],
+  'murf-ai':["tzt-audio","tzt-filetext","tzt-gauge","tzt-download"],
   'ai-content-labs':["tzt-sparkles","tzt-filetext","tzt-layers","tzt-key"],
   'designsai':["tzt-palette","tzt-image","tzt-film","tzt-audio"],
   'dreamart-image-ai':["tzt-pen","tzt-palette","tzt-image","tzt-gauge"],
@@ -188,6 +198,16 @@ export function productCardIcon(slug,heading,index=0,used=[],preferHeading=false
   return [...set,...safeFallback].find(icon=>!used.includes(icon))||'tzt-filetext';
 }
 const batchTwelveAudienceIcons={
+  'ad-ecommerce':["tzt-target","tzt-package","tzt-chart","tzt-briefcase"],
+  'deepflush':["tzt-search","tzt-globe","tzt-briefcase","tzt-shield"],
+  'graphicstock':["tzt-filetext","tzt-palette","tzt-users","tzt-film"],
+  'spyhero':["tzt-target","tzt-chart","tzt-package","tzt-pen"],
+  'youai':["tzt-search","tzt-filetext","tzt-graduation","tzt-users"],
+  'exploding-topics':["tzt-filetext","tzt-package","tzt-briefcase","tzt-chart"],
+  'prezi':["tzt-graduation","tzt-briefcase","tzt-book","tzt-users"],
+  'coursera':["tzt-graduation","tzt-filetext","tzt-briefcase","tzt-book"],
+  'elevenlabs':["tzt-film","tzt-graduation","tzt-audio","tzt-briefcase"],
+  'murf-ai':["tzt-graduation","tzt-film","tzt-briefcase","tzt-layout"],
   'ai-content-labs':["tzt-filetext","tzt-package","tzt-target","tzt-briefcase"],
   'designsai':["tzt-palette","tzt-image","tzt-film","tzt-briefcase"],
   'dreamart-image-ai':["tzt-palette","tzt-image","tzt-package","tzt-graduation"],
