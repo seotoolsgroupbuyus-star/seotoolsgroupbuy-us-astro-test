@@ -52,7 +52,7 @@ function classify(name,href){
 function logo(name,href){
  const slug=String(href||"").split("?")[0].replace(/^\/+|\/+$/g,"").toLowerCase();
  const aliases={"midjourney-group-buy":"midjourney","gamma-ai-group-buy":"gamma-ai","elevenlabs-group-buy":"elevenlabs","vidiq-group-buy":"vidiq"};
- return productLogoAsset(aliases[slug]||slug)||existingProductImages[slug]||null;
+ return productLogoAsset(aliases[slug]||slug)||null;
 }
 
 const encode=s=>String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
