@@ -1,9 +1,9 @@
 # Product audit: fixed one-by-one batch execution protocol
 
-**Scope:** seotoolsgroupbuy.us, 176 existing JSON records. **Purpose:** No skipping, no superficial bulk rewrites. Follow existing 18-batch list in `docs/product-audit-master-batch-ledger-2026-12-05.md` and the expanded 22-step procedure in `docs/ahrefs-semrush-complete-workflow-step-by-step-2026-12-05.md`.
+**Scope:** seotoolsgroupbuy.us, 176 existing JSON records. **Purpose:** No skipping, no superficial bulk rewrites. Follow existing 35-batch list in `docs/product-audit-master-batch-ledger-2026-12-05.md` and the expanded 22-step procedure in `docs/ahrefs-semrush-complete-workflow-step-by-step-2026-12-05.md`.
 
 ## Hard rules
-1. Each batch has **at most ten records**. Do **one product at a time** within the batch. Inspect its existing data before making any change. Do not update ten products using one renamed template paragraph.
+1. Each batch has **at most five records**. Do **one product at a time** within the batch. Inspect its existing data before making any change. Do not update five products using one renamed template paragraph.
 2. **Prices, durations, payment routes and checkout configuration are out of scope**, at user's latest explicit direction. Record commercial contradictions as notes only, without changing amounts or selling promises. Preserve original slug and published/retired status unless separately approved.
 3. Read each genuinely matching competitor product page from the user-supplied nested ZIPs, not merely filenames. Count independent websites, not duplicate captures. Keep exact source paths in private audit only; never in public copy.
 4. Inspect the original CMS HTML and current Astro render data. Map old topics, competitor topics and current public sections; classify: keep, improve, add, remove repetition, unverified entitlement.
@@ -22,21 +22,24 @@
 
 Use `BLOCKED` if essential commercial or product availability is unknown. `CONTENT READY / LIVE PENDING` is a valid intermediate state; do not imply full Done.
 
-## Execution queue (existing authoritative manifest)
+## Execution queue (exact authoritative slug manifest: see batch ledger)
 
-- **B01 priority SEO:** QuillBot, Moz, Ubersuggest, KWFinder, Majestic, Serpstat, SpyFu, Similarweb, Surfer SEO, SE Ranking.
-- **B02 priority content/design:** Canva, Envato Elements, Grammarly, ChatGPT, Freepik, Jasper AI, WordAI, Copy.ai, Frase, Writesonic.
-- **B03 priority specialized:** Helium 10, Jungle Scout, BuzzSumo, VidIQ, Midjourney, ElevenLabs, Gamma AI, Creative Fabrica, Storyblocks, Motion Array.
-- **B04–B18:** all remaining 144 records, each listed by exact slug in the existing batch ledger. Check retirements/drafts/landing-page classification before editing. Batch sizes remain <=10.
+- **B01:** QuillBot, Moz, Ubersuggest, KWFinder, Majestic.
+- **B02:** Serpstat, SpyFu, Similarweb, Surfer SEO, SE Ranking.
+- **B03:** Canva, Envato Elements, Grammarly, ChatGPT, Freepik.
+- **B04:** Jasper AI, WordAI, Copy.ai, Frase, Writesonic.
+- **B05:** Helium 10, Jungle Scout, BuzzSumo, VidIQ, Midjourney.
+- **B06:** ElevenLabs, Gamma AI, Creative Fabrica, Storyblocks, Motion Array.
+- **B07–B35:** remaining 144 records, preserving exact order and flags from the original inventory. B35 has four records.
 
-### B01 current checkpoint (5 December 2026)
+### B01 current checkpoint
 
 | Position | Product | Current stage |
 |---|---|---|
-| 01 | QuillBot | Source/copy audited, live visual QA and entitlement confirmation pending |
-| 02 | Moz | Source/copy audited, live visual QA and entitlement confirmation pending |
-| 03 | Ubersuggest | Source/copy audited, final live visual and genuine branded logo confirmation pending |
-| 04 | **KWFinder** | **ACTIVE; actual competitor HTML and original CMS/product data inspected; source revision next** |
-| 05–10 | Majestic, Serpstat, SpyFu, Similarweb, Surfer SEO, SE Ranking | QUEUED, in that order |
+| 01 | QuillBot | Source/copy audited, live viewport and entitlement confirmation pending |
+| 02 | Moz | Source/copy audited, live viewport and entitlement confirmation pending |
+| 03 | Ubersuggest | Source/copy audited, current live parity and authentic logo pending |
+| 04 | KWFinder | Source rewrite and CI; independent live parity and KWFinder-specific logo pending |
+| 05 | Majestic | **NEXT**, one-by-one source research and implementation |
 
-**Sequence rule:** Work on one product until its code/source checks are completed or a documented external blocker remains; then advance with an explicit remaining-blockers record. Never treat 'batch complete' as proof that all 10 pages were independently inspected live.
+**Sequence rule:** advance only after each product is independently source-audited and blockers recorded. A batch is not fully Done until all five pages have passed applicable release and visual checks.
