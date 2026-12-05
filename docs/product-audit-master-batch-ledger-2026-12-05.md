@@ -62,7 +62,7 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
-| `quillbot` | Published-status check | Pending full re-audit | Pending |
+| `quillbot` | Published: $5 listing; source verified | Source/semantic audit and CI passed; see `docs/quillbot-22-step-competitor-content-audit-2026-12-05.md` | Pending final desktop/mobile sign-off |
 | `moz` | Published-status check | Pending full re-audit | Pending |
 | `ubersuggest` | Published-status check | Pending full re-audit | Pending |
 | `kwfinder` | Published-status check | Pending full re-audit | Pending |
