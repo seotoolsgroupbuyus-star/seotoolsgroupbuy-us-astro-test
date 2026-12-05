@@ -55,3 +55,16 @@ features:[
 ]
 )
 };
+export const b08CopyQuality={
+'ai-content-labs':{
+howIntro:'Choose the copy you need and enter verified product details into the right writing template.',
+usefulHabit:'Check every generated claim against your actual offer. Keep model API credentials out of managed workspaces.',
+guideIntro:'Eight writing tasks cover ecommerce copy, social captions, ad variants, outlines and provider setup.',
+featureIntro:'Use writing templates for specific deliverables. Check model access before creating a draft.',
+review:'Check active templates, external API requirements, provider billing and draft storage permissions.',
+after:'Open one available writing template with a public sample. Review the result for inaccurate claims before saving anything.'
+}
+};
+export const b08CardSummary={
+'ai-content-labs':'Draft product descriptions, marketing captions and article outlines using supported writing templates.'
+};
