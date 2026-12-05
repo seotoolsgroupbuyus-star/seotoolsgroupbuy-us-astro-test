@@ -51,7 +51,7 @@ export const batchFifteenProfiles={
     "name": "DreamArt Image AI",
     "usage": "AI image prompts and style exploration",
     "tagline": "Test image styles while verifying which generator the listing provides.",
-    "description": "The legacy DreamArt listing describes prompt-based AI image generation, aesthetic variations and account-specific credit tiers. Some of its old content also refers to other unrelated image editors, so the actual product identity and active generator require confirmation.",
+    "description": "The DreamArt listing describes prompt-based AI image generation, aesthetic variations and account-specific credit tiers. Some of its old content also refers to other unrelated image editors, so the actual product identity and active generator require confirmation.",
     "features": [
       [
         "Text-to-image prompts",
@@ -99,7 +99,7 @@ export const batchFifteenProfiles={
     "name": "Pepper Content",
     "usage": "Content operations, briefs and collaboration",
     "tagline": "Coordinate original content production while checking actual platform scope.",
-    "description": "Pepper Content is associated with content production workflows, creator collaboration and marketing operations. The archived listing discusses freelance writers, email campaigns and social templates, while current offerings and older Peppertype writing functions must not be treated as interchangeable.",
+    "description": "Pepper Content is associated with content production workflows, creator collaboration and marketing operations. The existing product listing discusses freelance writers, email campaigns and social templates, while current offerings and older Peppertype writing functions must not be treated as interchangeable.",
     "features": [
       [
         "Content briefs",
@@ -120,10 +120,10 @@ export const batchFifteenProfiles={
     ]
   },
   "steven-ai": {
-    "name": "Steve AI",
+    "name": "Steven AI",
     "usage": "Script-to-video and animated explainers",
-    "tagline": "Turn structured scripts into video drafts and review every scene.",
-    "description": "Steve AI is a script-to-video and AI video creation platform. The old listing mixes writing-product descriptions into its explanation, but the relevant tool workflow is video storyboarding, scene generation, voice or audio selection and export.",
+    "tagline": "Review script-to-video workflows while confirming the actual application offered.",
+    "description": "The Steven AI listing describes script-led video creation, animated explainers and marketing clips, but it also mixes in features of unrelated writing software. Verify the precise provider and video application before relying on any present-day export or editing capability. Do not assume this account grants access to a similarly named video service.",
     "features": [
       [
         "Script-to-video",
@@ -147,7 +147,7 @@ export const batchFifteenProfiles={
     "name": "TextWizard",
     "usage": "Writing assistance and revision workflow",
     "tagline": "Use the historical writing listing cautiously because the source mixes brands.",
-    "description": "TextWizard's old listing describes AI-assisted drafting, revision and proofreading, but also includes an unrelated text-commerce platform called Wizard. The actual current writing application and integrations have not been established, so verify the service before purchasing.",
+    "description": "TextWizard's earlier listing describes AI-assisted drafting, revision and proofreading, but also includes an unrelated text-commerce platform called Wizard. The actual current writing application and integrations have not been established, so verify the service before purchasing.",
     "features": [
       [
         "Drafting assistance",
@@ -195,7 +195,7 @@ export const batchFifteenProfiles={
     "name": "Wrytly",
     "usage": "AI writing, drafting and proofreading",
     "tagline": "Draft and revise useful copy without assuming ranking guarantees.",
-    "description": "Wrytly is described in the older source as an AI writing assistant for content generation, proofreading and SEO-related articles. The source makes ranking and productivity promises that are not independently established; current editor features and licensing require confirmation.",
+    "description": "Wrytly is described in the previous product description as an AI writing assistant for content generation, proofreading and SEO-related articles. The listing makes ranking and productivity promises that are not independently established; current editor features and licensing require confirmation.",
     "features": [
       [
         "Draft generation",
@@ -431,7 +431,7 @@ export const batchFifteenEditorial={
     "faq": [
       [
         "Is DreamArt an AI image generator?",
-        "The archived listing presents it that way, but current access is unverified."
+        "The existing product listing presents it that way, but current access is unverified."
       ],
       [
         "Can it create multiple styles?",
@@ -501,7 +501,7 @@ export const batchFifteenEditorial={
     "faq": [
       [
         "Is Nobuna a WordPress plugin maker?",
-        "The archived listing describes discount sourcing, not an independently verified plugin developer."
+        "The existing product listing describes discount sourcing, not an independently verified plugin developer."
       ],
       [
         "Are updates included?",
@@ -711,7 +711,7 @@ export const batchFifteenEditorial={
     "faq": [
       [
         "Is TextWizard a text-commerce checkout platform?",
-        "The archived listing mixes two differently named services; no identity match is established."
+        "The existing product listing mixes two differently named services; no identity match is established."
       ],
       [
         "Can it proofread text?",
@@ -855,7 +855,7 @@ export const batchFifteenEditorial={
       ],
       [
         "Does it proofread?",
-        "Proofreading help appears in historical descriptions."
+        "Proofreading help appears in earlier product descriptions."
       ],
       [
         "Will my post rank on Google?",
@@ -893,7 +893,7 @@ export const batchFifteenEditorial={
     "workflow": [
       [
         "Ask for a product demonstration",
-        "Confirm the active application rather than relying on an old listing"
+        "Confirm the active application rather than relying on an earlier listing"
       ],
       [
         "List required features",
@@ -929,7 +929,7 @@ export const batchFifteenEditorial={
       ],
       [
         "Is it a single application?",
-        "The historical listing does not establish this."
+        "The earlier product listing does not establish this."
       ],
       [
         "Does $5 guarantee access?",
@@ -1207,13 +1207,13 @@ export const batchFifteenDeepDive={
 export const batchFifteenOverview={
   "ai-content-labs": "AI Content Labs organizes writing tasks and template-driven workflows across multiple model providers. Its documented API-key setup means model usage and billing permissions should not be assumed to be included in an independent shared account. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
   "designsai": "Designs.ai now presents a broader multimodal creative workspace covering branding, images, video, audio and slides. Older product descriptions refer to separate maker tools, so exact modules and model quotas must be checked against the current subscription. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "dreamart-image-ai": "The legacy DreamArt listing describes prompt-based AI image generation, aesthetic variations and account-specific credit tiers. Some of its old content also refers to other unrelated image editors, so the actual product identity and active generator require confirmation. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
+  "dreamart-image-ai": "The DreamArt listing describes prompt-based AI image generation, aesthetic variations and account-specific credit tiers. Some of its old content also refers to other unrelated image editors, so the actual product identity and active generator require confirmation. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
   "nobuna": "The Nobuna listing contains WordPress theme and plugin discount references, but it also mixes unrelated fictional character descriptions. Only the possible WordPress extension sourcing use case is relevant here; the current shop, license terms and update access have not been verified. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "peppercontent": "Pepper Content is associated with content production workflows, creator collaboration and marketing operations. The archived listing discusses freelance writers, email campaigns and social templates, while current offerings and older Peppertype writing functions must not be treated as interchangeable. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "steven-ai": "Steve AI is a script-to-video and AI video creation platform. The old listing mixes writing-product descriptions into its explanation, but the relevant tool workflow is video storyboarding, scene generation, voice or audio selection and export. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "textwizard": "TextWizard's old listing describes AI-assisted drafting, revision and proofreading, but also includes an unrelated text-commerce platform called Wizard. The actual current writing application and integrations have not been established, so verify the service before purchasing. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
+  "peppercontent": "Pepper Content is associated with content production workflows, creator collaboration and marketing operations. The existing product listing discusses freelance writers, email campaigns and social templates, while current offerings and older Peppertype writing functions must not be treated as interchangeable. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
+  "steven-ai": "Steve AI is a script-to-video and AI video creation platform. The earlier listing mixes writing-product descriptions into its explanation, but the relevant tool workflow is video storyboarding, scene generation, voice or audio selection and export. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
+  "textwizard": "TextWizard's earlier listing describes AI-assisted drafting, revision and proofreading, but also includes an unrelated text-commerce platform called Wizard. The actual current writing application and integrations have not been established, so verify the service before purchasing. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
   "theoptimizer": "TheOptimizer is a campaign management platform supporting performance monitoring, rules-based actions, reporting and bulk campaign launch tools. The official documentation describes adjusting budgets and pausing ads, which makes account security and spend limits especially important for a shared-access offer. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
-  "wrytly": "Wrytly is described in the older source as an AI writing assistant for content generation, proofreading and SEO-related articles. The source makes ranking and productivity promises that are not independently established; current editor features and licensing require confirmation. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
+  "wrytly": "Wrytly is described in the previous product description as an AI writing assistant for content generation, proofreading and SEO-related articles. The listing makes ranking and productivity promises that are not independently established; current editor features and licensing require confirmation. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy.",
   "onlinetools-ai": "The archived OnlineTools.ai listing primarily discusses group buying and user counts, without identifying a stable set of product functions. This page therefore does not claim specific SEO or AI capabilities. The seller must confirm the current application, login, included tools and usage rights before an order. Unlike an official individual subscription, an independently supplied seat may have different permissions, quota and project privacy."
 };
 export const batchFifteenIncluded={
@@ -1372,7 +1372,7 @@ export const batchFifteenWorkedExamples={
   "onlinetools-ai": [
     [
       "A practical OnlineTools.ai project",
-      "Confirm the active application rather than relying on an old listing Specify exactly what workflow you need Request clear information on quotas and credentials Do not pay without a working offer and appropriate rights"
+      "Confirm the active application rather than relying on an earlier listing Specify exactly what workflow you need Request clear information on quotas and credentials Do not pay without a working offer and appropriate rights"
     ],
     [
       "Deciding whether OnlineTools.ai access fits",
