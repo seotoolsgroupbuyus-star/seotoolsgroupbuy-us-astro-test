@@ -32,7 +32,7 @@ export const batchElevenWorkedExamples={
   "creative-fabrica": [
     [
       "Checking a craft design before making merchandise",
-      "Suppose you want to decorate a printed tote bag with a digital motif. Identify the precise file, its original creator and the current license terms. Check whether producing and selling physical items is permitted, and whether the source artwork may be shared with a printer. Create your own composition rather than simply distributing the raw digital file. Review output quality at the actual printing size. The brief ZIP source does not establish these permissions, so verify them on the specific asset before production."
+      "Suppose you want to decorate a printed tote bag with a digital motif. Identify the precise file, its original creator and the current license terms. Check whether producing and selling physical items is permitted, and whether the source artwork may be shared with a printer. Create your own composition rather than simply distributing the raw digital file. Review output quality at the actual printing size. Premium access alone does not establish those permissions, so verify the specific asset license before production."
     ],
     [
       "A practical font selection and licensing checklist",
@@ -62,7 +62,7 @@ export const batchElevenWorkedExamples={
   "get-stencil": [
     [
       "Creating an article quote image efficiently",
-      "A writer wants one social preview highlighting an important takeaway from a new article. Extract a short, accurate statement, then choose a Stencil background with enough quiet space for typography. Use a preset size appropriate for the destination but check the crop and safe margins. Keep the logo small and secondary. Export a test to verify font clarity and any watermark. The ZIP describes extensions and sharing options, but those historical integrations need current verification."
+      "A writer wants one social preview highlighting an important takeaway from a new article. Extract a short, accurate statement, then choose a Stencil background with enough quiet space for typography. Use a preset size appropriate for the destination but check the crop and safe margins. Keep the logo small and secondary. Export a test to verify font clarity and any watermark. Browser extensions and direct sharing may be useful, but current integrations need verification."
     ],
     [
       "A repeatable small-business image workflow",
