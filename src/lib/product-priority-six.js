@@ -51,7 +51,7 @@ export const prioritySixProfiles={
     "name": "Semrush",
     "tagline": "Research keywords, competing domains and website SEO problems.",
     "usage": "Keyword research and digital marketing analysis",
-    "description": "Semrush provides keyword discovery, domain research and technical audit tools. The existing $5 listing should be checked for its current feature and project limits.",
+    "description": "Explore search terms with Keyword Magic Tool, review competing domains through Organic Research and investigate technical issues with Site Audit where available. Use these reports to find specific improvements for your website.",
     "features": [
       [
         "Keyword Magic Tool",
