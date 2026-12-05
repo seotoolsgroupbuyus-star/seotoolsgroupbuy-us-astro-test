@@ -2,15 +2,15 @@
 export const prioritySeoPractical={
   "ahrefs":{
     terms:[
-      ["Listed offer","$20 per month; 50 daily research credits according to the site's existing product record","Listed"],
+      ["Listed offer","$20 per month with an allowance of 50 research credits per day","Listed"],
       ["Site Explorer and backlink research","Referring domains, linked pages, anchor text and competing-page discovery","Listed"],
       ["Keywords Explorer","Keyword topics, demand estimates and search-result context","Listed"],
-      ["Report exports","Original listing mentions CSV exports; actual file quotas and eligible actions require a current check","Listed with limits"],
-      ["Rank Tracker and API","The original product description explicitly excludes these modules","Excluded"],
+      ["Report exports","CSV export access is described for this offer. Check which report exports count toward the daily allowance","Listed with limits"],
+      ["Rank Tracker and API","These modules are not included in this shared offer","Excluded"],
       ["Account billing and user administration","An independent shared session is not an individually owned Ahrefs subscription","Excluded"],
-      ["Chrome desktop access","Original purchase instructions specify a managed Chrome extension on desktop or laptop, with one user per subscription","Listed arrangement"],
-      ["Content Explorer, Batch Analysis and Site Audit","These topics appear in other providers' offerings, but are not confirmed as included in this site's Ahrefs access","Confirm before buying"],
-      ["Unused credits and resets","The original product FAQ says credits reset daily and unused credits are not rolled forward. Check present billing and usage terms at checkout","Listed terms; verify"]
+      ["Chrome desktop access","Use the managed Chrome extension on a desktop or laptop. Access is intended for one user per subscription","Listed arrangement"],
+      ["Content Explorer, Batch Analysis and Site Audit","These additional tools are not confirmed as part of this shared account","Confirm before buying"],
+      ["Unused credits and resets","The listed daily allowance resets each day without rollover. Review the current usage terms before purchasing","Listed terms; verify"]
     ],
     examples:[
       ["From competitor links to a realistic outreach list","Imagine two independent websites ranking for the same commercial query. Start with their referring domain reports, narrow to websites that genuinely cover the topic, then inspect the exact referring page. A local directory, editorial article and sitewide footer link serve different purposes. Keep the relevant linking URL, publication context and potential contact angle in a spreadsheet; ignore unrelated websites even when their authority metrics look impressive."],
@@ -26,23 +26,23 @@ export const prioritySeoPractical={
       ["Majestic","Explore link graph characteristics such as citation and topical trust signals","Useful as a second opinion when judging where a backlink comes from"]
     ],
     access:[
-      ["Browser and setup","The existing product record specifies a Chrome extension on a computer. Open the setup details delivered with your order. If the extension behaves differently, contact support for the current instructions."],
+      ["Browser and setup","This access uses a Chrome extension on a computer. Open the setup details delivered with your order. If the extension behaves differently, contact support for the current instructions."],
       ["Research access","For a backlink question, begin with Site Explorer and enter the competing domain. For a topic question, open Keywords Explorer with the target country selected. Make the first report answer one specific research question."],
       ["Account ownership","Copy useful URLs and observations into a document you control. Your client notes should remain accessible even after the research session ends."],
       ["When a report fails","Record the report URL or name, the time and any error message. Test a different non-sensitive report once; then contact the listed support channel with the details rather than opening the same request repeatedly."]
     ],
-    note:"The individual listing describes a shared browser workflow, not a private provider subscription. Availability and support procedures should be confirmed against the live order terms."
+    note:"This is shared browser-based access, not a private subscription from Ahrefs. Availability and support procedures should be confirmed against the live order terms."
   },
   "semrush-group-buy":{
     terms:[
-      ["Listed single-tool price","$5 per month is the site's existing displayed starting offer; other durations must be verified at checkout","Listed"],
-      ["Keyword Magic and Organic Research","The site describes these as primary Semrush research activities","Listed; verify current access"],
-      ["Domain Overview and backlinks","The original record describes competitor domain research and backlink analysis; available report depth can vary","Listed; verify current access"],
-      ["Site Audit and Position Tracking","The record discusses technical checks and tracking but does not establish dedicated project creation rights","Confirm before buying"],
-      ["Keyword Gap, Backlink Gap and paid-ad reports","Useful Semrush workflows, but current managed-seat availability is not established by the listing","Confirm before buying"],
-      ["Export quotas, saved projects and API","No verified managed-seat allowance is supplied for these capabilities","Not specified"],
+      ["Listed single-tool price","Starts at $5 per month. Check available durations and final pricing at checkout","Listed"],
+      ["Keyword Magic and Organic Research","These are the main keyword and competitor research functions described for this offer","Listed; verify current access"],
+      ["Domain Overview and backlinks","Domain research and backlink reports are described, but report depth can vary","Listed; verify current access"],
+      ["Site Audit and Position Tracking","Technical reports may be accessible. Dedicated project creation rights are not confirmed","Confirm before buying"],
+      ["Keyword Gap, Backlink Gap and paid-ad reports","Check current account access to these reports before relying on them","Confirm before buying"],
+      ["Export quotas, saved projects and API","No specific allowance is stated for the shared access","Not specified"],
       ["Activation and account ownership","Follow the site's current order and activation instructions; a managed session does not establish your own individual vendor account","Confirm at checkout"],
-      ["Refund, interruptions and renewal","Older marketing copy includes differing promises; rely on the current written service policy, not a competitor's guarantee","Verify policy"]
+      ["Refund, interruptions and renewal","Review the current written service terms for interruptions, refunds and renewals","Verify policy"]
     ],
     examples:[
       ["A local service business keyword plan","Suppose a plumbing company serves one city. Set the correct search country and examine terms about emergency repairs, blocked drains and boiler servicing. Compare commercial searches with general how-to questions, then inspect the existing website's service pages. Build a short list of genuinely missing pages and updates rather than creating a separate article for every keyword variation."],
@@ -63,6 +63,6 @@ export const prioritySeoPractical={
       ["Saved work and exports","Pair each client finding with its affected URL and a proposed next step. State whether the supporting number is an estimate or a measured result so the report is useful without a Semrush login."],
       ["Troubleshoot missing reports","Check whether the feature is present in the provided session, record the missing menu or error and contact support. Do not attempt to create a new paid account or connect a private client property to an unverified shared workspace."]
     ],
-    note:"The source product record lists several subscription durations, but this page's live checkout is the authority for which periods and prices are actually offered. No export or project quota is guaranteed here."
+    note:"The available durations and prices are those shown at checkout. No export or project quota is guaranteed here."
   }
 };
