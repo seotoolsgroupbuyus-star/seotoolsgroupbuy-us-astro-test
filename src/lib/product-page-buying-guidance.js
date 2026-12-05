@@ -24,14 +24,14 @@ export function productBuyingGuidance(slug,profile){
     ['Current tool permissions','Check the following '+name+' functions: '+first+'; '+second+'. Confirm which are enabled, plus any daily, project or credit limits.'],
     ['Account and project privacy','Ask where research, drafts, uploaded files or saved projects appear. Do not use confidential client material until account visibility is understood.'],
     ['Quality and permitted use',outputCopy],
-    ['Exports, support and interruptions','If your workflow depends on '+third+', check its availability, export options and any support path before starting a time-sensitive project.']
+    ['Exports, support and interruptions',learningSlugs.has(slug)?(slug==='scribd'?'Check whether the required document format can be read or downloaded, what reuse rights apply and how access interruptions are handled.':'Check the available course catalog, lesson downloads, progress records, certificate eligibility and how support handles interruptions.'): 'If your workflow depends on '+third+', check its availability, export options and any support path before starting a time-sensitive project.']
   ];
 }
 
 export function productComparisonNote(slug,profile){
   const [first,second]=profile.features.map(x=>x[0]);
   const parts=[first,second].filter(Boolean).join(' and ');
-  if(learningSlugs.has(slug))return 'Compare course inclusion, progress ownership, certificates, reading/download rights and '+parts+' in the actual direct and shared plans.';
+  if(learningSlugs.has(slug))return 'Compare the exact course or document catalog, learner identity, ownership of progress, certificate eligibility and download rights. Check the two main product functions separately: '+first+'; '+second+'.';
   if(advertisingSlugs.has(slug))return 'Compare covered ad channels, search filters, data dates and '+parts+' in official versus shared access.';
   if(audioSlugs.has(slug))return 'Compare voice rights, generation credits, export quality and '+parts+' in the relevant subscription.';
   if(creativeSlugs.has(slug))return 'Compare asset rights, export formats and '+parts+' on the official plan with what is available in the offered shared session.';
@@ -43,8 +43,8 @@ export function productStepNotes(slug,profile){
   const f=profile.features[0]?.[0]||profile.usage;
   const second=profile.features[1]?.[0]||'other functions';
   return {
-    review:'For '+profile.name+', confirm '+f+', '+second+', the displayed price and the shared account permissions before buying.',
-    after:'When access is active, test a small '+profile.usage.toLowerCase()+' task, check the available controls and save only nonconfidential project information.'
+    review:learningSlugs.has(slug)?'For '+profile.name+', confirm the exact course, class or document catalog, current starting price and whether progress or downloads are personal.':'For '+profile.name+', confirm '+f+', '+second+', the displayed price and the shared account permissions before buying.',
+    after:learningSlugs.has(slug)?'Once access is active, open a relevant lesson or document, check current permissions and keep independent notes in storage you control.':creativeSlugs.has(slug)?'After access begins, produce a small non-sensitive sample, check export quality and licensing, and store the finished file outside any shared workspace.':'When access is active, test a small '+profile.usage.toLowerCase()+' task, check the available controls and save only nonconfidential project information.'
   };
 }
 
