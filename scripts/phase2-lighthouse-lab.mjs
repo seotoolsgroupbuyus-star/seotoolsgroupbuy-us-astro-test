@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 fs.mkdirSync('reports/lighthouse',{recursive:true});
 const results=[];
-const targets=[{slug:'home',url:'https://seotoolsgroupbuy.us/'},{slug:'ahrefs',url:'https://seotoolsgroupbuy.us/ahrefs/'}];
+const targets=[{slug:'home',url:'https://seotoolsgroupbuy.us/'},{slug:'ahrefs',url:'https://seotoolsgroupbuy.us/ahrefs/'},{slug:'batch15-content',url:'https://seotoolsgroupbuy.us/ai-content-labs/'}];
 for(const page of targets)for(const mode of ['mobile','desktop']){
  const out='reports/lighthouse/'+page.slug+'-'+mode+'.json';
  const args=[page.url,'--output=json','--output-path='+out,'--chrome-flags=--headless --no-sandbox --disable-dev-shm-usage','--quiet','--only-categories=performance'];
