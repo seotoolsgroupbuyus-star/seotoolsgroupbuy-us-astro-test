@@ -51,7 +51,7 @@ export const batchFifteenProfiles={
     "name": "DreamArt Image AI",
     "usage": "AI image prompts and style exploration",
     "tagline": "Test image styles while verifying which generator the listing provides.",
-    "description": "The DreamArt listing describes prompt-based AI image generation, aesthetic variations and account-specific credit tiers. Some of its old content also refers to other unrelated image editors, so the actual product identity and active generator require confirmation.",
+    "description": "DreamArt has been described with prompt-based AI image generation, aesthetic variations and account-specific credit tiers. Some of its old content also refers to other unrelated image editors, so the actual product identity and active generator require confirmation.",
     "features": [
       [
         "Text-to-image prompts",
@@ -75,7 +75,7 @@ export const batchFifteenProfiles={
     "name": "Nobuna",
     "usage": "WordPress theme and plugin sourcing",
     "tagline": "Evaluate license and update rights instead of assuming GPL files include support.",
-    "description": "The Nobuna listing contains WordPress theme and plugin discount references, but it also mixes unrelated fictional character descriptions. Only the possible WordPress extension sourcing use case is relevant here; the current shop, license terms and update access have not been verified.",
+    "description": "Nobuna has been associated with WordPress theme and plugin discount references, but it also mixes unrelated fictional character descriptions. Only the possible WordPress extension sourcing use case is relevant here; the current shop, license terms and update access have not been verified.",
     "features": [
       [
         "Theme catalog review",
@@ -99,7 +99,7 @@ export const batchFifteenProfiles={
     "name": "Pepper Content",
     "usage": "Content operations, briefs and collaboration",
     "tagline": "Coordinate original content production while checking actual platform scope.",
-    "description": "Pepper Content is associated with content production workflows, creator collaboration and marketing operations. The existing product listing discusses freelance writers, email campaigns and social templates, while current offerings and older Peppertype writing functions must not be treated as interchangeable.",
+    "description": "Pepper Content is associated with content production workflows, creator collaboration and marketing operations. The product offering has been described with freelance writers, email campaigns and social templates, while current offerings and older Peppertype writing functions must not be treated as interchangeable.",
     "features": [
       [
         "Content briefs",
@@ -123,7 +123,7 @@ export const batchFifteenProfiles={
     "name": "Steven AI",
     "usage": "Script-to-video and animated explainers",
     "tagline": "Review script-to-video workflows while confirming the actual application offered.",
-    "description": "The Steven AI listing describes script-led video creation, animated explainers and marketing clips, but it also mixes in features of unrelated writing software. Verify the precise provider and video application before relying on any present-day export or editing capability. Do not assume this account grants access to a similarly named video service.",
+    "description": "Steven AI has been described with script-led video creation, animated explainers and marketing clips, but it also mixes in features of unrelated writing software. Verify the precise provider and video application before relying on any present-day export or editing capability. Do not assume this account grants access to a similarly named video service.",
     "features": [
       [
         "Script-to-video",
@@ -146,8 +146,8 @@ export const batchFifteenProfiles={
   "textwizard": {
     "name": "TextWizard",
     "usage": "Writing assistance and revision workflow",
-    "tagline": "Use the historical writing listing cautiously because the source mixes brands.",
-    "description": "TextWizard's earlier listing describes AI-assisted drafting, revision and proofreading, but also includes an unrelated text-commerce platform called Wizard. The actual current writing application and integrations have not been established, so verify the service before purchasing.",
+    "tagline": "Review writing features carefully because similarly named products may offer different functions.",
+    "description": "TextWizard has been described with AI-assisted drafting, revision and proofreading, but also includes an unrelated text-commerce platform called Wizard. The actual current writing application and integrations have not been established, so verify the service before purchasing.",
     "features": [
       [
         "Drafting assistance",
@@ -195,7 +195,7 @@ export const batchFifteenProfiles={
     "name": "Wrytly",
     "usage": "AI writing, drafting and proofreading",
     "tagline": "Draft and revise useful copy without assuming ranking guarantees.",
-    "description": "Wrytly is described in the previous product description as an AI writing assistant for content generation, proofreading and SEO-related articles. The listing makes ranking and productivity promises that are not independently established; current editor features and licensing require confirmation.",
+    "description": "Wrytly is described in the previous product description as an AI writing assistant for content generation, proofreading and SEO-related articles. Claims of ranking and productivity gains that are not independently established; current editor features and licensing require confirmation.",
     "features": [
       [
         "Draft generation",
@@ -219,7 +219,7 @@ export const batchFifteenProfiles={
     "name": "OnlineTools.ai",
     "usage": "Unverified multi-tool access listing",
     "tagline": "Confirm the exact app and features before treating the listing as a purchase offer.",
-    "description": "The archived OnlineTools.ai listing primarily discusses group buying and user counts, without identifying a stable set of product functions. This page therefore does not claim specific SEO or AI capabilities. The seller must confirm the current application, login, included tools and usage rights before an order.",
+    "description": "The OnlineTools.ai service and its premium feature inventory are not currently verified. This page therefore does not claim specific SEO or AI capabilities. The seller must confirm the current application, login, included tools and usage rights before an order.",
     "features": [
       [
         "Application identity check",
@@ -447,7 +447,7 @@ export const batchFifteenEditorial={
       ],
       [
         "Is the listed app Fotor?",
-        "Do not assume so. The original listing mixes unrelated product references."
+        "Do not assume so. These capabilities belong to different products and should not be assumed to be included."
       ]
     ]
   },
