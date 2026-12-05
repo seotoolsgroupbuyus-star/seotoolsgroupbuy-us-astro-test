@@ -1,6 +1,17 @@
 // Additional product-specific help for two primary SEO tools. Keep account terms in the main limits section.
 export const prioritySeoPractical={
   "ahrefs":{
+    terms:[
+      ["Listed offer","$20 per month; 50 daily research credits according to the site's existing product record","Listed"],
+      ["Site Explorer and backlink research","Referring domains, linked pages, anchor text and competing-page discovery","Listed"],
+      ["Keywords Explorer","Keyword topics, demand estimates and search-result context","Listed"],
+      ["Report exports","Original listing mentions CSV exports; actual file quotas and eligible actions require a current check","Listed with limits"],
+      ["Rank Tracker and API","The original product description explicitly excludes these modules","Excluded"],
+      ["Account billing and user administration","An independent shared session is not an individually owned Ahrefs subscription","Excluded"],
+      ["Chrome desktop access","Original purchase instructions specify a managed Chrome extension on desktop or laptop, with one user per subscription","Listed arrangement"],
+      ["Content Explorer, Batch Analysis and Site Audit","These topics appear in other providers' offerings, but are not confirmed as included in this site's Ahrefs access","Confirm before buying"],
+      ["Unused credits and resets","The original product FAQ says credits reset daily and unused credits are not rolled forward. Check present billing and usage terms at checkout","Listed terms; verify"]
+    ],
     examples:[
       ["From competitor links to a realistic outreach list","Imagine two independent websites ranking for the same commercial query. Start with their referring domain reports, narrow to websites that genuinely cover the topic, then inspect the exact referring page. A local directory, editorial article and sitewide footer link serve different purposes. Keep the relevant linking URL, publication context and potential contact angle in a spreadsheet; ignore unrelated websites even when their authority metrics look impressive."],
       ["Investigate an unexpected drop in organic traffic","Choose the affected page rather than reviewing the entire domain. Compare the historical organic queries and estimated visibility for that URL, then inspect competing pages that have gained ground. Cross-check dates, indexing and impressions using your own Search Console. If your article was substantially changed or the search intent shifted, document that evidence before recommending another backlink campaign."],
@@ -21,6 +32,16 @@ export const prioritySeoPractical={
     note:"The individual listing describes a shared browser workflow, not a private provider subscription. Availability and support procedures should be confirmed against the live order terms."
   },
   "semrush-group-buy":{
+    terms:[
+      ["Listed single-tool price","$5 per month is the site's existing displayed starting offer; other durations must be verified at checkout","Listed"],
+      ["Keyword Magic and Organic Research","The site describes these as primary Semrush research activities","Listed; verify current access"],
+      ["Domain Overview and backlinks","The original record describes competitor domain research and backlink analysis; available report depth can vary","Listed; verify current access"],
+      ["Site Audit and Position Tracking","The record discusses technical checks and tracking but does not establish dedicated project creation rights","Confirm before buying"],
+      ["Keyword Gap, Backlink Gap and paid-ad reports","Useful Semrush workflows, but current managed-seat availability is not established by the listing","Confirm before buying"],
+      ["Export quotas, saved projects and API","No verified managed-seat allowance is supplied for these capabilities","Not specified"],
+      ["Activation and account ownership","Follow the site's current order and activation instructions; a managed session does not establish your own individual vendor account","Confirm at checkout"],
+      ["Refund, interruptions and renewal","Older marketing copy includes differing promises; rely on the current written service policy, not a competitor's guarantee","Verify policy"]
+    ],
     examples:[
       ["A local service business keyword plan","Suppose a plumbing company serves one city. Set the correct search country and examine terms about emergency repairs, blocked drains and boiler servicing. Compare commercial searches with general how-to questions, then inspect the existing website's service pages. Build a short list of genuinely missing pages and updates rather than creating a separate article for every keyword variation."],
       ["A two-competitor Keyword Gap review","Choose your domain and two websites that compete for the same relevant searches. Filter for terms those competitors rank for while your site has little or no visibility. Remove branded terms, irrelevant countries and topics outside your service area. Classify the remaining opportunities as a missing service page, a supporting question or an existing page that needs clearer coverage."],
