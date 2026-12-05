@@ -1,0 +1,329 @@
+# Full product page audit batches and progress ledger
+
+Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pages are published, available or already audited. The exact product list is from the repository's `content/products/*.json` filenames. Each item's `status`, retirement state and payment route must be checked from its current JSON before its batch is approved.
+
+**Total product records:** 176. **Initial deep-audit exemplars:** Ahrefs and Semrush, both content-corrected but awaiting independent final public rendering parity. **Next queue:** 174 records across 18 batches. Prioritise the 30 core products in B01-B03, then review remaining records in groups of up to 10.
+
+## Every page's pass/fail tracking fields
+
+| Field | Required evidence |
+|---|---|
+| Record status | Published/retired/draft status verified from JSON, not inferred from slug |
+| ZIP research | Actual product page inspected in all relevant supplied archive sites, including nested archives |
+| Source gap matrix | Topic present in source, present/missing here, decision to include/exclude, reason |
+| Legacy recovery | Original CMS product HTML reviewed; useful distinct material preserved |
+| Content | Specific overview, features, 4 audiences, 4 distinct workflows, limits, how to buy, comparisons, deep examples, matching FAQs |
+| No duplication | Each factual claim explained once; no duplicate feature lists, credits, pricing, policy or FAQ answers |
+| Natural prose | No internal notes, competitor references in public text, formulaic starts, empty advice, unsupported guarantees |
+| Punctuation | No long dashes; avoid stacked comma-heavy lists; maintain normal hyphens in product names/URLs |
+| Product truth | Clear what is available, excluded, unverified; retired tools informational only |
+| Assets | Official original brand logo stored locally; verified appearance on homepage, product hero, related cards |
+| Navigation | Working checkout, internal links, breadcrumbs, four relevant published related products, safe redirects |
+| SEO | Unique metadata, one H1, useful H2/H3, canonical, FAQ/Product/Breadcrumb schema and image alt text |
+| Build/readback | GitHub commit and exact readback, Astro build, CMS, internal link, redirect/offline/website checks |
+| Visual parity | Actual live mobile + desktop rendering and payment route, explicitly pending until checked |
+
+**Definition of done:** No batch is marked Done unless every applicable item has evidence for all checks. A successful GitHub Action is a source verification, not proof Cloudflare has deployed or that a mobile screenshot was inspected.
+
+## Baseline corrections already performed
+
+- Ahrefs: research source comparison, nonrepeating extended guides, practical examples, Ahrefs vs Semrush vs Majestic, central access table, browser setup, original logo moved to a local repository asset. Account permissions must not be guessed.
+- Semrush: corrected mismatched audience cards, added distinct gap/technical/PPC use cases and competitor comparison, central access matrix, removed repeated transactional questions.
+- Removed duplicated generic sections from shared product template and dead jump links. Verified the code compiles after the empty-array navigation issue.
+- On 2026-12-05, legacy Ahrefs and Semrush JSON records had their long dash typography cleaned without altering price, slug or checkout route.
+- Removed internal research-note wording from public practical modules.
+- **Remaining for both exemplars:** independent fresh public render checks; final proof that Cloudflare serves new material; investigate stale/commercial claims in legacy HTML separately if this HTML is rendered. Do not silently delete reviews, change refunds or override plan terms.
+
+## Batch execution rules
+
+1. Verify which of the batch's records are published and not retired. Retired or draft listings go to an informational/redirect track, not to a paid-content update.
+2. For each published tool, read each relevant real page from the 11-archive ZIP, then read our original CMS HTML, profile datasets, full guides, FAQs and current public rendering. Do not write from tool names alone.
+3. Build a **source gap matrix per product**. Separate confirmed capabilities from vendor features that the managed session may not include. Recover useful original details without copying competitor prose.
+4. Write the page with the approved compact hero and the established design system. At minimum use meaningful tool-specific examples, not generic filler.
+5. Remove semantic duplication by assigning each fact an owner section. Repeated pricing in transactional CTAs is allowed; repeated explanatory paragraphs are not.
+6. Audit punctuation as natural English: remove em/en dashes in customer-facing content, fix comma piles, and avoid artificially short pages. Each page should be as detailed as required to answer its buyers.
+7. Inspect all four related items, authentic local logos, SVG icon IDs, responsive card sizing and linked routes. No third-party hosted product logos.
+8. Read back the changed files. Verify source build and workflow checks; inspect actual live desktop/mobile pages separately. Mark failures as blockers rather than passing them.
+9. Push the batch with a distinct audit report containing old/new coverage, tests, unresolved truth questions and commit references. Advance only when remaining blockers are clearly recorded.
+
+## References
+
+- `docs/product-page-batch-quality-gate.md` (original 18-point acceptance checklist)
+- `docs/ahrefs-semrush-source-gap-closure-2026-12-05.md`
+- `docs/ahrefs-page-semantic-dedup-source-audit-2026-12-05.md`
+- `docs/semrush-page-semantic-dedup-source-audit-2026-12-05.md`
+- Reference archive: user-supplied `seogruopsbuy(20261205-161017).zip` containing 11 website-capture ZIPs. Research sources may be named only in internal audit records, not public copy.
+
+## Priority queue and per-record manifest
+
+**Priority:** B01-B03 are the 30 main products. Remaining batches are an inventory queue, not verified order of business value. Every row starts pending regardless of work in earlier redesign passes.
+
+### B01: Main products (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `quillbot` | Published-status check | Pending full re-audit | Pending |
+| `moz` | Published-status check | Pending full re-audit | Pending |
+| `ubersuggest` | Published-status check | Pending full re-audit | Pending |
+| `kwfinder` | Published-status check | Pending full re-audit | Pending |
+| `majestic` | Published-status check | Pending full re-audit | Pending |
+| `serpstat` | Published-status check | Pending full re-audit | Pending |
+| `spyfu` | Published-status check | Pending full re-audit | Pending |
+| `similarweb` | Published-status check | Pending full re-audit | Pending |
+| `surfer-seo` | Published-status check | Pending full re-audit | Pending |
+| `seranking` | Published-status check | Pending full re-audit | Pending |
+
+### B02: Main products (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `canva` | Published-status check | Pending full re-audit | Pending |
+| `envato-elements` | Published-status check | Pending full re-audit | Pending |
+| `grammarly` | Published-status check | Pending full re-audit | Pending |
+| `chatgpt` | Published-status check | Pending full re-audit | Pending |
+| `freepik` | Published-status check | Pending full re-audit | Pending |
+| `jasper-ai` | Published-status check | Pending full re-audit | Pending |
+| `wordai` | Published-status check | Pending full re-audit | Pending |
+| `copyai` | Published-status check | Pending full re-audit | Pending |
+| `frase` | Published-status check | Pending full re-audit | Pending |
+| `writesonic` | Published-status check | Pending full re-audit | Pending |
+
+### B03: Main products (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `helium-10` | Published-status check | Pending full re-audit | Pending |
+| `jungle-scout` | Published-status check | Pending full re-audit | Pending |
+| `buzzsumo` | Published-status check | Pending full re-audit | Pending |
+| `vidiq` | Published-status check | Pending full re-audit | Pending |
+| `midjourney` | Published-status check | Pending full re-audit | Pending |
+| `elevenlabs` | Published-status check | Pending full re-audit | Pending |
+| `gamma-ai` | Published-status check | Pending full re-audit | Pending |
+| `creative-fabrica` | Published-status check | Pending full re-audit | Pending |
+| `storyblocks` | Published-status check | Pending full re-audit | Pending |
+| `motionarray` | Published-status check | Pending full re-audit | Pending |
+
+### B04: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `ad-ecommerce` | Published-status check | Pending full re-audit | Pending |
+| `adheart-me` | Published-status check | Pending full re-audit | Pending |
+| `adobe-creative-cloud` | Published-status check | Pending full re-audit | Pending |
+| `adspy` | Published-status check | Pending full re-audit | Pending |
+| `advertsuite` | Published-status check | Pending full re-audit | Pending |
+| `ai-content-labs` | Published-status check | Pending full re-audit | Pending |
+| `aiseo-ai` | Published-status check | Pending full re-audit | Pending |
+| `alexa` | **Retirement/draft check first** | Pending full re-audit | Pending |
+| `amztrackers` | Published-status check | Pending full re-audit | Pending |
+| `animoto` | Published-status check | Pending full re-audit | Pending |
+
+### B05: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `answerthepublic` | Published-status check | Pending full re-audit | Pending |
+| `article-builder` | Published-status check | Pending full re-audit | Pending |
+| `article-forge` | Published-status check | Pending full re-audit | Pending |
+| `audio-block` | Published-status check | Pending full re-audit | Pending |
+| `authority-labs` | Published-status check | Pending full re-audit | Pending |
+| `bigspy` | Published-status check | Pending full re-audit | Pending |
+| `blaster-online` | Published-status check | Pending full re-audit | Pending |
+| `bramework` | Published-status check | Pending full re-audit | Pending |
+| `brandoverflow` | Published-status check | Pending full re-audit | Pending |
+| `buzzstream` | Published-status check | Pending full re-audit | Pending |
+
+### B06: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `capcut` | Published-status check | Pending full re-audit | Pending |
+| `cbengine` | Published-status check | Pending full re-audit | Pending |
+| `chaupal-tv` | Published-status check | Pending full re-audit | Pending |
+| `claudeai` | Published-status check | Pending full re-audit | Pending |
+| `closerscopy` | Published-status check | Pending full re-audit | Pending |
+| `content-and-writing` | **Category/landing classification first** | Pending full re-audit | Pending |
+| `content-samurai` | **Retirement/draft check first** | Pending full re-audit | Pending |
+| `copygenius` | Published-status check | Pending full re-audit | Pending |
+| `copymatic-ai` | Published-status check | Pending full re-audit | Pending |
+| `coursera` | Published-status check | Pending full re-audit | Pending |
+
+### B07: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `creator-ai` | Published-status check | Pending full re-audit | Pending |
+| `crunchyroll` | Published-status check | Pending full re-audit | Pending |
+| `deepflush` | Published-status check | Pending full re-audit | Pending |
+| `designsai` | Published-status check | Pending full re-audit | Pending |
+| `doodly` | Published-status check | Pending full re-audit | Pending |
+| `dreamart-image-ai` | Published-status check | Pending full re-audit | Pending |
+| `ecomhunt` | Published-status check | Pending full re-audit | Pending |
+| `epidemicsound` | Published-status check | Pending full re-audit | Pending |
+| `exploding-topics` | Published-status check | Pending full re-audit | Pending |
+| `findniche` | Published-status check | Pending full re-audit | Pending |
+
+### B08: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `fotojet` | Published-status check | Pending full re-audit | Pending |
+| `freshdrop` | **Retirement/draft check first** | Pending full re-audit | Pending |
+| `get-stencil` | Published-status check | Pending full re-audit | Pending |
+| `gpl` | **Category/landing classification first** | Pending full re-audit | Pending |
+| `graphic-stock` | **Category/landing classification first** | Pending full re-audit | Pending |
+| `graphicstock` | Published-status check | Pending full re-audit | Pending |
+| `hashtagforlikes` | Published-status check | Pending full re-audit | Pending |
+| `helloscribe-ai` | Published-status check | Pending full re-audit | Pending |
+| `hixai` | Published-status check | Pending full re-audit | Pending |
+| `hyperwrite-ai` | Published-status check | Pending full re-audit | Pending |
+
+### B09: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `iconscout` | Published-status check | Pending full re-audit | Pending |
+| `indexification` | Published-status check | Pending full re-audit | Pending |
+| `inkforall` | Published-status check | Pending full re-audit | Pending |
+| `invideo-io` | Published-status check | Pending full re-audit | Pending |
+| `ispionage` | Published-status check | Pending full re-audit | Pending |
+| `jenni-ai` | Published-status check | Pending full re-audit | Pending |
+| `katteb-ai` | Published-status check | Pending full re-audit | Pending |
+| `keyword-eye` | Published-status check | Pending full re-audit | Pending |
+| `keywordrevealer` | Published-status check | Pending full re-audit | Pending |
+| `keywords-everywhere` | Published-status check | Pending full re-audit | Pending |
+
+### B10: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `keywordtool-io` | Published-status check | Pending full re-audit | Pending |
+| `leonardo-ai` | Published-status check | Pending full re-audit | Pending |
+| `linkedin-learning` | Published-status check | Pending full re-audit | Pending |
+| `lovepik` | Published-status check | Pending full re-audit | Pending |
+| `lovo-ai` | Published-status check | Pending full re-audit | Pending |
+| `lsigraph` | Published-status check | Pending full re-audit | Pending |
+| `lumen5` | Published-status check | Pending full re-audit | Pending |
+| `lynda` | Published-status check | Pending full re-audit | Pending |
+| `mangools` | Published-status check | Pending full re-audit | Pending |
+| `marmalead` | Published-status check | Pending full re-audit | Pending |
+
+### B11: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `murf-ai` | Published-status check | Pending full re-audit | Pending |
+| `netflix` | Published-status check | Pending full re-audit | Pending |
+| `neuronwriter` | Published-status check | Pending full re-audit | Pending |
+| `niche-scraper` | Published-status check | Pending full re-audit | Pending |
+| `nichess` | Published-status check | Pending full re-audit | Pending |
+| `nobuna` | Published-status check | Pending full re-audit | Pending |
+| `onlinetools-ai` | Published-status check | Pending full re-audit | Pending |
+| `peppercontent` | Published-status check | Pending full re-audit | Pending |
+| `peppertype` | Published-status check | Pending full re-audit | Pending |
+| `pexda` | Published-status check | Pending full re-audit | Pending |
+
+### B12: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `picmonkey` | Published-status check | Pending full re-audit | Pending |
+| `picovico` | Published-status check | Pending full re-audit | Pending |
+| `picsart` | Published-status check | Pending full re-audit | Pending |
+| `pictory` | Published-status check | Pending full re-audit | Pending |
+| `pillbanana` | Published-status check | Pending full re-audit | Pending |
+| `pipio` | **Retirement/draft check first** | Pending full re-audit | Pending |
+| `pixteller` | Published-status check | Pending full re-audit | Pending |
+| `pizap` | Published-status check | Pending full re-audit | Pending |
+| `placeit` | Published-status check | Pending full re-audit | Pending |
+| `play-ht` | Published-status check | Pending full re-audit | Pending |
+
+### B13: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `prezi` | Published-status check | Pending full re-audit | Pending |
+| `prime-video` | Published-status check | Pending full re-audit | Pending |
+| `prowritingaid` | Published-status check | Pending full re-audit | Pending |
+| `quetext` | Published-status check | Pending full re-audit | Pending |
+| `rank-key-top-seo` | Published-status check | Pending full re-audit | Pending |
+| `renderforest` | Published-status check | Pending full re-audit | Pending |
+| `rytr-me` | Published-status check | Pending full re-audit | Pending |
+| `salehoo` | Published-status check | Pending full re-audit | Pending |
+| `screaming-frog` | Published-status check | Pending full re-audit | Pending |
+| `screaming-frog-group-buy` | **Retirement/draft check first** | Pending full re-audit | Pending |
+
+### B14: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `scribd` | Published-status check | Pending full re-audit | Pending |
+| `selleramp` | Published-status check | Pending full re-audit | Pending |
+| `sellthetrend` | Published-status check | Pending full re-audit | Pending |
+| `semscoop` | Published-status check | Pending full re-audit | Pending |
+| `seobility` | Published-status check | Pending full re-audit | Pending |
+| `seoprofiler` | Published-status check | Pending full re-audit | Pending |
+| `seoptimer` | Published-status check | Pending full re-audit | Pending |
+| `seoscout` | Published-status check | Pending full re-audit | Pending |
+| `seositecheckup` | Published-status check | Pending full re-audit | Pending |
+| `skillshare` | Published-status check | Pending full re-audit | Pending |
+
+### B15: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `slidebean` | Published-status check | Pending full re-audit | Pending |
+| `smartcopy` | Published-status check | Pending full re-audit | Pending |
+| `smhack` | Published-status check | Pending full re-audit | Pending |
+| `smodin` | Published-status check | Pending full re-audit | Pending |
+| `snapied` | Published-status check | Pending full re-audit | Pending |
+| `spamzilla` | Published-status check | Pending full re-audit | Pending |
+| `spinrewriter` | Published-status check | Pending full re-audit | Pending |
+| `spyhero` | Published-status check | Pending full re-audit | Pending |
+| `stealthwriterai` | Published-status check | Pending full re-audit | Pending |
+| `stencil` | **Retirement/draft check first** | Pending full re-audit | Pending |
+
+### B16: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `steven-ai` | Published-status check | Pending full re-audit | Pending |
+| `terapeak` | Published-status check | Pending full re-audit | Pending |
+| `texta-ai` | Published-status check | Pending full re-audit | Pending |
+| `textwizard` | Published-status check | Pending full re-audit | Pending |
+| `theoptimizer` | Published-status check | Pending full re-audit | Pending |
+| `tools` | **Category/landing classification first** | Pending full re-audit | Pending |
+| `topicmojo` | Published-status check | Pending full re-audit | Pending |
+| `tuberanker` | Published-status check | Pending full re-audit | Pending |
+| `turnitin` | Published-status check | Pending full re-audit | Pending |
+| `udemy` | Published-status check | Pending full re-audit | Pending |
+
+### B17: Remaining catalog (10 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `unbounce` | Published-status check | Pending full re-audit | Pending |
+| `vecteezy` | Published-status check | Pending full re-audit | Pending |
+| `videoblocks` | Published-status check | Pending full re-audit | Pending |
+| `vidnami` | **Retirement/draft check first** | Pending full re-audit | Pending |
+| `viral-launch` | Published-status check | Pending full re-audit | Pending |
+| `vyond` | Published-status check | Pending full re-audit | Pending |
+| `wave-video` | Published-status check | Pending full re-audit | Pending |
+| `woorank` | Published-status check | Pending full re-audit | Pending |
+| `wordhero` | Published-status check | Pending full re-audit | Pending |
+| `wordtracker` | Published-status check | Pending full re-audit | Pending |
+
+### B18: Remaining catalog (4 records)
+
+| Product slug | Track | Source + page audit | Live visual proof |
+|---|---|---|---|
+| `wordtune` | Published-status check | Pending full re-audit | Pending |
+| `writerzen` | Published-status check | Pending full re-audit | Pending |
+| `wrytly` | Published-status check | Pending full re-audit | Pending |
+| `youai` | Published-status check | Pending full re-audit | Pending |
+
+## Reconciliation
+
+- 2 initial exemplars + 174 queued records = 176 unique product JSON files.
+- Main batch 3 x 10 = 30 records. The remaining 144 occupy 15 later batches.
+- Suspected retired/redirect/duplicate variants are **review flags**, not proof of retirement. Do not create checkout offers for them without verification.
