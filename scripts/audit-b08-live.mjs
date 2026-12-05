@@ -97,6 +97,29 @@ for(const [device,width,height] of sizes){
  }catch(e){report.failures.push({slug:'alexa',device,message:String(e.message||e)});}
  finally{await alexa.close();}
 }
+const shop=await browser.newPage({viewport:{width:1440,height:900}});
+try{
+ const response=await shop.goto(base+'/shop/',{waitUntil:'domcontentloaded',timeout:45000});
+ if(response.status()!==200)report.failures.push({slug:'shop',device:'desktop',message:'Shop HTTP '+response.status()});
+ report.shopCards=[];
+ for(const product of products){
+  await shop.locator('[data-static-search]').fill(product.slug.replaceAll('-',' '));
+  await shop.waitForTimeout(350);
+  const card=shop.locator('.stgb-tools-list-grid a[href="/'+product.slug+'/"]').first();
+  const found=await card.count()>0;
+  const src=found?await card.locator('.stgb-related-card__media img').getAttribute('src').catch(()=>null):null;
+  const brief=found?await card.locator('.stgb-related-card__brief').textContent().catch(()=>''):'';
+  const expected='/assets/images/product-logos/'+product.slug+'.png';
+  const fail=[];
+  if(!found)fail.push('Card not found');
+  if(src!==expected)fail.push('Incorrect local shop logo '+src);
+  if(!brief||brief.trim().length<50)fail.push('Missing useful card description');
+  report.shopCards.push({slug:product.slug,found,src,description:brief,fail});
+  for(const message of fail)report.failures.push({slug:product.slug,device:'shop',message});
+  console.log('shop',product.slug,fail.length?'FAIL '+fail.join('; '):'PASS');
+ }
+}catch(e){report.failures.push({slug:'shop',device:'desktop',message:String(e.message||e)})}
+finally{await shop.close();}
 await browser.close();
 report.passed=report.failures.length===0;
 writeFileSync('reports/b08-live/report.json',JSON.stringify(report,null,2));
