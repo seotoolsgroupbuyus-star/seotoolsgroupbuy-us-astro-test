@@ -524,22 +524,10 @@ export const prioritySixIncluded={
 };
 export const prioritySixDeepDive={
   "ahrefs": [
-    [
-      "Competitor link gap",
-      "Use Site Explorer to compare relevant competitor backlink sources with your own site, then assess the editorial context before deciding whether a link opportunity is worth pursuing."
-    ],
-    [
-      "Keyword clustering",
-      "Choose related keyword phrases with the same search purpose and organise them under one useful page instead of creating several weak articles."
-    ],
-    [
-      "Traffic decline research",
-      "Review the pages losing search visibility and compare changes in content, indexing and competitors against actual Search Console observations before drawing conclusions."
-    ],
-    [
-      "Broken link opportunities",
-      "Check pages linking to outdated resources and offer a genuinely relevant alternative where appropriate, without treating every broken link as an outreach prospect."
-    ]
+    ["Choose a relevant comparison set","An online store selling running shoes needs different search competitors from a national sports publisher. Select domains that address the same buyers. This makes subsequent backlink and keyword comparisons more meaningful."],
+    ["Separate linking domains from individual backlinks","One publisher may link to a website from several URLs. Check the distinct referring domains alongside the actual linking pages. This distinction helps identify whether a profile depends heavily on a small number of sites."],
+    ["Read an organic page's search footprint","Open a competing URL in Site Explorer. Examine its main search queries and the topics those queries represent. Look for questions that your own page genuinely needs to answer, rather than merely imitating the competitor's word count."],
+    ["Keep a record of research decisions","Save each chosen URL with the country, observation date and the action it supports. A short note explaining why you selected a page is more useful to the next reviewer than an unexplained screenshot or exported metric."]
   ],
   "quillbot": [
     [
@@ -560,10 +548,10 @@ export const prioritySixDeepDive={
     ]
   ],
   "semrush-group-buy": [
-    ["Build a keyword cluster from intent", "Pick a seed query and compare closely related searches. If they seek the same answer, build a comprehensive page rather than splitting minor wording variants into separate thin articles. Note which searches deserve their own service or comparison page."],
-    ["Read the Organic Research pages report", "Inspect which URLs from a competing domain are associated with relevant search queries. Note each page's purpose and whether the information is current, then draft an original improvement plan for your own corresponding content."],
-    ["Triage a Site Audit finding", "For each critical warning, capture the affected URL and reproduce the issue. Group crawl errors, internal-link failures and indexability problems separately so the developer can tackle blockers before minor cosmetic checks."],
-    ["Interpret Position Tracking changes", "Compare a selected query's location and device settings before comparing different dates. Check whether the relevant landing page and Search Console observations support the movement; a ranking snapshot does not prove a traffic gain."]
+    ["Sort competing pages by search purpose","A service page, product category and informational article may all attract queries from the same subject. Classify the pages before comparing performance. Otherwise a large publisher's guide can distort the expectations for a small business service page."],
+    ["Separate technical blockers from editorial improvements","An inaccessible page or redirect loop needs a different response from a page missing useful information. Verify crawl problems first. Handle content clarity and topic coverage once important pages can be discovered and indexed."],
+    ["Check country and device settings","A keyword snapshot for desktop searches in one country should not be compared directly with mobile results elsewhere. Keep geographic and device settings consistent when reviewing changes over time."],
+    ["Turn a finding into a measurable task","Record the URL, issue and expected improvement. Assign a simple validation method such as checking the final redirect destination or inspecting a revised section. This produces a useful task list without promising any ranking outcome."]
   ],
   "tools": [
     [
