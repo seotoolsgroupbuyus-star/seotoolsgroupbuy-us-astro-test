@@ -39,7 +39,7 @@ guides:[
 ['Testing margins before sourcing','Calculate landed cost, referral and fulfilment fees, likely returns, advertising allowance and tax obligations. Recheck the result with real supplier quotes.'],
 ['Tracking competitors without overstating alerts','If tracking or alerts are enabled, watch listing changes for a selected ASIN. Do not treat notification availability as a guarantee of real-time market data.'],
 ['Choosing direct access for an Amazon business','Compare a private official plan when saved projects, extension permissions, controlled PPC accounts or higher query quotas are essential.']]
-},
+],
 'b05Buy':{review:'Confirm your Amazon marketplace and which of Black Box, Cerebro, Magnet and Xray are actually enabled, including daily query and export limits.',after:'Test one public ASIN or seed product keyword; verify the selected marketplace and account limits before larger research.'}
 }
 ,
@@ -82,7 +82,7 @@ guides:[
 ['Checking basic Amazon unit economics','Estimate landed cost, referral and fulfillment fees, ads, refunds and operating expenses. Confirm all amounts with real quotations before placing inventory orders.'],
 ['Considering Supplier Database leads','If a supplier-research module is available, treat its results as leads. Independently confirm certifications, samples, payment terms and company identity.'],
 ['Selecting a direct account for ongoing operations','Consider direct vendor access if you need personal tracked projects, approved seller-account connections, saved history or dependable query allowances.']]
-},
+],
 b05Buy:{review:'Identify whether you need product discovery, tracking or Keyword Scout, and confirm the exact enabled modules and permitted Amazon marketplaces.',after:'Start with a public ASIN or niche and check estimated demand, competition and any usage cap before proceeding.'}
 }
 ,
@@ -125,7 +125,7 @@ guides:[
 ['Comparing social content formats','Review several successful posts in the same niche, then test whether a checklist, data story or short video suits your own audience.'],
 ['Using alerts responsibly','If the account supports monitoring, select a narrow brand or topic query. Remove irrelevant results and independently verify important mentions.'],
 ['Choosing a personal research plan','Direct vendor billing may be preferable for private alerts, persistent projects, larger data windows or reliable journalist database access.']]
-},
+],
 b05Buy:{review:'Check Content Analyzer, trends, journalist discovery and alert availability separately, including search windows and query limits.',after:'Test a non-sensitive topic and date filter to establish which reports, exports or monitoring features are enabled.'}
 }
 ,
@@ -168,7 +168,7 @@ guides:[
 ['Reviewing YouTube analytics after upload','Check your own YouTube Studio click-through, retention and audience sources. Adjust future topics or hooks based on observed data, not a guaranteed vidIQ score.'],
 ['Checking channel and browser permissions','If an extension or channel connection is offered, confirm that the environment permits your own account and that credentials are not visible to unrelated users.'],
 ['Choosing between managed and personal vidIQ','A direct account is better suited to private analytics, saved ideas, linked channels and predictable Boost or AI limits.']]
-},
+],
 b05Buy:{review:'Confirm whether keyword search, competitor insights, daily ideas, Boost tools and personal channel connections are actually supported.',after:'Test a public video topic or competitor channel without signing into your own Google account; check available reports and AI limits.'}
 }
 ,
@@ -211,7 +211,7 @@ guides:[
 ['Exporting usable image assets','Check permitted formats and output size. If the asset needs printing or large-screen use, examine pixel dimensions and quality before final delivery.'],
 ['Checking commercial and privacy restrictions','Review vendor terms and the specific account arrangement. Do not assume private generation, exclusive artwork or unlimited commercial redistribution.'],
 ['Choosing direct Midjourney access','Use a personally controlled subscription when you need dedicated job history, stealth privacy, predictable GPU quotas and a consistent model selection.']]
-},
+],
 b05Buy:{review:'The approved price for this page is $10. Confirm current model availability, fast/relax credits, variations, exports and private generation rights.',after:'Test a harmless prompt with your intended aspect ratio. Confirm usage mode and account privacy before including private client images.'}
 }
 };
