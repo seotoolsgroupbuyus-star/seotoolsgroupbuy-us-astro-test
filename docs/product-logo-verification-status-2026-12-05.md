@@ -3,8 +3,8 @@
 Audit date: 2026-12-05. Product source: GitHub CMS catalog. Do not treat stock thumbnails, text-only initials tiles, or unrelated product images as original logos.
 
 - Catalog records: 176
-- Product/logo mappings: 37
-- Catalog products still requiring an independently verifiable brand image: 139
+- Product/logo mappings: 38
+- Catalog products still requiring an independently verifiable brand image: 138
 - Extra legacy aliases: semrush
 
 ## Remaining unmapped product slugs
@@ -77,7 +77,6 @@ Audit date: 2026-12-05. Product source: GitHub CMS catalog. Do not treat stock t
 - lovo-ai
 - lsigraph
 - lumen5
-- lynda
 - marmalead
 - motionarray
 - murf-ai
