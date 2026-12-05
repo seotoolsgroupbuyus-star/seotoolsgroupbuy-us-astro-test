@@ -1,5 +1,5 @@
 const writingSlugs=new Set(['grammarly','wordai','writesonic','copyai','frase','jasper-ai','rytr-me','wordhero','article-forge','prowritingaid','peppertype','closerscopy','wordtune','spinrewriter','quetext','turnitin','jenni-ai','copymatic-ai','smartcopy','article-builder','texta-ai','chatgpt','neuronwriter','aiseo-ai','bramework','copygenius','hyperwrite-ai','katteb-ai','nichess','smodin','stealthwriterai','hixai','youai']);
-const creativeSlugs=new Set(['canva','freepik','gamma-ai','invideo-io','pictory','storyblocks','envato-elements','placeit','vecteezy','vyond','motionarray','graphicstock','midjourney','leonardo-ai','capcut','renderforest','prezi']);
+const creativeSlugs=new Set(['canva','freepik','gamma-ai','invideo-io','pictory','storyblocks','envato-elements','placeit','vecteezy','vyond','motionarray','graphicstock','midjourney','leonardo-ai','capcut','renderforest','prezi','picmonkey','iconscout','lovepik','creative-fabrica','fotojet','pixteller','get-stencil','slidebean','lumen5','picsart']);
 const advertisingSlugs=new Set(['spyhero','ad-ecommerce','adspy','bigspy','ecomhunt','adheart-me']);
 const amazonResearchSlugs=new Set(['helium-10','jungle-scout','viral-launch']);
 const ecommerceResearchSlugs=new Set(['niche-scraper','sellthetrend','findniche']);
