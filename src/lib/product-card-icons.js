@@ -1,4 +1,14 @@
 export const featureIconSets={
+  'keyword-eye':["tzt-search","tzt-gauge","tzt-eye","tzt-chat"],
+  'hashtagforlikes':["tzt-search","tzt-chart","tzt-trending","tzt-layers"],
+  'picovico':["tzt-layout","tzt-image","tzt-type","tzt-film"],
+  'snapied':["tzt-layout","tzt-image","tzt-palette","tzt-resize"],
+  'wave-video':["tzt-film","tzt-image","tzt-type","tzt-monitor"],
+  'brandoverflow':["tzt-trending","tzt-eye","tzt-search","tzt-chart"],
+  'advertsuite':["tzt-search","tzt-target","tzt-layout","tzt-pen"],
+  'pizap':["tzt-image","tzt-layout","tzt-type","tzt-palette"],
+  'helloscribe-ai':["tzt-filetext","tzt-mail","tzt-sparkles","tzt-users"],
+  'tuberanker':["tzt-search","tzt-type","tzt-eye","tzt-layers"],
   'chaupal-tv':["tzt-film","tzt-play","tzt-monitor","tzt-users"],
   'semscoop':["tzt-search","tzt-gauge","tzt-layers","tzt-target"],
   'epidemicsound':["tzt-search","tzt-sparkles","tzt-film","tzt-shield"],
@@ -168,6 +178,16 @@ export function productCardIcon(slug,heading,index=0,used=[],preferHeading=false
   return [...set,...safeFallback].find(icon=>!used.includes(icon))||'tzt-filetext';
 }
 const batchTwelveAudienceIcons={
+  'keyword-eye':["tzt-search","tzt-filetext","tzt-target","tzt-briefcase"],
+  'hashtagforlikes':["tzt-image","tzt-film","tzt-briefcase","tzt-users"],
+  'picovico':["tzt-users","tzt-image","tzt-graduation","tzt-palette"],
+  'snapied':["tzt-palette","tzt-package","tzt-pen","tzt-users"],
+  'wave-video':["tzt-target","tzt-film","tzt-package","tzt-graduation"],
+  'brandoverflow':["tzt-search","tzt-filetext","tzt-chart","tzt-briefcase"],
+  'advertsuite':["tzt-target","tzt-package","tzt-trending","tzt-briefcase"],
+  'pizap':["tzt-image","tzt-film","tzt-package","tzt-users"],
+  'helloscribe-ai':["tzt-pen","tzt-mail","tzt-briefcase","tzt-users"],
+  'tuberanker':["tzt-film","tzt-package","tzt-chart","tzt-sparkles"],
   'chaupal-tv':["tzt-film","tzt-users","tzt-play","tzt-monitor"],
   'semscoop':["tzt-search","tzt-filetext","tzt-target","tzt-briefcase"],
   'epidemicsound':["tzt-film","tzt-chat","tzt-users","tzt-book"],
