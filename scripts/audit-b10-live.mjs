@@ -1,5 +1,5 @@
 import {chromium} from 'playwright';
-import {mkdirSync,writeFileSync} from 'node:fs';
+import {mkdirSync,writeFileSync,readFileSync} from 'node:fs';
 import {b10} from '../src/lib/product-b10-priority.js';
 const base='https://seotoolsgroupbuy.us';
 const products=[
@@ -75,6 +75,7 @@ for(const product of products){
     if(d.heroLogo!=='/assets/images/product-logos/'+product.slug+'.png')fail.push('Verified local hero PNG not displayed: '+d.heroLogo);
     const resp=await page.request.get(base+'/assets/images/product-logos/'+product.slug+'.png',{timeout:10000});
     if(resp.status()!==200||!String(resp.headers()['content-type']).includes('image/png'))fail.push('Verified local hero PNG missing');
+    else if(!Buffer.from(await resp.body()).equals(readFileSync('public/assets/images/product-logos/'+product.slug+'.png')))fail.push('Deployed logo image bytes differ from local approved PNG');
    }else if(!d.brandText)fail.push('Readable brand wordmark missing');
    if(d.features!==4)fail.push('Feature count '+d.features);
    if(d.guides!==8)fail.push('Guide count '+d.guides);
