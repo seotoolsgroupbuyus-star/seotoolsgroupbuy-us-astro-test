@@ -8,6 +8,7 @@ const products=[
  {slug:'audio-block',term:'Stock music library',guide:'Choosing a soundtrack',tagline:'Understand legacy AudioBlocks access and current stock-audio licensing.',overview:'Start with a video edit'},
  {slug:'authority-labs',term:'Keyword rank history',guide:'Selecting rank keywords',tagline:'Monitor keyword positions across locations and reporting periods.',overview:'Track a short set of queries'}
 ];
+const verifiedBrandSlugs=new Set(['answerthepublic','article-forge','authority-labs']);
 const expectedRelated={
 'answerthepublic':['/keywordtool-io/','/ubersuggest/','/frase/','/semrush-group-buy/'],
 'article-builder':['/article-forge/','/wordai/','/quillbot/','/writesonic/'],
@@ -68,7 +69,11 @@ for(const product of products){
    if(!d.overview.includes(product.overview))fail.push('Wrong or stale overview content');
    if(d.sourceLeak)fail.push('Internal source-process wording visible');
    if(d.allFaqSections!==5)fail.push('Rendered FAQ duplication: '+d.allFaqSections);
-   if(!d.heroLogo&&!d.brandText)fail.push('Brand image or readable name missing');
+   if(verifiedBrandSlugs.has(product.slug)){
+    if(d.heroLogo!=='/assets/images/product-logos/'+product.slug+'.png')fail.push('Verified local hero PNG not displayed: '+d.heroLogo);
+    const resp=await page.request.get(base+'/assets/images/product-logos/'+product.slug+'.png',{timeout:10000});
+    if(resp.status()!==200||!String(resp.headers()['content-type']).includes('image/png'))fail.push('Verified local hero PNG missing');
+   }else if(!d.brandText)fail.push('Readable brand wordmark missing');
    if(d.features!==4)fail.push('Feature count '+d.features);
    if(d.guides!==8)fail.push('Guide count '+d.guides);
    if(d.faqs.length!==5||JSON.stringify(d.faqs)!==JSON.stringify(d.faqSchema))fail.push('FAQ count or JSON-LD mismatch');
@@ -107,7 +112,11 @@ try{
   const expected='/assets/images/product-logos/'+product.slug+'.png';
   const fail=[];
   if(!found)fail.push('Card not found');
-  if(src&&src!==expected)fail.push('Unexpected shop logo '+src);
+  if(verifiedBrandSlugs.has(product.slug)&&src!==expected)fail.push('Verified shop logo mismatch '+src);
+  if(!verifiedBrandSlugs.has(product.slug)){
+   const brand=found?await card.locator('.stgb-related-card__fallback').textContent().catch(()=>''):'';
+   if(!brand?.trim()||brand.trim().length<6)fail.push('Missing readable brand-name fallback');
+  }
   if(!brief||brief.trim().length<50)fail.push('Missing useful card description');
   report.shopCards.push({slug:product.slug,found,src,description:brief,fail});
   for(const message of fail)report.failures.push({slug:product.slug,device:'shop',message});
