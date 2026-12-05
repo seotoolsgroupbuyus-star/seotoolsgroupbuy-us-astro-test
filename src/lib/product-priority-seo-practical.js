@@ -100,6 +100,14 @@ export const prioritySeoPractical={
     note:"QuillBot's official product features and the modules enabled in this independently managed listing may differ. Confirm the modes and limits that matter before paying."
   },
   "moz":{
+    deepDive:[
+      ["Interpret Moz Keyword Priority in context","Moz Keyword Explorer can combine several signals into its Priority metric. Use it to order a candidate list, not to replace judgement about the actual buyer intent. A high-priority keyword for a national publisher might be irrelevant to a local service page."],
+      ["Separate lost links from reporting changes","When a backlink seems to disappear, inspect its source page and final destination. Check whether the site removed the link, redirected the article or changed the page. Keep a short evidence trail before asking a publisher to restore a reference."],
+      ["Review link quality without overusing Spam Score","Look at the linking site's topic, editorial placement and apparent purpose. Moz Spam Score can support an investigation but cannot establish that a specific link is a penalty risk. Avoid recommending disavowal on a percentage alone."],
+      ["Use MozBar for a quick SERP inspection","Where the browser extension is separately available, use MozBar to examine page-level link metrics while browsing results. Keep its numbers distinct from actual traffic and rankings; an extension is not proof that a shared Moz Pro account enables every paid report."],
+      ["Prioritize an on-page finding","If on-page recommendations are available, identify the exact page and search intent first. Check whether a heading misrepresents the content or the page lacks a necessary answer. Fix the reader-facing issue and compare Search Console observations later."],
+      ["Distinguish Moz Local from Moz Pro","Moz Local focuses on local listings and location management, while Moz Pro is the research platform described by this product. Do not assume a Moz Pro group-buy listing includes Moz Local management or a separate local business subscription."]
+    ],
     overview:"Moz Pro combines tools for researching keywords, linking websites and technical website issues. Keyword Explorer helps you evaluate what people search for and how difficult those searches may be. Link Explorer identifies referring domains and the links behind them. Moz also publishes its own Domain Authority and Page Authority metrics for comparative research; those scores are not Google's ranking scores. Site Crawl, on-page optimisation and campaign tracking can support further investigations when they are available to your account. Use each report to answer a defined question and confirm important findings against the real pages and first-party search data.",
     terms:[
       ["Listed starting price","Moz Pro access is listed from $5 per month. Review the final offer and its duration at checkout","Listed"],
