@@ -142,4 +142,37 @@ export const prioritySeoPractical={
     ],
     note:"Moz Pro's official feature catalogue may contain tools not enabled in a managed group-buy account. Confirm campaign, crawl, export and tracking access for your specific task."
   },
+  "ubersuggest":{
+    terms:[
+      ["Monthly listing","This page advertises Ubersuggest from $5 per month. Confirm the displayed term and product at checkout","Listed"],
+      ["Keyword Ideas and Overview","Explore related queries, estimated volume and difficulty where enabled","Core research use; verify current limits"],
+      ["Domain and Top Pages","Review competitor pages and estimated visibility","Core research use; verify current limits"],
+      ["Content Ideas","Explore subjects and questions appearing in competing content","Check report availability"],
+      ["Site Audit","Ubersuggest has website audit features, but saved project and crawl rights are not confirmed for this access","Confirm before buying"],
+      ["Rank Tracking","Tracked terms, regions, saved reports and refresh limits can vary by account","Confirm before buying"],
+      ["Backlinks and exports","Data depth and download rights are not established by a shared account listing","Not guaranteed"],
+      ["Private projects and account ownership","Managed access does not provide a personally owned Ubersuggest account by default","Managed session"],
+      ["Activation","Use the site's existing order route and the instructions supplied with your order","Confirm at checkout"]
+    ],
+    examples:[
+      ["Plan a small-shop category page","Suppose an online shop sells hiking backpacks. Look up terms for daypacks, waterproof bags and travel luggage. Inspect the first results and assign only matching purchase-intent topics to the category page. Keep care tips and general travel advice for genuinely separate guides."],
+      ["Find the right local service query","For a neighborhood electrician, compare searches for emergency call-outs with searches about how circuits work. Review the market location and competing pages before using an estimated volume to pick the landing page."],
+      ["Repair a page based on a site-audit warning","If Site Audit is available, select a broken internal link on an important product page. Open the URL to reproduce the problem, fix the destination and run a targeted check. Do not treat every minor audit warning as a reason to redesign the site."],
+      ["Investigate a competitor's content advantage","Use a related competitor's Top Pages report to find pages attracting estimated visibility. Open the actual articles and record what practical question each answers. Check whether your existing content misses a useful explanation or example."],
+      ["Build a four-week publishing routine","Pick one high-value existing page each week. Compare keyword questions, update weak sections, inspect internal links and note the revision date. Use Search Console to evaluate changes, not third-party traffic estimates alone."],
+      ["Understand a backlink estimate","A tool may list links pointing to a competing page, but counts alone cannot explain the business value of those references. Review the real linking pages and their subject. Keep only relevant leads for further editorial investigation."]
+    ],
+    comparisons:[
+      ["Ubersuggest","Keyword discovery, content ideas and basic website research","Useful for focused research on a small site"],
+      ["Semrush","Broader marketing research and competitor reports","Consider when advertising and complex competitive research are needed"],
+      ["Ahrefs","Backlink investigation and organic search page research","Consider when detailed link context is the central task"]
+    ],
+    access:[
+      ["Start with your task","Identify whether you need keyword suggestions, a competitor page report or a technical audit. Check the relevant module before paying."],
+      ["Use the existing checkout","Select Order Now and follow the supplied activation instructions. A managed session does not automatically include personal vendor credentials."],
+      ["Keep research portable","Save the URL, date and next action in your own document. Avoid leaving private client records inside a shared workspace."],
+      ["If a feature is locked","Record the exact feature name and message, then check current permissions with support. Do not assume a higher official vendor plan applies to this group-buy session."]
+    ],
+    note:"Ubersuggest's vendor feature catalogue and the reports enabled in the supplied managed access may differ. Confirm campaign creation, exports, rank tracking and limits before relying on them."
+  },
 };
