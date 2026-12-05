@@ -139,15 +139,15 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B07: Remaining catalog (5 records)
 
-**B07 research/source implementation:** `docs/b07-five-product-full-audit-2026-12-06.md` compares five actual matching product HTML pages from the user-supplied nested ZIP with original CMS records and current vendor documentation. All five now route through the approved compact hero and individual 4-feature, 4-audience, 4-workflow, 8-guide and 5-FAQ editorial profiles. Original 4x $10/$5 prices and public checkout resolver untouched. Adobe Creative Cloud's incorrect old `Adobe Stock` title/SEO labeling was corrected to match its real slug and app-focused CMS content. Three vendor marks locally stored/verified (Adheart official brand-guide PNG, AdSpy recognized logo, Adobe A original SVG). Ad Ecommerce and AdvertSuite retain **honest brand-name fallbacks** until their authentic vendor marks can be established; this is **checklist #8 PARTIAL**, not a fake-logo pass. Source CI 5/5 passed at `c9c4d3938741705a87f52c51ad39d2e1d910e903`; latest live browser verification pending run `47571723072`.
+**B07 research/source implementation:** `docs/b07-five-product-full-audit-2026-12-06.md` compares five actual matching product HTML pages from the user-supplied nested ZIP with original CMS records and current vendor documentation. All five now route through the approved compact hero and individual 4-feature, 4-audience, 4-workflow, 8-guide and 5-FAQ editorial profiles. Original 4x $10/$5 prices and public checkout resolver untouched. Adobe Creative Cloud's incorrect old `Adobe Stock` title/SEO labeling was corrected to match its real slug and app-focused CMS content. Three vendor marks locally stored/verified (Adheart official brand-guide PNG, AdSpy recognized logo, Adobe A original SVG). Ad Ecommerce and AdvertSuite retain **honest brand-name fallbacks** until their authentic vendor marks can be established; this is **checklist #8 PARTIAL**, not a fake-logo pass. Source CI 5/5 passed at `c9c4d3938741705a87f52c51ad39d2e1d910e903`; **final live browser PASS:** run `47571723072` second attempt: **15/15 responsive views PASS, 5/5 shop search cards PASS, zero errors**. Correct screenshot/report artifact `15953759115`. **18/19 checklist gates PASS within checked scope; #8 remains PARTIAL** for authentic Ad Ecommerce + AdvertSuite artwork.
 
 | Product slug | Existing price, untouched | Source + page audit | Latest live status |
 |---|---|---|---|
-| `ad-ecommerce` | **$10** | Actual ecommerce/affiliate ZIP HTML; original offer/landing page research, 8 guides and 5 FAQs; honest brand text | Live rerun pending |
-| `adheart-me` | **$5** | Meta current GEO/language filters and actual ZIP; authentic Adheart logo, 8 guides and 5 FAQs | Live rerun pending |
-| `adobe-creative-cloud` | **$10** | Real Adobe group-buy source, owner long original Creative Cloud article, distinct Stock licenses, title/H1/SEO typo fixed | Live rerun pending |
-| `adspy` | **$10** | Original and vendor comment, affiliate and advertiser filters; local branded mark, 8 guides and 5 FAQs | Live rerun pending |
-| `advertsuite` | **$5** | AdvertSuite genuine product HTML, Ecom Search, offer analysis; reject unrelated fake SEO tool source | Live rerun pending |
+| `ad-ecommerce` | **$10** | Actual ecommerce/affiliate ZIP HTML; original offer/landing page research, 8 guides and 5 FAQs; honest brand text | Live mobile/tablet/desktop 3/3 PASS; public CTA and SEO schema PASS |
+| `adheart-me` | **$5** | Meta current GEO/language filters and actual ZIP; authentic Adheart logo, 8 guides and 5 FAQs | Live mobile/tablet/desktop 3/3 PASS; public CTA and SEO schema PASS |
+| `adobe-creative-cloud` | **$10** | Real Adobe group-buy source, owner long original Creative Cloud article, distinct Stock licenses, title/H1/SEO typo fixed | Live mobile/tablet/desktop 3/3 PASS; public CTA and SEO schema PASS |
+| `adspy` | **$10** | Original and vendor comment, affiliate and advertiser filters; local branded mark, 8 guides and 5 FAQs | Live mobile/tablet/desktop 3/3 PASS; public CTA and SEO schema PASS |
+| `advertsuite` | **$5** | AdvertSuite genuine product HTML, Ecom Search, offer analysis; reject unrelated fake SEO tool source | Live mobile/tablet/desktop 3/3 PASS; public CTA and SEO schema PASS |
 
 ### B08: Remaining catalog (5 records)
 
