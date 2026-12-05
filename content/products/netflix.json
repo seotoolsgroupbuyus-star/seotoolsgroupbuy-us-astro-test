@@ -11,18 +11,18 @@
   "featuredAlt": "Netflix Group Buy",
   "categories": [
     {
-      "name": "external",
-      "slug": "external",
-      "domain": "product_type"
-    },
-    {
       "name": "Streaming",
       "slug": "streaming",
       "domain": "product_cat"
+    },
+    {
+      "name": "external",
+      "slug": "external",
+      "domain": "product_type"
     }
   ],
-  "seoTitle": "Netflix account For Sale: Netflix Shared Account in Cheap Price",
-  "seoDescription": "Why spend all your money on one Netflix account? Instead, you can buy cheap Netflix account for sale and share them with friends or family.",
+  "seoTitle": "Netflix Group Buy | Films and Series Streaming",
+  "seoDescription": "Explore Netflix films and series from $5. Confirm region, official household rules, device restrictions and account access.",
   "focusKeyword": "Netflix account For Sale",
   "price": "5",
   "regularPrice": "10",
