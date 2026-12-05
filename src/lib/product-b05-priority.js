@@ -128,4 +128,47 @@ guides:[
 },
 b05Buy:{review:'Check Content Analyzer, trends, journalist discovery and alert availability separately, including search windows and query limits.',after:'Test a non-sensitive topic and date filter to establish which reports, exports or monitoring features are enabled.'}
 }
+,
+'vidiq':{
+profile:{name:'vidIQ',tagline:'Research YouTube topics and improve video packaging.',usage:'YouTube keyword, competitor and channel research',description:'vidIQ provides tools for researching YouTube search phrases, reviewing competing videos and planning titles and content ideas. Channel connection, premium AI tools and Boost-level quotas depend on actual account rights.',features:[
+['YouTube keyword research','Compare topic phrases by relevance and available demand or competition indicators before choosing a video angle.'],
+['Competitor channel insights','Inspect comparable videos and channels to understand their audience, publishing patterns and packaging.'],
+['Daily ideas and trend discovery','Review topic suggestions and filter out ideas that do not fit your own channel niche.'],
+['Title and SEO guidance','Test several descriptive titles, thumbnails and metadata options without treating a score as a guarantee of views.']]},
+overview:'A vidIQ workflow begins with one audience and a video question, not a generic target for more views. Research competing YouTube videos, shortlist a relevant keyword, test title options and track the performance of the published video inside your own channel analytics. Premium research limits, AI credits and channel-linked permissions must be confirmed for this offer.',
+editorial:{
+audiences:[
+['New YouTube creators','Validate whether a topic matches viewers before recording an initial video.'],
+['Educational channels','Compare student search questions and plan a sequence of clearly separated tutorials.'],
+['Short-form video teams','Find trend ideas, refine hooks and adapt metadata to a short video’s actual content.'],
+['Channel editors','Review competing videos and evaluate title or thumbnail changes after publication.']],
+workflow:[
+['Pick one audience problem','Write the question the next video should answer and select its likely search language.'],
+['Explore related phrases','Use keyword and competitor research to compare topic interest with the actual channel niche.'],
+['Package the video','Draft a truthful title, clear thumbnail message and relevant description for the finished script.'],
+['Review performance','Use YouTube Studio results and available vidIQ insights to improve the next upload.']],
+insights:[['Keyword score is a guide, not a view count','A score cannot guarantee impressions, click-through or subscriber growth.'],['Connected channel data requires its own permission','Never link private channel credentials to an unverified independently managed session.']],
+faq:[
+['Can vidIQ help with YouTube keywords?','It provides keyword research and competitor context, subject to the active access permissions.'],
+['Are daily video ideas included?','vidIQ offers idea-generation tools, but their limits and availability depend on the active plan.'],
+['Will vidIQ automatically grow subscribers?','No. Packaging, content relevance, viewer satisfaction and consistent work all affect channel outcomes.'],
+['Can I connect my YouTube channel to shared access?','Do not connect a private Google or YouTube account until account isolation and authorization are confirmed.'],
+['Does group access guarantee Boost or AI credits?','No specific plan tier, AI credits or personal extension permission is verified by this listing.']]},
+included:[
+'Check access to YouTube keyword research and available competitor reports.',
+'Confirm whether daily idea generation, titles or AI writing modules are enabled.',
+'Ask whether browser extension use and any private channel integration are permitted.',
+'Verify research quotas, AI credits, saved history and current Boost-tier rights before relying on them.'],
+guides:[
+['Selecting a YouTube topic with search intent','Start with a viewer question and search YouTube manually for comparable videos. Use available keyword insights to judge relevance instead of choosing the largest phrase.'],
+['Evaluating competing video packaging','Compare titles, thumbnails, age and audience promises from several relevant videos. Identify an unanswered question you can address with your own experience.'],
+['Creating a title that matches the content','Write a clear promise based on the actual script. Keep the primary topic readable and remove exaggerated claims your video cannot deliver.'],
+['Planning a thumbnail test','Use a focal subject and brief message that remains readable at small size. Compare variants based on actual audience response, not aesthetic preference alone.'],
+['Using daily ideas without copying channels','Review suggestions through your channel’s content pillars. Turn a broad trend into a new example or question that your viewers genuinely care about.'],
+['Reviewing YouTube analytics after upload','Check your own YouTube Studio click-through, retention and audience sources. Adjust future topics or hooks based on observed data, not a guaranteed vidIQ score.'],
+['Checking channel and browser permissions','If an extension or channel connection is offered, confirm that the environment permits your own account and that credentials are not visible to unrelated users.'],
+['Choosing between managed and personal vidIQ','A direct account is better suited to private analytics, saved ideas, linked channels and predictable Boost or AI limits.']]
+},
+b05Buy:{review:'Confirm whether keyword search, competitor insights, daily ideas, Boost tools and personal channel connections are actually supported.',after:'Test a public video topic or competitor channel without signing into your own Google account; check available reports and AI limits.'}
+}
 };
