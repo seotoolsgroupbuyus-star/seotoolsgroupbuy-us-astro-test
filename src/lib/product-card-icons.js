@@ -3,6 +3,7 @@ export const featureIconSets={
   'gpl':['tzt-layout','tzt-check','tzt-refresh','tzt-shield'],
   'creator-ai':['tzt-search','tzt-film','tzt-download','tzt-lock'],
   'rank-key-top-seo':['tzt-search','tzt-globe','tzt-chart','tzt-shield'],
+  'pillbanana':['tzt-search','tzt-layout','tzt-refresh','tzt-shield'],
   'adobe-creative-cloud':['tzt-image','tzt-palette','tzt-film','tzt-shield'],
   'claudeai':['tzt-filetext','tzt-pen','tzt-layout','tzt-check'],
   'lynda':['tzt-book','tzt-graduation','tzt-layers','tzt-check'],

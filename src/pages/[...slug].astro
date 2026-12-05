@@ -76,7 +76,7 @@ const related=isProduct?(curated?curated.map(slug=>products.find(p=>p.slug===slu
 const breadcrumbData=breadcrumbSchemaForEntry(entry);
 const batchNineUnverifiedMedia=new Set(["midjourney","leonardo-ai","prezi","udemy","coursera","scribd","linkedin-learning","picmonkey","get-stencil","slidebean","lumen5","keywordrevealer","amztrackers"]);
 const batchSeventeenUnverifiedMedia=new Set(['adobe-creative-cloud','claudeai','lynda','terapeak','keywords-everywhere','wordtracker','crunchyroll','audio-block','blaster-online','smhack']);
-const batchEighteenUnverifiedMedia=new Set(['screaming-frog-group-buy','gpl','creator-ai','rank-key-top-seo']);
+const batchEighteenUnverifiedMedia=new Set(['screaming-frog-group-buy','gpl','creator-ai','rank-key-top-seo','pillbanana']);
 const schemaEntry=(batchNineUnverifiedMedia.has(entry.slug)||batchSeventeenUnverifiedMedia.has(entry.slug)||batchEighteenUnverifiedMedia.has(entry.slug))?{...entry,featuredImage:""}:entry;
 const structuredData=[...seoSchemaForEntry(schemaEntry,products),...(breadcrumbData?[breadcrumbData]:[])];
 
