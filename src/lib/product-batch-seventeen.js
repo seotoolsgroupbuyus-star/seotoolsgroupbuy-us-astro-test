@@ -75,7 +75,7 @@ export const batchSeventeenProfiles={
     "name": "Terapeak",
     "tagline": "Study eBay selling patterns before choosing listings and prices.",
     "usage": "eBay product research and sold-listing analysis",
-    "description": "Terapeak is known for eBay product research, including sold-price context, listing activity and demand signals. Current research tools and seller eligibility should be checked within eBay's seller environment.",
+    "description": "Terapeak Product Research is now called Product Research in eBay Seller Hub. eBay has made this research available to Seller Hub sellers without a separate Terapeak subscription; do not pay for a duplicate entitlement without confirming an additional service.",
     "features": [
       [
         "Sold price comparisons",
@@ -477,7 +477,7 @@ export const batchSeventeenEditorial={
     "faq": [
       [
         "Is Terapeak separate from eBay selling tools?",
-        "Its research functionality is associated with eBay's seller research environment. Check current access conditions."
+        "eBay now provides Product Research, previously called Terapeak Product Research, through Seller Hub. Verify your existing seller access before considering a separate offer."
       ],
       [
         "Does high sell-through guarantee profit?",
