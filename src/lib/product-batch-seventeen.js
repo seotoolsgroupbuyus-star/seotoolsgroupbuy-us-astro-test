@@ -1120,54 +1120,54 @@ export const batchSeventeenOverview={
 };
 export const batchSeventeenBuyingFacts={
   "adobe-creative-cloud": {
-    "review": "Confirm the actual Adobe Creative Cloud product, permitted features, current availability and quoted price with the seller.",
-    "privacy": "Do not submit private client data or credentials until the supplied Adobe Creative Cloud account's permissions and isolation have been checked.",
-    "rights": "Adobe individual licenses should not be assumed transferable between unrelated buyers. Verify permitted users before placing client work in an account."
+    "review": "Ask whether this listing grants Adobe Stock assets, a named Creative Cloud application or both. Check the exact library plan, file types, permitted download count and intended commercial use before treating the listed monthly price as a usable creative subscription.",
+    "privacy": "Do not upload unreleased client campaigns or store finished designs in a managed Adobe seat until the storage owner, available libraries and access separation are known. Keep stock asset receipts and license terms in your own project records.",
+    "rights": "An official Adobe software license and an independent media access arrangement do not confer identical named-user rights. Check whether licensed Stock files can be transferred in the finished client deliverable and never assume an editing app is included."
   },
   "claudeai": {
-    "review": "Confirm the actual Claude AI product, permitted features, current availability and quoted price with the seller.",
-    "privacy": "Do not submit private client data or credentials until the supplied Claude AI account's permissions and isolation have been checked.",
-    "rights": "Do not assume a group listing provides personal projects, all available models or a private conversation history."
+    "review": "Test the precise Claude capability needed for your project: long-document analysis, structured writing or coding review. Check model availability, attachment limits, rate restrictions and whether the subscription permits the offered user arrangement before ordering.",
+    "privacy": "A long contract, codebase or internal business memo can expose confidential information through stored prompts and uploads. Use only authorized non-sensitive samples until conversation-history isolation, permissions and retention behavior have been verified.",
+    "rights": "A personal Claude subscription, a permitted team seat and a seller-managed session can differ in project storage, model allowances and user permissions. Choose the authorized arrangement that matches your real workload rather than assuming feature parity."
   },
   "lynda": {
-    "review": "Confirm the actual Lynda / LinkedIn Learning product, permitted features, current availability and quoted price with the seller.",
-    "privacy": "Do not submit private client data or credentials until the supplied Lynda / LinkedIn Learning account's permissions and isolation have been checked.",
-    "rights": "A shared profile may not produce a valid certificate in your name. Verify before purchasing for credential purposes."
+    "review": "Search for the exact course, instructor and software version in the current LinkedIn Learning library before choosing an offer labeled Lynda. Confirm lesson access, learner identity, saved progress and certificate eligibility if training records matter.",
+    "privacy": "Practice files and learning history may be associated with the account holder instead of you. Do not submit private employer exercises or rely on shared progress until profile ownership and authorized enrollment are clear.",
+    "rights": "An individually assigned learning account may support a named course history and certificate, while a shared login may not. Confirm whether the intended training and credential rules are satisfied by the actual enrollment route."
   },
   "terapeak": {
-    "review": "Confirm the actual Terapeak product, permitted features, current availability and quoted price with the seller.",
-    "privacy": "Do not submit private client data or credentials until the supplied Terapeak account's permissions and isolation have been checked.",
-    "rights": "Historical sales ratios can be useful signals but cannot guarantee that a new listing will sell."
+    "review": "Before paying for Terapeak, inspect Product Research in your own eBay Seller Hub account. Determine whether the seller provides any separate, legitimate service, then test the exact marketplace, research window and completed-transaction filters you need.",
+    "privacy": "Avoid entering eBay credentials, private inventory files or supplier costs into an unverified external research panel. Public sold-listing comparisons can be performed without sharing a business account with unrelated users.",
+    "rights": "eBay Seller Hub research access and an independently advertised Terapeak listing are not interchangeable subscriptions. Confirm what is already available to your seller account and do not treat historical sales statistics as a performance guarantee."
   },
   "keywords-everywhere": {
-    "review": "Confirm the actual Keywords Everywhere product, permitted features, current availability and quoted price with the seller.",
-    "privacy": "Do not submit private client data or credentials until the supplied Keywords Everywhere account's permissions and isolation have been checked.",
-    "rights": "A paid metric fetch may use a credit per keyword. Check available balance and bulk lookup behavior."
+    "review": "Confirm which browser extension is used, whether paid monthly volume and CPC are enabled and how many lookup credits are genuinely available. Test market and platform settings before planning research that depends on a paid allowance.",
+    "privacy": "Browser extensions can receive permissions over pages you visit. Install only the authentic extension, review its permissions and avoid granting a managed browser access to client dashboards or private account screens without authorization.",
+    "rights": "A direct individual credit balance differs from a managed extension session. Check who controls the API key or credit usage, whether paid lookups are shared and which browser integrations the account actually supports."
   },
   "wordtracker": {
-    "review": "Confirm the actual Wordtracker product, permitted features, current availability and quoted price with the seller.",
-    "privacy": "Do not submit private client data or credentials until the supplied Wordtracker account's permissions and isolation have been checked.",
-    "rights": "Some workflows can connect performance data from an authorized Search Console account; verify permissions first."
+    "review": "Test a seed keyword in the intended country and see whether the current plan provides useful related phrases, historical comparisons, saved lists and exports. Verify project capacity before organizing a client's research inside the account.",
+    "privacy": "A saved keyword list can reveal unpublished launches, campaign targets or customer research. Confirm whether project data belongs to your own account and avoid connecting private Search Console properties until access separation is proven.",
+    "rights": "Direct research subscriptions may allow personal projects, exports and approved integrations that are absent in an independent access arrangement. Confirm entitlements before treating a screenshot of keyword metrics as a full working research workspace."
   },
   "crunchyroll": {
-    "review": "Confirm the actual Crunchyroll product, permitted features, current availability and quoted price with the seller.",
-    "privacy": "Do not submit private client data or credentials until the supplied Crunchyroll account's permissions and isolation have been checked.",
-    "rights": "The number of allowed streams does not waive membership, household or platform terms."
+    "review": "Check the desired anime title, region, preferred language and viewing device before considering the listed account. Confirm whether the arrangement is limited to a desktop browser and what happens when episodes or sessions are unavailable.",
+    "privacy": "A shared streaming profile can expose watch history and preferences, and it may lack a personal named membership. Do not assume private profiles, offline downloads or device access beyond what has actually been demonstrated.",
+    "rights": "Official Premium benefits and household rules vary by subscription tier. A managed shared session does not independently grant personal Crunchyroll membership or permission for unrelated users to exchange account credentials."
   },
   "audio-block": {
-    "review": "Confirm the actual AudioBlocks product, permitted features, current availability and quoted price with the seller.",
-    "privacy": "Do not submit private client data or credentials until the supplied AudioBlocks account's permissions and isolation have been checked.",
-    "rights": "Usage conditions, registered projects and redistribution limits still matter."
+    "review": "Verify which modern stock-audio catalog is supplied under this historical AudioBlocks title. Ask for a working music or effects preview, available file formats, download conditions and the exact license covering your intended video or client project.",
+    "privacy": "Keep private client edits and unpublished productions in your own editing environment. An independent stock library session should be used only for authorized media selection, with downloaded asset identifiers and license records stored securely.",
+    "rights": "An official media license can permit music in a finished production without granting permission to distribute untouched source tracks. Confirm client handoff, advertising and redistribution conditions before relying on an independent download arrangement."
   },
   "blaster-online": {
-    "review": "Confirm the actual Blaster Online product, permitted features, current availability and quoted price with the seller.",
-    "privacy": "Do not submit private client data or credentials until the supplied Blaster Online account's permissions and isolation have been checked.",
-    "rights": "A dramatic visual should still honestly represent the actual video content."
+    "review": "Identify which legacy Blaster application actually runs: video research, thumbnail creation, voiceover or caption tooling. Ask for a live demonstration and a sample export from that precise module; the suite title alone is not evidence of active access.",
+    "privacy": "Do not connect a live YouTube channel, supply creator credentials or upload unreleased scripts to a software session whose current security and maintenance are unverified. Use non-sensitive sample media when testing legacy functions.",
+    "rights": "Historic Blaster applications may have distinct licenses and support arrangements. Confirm whether commercial exports, integrations and updates are permitted for the current product rather than assuming one bundled entitlement covers every tool."
   },
   "smhack": {
-    "review": "Confirm the actual SMHack product, permitted features, current availability and quoted price with the seller.",
-    "privacy": "Do not submit private client data or credentials until the supplied SMHack account's permissions and isolation have been checked.",
-    "rights": "Public posts show visible activity, not private reach, ad spend or conversions."
+    "review": "Test the particular social network connection, approval workflow and report export before relying on SMHack for a real campaign. An old dashboard's list of publishing and analytics tabs cannot prove those features still operate.",
+    "privacy": "Client social accounts, tokens and unpublished posts are sensitive business assets. Do not connect them to an unverified managed panel until role permissions, account separation and current network authorization have been established.",
+    "rights": "An authorized individual or agency social-management account may provide role controls that a shared seat does not. Confirm data permissions and the current provider API limitations before offering clients scheduling or competitor reports."
   }
 };
 export const batchSeventeenRelatedSlugs={
