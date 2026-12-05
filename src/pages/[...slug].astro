@@ -80,7 +80,10 @@ const category=productCategoryName(entry).toUpperCase();
 const pricing=productPrice(entry);
 const isRetiredProduct=isProduct&&(entry.slug==='alexa'||entry.stockStatus==='outofstock');
 const b08Related={
- 'ai-content-labs':['aiseo-ai','copyai','writesonic','frase']
+ 'ai-content-labs':['aiseo-ai','copyai','writesonic','frase'],
+ 'aiseo-ai':['frase','writesonic','copyai','ai-content-labs'],
+ 'amztrackers':['helium-10','jungle-scout','selleramp','viral-launch'],
+ 'animoto':['invideo-io','pictory','capcut','motionarray']
 };
 const b07Related={
  'ad-ecommerce':['adheart-me','adspy','advertsuite','bigspy'],
