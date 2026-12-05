@@ -46,6 +46,7 @@ for(const slug of slugs){
      text:document.body.innerText,
      hrefs:[...document.querySelectorAll('a[href]')].map(el=>({text:el.innerText.slice(0,60),href:el.href})),
      heroLogo:document.querySelector('.tzt-card-brand-logo')?.getAttribute('src')||null,
+     quickFactCount:document.querySelectorAll('.qb-page .qb-facts').length,
      heroPriceCount:document.querySelectorAll('#tzt-hero .tzt-hero-price').length,
      heroOrderCount:document.querySelectorAll('#tzt-hero .tzt-hero-actions a.btn').length,
      duplicateCardPrice:document.querySelectorAll('#tzt-hero .tzt-card-pricebox').length,
@@ -81,6 +82,7 @@ for(const slug of slugs){
    if(!data.text.includes(expectedGuide[slug]))fail.push('Missing updated source guide');
    if(data.overflow)fail.push('Horizontal overflow '+data.width+'/'+data.viewport);
    if(data.images.filter(x=>!x.loaded).length)fail.push('Broken images '+data.images.filter(x=>!x.loaded).map(x=>x.src).join(';'));
+   if(data.quickFactCount!==0)fail.push('Duplicate quick facts after hero');
    if(data.heroPriceCount!==1||data.heroOrderCount!==1||data.duplicateCardPrice!==0||data.duplicateCardOrder!==0)fail.push('Hero should have exactly one price and purchase CTA: '+[data.heroPriceCount,data.heroOrderCount,data.duplicateCardPrice,data.duplicateCardOrder].join('/'));
    if(!data.howIntro||data.howIntro.includes('Use the tool to support a clearly defined project'))fail.push('Generic How to use');
    if(!data.usefulHabit||data.usefulHabit.includes('Start with a small test, verify the results'))fail.push('Generic useful habit');
@@ -97,7 +99,7 @@ for(const slug of slugs){
    if(data.seoSchemas.includes('INVALID_JSON'))fail.push('Malformed JSON-LD');
    if(errors.length)fail.push('JS errors '+errors.join(' | '));
    await page.screenshot({path:'reports/b04-live/'+slug+'-'+vp.name+'.png',fullPage:true,animations:'disabled'});
-   p.viewports.push({viewport:vp.name,status:response?.status(),h1:data.h1,h2:data.h2,canonical:data.canonical,description:data.description,faqCount:data.faqCount,featureCount:data.featureCount,guideCount:data.guideCount,related:data.related,images:data.images,seoSchemas:data.seoSchemas,overflow:data.overflow,heroLogo:data.heroLogo,heroPriceCount:data.heroPriceCount,heroOrderCount:data.heroOrderCount,duplicateCardPrice:data.duplicateCardPrice,duplicateCardOrder:data.duplicateCardOrder,howIntro:data.howIntro,usefulHabit:data.usefulHabit,featureIntro:data.featureIntro,duplicateParagraphs:data.duplicateParagraphs,duplicateFaqs:data.duplicateFaqs,missingIcons:data.missingIcons,deadJumpLinks:data.deadJumpLinks,errors,fail});
+   p.viewports.push({viewport:vp.name,status:response?.status(),h1:data.h1,h2:data.h2,canonical:data.canonical,description:data.description,faqCount:data.faqCount,featureCount:data.featureCount,guideCount:data.guideCount,related:data.related,images:data.images,seoSchemas:data.seoSchemas,overflow:data.overflow,heroLogo:data.heroLogo,quickFactCount:data.quickFactCount,heroPriceCount:data.heroPriceCount,heroOrderCount:data.heroOrderCount,duplicateCardPrice:data.duplicateCardPrice,duplicateCardOrder:data.duplicateCardOrder,howIntro:data.howIntro,usefulHabit:data.usefulHabit,featureIntro:data.featureIntro,duplicateParagraphs:data.duplicateParagraphs,duplicateFaqs:data.duplicateFaqs,missingIcons:data.missingIcons,deadJumpLinks:data.deadJumpLinks,errors,fail});
    for(const reason of fail)report.failures.push({slug,viewport:vp.name,reason});
    console.log(slug,vp.name,fail.length?'FAIL '+fail.join(' | '):'PASS');
   }catch(err){
@@ -128,11 +130,13 @@ try{
    const item=shop.locator('.stgb-tools-list-grid a[href="/'+slug+'/"]');
    const found=(await item.count())>0;
    const actual=found?await item.first().locator('.stgb-related-card__media img').getAttribute('src'):null;
-   cards.push({slug,expected:src,actual,found,search:terms[slug],resultCount:await shop.locator('.stgb-tools-list-grid .stgb-product-card-item').count()});
+   const brief=found?(await item.first().locator('.stgb-related-card__brief').textContent().catch(()=>'')):'';
+   cards.push({slug,expected:src,actual,brief,found,search:terms[slug],resultCount:await shop.locator('.stgb-tools-list-grid .stgb-product-card-item').count()});
  }
  report.shopCards={status:response?.status(),initialCardCount:originalCount,cards};
  console.log('SHOP_SEARCH_INVENTORY',JSON.stringify(report.shopCards));
  for(const c of cards){
+   if(!c.brief||c.brief.trim().length<55)report.failures.push({slug:c.slug,viewport:'shop-search',reason:'Missing meaningful two-line product description'});
    if(!c.found||c.actual!==c.expected)report.failures.push({slug:c.slug,viewport:'shop-search',reason:'Shop search expected '+c.expected+'; found='+c.found+'; saw '+c.actual});
  }
  console.log('Shop card local-logo verification:',cards.map(c=>c.slug+':'+(c.actual===c.expected?'PASS':'FAIL')).join(', '));
