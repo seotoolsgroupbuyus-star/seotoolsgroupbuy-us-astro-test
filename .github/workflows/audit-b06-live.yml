@@ -1,0 +1,29 @@
+name: B06 live browser responsive SEO audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/audit-b06-live.mjs
+      - .github/workflows/audit-b06-live.yml
+permissions:
+  contents: read
+jobs:
+  b06-public-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Inspect 15 production product views and 5 shop cards
+        run: node scripts/audit-b06-live.mjs
+      - name: Upload all B06 full-page screenshots and QA report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b06-live-browser-audit
+          path: reports/b06-live/
+          if-no-files-found: warn
