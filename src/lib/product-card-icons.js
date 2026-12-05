@@ -1,14 +1,14 @@
 export const featureIconSets={
-  cbengine:['tzt-search','tzt-chart','tzt-target','tzt-filetext'],
+  cbengine:['tzt-search','tzt-trending','tzt-target','tzt-filetext'],
   keywordrevealer:['tzt-search','tzt-gauge','tzt-chart','tzt-filetext'],
-  pexda:['tzt-search','tzt-image','tzt-chart','tzt-shield'],
-  unbounce:['tzt-layout','tzt-filetext','tzt-chart','tzt-sparkles'],
-  videoblocks:['tzt-image','tzt-sparkles','tzt-download','tzt-shield'],
-  amztrackers:['tzt-chart','tzt-search','tzt-pen','tzt-gauge'],
-  salehoo:['tzt-search','tzt-chart','tzt-users','tzt-filetext'],
-  buzzstream:['tzt-search','tzt-pen','tzt-users','tzt-chart'],
-  'prime-video':['tzt-image','tzt-sparkles','tzt-layout','tzt-download'],
-  netflix:['tzt-image','tzt-sparkles','tzt-layout','tzt-download'],
+  pexda:['tzt-package','tzt-target','tzt-chart','tzt-shield'],
+  unbounce:['tzt-layout','tzt-filetext','tzt-chart','tzt-target'],
+  videoblocks:['tzt-film','tzt-sparkles','tzt-layout','tzt-shield'],
+  amztrackers:['tzt-trending','tzt-eye','tzt-pen','tzt-gauge'],
+  salehoo:['tzt-users','tzt-chart','tzt-truck','tzt-filetext'],
+  buzzstream:['tzt-search','tzt-mail','tzt-users','tzt-chart'],
+  'prime-video':['tzt-film','tzt-play','tzt-monitor','tzt-download'],
+  netflix:['tzt-film','tzt-sparkles','tzt-monitor','tzt-users'],
   picmonkey:['tzt-image','tzt-palette','tzt-type','tzt-download'],
   iconscout:['tzt-layers','tzt-image','tzt-sparkles','tzt-download'],
   lovepik:['tzt-image','tzt-pen','tzt-palette','tzt-shield'],
@@ -157,7 +157,21 @@ export function productCardIcon(slug,heading,index=0,used=[],preferHeading=false
   if(exact&&!used.includes(exact))return exact;
   return [...set,...safeFallback].find(icon=>!used.includes(icon))||'tzt-filetext';
 }
-export function productAudienceIcon(heading,index=0){
+const batchTwelveAudienceIcons={
+  cbengine:['tzt-graduation','tzt-book','tzt-target','tzt-briefcase'],
+  keywordrevealer:['tzt-search','tzt-filetext','tzt-target','tzt-briefcase'],
+  pexda:['tzt-package','tzt-briefcase','tzt-truck','tzt-palette'],
+  unbounce:['tzt-target','tzt-users','tzt-briefcase','tzt-chart'],
+  videoblocks:['tzt-film','tzt-image','tzt-target','tzt-book'],
+  amztrackers:['tzt-package','tzt-search','tzt-pen','tzt-trending'],
+  salehoo:['tzt-truck','tzt-package','tzt-briefcase','tzt-filetext'],
+  buzzstream:['tzt-mail','tzt-target','tzt-filetext','tzt-users'],
+  'prime-video':['tzt-film','tzt-play','tzt-users','tzt-monitor'],
+  netflix:['tzt-play','tzt-film','tzt-globe','tzt-users']
+};
+export function productAudienceIcon(heading,index=0,slug=''){
+  const exact=batchTwelveAudienceIcons[slug]?.[index];
+  if(exact)return exact;
   const s=String(heading||'').toLowerCase();
   if(/student|learner|education/.test(s))return 'tzt-graduation';
   if(/writer|author|editor|blogger|copywriter/.test(s))return 'tzt-pen';
