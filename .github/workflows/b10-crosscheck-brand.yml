@@ -59,9 +59,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -f public/assets/images/product-logos/brandoverflow-candidate.png ]; then
-            git add public/assets/images/product-logos/brandoverflow-candidate.png
+            cp public/assets/images/product-logos/brandoverflow-candidate.png public/assets/images/product-logos/brandoverflow.png
+            rm public/assets/images/product-logos/brandoverflow-candidate.png
+            git add -A public/assets/images/product-logos/brandoverflow.png public/assets/images/product-logos/brandoverflow-candidate.png
             if ! git diff --cached --quiet; then
-              git commit -m "Stage BrandOverflow identity comparison artwork"
+              git commit -m "Replace BrandOverflow unrelated favicon with verified infinity logo"
               git pull --rebase origin main
               git push origin HEAD:main
             fi
