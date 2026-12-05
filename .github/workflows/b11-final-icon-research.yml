@@ -60,7 +60,7 @@ jobs:
              b=requests.get(url,headers=h,timeout=12);b.raise_for_status()
              im=Image.open(io.BytesIO(b.content)).convert('RGBA')
              if im.width<75 or im.height<20:continue
-             canvas=Image.new('RGBA',(640,380),'white')
+             canvas=Image.new('RGBA',(640,380),'#1d2733')
              fit=ImageOps.contain(im,(620,350),Image.Resampling.LANCZOS)
              canvas.alpha_composite(fit,((640-fit.width)//2,(380-fit.height)//2))
              p=dest/'cbengine.png';canvas.save(p,optimize=True)
