@@ -1,0 +1,34 @@
+name: B11 product pages full quality audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/audit-b11-live.mjs
+      - scripts/audit-b11-editorial.mjs
+      - .github/workflows/audit-b11-live.yml
+permissions:
+  contents: read
+jobs:
+  b11-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Check B11 editorial and commercial source
+        run: node scripts/audit-b11-editorial.mjs
+      - name: Audit B11 public five-page responsive and shop output
+        run: node scripts/audit-b11-live.mjs
+      - name: Upload B11 screenshots and QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b11-five-product-quality
+          path: |
+            reports/b11-live/
+            reports/b11-source/
+          if-no-files-found: warn
