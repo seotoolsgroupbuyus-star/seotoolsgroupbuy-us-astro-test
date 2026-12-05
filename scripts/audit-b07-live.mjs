@@ -154,7 +154,7 @@ try{
    await shop.waitForTimeout(450);
    const item=shop.locator('.stgb-tools-list-grid a[href="/'+slug+'/"]');
    const found=(await item.count())>0;
-   const actual=found?await item.first().locator('.stgb-related-card__media img').getAttribute('src'):null;
+   const actual=found?(await item.first().locator('.stgb-related-card__media img').getAttribute('src',{timeout:800}).catch(()=>null)):null;
    const brief=found?(await item.first().locator('.stgb-related-card__brief').textContent().catch(()=>'')):'';
    const brandText=found?(await item.first().locator('.stgb-related-card__fallback').textContent().catch(()=>'')):'';
    cards.push({slug,expected:src,actual,brandText,brief,found,search:terms[slug],resultCount:await shop.locator('.stgb-tools-list-grid .stgb-product-card-item').count()});
