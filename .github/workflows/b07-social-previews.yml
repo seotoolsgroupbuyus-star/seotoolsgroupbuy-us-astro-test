@@ -1,0 +1,72 @@
+name: B07 branded social previews
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/b07-social-previews.yml
+permissions:
+  contents: write
+jobs:
+  make-social-images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate 1200x630 brand previews with transparent provenance
+        run: |
+          python -m pip install --quiet cairosvg pillow
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image,ImageDraw,ImageFont,ImageChops
+          from io import BytesIO
+          import cairosvg,struct
+          destination=Path('public/assets/images/product-social');destination.mkdir(parents=True,exist_ok=True)
+          verified={
+           'adheart-me':'adheart-me.png',
+           'adspy':'adspy.png',
+           'adobe-creative-cloud':'adobe-creative-cloud.svg'
+          }
+          labels={'ad-ecommerce':'Ad Ecommerce','advertsuite':'AdvertSuite'}
+          for slug in ['ad-ecommerce','adheart-me','adobe-creative-cloud','adspy','advertsuite']:
+           card=Image.new('RGB',(1200,630),(255,255,255))
+           draw=ImageDraw.Draw(card)
+           if slug in verified:
+            original=Path('public/assets/images/product-logos')/verified[slug]
+            if original.suffix=='.svg':
+             mark=Image.open(BytesIO(cairosvg.svg2png(bytestring=original.read_bytes(),output_width=900,output_height=900))).convert('RGBA')
+            else:mark=Image.open(original).convert('RGBA')
+            alpha=mark.getchannel('A')
+            if alpha.getextrema()==(255,255):
+             diff=ImageChops.difference(mark.convert('RGB'),Image.new('RGB',mark.size,'white'))
+             bb=diff.getbbox()
+            else:bb=alpha.getbbox()
+            if bb:mark=mark.crop(bb)
+            mark.thumbnail((870,385),Image.Resampling.LANCZOS)
+            card.paste(mark,((1200-mark.width)//2,(630-mark.height)//2),mark)
+           else:
+            fontpath='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+            f=ImageFont.truetype(fontpath,86 if slug=='advertsuite' else 78)
+            name=labels[slug]
+            bb=draw.textbbox((0,0),name,font=f)
+            draw.text(((1200-(bb[2]-bb[0]))/2,(630-(bb[3]-bb[1]))/2-bb[1]),name,font=f,fill=(27,49,76))
+           draw.rectangle([(1,1),(1198,628)],outline=(231,234,238),width=2)
+           out=destination/(slug+'.png');card.save(out,optimize=True)
+           b=out.read_bytes()
+           assert b[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',b[16:24])==(1200,630)
+           print('B07 social image',slug,'verified-logo' if slug in verified else 'honest-name-fallback',len(b))
+          PY
+      - name: Commit B07 social preview assets safely
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/assets/images/product-social/{ad-ecommerce,adheart-me,adobe-creative-cloud,adspy,advertsuite}.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Add B07 authentic mark and name-fallback social preview assets"
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then exit 0; fi
+              sleep 3
+            done
+            exit 1
+          fi
