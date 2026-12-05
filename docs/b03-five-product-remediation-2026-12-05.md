@@ -36,3 +36,19 @@ Status: **B03 source corrections implemented; FINAL RELEASE / LIVE VISUAL QA PEN
 ## Build regression caught and fixed
 
 The first post-FAQ release check at commit `31f2c719b159c1a831056b5eb102a3f3113ecf07` failed all five workflows because the shared Astro renderer contained one invalid JavaScript string expression in the conditional fallback FAQ array. Exact error: `Expected "]" but found "access"` in `src/components/BatchProductPage.astro`. Corrected the missing quote and pushed `7123227792074f6dfe937aadb545d23fdb80a746`. At the time of this note, Astro build, CMS integration, offline source and website verification have passed; internal-link crawl was still running. The previous five failures must not be confused with successful release QA. Fresh mobile/desktop and Cloudflare parity remain pending.
+
+## Final automated live-browser evidence — added 2026-12-05
+
+A fresh Playwright browser verification was added as `scripts/audit-b03-live.mjs` and `.github/workflows/audit-b03-live.yml`. It visits all five **actual public production URLs** at three viewport widths: 375px mobile, 768px tablet, 1440px desktop.
+
+Workflow: `B03 live browser responsive SEO audit`, run **47559128849** from commit `78420929db6c138fd300aa4f640f6f23a357f5ad`, completed **SUCCESS**. All **15/15** page/viewport checks logged `PASS`, **0 failures**. The job uploaded artifact `b03-live-browser-audit` (ID **15948912045**, 27,506,507 bytes), containing 15 full-page screenshots and `report.json`.
+
+Each run checked: status HTTP 200, precisely one H1, correct slug-only canonical, description, exactly four feature cards, eight detailed guides, at least five FAQ accordions, four related products, nonduplicate H2 labels, actual updated-source guide text, no detected page-wide horizontal overflow, all DOM image elements loaded, local hero logo, present and parseable Product/BreadcrumbList/FAQPage structured data, and no uncaught page JavaScript errors. Site text retrieval independently confirms the newly rewritten Envato/Canva/Grammarly/ChatGPT/Freepik product sections are publicly served.
+
+**Verified machine QA: PASS** (source CI 5/5 and live-browser 15/15). **Not equivalent to manual screenshot aesthetics approval:** artwork authenticity/pixel-level brand fidelity and fine typography/cropping should be assessed by a human viewing those uploaded full-page screenshots. Actual subscribed-account entitlements, support and payment flow after signing in cannot be verified from unauthenticated public-page automation. Those are specifically recorded as **EXTERNAL / HUMAN CONFIRMATION PENDING**, not fabricated as passed. Per the owner's instruction, the separate retrospective generic-copy rule (point 19) is deferred.
+
+Screenshots and run log: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47559128849
+
+## Semantic deduplication applied in source
+
+For all five B03 pages, the winning renderer no longer adds a second generic group-buy/account-rights paragraph after their own product-specific overview; no longer repeats its comparison footnote; suppresses overlapping three-card generic insight sections in favour of eight distinct task guides; and hides the now absent guide link in jump navigation. Kept one central four-row feature/permissions table as the primary limitation list and five product-specific FAQs without extra generic price/order FAQs. **No claim of a completed exhaustive word-by-word semantic equivalence review** is made for all remaining detail and FAQs.
