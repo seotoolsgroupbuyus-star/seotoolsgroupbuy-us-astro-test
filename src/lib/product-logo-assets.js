@@ -4,6 +4,7 @@ export const productLogoAssets={
   "article-forge": "/assets/images/product-logos/article-forge.png",
   "authority-labs": "/assets/images/product-logos/authority-labs.png",
   "audio-block": "/assets/images/product-logos/audio-block.png",
+  "article-builder": "/assets/images/product-logos/article-builder.png",
   "ai-content-labs": "/assets/images/product-logos/ai-content-labs.png",
   "aiseo-ai": "/assets/images/product-logos/aiseo-ai.png",
   "amztrackers": "/assets/images/product-logos/amztrackers.png",
