@@ -1,7 +1,7 @@
 import {readFileSync,existsSync} from 'node:fs';
 import {b15,b15CopyQuality,b15CardSummary} from '../src/lib/product-b15-priority.js';
 const slugs=['fotojet','freshdrop','get-stencil','gpl','graphic-stock'];
-const related={fotojet:['canva','picmonkey','freepik','get-stencil'],freshdrop:['spamzilla','seositecheckup','majestic','ahrefs'],'get-stencil':['canva','fotojet','picmonkey','freepik'],gpl:['envato-elements','canva','freepik','creative-fabrica'],'graphic-stock':['storyblocks','envato-elements','freepik','vecteezy']};
+const related={fotojet:['canva','picmonkey','freepik','picsart'],freshdrop:['spamzilla','seositecheckup','majestic','ahrefs'],'get-stencil':['canva','fotojet','picmonkey','freepik'],gpl:['envato-elements','canva','freepik','creative-fabrica'],'graphic-stock':['storyblocks','envato-elements','freepik','vecteezy']};
 const renderer=readFileSync('src/pages/[...slug].astro','utf8');
 const page=readFileSync('src/components/BatchProductPage.astro','utf8');
 const hero=readFileSync('src/components/BatchProductHero.astro','utf8');
@@ -10,7 +10,7 @@ const fail=[];
 const check=(condition,message)=>{if(!condition)fail.push(message);};
 check(Object.keys(b15).sort().join(',')===slugs.slice().sort().join(','),'B15 must have exactly the five reviewed products');
 check(renderer.includes('b15Related[entry.slug]')&&renderer.includes('b15[entry.slug]'),'B15 routing missing');
-check(renderer.includes("entry.slug!=='freshdrop'"),'Retired FreshDrop may reach paid shared hero');
+check(renderer.includes("entry.slug!=='freshdrop'&&entry.slug!=='get-stencil'"),'Retired FreshDrop or Stencil may reach paid shared hero');
 check(page.includes("data-b15-version")&&page.includes("b15CopyQuality[entry.slug]"),'B15 shared page markup missing');
 check(hero.includes("'fotojet','freshdrop','get-stencil','gpl','graphic-stock'"),'B15 shared compact hero not applied');
 check(shop.includes("b15CardSummary[p.slug]"),'B15 shop listing summaries missing');
@@ -19,8 +19,10 @@ for(const slug of slugs){
  const item=JSON.parse(readFileSync(path,'utf8'));
  const p=b15[slug],pre=slug+': ';
  check(item.slug===slug&&item.status==='publish',pre+'published slug');
- if(slug==='freshdrop'){
-  check(item.stockStatus==='outofstock'&&!item.externalUrl&&!item.price&&!item.buttonText,pre+'retirement/no sale breached');
+ if(slug==='freshdrop'||slug==='get-stencil'){
+  check(item.stockStatus==='outofstock',pre+'retirement status breached');
+  if(slug==='freshdrop')check(!item.externalUrl&&!item.price&&!item.buttonText,pre+'retired FreshDrop commercial fields modified');
+  if(slug==='get-stencil')check(item.price==='5'&&item.externalUrl==='https://seotoolsgroupbuy.us/contact/'&&item.buttonText==='Order Now',pre+'Stencil protected stored fields changed');
  }else{
   check(item.stockStatus==='instock'&&item.price==='5'&&item.salePrice==='5'&&item.regularPrice==='10',pre+'protected price changed');
   check(item.externalUrl==='https://seotoolsgroupbuy.us/contact/'&&item.buttonText==='Order Now',pre+'original order action changed');
@@ -46,7 +48,7 @@ for(const slug of slugs){
   check(existsSync(otherpath),pre+'related page missing '+other);
   if(existsSync(otherpath)){const target=JSON.parse(readFileSync(otherpath,'utf8'));check(target.status==='publish'&&target.stockStatus!=='outofstock',pre+'related tool not in stock '+other);}
  }
- if(slug==='get-stencil')check(/redirect/i.test(p.profile.description)&&/Namecheap/i.test(item.content),pre+'legacy Stencil URL status missing');
+ if(slug==='get-stencil')check(/closed|discontinued/i.test(p.profile.description)&&/July 2026/.test(item.content)&&/Namecheap/.test(item.content),pre+'Stencil closure incorrectly presented');
  if(slug==='graphic-stock')check(/Storyblocks/.test(p.profile.description)&&/Storyblocks/.test(item.content),pre+'historic Storyblocks identity missing');
  if(slug==='gpl')check(/licens/i.test(p.profile.description)&&/staging/i.test(item.content),pre+'GPL safety requirements missing');
  if(slug==='fotojet')check(/collage/i.test(p.overview)&&/Plus/i.test(item.content),pre+'FotoJet collage or premium limits missing');
