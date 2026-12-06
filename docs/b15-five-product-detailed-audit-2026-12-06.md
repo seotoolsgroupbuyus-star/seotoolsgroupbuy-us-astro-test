@@ -1,59 +1,53 @@
-# Batch 15 — five-product content, source and live audit
+# B15 Detailed Re-Audit (2026-12-06)
 
-Date: 2026-12-06. Products: `fotojet`, `freshdrop`, `get-stencil`, `gpl`, `graphic-stock`.
+Products: `fotojet`, `freshdrop`, `get-stencil`, `gpl`, `graphic-stock`.
 
-## What was checked and changed
-Compared the five actual matched product HTML entries from the owner-supplied archive against each current CMS record before rewriting. Cross-checked material current-provider facts where the older product descriptions could no longer establish current service identity. Kept the same approved shared compact product page for four active listings. FreshDrop remains an informational/out-of-stock page and must not display a purchase CTA.
+## Source and plan review
+Inspected all five actual matching archived product pages in the owner-provided research ZIP, rather than relying on page names or generic tool knowledge. The historical pages identify FotoJet's designer/editor/collage maker, FreshDrop's domain-auction functions, Stencil's former social-image editor, GraphicStock's original image business, and GPL theme/plugin collections. They are older third-party descriptions and cannot prove current service or user-specific access. Checked current primary provider information where available: FotoJet's FAQ about Plus project saving and custom sizes; Namecheap acquisition and 2026 Get Stencil shutdown; Storyblocks' documented GraphicStock merger; WordPress's GPL licensing and separate support/update services. None of those external source names are published in product text or CSS comments.
 
-All five received distinct editorial profiles, a worked example, four tool-specific feature cards, four audiences, four workflow steps, two critical considerations, eight practical guides and five questions/answers. Updated the existing CMS body (approximately 420–440 words each), meta title, meta description and teaser to agree with those new profiles. No external reference-site names or research-provenance comments appear in published copy.
+The existing `content/pages/pricing-plans.json` contains FotoJet and GPL Themes/Plugins labels, but does **not** list discontinued Get Stencil or FreshDrop. No plan, checkout, membership composition or bundle link was edited. Vendor or seller permissions cannot be inferred from plan-list labels alone.
 
-### Product-by-product evidence and changes
+## Product-specific audit
 
-| Product | Specific original-page information retained | Current factual correction | Distinct practical scenario | Current status |
-| --- | --- | --- | --- | --- |
-| FotoJet | The same three product modes: graphic designer, photo editor and photo collage maker; templates, cropping, graphics and exported images | Provider FAQ says custom sizing and some project-saving capabilities belong to FotoJet Plus; managed access to Plus remains unverified | Three-picture travel collage and an export-ready shop banner | Four modules, eight guides, five FAQs; live PASS |
-| FreshDrop | Historical search of expired domain marketplaces, auction records and older domain/index signals | A working current FreshDrop dashboard could not be independently established. Original CMS was already out of stock with empty price and empty buy URL; left exactly as such | Check one name's availability, older content and backlinks before an auction bid | Informational only; no purchase CTA; live PASS |
-| Get Stencil | Static social images, preset dimensions, template and browser editing workflow | 2026 verification of the historical `getstencil.com` URL redirects to Namecheap Logo Maker; do not misidentify it as a working Stencil editor or confuse it with unrelated products also named Stencil | Adapt a webinar announcement from square to wide crop | Working seller entitlement still unverified; live page PASS |
-| GPL | WordPress theme/plugin packages, activation/version questions and update workflows | WordPress GPL license is distinct from paid developer support, hosted services, update feeds and separately licensed assets. A specific included collection is not documented in the source | Validate a booking plugin on staging before production | Package category, not a single official SaaS app; live page PASS |
-| GraphicStock | Stock images, photography, graphics, vectors and historical GraphicStock name | Storyblocks explicitly documents GraphicStock as part of its current image library; old name does not establish a separate new paid subscription | License a restaurant landing page photo and record authorized client usage | Historic-brand page; managed account/library rights still unverified; live PASS |
+| Product | Source-grounded scope | Editorial improvement | Commercial state |
+|---|---|---|---|
+| **FotoJet** | Graphic Designer, Photo Editor, Collage Maker, templates, crops and export. FotoJet Plus adds relevant custom-size and save-project controls. | Three-photo travel collage, small-shop banner, mobile typography checks; 4 features, 4 audiences, 4 workflow steps, 8 guides, 5 FAQs. Removed discontinued Get Stencil as a related active tool; linked published, in-stock Picsart instead. | ACTIVE, original $5 sale/$10 regular, Order Now contact route unchanged |
+| **FreshDrop** | Historic domain-aftermarket search, auction names and older domain signals. No independently confirmed working dashboard. | Domain availability/history/backlink investigation example, eight practical guides and accurate historical FAQs. | RETIRED, previously out of stock with no stored price or checkout; remains so |
+| **Get Stencil** | Historic social-image editor. Namecheap acquired it in November 2021; user shutdown notices and later records support termination in July 2026; the former domain redirects to a different Namecheap product. | Rewrote CMS title/SEO/FAQ and profile to explain closure; differentiated past editing workflow from currently operating alternatives; removed an unrelated SEOPTIMER image; displayed readable product name rather than fake image initials. | **NEW FACTUAL FIX: out of stock**. The original $5 price and contact URL were retained in underlying CMS record for historical integrity, but the public page routes to an informational no-purchase template, with no Order Now CTA |
+| **GPL WordPress** | GPL themes and plugins as a package, not a named SaaS application. GPL code rights differ from developer support, updates, keys and asset licences. | Appointment-booking plugin example with staging, compatibility, security, provenance and rollback tasks; eight guides and five FAQs. | ACTIVE, existing $5/$10 and contact route unchanged. Exact included plugin/version inventory remains unverified |
+| **GraphicStock** | Former stock-image brand unified into Storyblocks. Current Storyblocks licence and actual account library determine image use. | Restaurant hero-image brief, asset ID, file and client rights checks; eight guides and five FAQs. | ACTIVE, original $5/$10 and contact route unchanged. Current reseller license and collection remain unverified |
 
-## 19-point checklist
+**Catalog issue to resolve in B16:** `graphic-stock` (B15) and `graphicstock` (B16) are separate published slugs for the historical GraphicStock brand. Keep existing URLs intact until the duplicate-product SEO, canonical and redirect decision is properly reviewed; do not silently merge or redirect them.
 
-| # | Gate | Status |
-| --- | --- | --- |
-| 1 | Five specified published-status records, correct slugs and original order routes | PASS; FreshDrop intentionally out of stock |
-| 2 | Read actual matching detail pages in supplied reference material | PARTIAL: all matching pages were inspected, but the GPL package entry was too thin to establish an actual collection of specific plugins |
-| 3 | Compare original descriptions with current CMS | PASS |
-| 4 | Natural English, original wording, no invented guarantees or old pricing | PASS |
-| 5 | Approved compact shared template | PASS for four active pages; FreshDrop intentionally uses a safe informational nonbuy layout |
-| 6 | Distinct features, audiences, workflow and content | PASS |
-| 7 | Current vendor identity and offered seller-account permissions | PARTIAL: Get Stencil current working service, GPL package contents and Storyblocks licensing not independently established by the seller |
-| 8 | Original logos | OWNER DEFERRED; readable product-name fallback instead of invented marks |
-| 9 | SVG symbols, icons and responsive design | PASS automated browser check |
-| 10 | Four relevant related published, in-stock products per record | PASS source gate; four active rendered pages verified |
-| 11 | Minimum price and protected payment/order data | PASS: four $5 sale/$10 regular listings and original contact routes unchanged, FreshDrop no price or checkout |
-| 12 | No long dash or copied-source notes | PASS source gate |
-| 13 | Unique canonical slugs, H1 and metadata | PASS automated browser check |
-| 14 | Five matched FAQs and FAQPage JSON-LD | PASS automated browser check |
-| 15 | Read back all five CMS records and editorial profiles | PASS source gate |
-| 16 | SVG IDs, related links, schema and no standalone section notes | PASS automated checks |
-| 17 | GitHub changes, source gate and production build | PASS |
-| 18 | Production mobile/tablet/desktop, four active shop cards | PASS: 15/15 views, 4/4 active shop cards, zero failures |
-| 19 | Specific action-driven English and distinct worked examples | PASS based on text-by-text editorial checks; verified input/action/output steps |
+## Exact nineteen-point acceptance gate
 
-Do not represent the batch as unconditional 19/19. Brand logos remain deferred and the seller's access rights to historic services or license keys cannot be assumed. No account purchase, activation or real download/license validation was performed. No pricing, order, checkout, login or payment code was modified.
+| # | Gate | Status | Evidence / limitation |
+|---|---|---|---|
+| 1 | Five product identities, slugs, statuses and order fields | PASS | 3 active, 2 retired; protected prices and checkout values retained |
+| 2 | Read actual source pages and capture distinctive facts | PARTIAL | All five historical HTML pages read; GPL package has no verified current item/version manifest |
+| 3 | Source-to-CMS comparison | PASS | Individually rewritten bodies, metadata, questions |
+| 4 | Natural original English, no unverified claims | PASS | Historical claims correctly separated from current account rights |
+| 5 | Approved compact shared page design | PASS (conditional) | Three active products use approved shared layout; two retired products use the safe non-buy informational layout |
+| 6 | Different headings, features, workflows, guides, FAQs | PASS | Distinct cases for collage, domain search, social edit, WordPress extension and stock photo |
+| 7 | Current vendor identity and exact seller entitlements | PARTIAL | Get Stencil closure verified; GPL package inventory and Storyblocks actual paid licence/access not independently supplied |
+| 8 | Authentic brand logos | OWNER-DEFERRED | No fabricated images; unrelated SEOPTIMER Stencil graphic removed |
+| 9 | Correct SVG icon identifiers | CODE REVIEW PASS; POST-FIX LIVE PENDING | Verify in most recent browser run |
+| 10 | Four published, in-stock related tools per page | SOURCE PASS; POST-FIX LIVE PENDING | FotoJet now links to Picsart instead of retired Stencil |
+| 11 | Minimum $5 active offers and protected order routes | SOURCE PASS | 3 active at $5 sale/$10 regular; FreshDrop no price; Stencil retained stored original $5 and URL but no public purchase |
+| 12 | Remove long dashes, provenance/source notes and section footnotes | SOURCE PASS | B15 source gate checks new copy |
+| 13 | Unique SEO title, one H1, canonical and headings | SOURCE PASS; POST-FIX LIVE PENDING | SEO names and closure metadata reviewed |
+| 14 | Five matched FAQs, FAQPage JSON-LD | SOURCE PASS; POST-FIX LIVE PENDING | Verified B15 profiles and CMS questions; browser test reads accordion summary elements |
+| 15 | Read back five records and editorial modules | SOURCE PASS | 4+4+4+2+8+5 structural audit |
+| 16 | No broken assets, relevant internal links or leaked source names | SOURCE PASS; POST-FIX LIVE PENDING | Stencil wrong image removed, tests augmented |
+| 17 | Production Astro build and CI workflows | **PENDING new run** | Previous version passed; latest closure and plans tests require fresh success |
+| 18 | 375/768/1440 public rendering and active shop cards | **PENDING new run** | Previous 15/15 pages and 4/4 shop cards passed before retirement; expect 15 views and **3 active** shop cards now |
+| 19 | Product-specific action-driven English, no semantic filler | PASS by manual review | Scenario + step-by-step guidance differs by product; generic detail intros replaced |
 
-## Source and live test corrections
+Do not mark unconditional 19/19. #2 and #7 are evidence-limited, #8 is owner-deferred, and #17–18 must show results from the newest version. Payment/activation were tested by the owner previously; these were not touched or retested here.
 
-First browser run exposed stale FAQ markup assumptions and display-name mismatch in the filtered catalog. The four active B15 pages correctly render accordion `summary` questions, not `h3` elements. The browser suite was changed to check actual summaries and use existing catalog slug search terms. A duplicated FAQ auto-append from the legacy template was removed by routing B15 FAQ profiles directly to their five verified questions.
+## Regression verification and protected implementation
 
-**Final CI evidence:**
-- B15 source and Astro build: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47676871438
-- B15 live responsive + shop: https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47676871454
-
-## Next editorial cautions
-
-- Get Stencil domain redirects to a different Namecheap product. Do not promise that an original Stencil editor account exists. Its existing order link was intentionally not edited, as ordered by the site owner.
-- GraphicStock was integrated into Storyblocks. Any specific library, license or individual customer rights must be demonstrated, not inferred from its historic name.
-- GPL is a package/category offering, not one app. If the seller supplies an actual named collection, review its item/version manifest and decide whether its category taxonomy should be moved from the legacy design-tools category to a specific existing WordPress category without inventing URLs.
-- FreshDrop remains unavailable. Do not show a price or invite a purchase based on historical listing information.
+- `scripts/audit-b15-source.mjs` checks all five CMS/SEO records, 4+4+4+8+5 content parity, URLs/prices, retired status, original image, four live related tools, existing plans labels and absence of Stencil/FreshDrop in public bundle lists.
+- `scripts/audit-b15-live.mjs` verifies five mobile/tablet/desktop pages (15 views), retired FreshDrop and Stencil without buying buttons, and three eligible filtered shop cards.
+- After closure edits, the source build and browser CI **must be rechecked**; previous passing runs are retained only as historical evidence: source/build `47676871438`; browser `47676871454`.
+- All changes were committed to main; no checkout, payment, activation, plan-price or original stored order link was overwritten.
