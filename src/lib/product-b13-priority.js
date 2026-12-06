@@ -355,7 +355,7 @@ export const b13={
       "name": "DeepFlush",
       "tagline": "Check the provider and working functions of this older marketing-tool listing.",
       "usage": "Unverified legacy tool identity and dashboard access",
-      "description": "The older DeepFlush listing provides no working dashboard, identifiable provider or dependable feature specification. Treat descriptions of backlinks, crawling or AI functions as unconfirmed until an actual working service is demonstrated.",
+      "description": "A current DeepFlush provider, working dashboard and supported feature list have not been independently verified. Treat descriptions of backlinks, crawling or AI functions as unconfirmed until an actual working service is demonstrated.",
       "features": [
         [
           "Provider verification",
