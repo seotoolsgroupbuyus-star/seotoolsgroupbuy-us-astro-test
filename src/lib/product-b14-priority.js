@@ -136,16 +136,16 @@ export const b14={
       ]
     ],
     "detail": {
-      "overviewIntro": "Learn the actual workflow before choosing access.",
-      "featureIntro": "Review named functions and the current account permissions.",
+      "overviewIntro": "Research three concrete products before spending money on advertising.",
+      "featureIntro": "Curated products, discovery filters, Tracker and marketing research.",
       "howIntro": "Pick buyer location, price range and the problem a product solves.",
       "usefulHabit": "Suggested margins exclude many fulfillment and customer acquisition costs.",
       "limitsIntro": "Official Ecomhunt feature and tracking limits vary by tier and reseller access.",
-      "guideIntro": "Eight practical steps and decisions for this particular tool.",
-      "includedNote": "Confirm actual reports, limits and permitted rights before buying.",
-      "buyIntro": "Use the existing order route and confirm the exact account permissions.",
-      "review": "Pick buyer location, price range and the problem a product solves.",
-      "after": "Request real supplier, delivery and returns costs."
+      "guideIntro": "A repeatable supplier-cost and product-testing workflow.",
+      "includedNote": "Ecomhunt's own research modules are documented, but the seller's enabled plan is not established.",
+      "buyIntro": "Confirm Lucky, Tracker, product tracking allowances and supplier research access for this offer.",
+      "review": "Select one product category and confirm the offered research and Tracker modules.",
+      "after": "Compare an actual shortlisted product with delivered supplier prices."
     }
   },
   "epidemicsound": {
@@ -285,16 +285,16 @@ export const b14={
       ]
     ],
     "detail": {
-      "overviewIntro": "Learn the actual workflow before choosing access.",
-      "featureIntro": "Review named functions and the current account permissions.",
+      "overviewIntro": "Build a tutorial soundtrack, then verify channel clearing before publishing.",
+      "featureIntro": "Music discovery, audio effects and licensed-channel checks.",
       "howIntro": "Decide whether narration needs quiet background or a stronger musical build.",
       "usefulHabit": "Sharing credentials does not automatically clear a separate creator channel.",
       "limitsIntro": "Personal publishing, client videos and digital advertising can require different licensing.",
-      "guideIntro": "Eight practical steps and decisions for this particular tool.",
-      "includedNote": "Confirm actual reports, limits and permitted rights before buying.",
-      "buyIntro": "Use the existing order route and confirm the exact account permissions.",
-      "review": "Decide whether narration needs quiet background or a stronger musical build.",
-      "after": "Request the plan owner, authorized user rights and channel clearing evidence."
+      "guideIntro": "Eight soundtracking and usage checks for an actual video project.",
+      "includedNote": "A managed login does not itself license another creator's channel or a client advertising production.",
+      "buyIntro": "Before paying, require authorized user access and a license that covers your intended channel or video.",
+      "review": "Confirm the account owner, plan and the production that needs to be cleared.",
+      "after": "Only publish once the correct channel or video is officially cleared."
     }
   },
   "exploding-topics": {
@@ -434,16 +434,16 @@ export const b14={
       ]
     ],
     "detail": {
-      "overviewIntro": "Learn the actual workflow before choosing access.",
-      "featureIntro": "Review named functions and the current account permissions.",
+      "overviewIntro": "Inspect a rising wellness topic across several years and adjacent categories.",
+      "featureIntro": "Trend graphs, product discoveries, Meta Trends and channel evidence.",
       "howIntro": "Start with an industry or specific customer problem.",
       "usefulHabit": "Rising search interest does not establish future revenue or purchases.",
       "limitsIntro": "Advanced analyses, tracking slots and exports depend on the account.",
-      "guideIntro": "Eight practical steps and decisions for this particular tool.",
-      "includedNote": "Confirm actual reports, limits and permitted rights before buying.",
-      "buyIntro": "Use the existing order route and confirm the exact account permissions.",
-      "review": "Start with an industry or specific customer problem.",
-      "after": "Inspect Meta Trends and adjacent product opportunities."
+      "guideIntro": "Eight research steps from trend selection to a measured content experiment.",
+      "includedNote": "Official Pro modules may require analyses, tracking slots or export allowances that this access does not include.",
+      "buyIntro": "Confirm the Trends Database, Meta Trends, products and research quotas available in this account.",
+      "review": "Choose a trend category and check the accessible graph history and analysis options.",
+      "after": "Use historical trends to prepare one hypothesis, then verify it with current market data."
     }
   },
   "findniche": {
@@ -583,16 +583,16 @@ export const b14={
       ]
     ],
     "detail": {
-      "overviewIntro": "Learn the actual workflow before choosing access.",
-      "featureIntro": "Review named functions and the current account permissions.",
+      "overviewIntro": "Compare supplier and store data for desk organizers before choosing a paid research path.",
+      "featureIntro": "Official ecommerce research modules, with the newer free access model in view.",
       "howIntro": "Check available features and current query restrictions directly.",
       "usefulHabit": "The official provider announced new free tools with limited queries in 2026.",
       "limitsIntro": "Verify exactly what this reseller account offers beyond official free functions.",
-      "guideIntro": "Eight practical steps and decisions for this particular tool.",
-      "includedNote": "Confirm actual reports, limits and permitted rights before buying.",
-      "buyIntro": "Use the existing order route and confirm the exact account permissions.",
-      "review": "Check available features and current query restrictions directly.",
-      "after": "Inspect products and store positioning across several sellers."
+      "guideIntro": "Eight checks for product research and real sourcing economics.",
+      "includedNote": "The official provider advertises some free research with limited queries. The exact added value of this paid listing is not verified.",
+      "buyIntro": "Try the current free research site first, then verify any extra module rights or searches before payment.",
+      "review": "Start with the official free service and note which searches your workflow actually needs.",
+      "after": "Compare actual supplier offers and marketplace restrictions rather than estimated profits."
     }
   },
   "dreamart-image-ai": {
@@ -601,7 +601,7 @@ export const b14={
       "name": "DreamArt Image AI",
       "tagline": "Create visual concept prompts and check actual output rights.",
       "usage": "AI artwork prompts and image evaluation",
-      "description": "DreamArt appears in older listings as an AI art generator, but the historical material includes descriptions of other products. A current exact provider, model and account allowances remain unverified. Do not assume this offer includes any named model, preset or commercial license.",
+      "description": "DreamArt is listed as an AI artwork generator, but the exact current software provider, enabled image model, generation balance and download rights are not independently confirmed. Use a public prompt to verify the offered service before relying on it.",
       "features": [
         [
           "Prompt Brief",
@@ -661,7 +661,7 @@ export const b14={
       "insights": [
         [
           "Identity is not certain",
-          "Older copy mixes unrelated image-generator feature descriptions."
+          "The exact current service provider and enabled image tools have not been confirmed, so do not assume a particular image model or editing preset."
         ],
         [
           "Usage rights depend on provider",
@@ -732,16 +732,16 @@ export const b14={
       ]
     ],
     "detail": {
-      "overviewIntro": "Learn the actual workflow before choosing access.",
-      "featureIntro": "Review named functions and the current account permissions.",
+      "overviewIntro": "Use a café poster to test one prompt and check the resulting art.",
+      "featureIntro": "Image-prompt workflow and critical output checks.",
       "howIntro": "Specify the object, lighting, framing and aspect ratio.",
       "usefulHabit": "Older copy mixes unrelated image-generator feature descriptions.",
       "limitsIntro": "No unrestricted commercial use or generation allowance is established.",
-      "guideIntro": "Eight practical steps and decisions for this particular tool.",
-      "includedNote": "Confirm actual reports, limits and permitted rights before buying.",
-      "buyIntro": "Use the existing order route and confirm the exact account permissions.",
-      "review": "Specify the object, lighting, framing and aspect ratio.",
-      "after": "Review generated text and object proportions for errors."
+      "guideIntro": "Eight editing checks from first prompt to export license.",
+      "includedNote": "The current generator, art models, quota and commercial license have not been confirmed.",
+      "buyIntro": "Ask for the actual working generator, permitted file outputs and commercial terms before ordering.",
+      "review": "Request a sample of the current image-generation interface with a non-sensitive prompt.",
+      "after": "Inspect a downloaded sample's dimensions, text accuracy and permitted usage."
     }
   }
 };
