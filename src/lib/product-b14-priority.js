@@ -137,14 +137,14 @@ export const b14={
     ],
     "detail": {
       "overviewIntro": "Research three concrete products before spending money on advertising.",
-      "featureIntro": "Curated products, discovery filters, Tracker and marketing research.",
-      "howIntro": "Pick buyer location, price range and the problem a product solves.",
+      "featureIntro": "Move from a curated Ecomhunt pick to filtering candidates and inspecting how interest changes over time.",
+      "howIntro": "Create a comparison sheet with product URL, claimed selling price, supplier cost and the audience each item appears to target.",
       "usefulHabit": "Suggested margins exclude many fulfillment and customer acquisition costs.",
       "limitsIntro": "Official Ecomhunt feature and tracking limits vary by tier and reseller access.",
       "guideIntro": "A repeatable supplier-cost and product-testing workflow.",
       "includedNote": "Ecomhunt's own research modules are documented, but the seller's enabled plan is not established.",
       "buyIntro": "Confirm Lucky, Tracker, product tracking allowances and supplier research access for this offer.",
-      "review": "Select one product category and confirm the offered research and Tracker modules.",
+      "review": "Open a saved shortlist and choose the one item whose price and shipping assumptions you can independently confirm.",
       "after": "Compare an actual shortlisted product with delivered supplier prices."
     }
   },
@@ -286,14 +286,14 @@ export const b14={
     ],
     "detail": {
       "overviewIntro": "Build a tutorial soundtrack, then verify channel clearing before publishing.",
-      "featureIntro": "Music discovery, audio effects and licensed-channel checks.",
-      "howIntro": "Decide whether narration needs quiet background or a stronger musical build.",
+      "featureIntro": "Choose a mood and audition effects first, then confirm the appropriate production-level license before export.",
+      "howIntro": "Build an audio cue sheet with music start points, dialogue sections and two transitions before trying tracks in the edit.",
       "usefulHabit": "Sharing credentials does not automatically clear a separate creator channel.",
       "limitsIntro": "Personal publishing, client videos and digital advertising can require different licensing.",
       "guideIntro": "Eight soundtracking and usage checks for an actual video project.",
       "includedNote": "A managed login does not itself license another creator's channel or a client advertising production.",
       "buyIntro": "Before paying, require authorized user access and a license that covers your intended channel or video.",
-      "review": "Confirm the account owner, plan and the production that needs to be cleared.",
+      "review": "Identify the licensed publishing channel and the edit in which the selected track will actually appear.",
       "after": "Only publish once the correct channel or video is officially cleared."
     }
   },
@@ -435,13 +435,13 @@ export const b14={
     ],
     "detail": {
       "overviewIntro": "Inspect a rising wellness topic across several years and adjacent categories.",
-      "featureIntro": "Trend graphs, product discoveries, Meta Trends and channel evidence.",
-      "howIntro": "Start with an industry or specific customer problem.",
+      "featureIntro": "Separate individual topic momentum from Meta Trends, product categories and the source of channel signals.",
+      "howIntro": "Save two snapshots of a candidate topic from different time windows and record whether the growth is sustained or episodic.",
       "usefulHabit": "Rising search interest does not establish future revenue or purchases.",
       "limitsIntro": "Advanced analyses, tracking slots and exports depend on the account.",
       "guideIntro": "Eight research steps from trend selection to a measured content experiment.",
       "includedNote": "Official Pro modules may require analyses, tracking slots or export allowances that this access does not include.",
-      "buyIntro": "Confirm the Trends Database, Meta Trends, products and research quotas available in this account.",
+      "buyIntro": "Request the available timeline depth, tracking slots and any actual advanced analyses shown in this account.",
       "review": "Choose a trend category and check the accessible graph history and analysis options.",
       "after": "Use historical trends to prepare one hypothesis, then verify it with current market data."
     }
@@ -583,14 +583,14 @@ export const b14={
       ]
     ],
     "detail": {
-      "overviewIntro": "Compare a specific desk-organizer research task on FindNiche's free and Classic services.",
-      "featureIntro": "The platform's free research coverage and separately run Classic membership.",
+      "overviewIntro": "Compare three desk-organizer stores, then check which platform exposes the supplier and advertising details you need.",
+      "featureIntro": "Compare basic marketplace research outputs with the original membership platform before choosing which account to use.",
       "howIntro": "Start by comparing the current free site with the distinct Classic membership service.",
       "usefulHabit": "Record which data came from which FindNiche service and verify the actual product information.",
       "limitsIntro": "The free service and Classic membership have separate access models; this listing does not identify its entitlement.",
       "guideIntro": "Eight decisions from selecting the correct FindNiche version to validating supplier costs.",
       "includedNote": "Neither Classic access nor extra report allowances are guaranteed by a paid listing alone.",
-      "buyIntro": "Ask whether the offered account is FindNiche Classic and what it adds over the current free platform.",
+      "buyIntro": "Ask support to demonstrate a specific Classic-only feature rather than treating the paid label as evidence of membership.",
       "review": "Test the relevant free research first, then request evidence of extra Classic features if needed.",
       "after": "Compare the actual enabled modules with your research brief before depending on shared access."
     }
@@ -733,14 +733,14 @@ export const b14={
     ],
     "detail": {
       "overviewIntro": "Use a café poster to test one prompt and check the resulting art.",
-      "featureIntro": "Image-prompt workflow and critical output checks.",
-      "howIntro": "Specify the object, lighting, framing and aspect ratio.",
+      "featureIntro": "Build a clean prompt brief, inspect visual defects and establish actual download and usage permissions.",
+      "howIntro": "Test the same cup-and-table subject using two different visual briefs, then compare label accuracy and composition before choosing a result.",
       "usefulHabit": "Older copy mixes unrelated image-generator feature descriptions.",
       "limitsIntro": "No unrestricted commercial use or generation allowance is established.",
       "guideIntro": "Eight editing checks from first prompt to export license.",
       "includedNote": "The current generator, art models, quota and commercial license have not been confirmed.",
       "buyIntro": "Ask for the actual working generator, permitted file outputs and commercial terms before ordering.",
-      "review": "Request a sample of the current image-generation interface with a non-sensitive prompt.",
+      "review": "Ask for the working generation screen and an actual sample output, not a list of unrelated model names.",
       "after": "Inspect a downloaded sample's dimensions, text accuracy and permitted usage."
     }
   }
