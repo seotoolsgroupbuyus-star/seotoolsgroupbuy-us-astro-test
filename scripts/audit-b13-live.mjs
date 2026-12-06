@@ -57,10 +57,21 @@ const shop=await browser.newPage({viewport:{width:1440,height:900}});
 try{
  const res=await shop.goto(base+'/shop/',{waitUntil:'domcontentloaded',timeout:35000});
  if(!res||res.status()!==200)failed('shop','desktop','Shop unavailable');
+ await shop.waitForSelector('#shop-catalog-search',{timeout:10000});
  for(const slug of slugs){
-  const data=await shop.evaluate(slug=>({links:[...document.querySelectorAll('a[href]')].filter(a=>a.getAttribute('href')==='/'+slug+'/').length}),slug);
-  report.shop.push({slug,links:data.links});
-  if(!data.links)failed('shop',slug,'No link to active product in shop');
+  await shop.locator('#shop-catalog-search').fill(b13[slug].profile.name);
+  await shop.waitForTimeout(300);
+  const data=await shop.evaluate(slug=>{
+   const cards=[...document.querySelectorAll('[data-static-card]')];
+   const matches=cards.filter(card=>card.querySelector('a[href]')?.pathname==='/'+slug+'/');
+   const visible=matches.filter(card=>getComputedStyle(card).display!=='none'&&!card.hidden);
+   return {links:matches.length,visible:visible.length,cardTotal:cards.length,firstLinks:cards.slice(0,4).map(card=>card.querySelector('a[href]')?.pathname||'')};
+  },slug);
+  report.shop.push({slug,...data});
+  if(!data.links||!data.visible){
+   failed('shop',slug,'Product missing from filtered catalog: '+JSON.stringify(data));
+  }
+  console.log('B13 SHOP',slug,data.visible?'PASS':'FAIL',JSON.stringify(data));
  }
  await shop.screenshot({path:'reports/b13-live/shop-desktop.png',fullPage:true});
 }catch(e){failed('shop','desktop',String(e).slice(0,200))}
