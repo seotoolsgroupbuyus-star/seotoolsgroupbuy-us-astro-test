@@ -20,6 +20,12 @@ import {b10} from '../lib/product-b10-priority.js';
 import {b11} from '../lib/product-b11-priority.js';
 import {b12} from '../lib/product-b12-priority.js';
 import {b13} from '../lib/product-b13-priority.js';
+import {b02} from '../lib/product-b02-priority.js';
+import {prioritySixEditorial} from '../lib/product-priority-six.js';
+import {batchOneEditorial} from '../lib/product-batch-one-editorial.js';
+import {ubersuggestEditorial} from '../lib/product-ubersuggest-priority.js';
+import {kwfinderEditorial} from '../lib/product-kwfinder-priority.js';
+import {majesticEditorial} from '../lib/product-majestic-priority.js';
 import {b03Canva} from '../lib/product-b03-canva-priority.js';
 import {batchThreeProfiles} from '../lib/product-batch-three.js';
 import {batchTwoProfiles} from '../lib/product-batch-two.js';
@@ -168,7 +174,15 @@ const prioritySixUnverifiedMedia=new Set(['ahrefs','quillbot','semrush-group-buy
 const batchEighteenUnverifiedMedia=new Set(['screaming-frog-group-buy','gpl','creator-ai','rank-key-top-seo','pillbanana']);
 const schemaEntry=(batchNineUnverifiedMedia.has(entry.slug)||batchSeventeenUnverifiedMedia.has(entry.slug)||batchEighteenUnverifiedMedia.has(entry.slug)||prioritySixUnverifiedMedia.has(entry.slug))?{...entry,featuredImage:""}:entry;
 const b03FaqSource=entry.slug==='canva'?b03Canva:(b03Remaining[entry.slug]||b04[entry.slug]||b05[entry.slug]||b06[entry.slug]||b07[entry.slug]||b08[entry.slug]||b09[entry.slug]||b10[entry.slug]||b11[entry.slug]||b12[entry.slug]||b13[entry.slug]);
-const b03FaqSchema=b03FaqSource?.editorial?.faq?.length?{'@context':'https://schema.org','@type':'FAQPage',mainEntity:b03FaqSource.editorial.faq.map(([question,answer])=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))}:null;
+const earlyFaqSource=b02[entry.slug]?.editorial||(
+  entry.slug==='quillbot'?prioritySixEditorial.quillbot:
+  entry.slug==='moz'?batchOneEditorial.moz:
+  entry.slug==='ubersuggest'?ubersuggestEditorial:
+  entry.slug==='kwfinder'?kwfinderEditorial:
+  entry.slug==='majestic'?majesticEditorial:null
+);
+const listedFaq=b03FaqSource?.editorial?.faq||earlyFaqSource?.faq;
+const b03FaqSchema=listedFaq?.length?{'@context':'https://schema.org','@type':'FAQPage',mainEntity:listedFaq.map(([question,answer])=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))}:null;
 const structuredData=[...((isCategoryGuide||entry.slug==='content-samurai')?[]:seoSchemaForEntry(schemaEntry,products)),...(breadcrumbData?[breadcrumbData]:[]),...(b03FaqSchema?[b03FaqSchema]:[])];
 
 const descriptionHtml=isProduct?unifyRichTextFaqs(removeEmptyMediaPlaceholders(layoutReviewScreenshots(prepareEditorContentHeadings(entry.title,entry.content)))):entry.content;
