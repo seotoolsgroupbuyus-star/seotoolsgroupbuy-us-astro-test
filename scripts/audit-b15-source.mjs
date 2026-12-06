@@ -56,7 +56,7 @@ for(const slug of slugs){
  if(slug==='get-stencil'){
   check(/closed|discontinued/i.test(p.profile.description)&&/July 2026/.test(item.content)&&/Namecheap/.test(item.content),pre+'Stencil closure incorrectly presented');
   check(!item.featuredImage||!/SEOPTIMER/i.test(item.featuredImage),pre+'wrong-brand SEOPTIMER image still on Stencil');
-  check(/closed|discontinued/i.test(item.excerpt||'')&&/closed|discontinued/i.test(item.seoDescription||''),pre+'retirement omitted from SEO copy');
+  check(/closed|discontinued|shut down/i.test(item.excerpt||'')&&/closed|discontinued|shut down/i.test(item.seoDescription||''),pre+'retirement omitted from SEO copy');
 }
  if(slug==='graphic-stock')check(/Storyblocks/.test(p.profile.description)&&/Storyblocks/.test(item.content),pre+'historic Storyblocks identity missing');
  if(slug==='gpl')check(/licens/i.test(p.profile.description)&&/staging/i.test(item.content),pre+'GPL safety requirements missing');
