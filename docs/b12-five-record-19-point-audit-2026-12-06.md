@@ -49,20 +49,27 @@ Three product photos contained generic text icons or a third-party watermark and
 | 2 | Actual relevant source HTML within supplied archive | PASS |
 | 3 | Useful original facts preserved, no fictitious features | PASS editorial |
 | 4 | Original practical English, no published source names | PASS editorial |
-| 5 | Compact hero on three active products, category/retired exceptions | PENDING public |
-| 6 | Different product explanations, no repeated fact paragraphs | PASS source, pending public |
+| 5 | Compact hero on three active products, category/retired exceptions | PASS public live viewports |
+| 6 | Different product explanations, no repeated fact paragraphs | PASS source and final public |
 | 7 | Out-of-stock and category classification, current entitlements | PASS source |
-| 8 | Real local brand PNGs for three active products | PASS inspected source, pending public |
-| 9 | Appropriate SVG icons and section anchors | PENDING public |
-| 10 | Four relevant available related products per active product | PASS source, pending public |
-| 11 | Existing prices and checkout paths unchanged | PASS CMS/source, pending public |
+| 8 | Real local brand PNGs for three active products | PASS five original assets inspected, 3 active logos byte-matched live |
+| 9 | Appropriate SVG icons and section anchors | PASS public live viewports |
+| 10 | Four relevant available related products per active product | PASS source and final public |
+| 11 | Existing prices and checkout paths unchanged | PASS CMS, source and public |
 | 12 | Natural punctuation and no excessive long dashes | PASS new module |
-| 13 | SEO titles, H1, canonicals and structured data | PENDING public |
-| 14 | Five FAQs each with JSON-LD parity | PASS source, pending public |
-| 15 | Correct one-to-one routing for the three active products | PASS source, pending public |
-| 16 | Correct images, URLs, redirects, no public research leakage | PENDING public |
-| 17 | Astro, CMS, internal-link and website build checks | PENDING latest CI |
-| 18 | Nine responsive active pages, three shop cards and six special views | PENDING final browser |
-| 19 | Tool-specific actionable English and semantic deduplication | PASS source editorial; final public check pending |
+| 13 | SEO titles, H1, canonicals and structured data | PASS public live viewports |
+| 14 | Five FAQs each with JSON-LD parity | PASS source and final public |
+| 15 | Correct one-to-one routing for the three active products | PASS source and final public |
+| 16 | Correct images, URLs, redirects, no public research leakage | PASS public live viewports |
+| 17 | Astro, CMS, internal-link and website build checks | PASS 5/5 source CI jobs |
+| 18 | Nine responsive active pages, three shop cards and six special views | PASS 9 active page views, 3 shop cards, 6 special pages |
+| 19 | Tool-specific actionable English and semantic deduplication | PASS source editorial and strict live |
 
-Do not call the full B12 quality gate complete until the strict final browser run and all source CI jobs pass.
+**Final B12 quality gate: 19/19 PASS**, applied correctly to three active product pages, one category guide and one discontinued listing. No purchase or activation test was repeated.
+
+## Final strict production sign-off
+GitHub Actions run `47585623829`, job `145879827616`, passed with **B12 SOURCE PASS 0**, **B12 PASS 0**, **B12 SPECIAL PASS 0**. All three active products passed mobile, tablet and desktop (**9/9**); the associated shop cards all passed (**3/3**). Content & Writing and Content Samurai passed each viewport (**6/6 special checks**). The B12 active tests verify exact current hero/overview, all eight practical guide headings, five FAQ questions matched to JSON-LD, four valid related products, one headline, canonical, working icons and navigation, original $5 and unchanged Order Now route, and locally stored official/recognizable PNG bytes. Category tests confirm the category has a Browse writing tools route, no Order Now, no purchase price on the page, and no Product schema. Content Samurai is out of stock and has no active purchase CTA or visible subscription price.
+
+Screenshot and JSON evidence artifact: `15960118528` (approximately 18.8 MB). The preceding browser failure exposed an actual routing conflict: Content & Writing had previously entered a batch-sales template even though its CMS record is a category guide. The route was corrected so the generic informational template is selected. Final test now passes. Five source CI workflows (Astro, CMS integration, website verification, internal-link audit and offline readiness) passed on the route-fix commit `592e9c96b6711ad1386302d01d1c30f911b32e0a`.
+
+**19/19 gate status applies within documented source/content/build/public-rendering and owner-confirmed payment and activation scope.** No paid order, account entitlement test or change to billing, product prices, original checkout destinations or activation code took place. The existing CMS record price for the category remains stored and unchanged, while the public view accurately treats it as informational.
