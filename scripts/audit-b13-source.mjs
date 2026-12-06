@@ -37,6 +37,13 @@ for(const slug of cases){
    assert(x.status==='publish'&&x.stockStatus!=='outofstock',prefix+'related unavailable '+other);
   }
  }
+ const plainBody=(record.content||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+ const headings=[...(record.content||'').matchAll(/<h[2-6][^>]*>([\s\S]*?)<\/h[2-6]>/g)].map(x=>x[1].trim());
+ assert(plainBody.split(/\s+/).length>=300,prefix+'legacy CMS body remains thin');
+ assert(headings.length>=7&&new Set(headings.map(h=>h.toLowerCase())).size===headings.length,prefix+'duplicate or missing CMS headings');
+ assert(record.seoTitle&&record.seoDescription&&record.seoTitle.length<75,prefix+'SEO metadata missing or oversized');
+ assert(!/[—–]/.test(plainBody+' '+record.excerpt),prefix+'legacy content punctuation');
+ if(slug==='deepflush')assert(!/backlink research requirements|backlink tool access/i.test(record.excerpt+' '+record.shortDescription+' '+record.seoTitle),prefix+'unverified backlink offer remains in snippet');
  const text=JSON.stringify(item)+' '+record.content;
  assert(!/[—–]/.test(text),prefix+'unnecessary long punctuation');
  assert(!/\b(?:source archive|competitor zip|research notes|copied from)\b/i.test(text),prefix+'internal process wording');
