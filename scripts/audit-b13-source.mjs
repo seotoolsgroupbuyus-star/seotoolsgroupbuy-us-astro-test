@@ -52,7 +52,7 @@ for(const slug of cases){
  assert(new Set(headings).size===8,prefix+'repeated guide title');
  const questions=item.editorial.faq.map(x=>x[0]);
  assert(new Set(questions).size===5,prefix+'repeated FAQ question');
- if(['creator-ai','deepflush'].includes(slug))assert(/unverified|not established|not confirmed|requires confirmation|does not identify|not independently verifiable/i.test(item.profile.description),prefix+'identity warning missing');
+ if(['creator-ai','deepflush'].includes(slug))assert(/unverified|not established|not confirmed|requires confirmation|does not identify|not independently verifiable|not been independently verified/i.test(item.profile.description),prefix+'identity warning missing');
  console.log('B13 SOURCE',slug,'audited');
 }
 console.log('B13 SOURCE RESULT',errors.length?'FAIL':'PASS',errors.length);
