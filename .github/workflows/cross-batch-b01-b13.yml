@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'scripts/audit-cross-batches-b01-b13.mjs'
+      - 'scripts/audit-cross-batch-editorial.mjs'
       - '.github/workflows/cross-batch-b01-b13.yml'
   workflow_dispatch:
 jobs:
@@ -14,9 +15,9 @@ jobs:
         with:
           node-version: '22'
       - name: Scan published product records and cross-batch conflicts
-        run: node scripts/audit-cross-batches-b01-b13.mjs
+        run: node scripts/audit-cross-batches-b01-b13.mjs && node scripts/audit-cross-batch-editorial.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: b01-b13-cross-batch-consistency
-          path: reports/cross-batch/b01-b13.json
+          path: reports/cross-batch/
