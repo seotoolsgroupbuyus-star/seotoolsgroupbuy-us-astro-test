@@ -13,7 +13,7 @@ for(const slug of slugs){
   const page=await browser.newPage({viewport:{width,height}});
   const issues=[];
   try{
-   const response=await page.goto(base+'/'+slug+'/?quality=b15-20261206-launch',{waitUntil:'domcontentloaded',timeout:35000});
+   const response=await page.goto(base+'/'+slug+'/?quality=b15-20261206-faq-v2',{waitUntil:'domcontentloaded',timeout:35000});
    if(!response||response.status()!==200)issues.push('HTTP page unavailable');
    const data=await page.evaluate(()=>({
     h1Count:document.querySelectorAll('h1').length,
@@ -46,7 +46,7 @@ for(const slug of slugs){
    if(slug!=='freshdrop'&&data.sections.length!==8)issues.push('Expected 8 deep guides, found '+data.sections.length);
    const faqData=data.schema.filter(x=>x['@type']==='FAQPage').flatMap(x=>x.mainEntity||[]);
    if(faqData.length!==5)issues.push('Expected 5 structured FAQs');
-   if(slug!=='freshdrop'&&data.faqTitles.length!==5)issues.push('Visible FAQ count mismatch');
+   if(slug!=='freshdrop'&&data.faqTitles.length!==5)issues.push('Visible FAQ count mismatch: '+data.faqTitles.length+' titles: '+data.faqTitles.slice(0,12).join(' | '));
    for(const [question] of b15[slug].editorial.faq)if(!faqData.some(x=>x.name===question))issues.push('FAQ missing: '+question);
    if(slug!=='freshdrop'&&data.related.filter(x=>/^\/[a-z0-9-]+\/$/.test(x)).length<4)issues.push('Four related links not visible');
    if(slug!=='freshdrop'&&!data.orderLinks.length)issues.push('Existing order action missing');
