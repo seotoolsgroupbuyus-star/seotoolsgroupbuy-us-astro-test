@@ -38,9 +38,9 @@ for(const slug of cases){
   }
  }
  const plainBody=(record.content||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
- const headings=[...(record.content||'').matchAll(/<h[2-6][^>]*>([\s\S]*?)<\/h[2-6]>/g)].map(x=>x[1].trim());
+ const bodyHeadings=[...(record.content||'').matchAll(/<h[2-6][^>]*>([\s\S]*?)<\/h[2-6]>/g)].map(x=>x[1].trim());
  assert(plainBody.split(/\s+/).length>=300,prefix+'legacy CMS body remains thin');
- assert(headings.length>=7&&new Set(headings.map(h=>h.toLowerCase())).size===headings.length,prefix+'duplicate or missing CMS headings');
+ assert(bodyHeadings.length>=7&&new Set(bodyHeadings.map(h=>h.toLowerCase())).size===bodyHeadings.length,prefix+'duplicate or missing CMS headings');
  assert(record.seoTitle&&record.seoDescription&&record.seoTitle.length<75,prefix+'SEO metadata missing or oversized');
  assert(!/[—–]/.test(plainBody+' '+record.excerpt),prefix+'legacy content punctuation');
  if(slug==='deepflush')assert(!/backlink research requirements|backlink tool access/i.test(record.excerpt+' '+record.shortDescription+' '+record.seoTitle),prefix+'unverified backlink offer remains in snippet');
