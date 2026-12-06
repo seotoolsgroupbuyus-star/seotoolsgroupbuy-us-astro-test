@@ -14,7 +14,7 @@ for(const [batch,slug] of entries){
   const page=await browser.newPage({viewport:{width,height}});
   const issues=[];
   try{
-   const response=await page.goto(base+'/'+slug+'/?cross-audit=b01-b02-20261206',{waitUntil:'domcontentloaded',timeout:35000});
+   const response=await page.goto(base+'/'+slug+'/?cross-audit=b01-b02-20261206-faq-fix',{waitUntil:'domcontentloaded',timeout:35000});
    if(!response||response.status()!==200)issues.push('Response '+(response?.status()||'none'));
    const data=await page.evaluate(()=>({
     h1:[...document.querySelectorAll('h1')].map(e=>e.textContent.trim()),
