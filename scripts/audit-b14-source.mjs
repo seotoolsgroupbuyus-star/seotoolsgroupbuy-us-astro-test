@@ -4,7 +4,7 @@ const slugs=['dreamart-image-ai','ecomhunt','epidemicsound','exploding-topics','
 const expectedRelated={
  'dreamart-image-ai':['leonardo-ai','midjourney','canva','freepik'],
  ecomhunt:['findniche','niche-scraper','jungle-scout','viral-launch'],
- epidemicsound:['audio-block','storyblocks','envato-elements','invideo-io'],
+ epidemicsound:['audio-block','storyblocks','envato-elements','elevenlabs'],
  'exploding-topics':['buzzsumo','similarweb','semrush-group-buy','keywordrevealer'],
  findniche:['ecomhunt','niche-scraper','jungle-scout','adspy']
 };
