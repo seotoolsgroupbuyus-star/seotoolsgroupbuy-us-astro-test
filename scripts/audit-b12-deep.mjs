@@ -8,7 +8,7 @@ const cases=[
 {slug:'coursera',kind:'active'}
 ];
 const report={batch:'B12 deep editorial',checkedAt:new Date().toISOString(),pages:[],failures:[]};
-const sourceNames=/\b(?:groupbuyseotools\.org|digitavision\.com|noxtools\.com|toolcookies\.com|source archive|competitor zip)\b/i;
+const sourceNames=/\b(?:source archive|competitor zip|copied from a source|research notes|the original reference page)\b/i;
 const badClaims=/\b(?:plagiarism.free (?:content|copy) in seconds|guaranteed rankings|unlimited access|100% uptime|instant activation|best writing tool in the world|high.converting copy automatically|every course includes certificates|shared login guarantees certificates)\b/i;
 const filler=/\b(?:the modern world is changing rapidly|advanced ai technology makes everything easier|high.quality content in a timely manner is a challenge|this article will explain how)\b/i;
 for(const {slug,kind} of cases){
