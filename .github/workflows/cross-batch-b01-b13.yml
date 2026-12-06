@@ -1,0 +1,22 @@
+name: Cross-batch B01-B13 consistency audit
+on:
+  push:
+    paths:
+      - 'scripts/audit-cross-batches-b01-b13.mjs'
+      - '.github/workflows/cross-batch-b01-b13.yml'
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Scan published product records and cross-batch conflicts
+        run: node scripts/audit-cross-batches-b01-b13.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b01-b13-cross-batch-consistency
+          path: reports/cross-batch/b01-b13.json
