@@ -136,7 +136,8 @@ export const b12={
       ]
     ],
     "detail": {
-      "howIntro": "Enter verified product details, choose a format and review several drafts.",
+      "howIntro": "Write a compact product brief, select the right marketing format and compare drafts against the actual offer.",
+      "usefulHabit": "Write down the exact SKU and intended buyer before creating a product description. A good draft should keep that identity clear.",
       "featureIntro": "Product descriptions, headlines and email wording require a factual brief.",
       "guideIntro": "Eight practical editorial tasks for ecommerce and promotional copy.",
       "review": "Verify templates, credits and saved draft permissions.",
@@ -280,7 +281,8 @@ export const b12={
       ]
     ],
     "detail": {
-      "howIntro": "Choose a focused writing tool and build a factual outline before generating text.",
+      "howIntro": "Choose the article, rewrite or advertising module that matches your assignment, then outline the deliverable.",
+      "usefulHabit": "For blog drafting, give each section one reader question. Revise the outline if two sections answer the same question.",
       "featureIntro": "Use long-form drafting, ad copy and rewriting with editorial checks.",
       "guideIntro": "Eight practical content tasks from outline to final edit.",
       "review": "Confirm modules, word credits, saving and export availability.",
@@ -424,7 +426,8 @@ export const b12={
       ]
     ],
     "detail": {
-      "howIntro": "Select a course by skill level, review its assignments and plan a realistic weekly study schedule.",
+      "howIntro": "Choose a course whose prerequisites match your skills, then plan the lessons and assessed work.",
+      "usefulHabit": "Inspect the first module and assessment types before planning weekly study sessions. Use the course syllabus rather than an estimated completion claim.",
       "featureIntro": "Explore courses, assessments and certificates with separate access requirements.",
       "guideIntro": "Eight study decisions from course selection to verified learning outcomes.",
       "review": "Review the named course's available access and assessment scope before ordering.",
