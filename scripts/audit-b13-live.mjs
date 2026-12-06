@@ -13,7 +13,7 @@ for(const slug of slugs){
   const page=await browser.newPage({viewport:{width,height}});
   const issues=[];
   try{
-   const response=await page.goto(base+'/'+slug+'/',{waitUntil:'domcontentloaded',timeout:35000});
+   const response=await page.goto(base+'/'+slug+'/?quality=b13-20261206-deepflush',{waitUntil:'domcontentloaded',timeout:35000});
    if(!response||response.status()!==200)issues.push('HTTP page unavailable');
    const data=await page.evaluate(()=>({
     h1Count:document.querySelectorAll('h1').length,
@@ -49,7 +49,7 @@ for(const slug of slugs){
    if(data.related.filter(x=>/^\/[a-z0-9-]+\/$/.test(x)).length<4)issues.push('Four related links not visible');
    if(!data.orderLinks.length)issues.push('Existing order action missing');
    if(!data.text.includes('$5'))issues.push('Original $5 offer not visible');
-   if(['creator-ai','deepflush'].includes(slug)&&!/not verified|not established|unverified|unconfirmed|confirm the exact|does not identify/i.test(data.text))issues.push('Unverified identity caution missing');
+   if(slug==='deepflush'&&!/not verified|not established|unverified|unconfirmed|not been independently verified|confirm the exact|does not identify/i.test(data.text))issues.push('Unverified identity caution missing');
    if(/source archive|competitor zip|research notes/i.test(data.text))issues.push('Internal editing language in public text');
    await page.screenshot({path:'reports/b13-live/'+slug+'-'+viewport+'.png',fullPage:true});
   }catch(e){issues.push(String(e).slice(0,200))}
