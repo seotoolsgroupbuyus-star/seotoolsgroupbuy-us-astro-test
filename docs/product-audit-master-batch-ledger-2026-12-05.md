@@ -255,23 +255,23 @@ Five published product records redesigned and audited on 2026-12-06 using the sa
 | `exploding-topics` | Published, $5; Pro entitlements require confirmation | Trends Database, Meta Trends, Trending Products, channel evidence; 8 guides | 3/3 responsive PASS; FAQ schema PASS |
 | `findniche` | Published, $5; official free option disclosed | Free Etsy/Shopify/ads plus AliExpress/TikTok basics; Classic membership distinction, 8 guides | 3/3 responsive PASS; FAQ schema PASS |
 
-### B15: Creative tools and legacy product research (5 records)
+### B15: Creative tools and retired-service research (5 records)
 
-Five records audited and updated on 2026-12-06, one by one. Existing user-approved page structure, prices, Order Now destinations and payment/activation implementation unchanged. Separate exact HTML sources reviewed for all five. Five distinct profiles, four features, four audiences, four workflows, eight guides, five matched FAQs, source-specific examples and account limitations. Detailed 19-point gate and action-driven English notes: `docs/b15-five-product-detailed-audit-2026-12-06.md`.
+Re-audited on 2026-12-06 against the actual five matching pages in the supplied source archive, the approved nineteen-point gate, current official provider facts, source CMS, shared pricing/plans display and public QA. **Three active products; two informational/out of stock.** Full updated evidence: `docs/b15-five-product-detailed-audit-2026-12-06.md`.
 
-**Commercial safety:** Four published active records retain the original $5 sale / $10 regular price and `/contact/` route. **FreshDrop was already out of stock with no price and no checkout**, and is explicitly routed to the nonbuy informational page. Do not activate it without a verified current service. Get Stencil's historic domain now redirects to another Namecheap product; GraphicStock is the historical Storyblocks image-brand, and the real account entitlement has not been established. GPL describes a WordPress resource package rather than a single official app.
+**Important correction:** Get Stencil was discontinued in July 2026. It is now **outofstock** and routed to a safe non-buy historical page, just like FreshDrop. Original Stencil sale/regular prices, stored contact URL and slug were retained; only catalog stock status and public purchase eligibility changed. Its incorrect unrelated SEOPTIMER image was removed; title-name fallback is used. FotoJet no longer recommends Stencil as an active related item, linking to published/in-stock Picsart instead.
 
-**Quality gate:** 16/19 fully verified; #2 PARTIAL on incomplete original GPL package inventory, #7 PARTIAL on actual active vendor/seller entitlements, #8 OWNER-DEFERRED authentic logos. Specific written content and source checks PASS; no unverified subscription benefit, official license or current software identity claimed. The approved shared compact template is used on four active pages; FreshDrop remains safely unavailable.
+**Existing shared plans:** Pricing page lists FotoJet and GPL Themes/Plugins, but **not** Stencil or FreshDrop. No plan or checkout data changed, and there is no verified evidence that arbitrary seller-account rights are bundled. Four new B15 pages were previously proved at 15/15 live views and 4/4 shop cards; the new retired status requires fresh QA with **15/15 views and 3/3 active shop cards**. Do not repeat old pass as new verification.
 
-**Automated proof:** B15 source/build `47676871438` PASS; live browser `47676871454` PASS, **15/15 responsive views** at 375/768/1440, **4/4 active shop search cards**, five canonical/FAQ schema checks, zero failures. No source-site or archive names published in product text or comments.
+**Checklist status:** #2 PARTIAL (unknown GPL package item/version list), #7 PARTIAL (seller-specific rights and licences), #8 OWNER-DEFERRED logos. Source design/copy/plan and protective fields are updated. #17 and #18 are PENDING post-closure build and public QA, not automatically passed.
 
-| Product slug | Content and classification | Current checks |
+| Product slug | Content status | Active purchase / QA |
 |---|---|---|
-| `fotojet` | Three official FotoJet modes, templates, Plus limits, detailed collage and promo examples | 8 guides, 5 FAQs, mobile/tablet/desktop PASS |
-| `freshdrop` | Historic domain auction research; unavailable (no active checkout/price) | 8 editorial checks, informational/no-buy page and FAQ schema PASS |
-| `get-stencil` | Legacy Stencil graphic editor, Namecheap ownership and historic domain redirect | Current working editor access still unverified; 8 guides, responsive PASS |
-| `gpl` | WordPress resource bundle and separate item/asset licensing, package/security staging checks | Exact bundle manifest not supplied; 8 guides, responsive PASS |
-| `graphic-stock` | Former GraphicStock image library now Storyblocks; commercial license explanation | Seller's Storyblocks rights not independently confirmed; 8 guides, responsive PASS |
+| `fotojet` | Collage, design, photo edit, Plus saving/export caveats, eight guides, five FAQs; Picsart replaces retired Stencil recommendation | ACTIVE; original $5/$10 and contact URL; latest browser check pending |
+| `freshdrop` | Historical domain-auction research, current working dashboard unverified | OUT OF STOCK, no price/checkout, informational |
+| `get-stencil` | Discontinued July 2026; Namecheap Logo Maker is a different product, current working editor not offered | **OUT OF STOCK**; public Order Now suppressed, original stored $5/contact fields untouched |
+| `gpl` | WordPress themes/plugins, licenses, security, staged updates and backups | ACTIVE; seller's exact file manifest not verified, original $5/$10/contact route |
+| `graphic-stock` | Former GraphicStock migrated to Storyblocks, image licensing checks, eight guides | ACTIVE; authorized rights unverified; B16 `graphicstock` duplicate-intent review remains pending |
 
 ### B16: Remaining catalog (5 records)
 
