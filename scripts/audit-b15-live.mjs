@@ -67,7 +67,7 @@ try{
  if(!res||res.status()!==200)failed('shop','desktop','Shop unavailable');
  await shop.waitForSelector('#shop-catalog-search',{timeout:10000});
  for(const slug of slugs.filter(x=>x!=='freshdrop')){
-  await shop.locator('#shop-catalog-search').fill(b15[slug].profile.name);
+  await shop.locator('#shop-catalog-search').fill(slug.replaceAll('-',' '));
   await shop.waitForTimeout(300);
   const data=await shop.evaluate(slug=>{
    const cards=[...document.querySelectorAll('[data-static-card]')];
