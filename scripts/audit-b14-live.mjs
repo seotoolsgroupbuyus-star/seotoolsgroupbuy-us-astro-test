@@ -13,7 +13,7 @@ for(const slug of slugs){
   const page=await browser.newPage({viewport:{width,height}});
   const issues=[];
   try{
-   const response=await page.goto(base+'/'+slug+'/?quality=b14-20261206-launch',{waitUntil:'domcontentloaded',timeout:35000});
+   const response=await page.goto(base+'/'+slug+'/?quality=b14-20261206-full-reaudit',{waitUntil:'domcontentloaded',timeout:35000});
    if(!response||response.status()!==200)issues.push('HTTP page unavailable');
    const data=await page.evaluate(()=>({
     h1Count:document.querySelectorAll('h1').length,
@@ -49,7 +49,10 @@ for(const slug of slugs){
    if(!data.orderLinks.length)issues.push('Existing order action missing');
    if(!data.text.includes('$5'))issues.push('Original $5 offer not visible');
    if(slug==='epidemicsound'&&!/licens|safelist/i.test(data.text))issues.push('Music licensing notice missing');
+   if(slug==='findniche'&&!/FindNiche Classic/.test(data.text))issues.push('FindNiche continuing Classic membership missing');
+   if(slug==='findniche'&&!/Etsy/.test(data.text))issues.push('FindNiche newer free Etsy research missing');
    if(slug==='findniche'&&!/free/i.test(data.text))issues.push('FindNiche provider free-access update missing');
+   if(slug==='ecomhunt'&&!/ECOM TOOLS/i.test(data.visibleCategory))issues.push('Ecomhunt category still displays unrelated SEO tools');
    if(/source archive|competitor zip|research notes/i.test(data.text))issues.push('Internal editing language in public text');
    await page.screenshot({path:'reports/b14-live/'+slug+'-'+viewport+'.png',fullPage:true});
   }catch(e){issues.push(String(e).slice(0,200))}
