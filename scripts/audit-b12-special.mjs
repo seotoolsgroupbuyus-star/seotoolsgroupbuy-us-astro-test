@@ -24,6 +24,7 @@ for(const item of cases)for(const [viewport,width,height] of sizes){
    unavailable:document.body.textContent.includes('currently unavailable for purchase'),
    productSchemas:[...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(x=>{try{let v=JSON.parse(x.textContent);return Array.isArray(v)?v:[v]}catch{return[]}}).filter(x=>x['@type']==='Product').length
   }));
+  if(item.slug==='content-and-writing'&&viewport==='mobile')console.log('B12 CATEGORY DIAGNOSTIC',JSON.stringify({url:page.url(),h1:d.h1,order:d.order,browse:d.browse,heroPrice:d.heroPrice,sidebarPrice:d.sidebarPrice,productSchemas:d.productSchemas,links:await page.locator('.stgb-product-detail a').evaluateAll(nodes=>nodes.slice(0,12).map(n=>({label:n.textContent.trim().slice(0,65),href:n.getAttribute('href')})))}));
   if(!d.h1)failures.push('Missing H1');
   if(d.order!==0)failures.push('Misleading purchase CTA');
   if(item.kind==='category'){
