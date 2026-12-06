@@ -48,7 +48,7 @@ for(const slug of slugs){
  }
  if(slug==='get-stencil')check(/redirect/i.test(p.profile.description)&&/Namecheap/i.test(item.content),pre+'legacy Stencil URL status missing');
  if(slug==='graphic-stock')check(/Storyblocks/.test(p.profile.description)&&/Storyblocks/.test(item.content),pre+'historic Storyblocks identity missing');
- if(slug==='gpl')check(/licens/i.test(p.overview)&&/staging/i.test(item.content),pre+'GPL safety requirements missing');
+ if(slug==='gpl')check(/licens/i.test(p.profile.description)&&/staging/i.test(item.content),pre+'GPL safety requirements missing');
  if(slug==='fotojet')check(/collage/i.test(p.overview)&&/Plus/i.test(item.content),pre+'FotoJet collage or premium limits missing');
  console.log('B15 SOURCE',slug,actual.split(/\s+/).length,'words',p.guides.length,'guides',p.editorial.faq.length,'FAQs',slug==='freshdrop'?'RETIRED':'PUBLISHED');
 }
