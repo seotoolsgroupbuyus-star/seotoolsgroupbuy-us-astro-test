@@ -63,7 +63,7 @@ All five keep:
 | 15 | Read back five product records and dedicated modules | PASS source gate |
 | 16 | Internal links, broken images, source leakage and page structure | PASS automated checks |
 | 17 | GitHub commit, Astro build and quality workflows | PASS on successful source/build run; post-category source/build run `47598252993` PASS and browser run `47598253013` PASS |
-| 18 | 375/768/1440 responsive public pages and five shop search cards | 15/15 and 5/5 PASS after the ecommerce category correction; the newest FindNiche update requires its own last rerun |
+| 18 | 375/768/1440 responsive public pages and five shop search cards | 15/15 and 5/5 PASS after the ecommerce category correction; final updated FindNiche free/Classic text validated by browser run `47598757565`: 15/15 responsive views and 5/5 shop cards PASS |
 | 19 | Action-oriented worked examples rather than generic filler | PASS manual editorial review; each of the five has a distinct task |
 
 **Do not declare unconditional 19/19.** Exact live seller-account features and music licensing are not independently verified; missing authentic logos were intentionally deferred. Site checkout is already tested by the owner and was neither changed nor retested.
@@ -111,9 +111,16 @@ Five out of five CMS entries remain published, in stock, $5 sale / $10 regular, 
 - Check #7 is **PARTIAL** because current paid-account features, especially DreamArt and music licensing/safelisting, cannot be inferred from vendor capability pages.
 - Check #8 is **DEFERRED BY OWNER**. Missing original logos use readable brand-name fallbacks; no false image assets were added.
 - Check #19 has **manual, example-based editorial PASS** as shown above, not an unsupported claim that automated natural-language checks prove human authorship.
-- The latest live browser pass must be read from its completed GitHub Actions run before asserting that the just-updated FindNiche page is public. A PASS build alone does not settle propagation.
+- Final post-change source/build run `47598757555` and public browser run `47598757565` completed successfully. 15/15 responsive page views and 5/5 filtered shop cards PASS after the FindNiche free/Classic correction. The browser QA verifies visible text, canonical/H1, structured FAQs, approved order links, category, icons and absence of broken images or horizontal overflow; it does not prove vendor-account entitlements or real payment activation.
 
 
 ## Final post-category verification
 
 Latest commit's source validation, Astro build, CMS, website, internal links, offline readiness and Cloudflare checks all passed. Public browser run `47598253013` completed successfully: five product pages at 375, 768 and 1440 widths = **15/15 PASS**; all five shop searches and readable name cards = **5/5 PASS**, zero failures. Ecomhunt now displays the Ecom tools taxonomy instead of the original generic SEO category. Original order, pricing and activation implementation remain unchanged.
+
+## Second-pass final automation result
+
+- Current B14 source-quality and production build: [47598757555](https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47598757555) PASS.
+- Current B14 responsive render/FAQ/related/shop browser run: [47598757565](https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47598757565) PASS, all 15 responsive page views and all five shop searches, zero failures.
+- Current Astro build: `47598757538` PASS; CMS integration and internal linking workflows passed for the same content version.
+- The only quality-gate exceptions are DreamArt exact identity (#2), paid account permissions (#7) and owner-deferred authentic logos (#8). No misleading unconditional 19/19 assertion is permitted.
