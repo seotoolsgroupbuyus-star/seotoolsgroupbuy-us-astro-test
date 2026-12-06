@@ -25,7 +25,7 @@ The first independent 30-view production run (`47592543926`) reached all ten B01
 
 Cause confirmed in `src/pages/[...slug].astro`: FAQ schema data was selected only from B03-B13 current editorial modules. Earlier B01 and B02 datasets were omitted from that selection despite visible FAQs in their page templates.
 
-**Fix pushed:** Include B02 FAQ records and the existing editorial FAQs for QuillBot, Moz, Ubersuggest, KWFinder and Majestic in the same JSON-LD generator as later batches. No visible FAQ text, price, checkout or activation was changed. Post-fix Astro build passed. Re-run of the 30-view/10-shop public browser validation is required before marking early-batch FAQ parity PASS.
+**Fix pushed:** Include B02 FAQ records and the existing editorial FAQs for QuillBot, Moz, Ubersuggest, KWFinder and Majestic in the same JSON-LD generator as later batches. No visible FAQ text, price, checkout or activation was changed. Post-fix Astro build and a successful fresh rerun **47592775502** now confirm 30/30 product views and 10/10 search cards PASS; all early-batch pages have FAQPage structured data, unique H1, correct canonical/meta, available order links, loaded imagery, no horizontal overflow and no missing SVG symbols. This run uploaded 30 full-page responsive screenshots and a JSON evidence report. Cropped hero screenshots for all ten product pages were also visually inspected; no obvious layout failures were seen. This resolves the *automated public QA* part of B01/B02 evidence. Paid account permissions, owner-approved duration text and comprehensive screenshot aesthetics remain independent acceptance areas.
 
 ## Remaining precise gaps from the static scan
 
@@ -35,7 +35,7 @@ Cause confirmed in `src/pages/[...slug].astro`: FAQ schema data was selected onl
 | Repeat headings in original CMS HTML | 5 heading texts | Canva 1, vidIQ 4 | Check if historical HTML is ever exposed; the new module route does not automatically show it. |
 | Long dashes in original CMS/metadata | 17 product records | SpyFu, Similarweb, Canva, Grammarly, ChatGPT, Freepik, Jasper AI, WordAI, Copy.ai, Writesonic, Helium 10, BuzzSumo, Gamma AI, Adobe Creative Cloud, Alexa, Content & Writing, Content Samurai | Usually legacy-only text. Check actual rendered copy and remove typographic artifacts before treating as a public defect. |
 | Potentially outdated free-trial / unlimited promises | 7 product records | Surfer SEO, Grammarly, ChatGPT, WordAI, Creative Fabrica, Storyblocks, Article Builder | Current reseller eligibility must not be inferred from a vendor's historical trial, plan or unlimited-access wording. Review original HTML, remove unsupported promises, preserve stored commerce. |
-| Missing full new live QA sign-off | 2 batches / 10 pages | B01 and B02 | Old ledger says live responsive/deployment parity still pending. Dedicated 30-view/10-shop QA now added to check real site output. |
+| Missing full new live QA sign-off | 2 batches / 10 pages | B01 and B02 | Fresh public QA 30/30 responsive views and 10/10 shop cards PASS. Keep separate commercial and human-aesthetic evidence gates. |
 
 **P1/P2 are source-scanner work items, not 45 separate verified live issues.** The refined scanner finds 16 P1 records/findings and 29 P2 findings before the B01/B02 independent browser result. The highest-priority unresolved source examples are WordAI legacy trial/guarantee copy and QuillBot's old duration-price claims, which may not match the portal. Do not alter owner-approved pricing or checkout in response to this audit. A reported difference must be reconciled against approved authoritative product terms.
 
@@ -43,8 +43,8 @@ Cause confirmed in `src/pages/[...slug].astro`: FAQ schema data was selected onl
 
 | Batch | Products | Existing status / follow-up |
 | --- | ---: | --- |
-| B01 | 5 | Source-rich pages; complete independently verifiable production responsive evidence and clarify QuillBot legacy duration text |
-| B02 | 5 | Added two unique guides to each product; complete independent responsive QA and review one historical trial passage |
+| B01 | 5 | New live responsive and FAQ schema QA PASS; QuillBot duration text needs reconciliation against approved portal terms |
+| B02 | 5 | Eight guides per product, live 15/15 product views and 5/5 shop checks PASS; Surfer SEO historical trial paragraph still needs review |
 | B03 | 5 | Prior production QA passed; legacy Canva duplicate headings/text and several typographic lines remain in CMS |
 | B04 | 5 | Production QA passed; legacy WordAI duplicate/trial/guarantee text needs noncommercial editorial cleanup |
 | B05 | 5 | Prior production QA passed; Jungle Scout and vidIQ legacy repeated paragraphs and vidIQ duplicate headings remain in CMS |
