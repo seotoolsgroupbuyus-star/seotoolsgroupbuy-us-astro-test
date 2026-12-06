@@ -23,6 +23,8 @@ for(const slug of slugs){
     marker:!!document.querySelector('[data-b13-version="b13-content-v1"]'),
     text:document.body.innerText||'',
     imageFailures:[...document.images].filter(x=>x.complete&&!x.naturalWidth).map(x=>x.src),
+    missingSvgIds:[...document.querySelectorAll('.qb-page__body svg use')].map(x=>x.getAttribute('href')||x.getAttribute('xlink:href')||'').filter(v=>v.startsWith('#')&&!document.getElementById(v.slice(1))),
+    horizontalOverflow:document.documentElement.scrollWidth>window.innerWidth+3,
     sections:[...document.querySelectorAll('.batch-deep-dive__article h3')].map(x=>x.textContent.trim()),
     faqTitles:[...document.querySelectorAll('#bp-faq h3')].map(x=>x.textContent.trim()),
     orderLinks:[...document.querySelectorAll('a')].filter(a=>a.textContent.trim()==='Order Now').map(a=>a.href),
@@ -34,6 +36,8 @@ for(const slug of slugs){
    if(!data.description)issues.push('Meta description missing');
    if(!data.marker)issues.push('Current B13 content marker missing');
    if(data.imageFailures.length)issues.push('Broken image');
+   if(data.missingSvgIds.length)issues.push('Missing SVG symbols: '+[...new Set(data.missingSvgIds)].join(','));
+   if(data.horizontalOverflow)issues.push('Unexpected horizontal overflow');
    if(!data.text.includes(b13[slug].profile.tagline))issues.push('New product introduction missing');
    if(data.sections.length!==8)issues.push('Expected 8 deep guides, found '+data.sections.length);
    const faqData=data.schema.filter(x=>x['@type']==='FAQPage').flatMap(x=>x.mainEntity||[]);
