@@ -1,0 +1,31 @@
+name: B13 product quality checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/products/creator-ai.json'
+      - 'content/products/crunchyroll.json'
+      - 'content/products/deepflush.json'
+      - 'content/products/designsai.json'
+      - 'content/products/doodly.json'
+      - 'src/lib/product-b13-priority.js'
+      - 'src/pages/[...slug].astro'
+      - 'src/components/BatchProductPage.astro'
+      - 'src/components/BatchProductHero.astro'
+      - 'scripts/audit-b13-source.mjs'
+      - '.github/workflows/b13-quality.yml'
+  workflow_dispatch:
+jobs:
+  b13-source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify five product records, content and unchanged commerce
+        run: node scripts/audit-b13-source.mjs
+      - name: Install Astro dependencies
+        run: npm install --no-audit --no-fund
+      - name: Build public pages
+        run: npm run build
