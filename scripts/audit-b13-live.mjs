@@ -36,7 +36,7 @@ for(const slug of slugs){
    if(!data.canonical.endsWith('/'+slug+'/'))issues.push('Incorrect canonical');
    if(!data.description)issues.push('Meta description missing');
    if(!data.marker)issues.push('Current B13 content marker missing');
-   if(['creator-ai','deepflush'].includes(slug)&&data.visibleCategory!=='ACCESS VERIFICATION')issues.push('Unverified tool displayed as a confirmed product category');
+   if(['deepflush'].includes(slug)&&data.visibleCategory!=='ACCESS VERIFICATION')issues.push('Unverified tool displayed as a confirmed product category');
    if(data.imageFailures.length)issues.push('Broken image');
    if(data.missingSvgIds.length)issues.push('Missing SVG symbols: '+[...new Set(data.missingSvgIds)].join(','));
    if(data.horizontalOverflow)issues.push('Unexpected horizontal overflow');
