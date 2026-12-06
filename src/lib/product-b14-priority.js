@@ -456,7 +456,7 @@ export const b14={
       "features": [
         [
           "Free research platform",
-          "Check current Etsy, Shopify, advertising, AliExpress and TikTok data available at no service fee."
+          "Inspect publicly available Etsy product data and Shopify assortments to build a category shortlist."
         ],
         [
           "FindNiche Classic",
@@ -522,11 +522,11 @@ export const b14={
       "faq": [
         [
           "Did FindNiche stop all membership services?",
-          "No. The September 2026 announcement kept FindNiche Classic as a separate membership service alongside a new free platform."
+          "Classic remains available for existing members. Confirm the login version and its membership rules before purchasing access."
         ],
         [
           "Which features are offered on the new free platform?",
-          "Basic Etsy, Shopify and advertising data, plus basic AliExpress and TikTok functions, are documented. Check current use limits."
+          "Check current basic store, product and ad research, then test which marketplace reports work for your intended region."
         ],
         [
           "What is FindNiche Classic?",
