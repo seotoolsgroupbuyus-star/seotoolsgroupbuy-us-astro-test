@@ -1,4 +1,4 @@
-import {readFileSync,existsSync} from 'node:fs';
+import {readFileSync,existsSync,readdirSync} from 'node:fs';
 import {b13} from '../src/lib/product-b13-priority.js';
 const cases=['creator-ai','crunchyroll','deepflush','designsai','doodly'];
 const expectedPrice='5', expectedRegular='10', expectedUrl='https://seotoolsgroupbuy.us/contact/';
@@ -58,3 +58,6 @@ for(const slug of cases){
 console.log('B13 SOURCE RESULT',errors.length?'FAIL':'PASS',errors.length);
 for(const error of errors)console.error(error);
 if(errors.length)process.exitCode=1;
+
+const streamingCandidates=readdirSync('content/products').filter(n=>n.endsWith('.json')).map(n=>{try{return JSON.parse(readFileSync('content/products/'+n,'utf8'))}catch{return null}}).filter(Boolean).filter(p=>p.status==='publish'&&p.stockStatus!=='outofstock'&&/stream|movie|anime|video|television|entertain|series|watch|netflix|prime|chaupal|crunchy|ott/i.test([p.title,p.excerpt,(p.categories||[]).map(c=>c.name).join(' ')].join(' '))).map(p=>({slug:p.slug,title:p.title,category:(p.categories||[]).map(c=>c.name)}));
+console.log('B13 PUBLISHED VIDEO-CONTENT INVENTORY',JSON.stringify(streamingCandidates));
