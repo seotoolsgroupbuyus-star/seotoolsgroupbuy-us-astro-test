@@ -12,7 +12,7 @@ assert(router.includes('b13Related[entry.slug]'),'Curated related routing missin
 assert(hero.includes('b13PendingOriginalLogo'),'Missing unverified logo guard');
 const related={
 'creator-ai':['chatgpt','invideo-io','pictory','canva'],
-crunchyroll:['chaupal-tv','netflix','prime-video','animoto'],
+crunchyroll:['chaupal-tv','netflix','prime-video','skillshare'],
 deepflush:['ahrefs','majestic','serpstat','moz'],
 designsai:['canva','freepik','envato-elements','creative-fabrica'],
 doodly:['vyond','capcut','pictory','invideo-io']
