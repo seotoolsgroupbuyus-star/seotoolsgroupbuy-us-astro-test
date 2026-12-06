@@ -40,7 +40,7 @@ The existing `content/pages/pricing-plans.json` contains FotoJet and GPL Themes/
 | 15 | Read back five records and editorial modules | SOURCE PASS | 4+4+4+2+8+5 structural audit |
 | 16 | No broken assets, relevant internal links or leaked source names | PASS: latest browser and source checks | Stencil wrong image removed, tests augmented |
 | 17 | Production Astro build and CI workflows | PASS | Final source QA and production Astro build run `47678007193` and native build `47678007231` successful |
-| 18 | 375/768/1440 public rendering and active shop cards | PASS | Updated browser run `47677926902` successful: 15/15 views and 3/3 active shop cards, retired products show no purchase CTA |
+| 18 | 375/768/1440 public rendering and active shop cards | PASS | Updated browser run `47678007209` successful: 15/15 views and 3/3 active shop cards, retired products show no purchase CTA |
 | 19 | Product-specific action-driven English, no semantic filler | PASS by manual review | Scenario + step-by-step guidance differs by product; generic detail intros replaced |
 
 Do not mark unconditional 19/19. #2 and #7 are evidence-limited, #8 is owner-deferred, and #17–18 must show results from the newest version. Payment/activation were tested by the owner previously; these were not touched or retested here.
@@ -49,7 +49,7 @@ Do not mark unconditional 19/19. #2 and #7 are evidence-limited, #8 is owner-def
 
 - `scripts/audit-b15-source.mjs` checks all five CMS/SEO records, 4+4+4+8+5 content parity, URLs/prices, retired status, original image, four live related tools, existing plans labels and absence of Stencil/FreshDrop in public bundle lists.
 - `scripts/audit-b15-live.mjs` verifies five mobile/tablet/desktop pages (15 views), retired FreshDrop and Stencil without buying buttons, and three eligible filtered shop cards.
-- Post-closure proof: source and build run `47678007193` PASS, Astro production build `47678007231` PASS, website verification `47678007237` PASS; final public browser run `47677926902` PASS (15/15 views, 3/3 shop cards). The subsequent source QA wording-only change was tested successfully; it did not modify published content.
+- Post-closure proof: source and build run `47678007193` PASS, Astro production build `47678007231` PASS, website verification `47678007237` PASS; final public browser run `47678007209` PASS (15/15 views, 3/3 shop cards). The subsequent source QA wording-only change was tested successfully; it did not modify published content.
 - All changes were committed to main; no checkout, payment, activation, plan-price or original stored order link was overwritten.
 
 ## Final acceptance summary
@@ -58,4 +58,4 @@ Do not mark unconditional 19/19. #2 and #7 are evidence-limited, #8 is owner-def
 
 Passing evidence:
 - [Source checklist and Astro build](https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47678007193)
-- [Five public pages and three active shop cards](https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47677926902)
+- [Five public pages and three active shop cards](https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47678007209)
