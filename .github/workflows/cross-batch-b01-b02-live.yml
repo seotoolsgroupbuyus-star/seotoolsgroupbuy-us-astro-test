@@ -1,0 +1,26 @@
+name: B01 and B02 independent live product audit
+on:
+  push:
+    paths:
+      - 'scripts/audit-cross-batch-live-b01-b02.mjs'
+      - '.github/workflows/cross-batch-b01-b02-live.yml'
+  workflow_dispatch:
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser runner
+        run: npm install --no-save playwright
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Verify ten published product pages and shop
+        run: node scripts/audit-cross-batch-live-b01-b02.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b01-b02-live-cross-batch-evidence
+          path: reports/cross-batch/b01-b02-live/
