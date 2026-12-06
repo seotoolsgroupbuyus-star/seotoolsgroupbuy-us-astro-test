@@ -449,9 +449,9 @@ export const b13={
   "designsai": {
     "overview": "A café preparing a new weekend menu campaign could first choose a logo and two brand colors, then adapt the same style for a square social post and short announcement video. Check whether the account provides the required asset formats before committing to production.",
     "included": [
-      "Confirm the available logo and graphic tools in this account.",
-      "Open the relevant creative module and inspect its available input controls.",
-      "Inspect output sizes, downloaded formats and any watermarks.",
+      "Check whether the Brand and Image agents are enabled in this account.",
+      "For video work, inspect the Storyboard and Video agents separately before relying on them.",
+      "If you need slides or audio, inspect those agent panels and available export formats.",
       "Check whether third-party imagery and generated marks have separate usage restrictions."
     ],
     "guides": [
@@ -491,7 +491,7 @@ export const b13={
     "detail": {
       "howIntro": "Build a design brief, choose the correct creative module, and review the target output.",
       "usefulHabit": "Check a logo at both small and large sizes before carrying it into campaign graphics.",
-      "featureIntro": "Separate logo development, graphics, video and output licensing into distinct tasks.",
+      "featureIntro": "Separate Brand, Image, Storyboard, Video, Slides and Audio tasks instead of treating them as one feature.",
       "guideIntro": "Eight practical decisions from brand brief to licensed asset export.",
       "overviewIntro": "Evaluate the creative asset you need rather than assuming every module is enabled.",
       "limitsIntro": "Check the active modules, output formats and commercial permissions.",
@@ -504,23 +504,23 @@ export const b13={
       "name": "Designs.ai",
       "tagline": "Build campaign visuals while checking the active design modules and export rights.",
       "usage": "Logo concepts, campaign graphics, video and creative-asset workflows",
-      "description": "Designs.ai brings multiple creative tasks into a common service. Logo concepts, social graphics and video outputs may be handled in separate modules; verify the one that produces your deliverable. Check current workspace tools and the license for the output you want.",
+      "description": "Designs.ai currently describes dedicated Brand, Image, Storyboard, Video, Slides and Audio agents. These are platform capabilities, not a guarantee that every agent is enabled in this listing. Confirm which workspace tools and output rights are supplied.",
       "features": [
         [
-          "Brand identity",
-          "Explore logo concepts and maintain a consistent visual direction."
+          "Brand Agent",
+          "Build a brand direction with logo concepts, a palette and typography rules."
         ],
         [
-          "Campaign graphics",
-          "Prepare social posts or marketing graphics for a defined audience."
+          "Image Agent",
+          "Create campaign visuals and check whether your brand assets carry into each design."
         ],
         [
-          "Video creative",
-          "Check whether the offered account supports the needed video-creation workflow."
+          "Storyboard and Video Agents",
+          "Separate scene planning from video creation and confirm which agents are enabled."
         ],
         [
-          "Media exports",
-          "Inspect the actual download menu and the relevant license for the final asset."
+          "Slides and Audio Agents",
+          "Check presentation or voice tasks separately, then inspect actual download and licensing options."
         ]
       ]
     },
@@ -549,8 +549,8 @@ export const b13={
           "State the audience, message, style and required formats."
         ],
         [
-          "Select a module",
-          "Choose the tool for logo, image, graphic or video work."
+          "Choose the relevant agent",
+          "For a campaign, select Brand for identity, Image for visuals or Storyboard for scene planning."
         ],
         [
           "Review variations",
@@ -564,7 +564,7 @@ export const b13={
       "insights": [
         [
           "Different workspaces",
-          "Older module names do not prove the same features are available today."
+          "Current agent names differ from older tool labels. Verify this offered account rather than assuming legacy modules or unrestricted access."
         ],
         [
           "Commercial rights matter",
