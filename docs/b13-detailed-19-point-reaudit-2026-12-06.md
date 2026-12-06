@@ -65,19 +65,25 @@ Content sections: 4 software feature cards, 4 audiences, 4 workflow steps, 2 lim
 | 6 | Distinct prose and no repeated meaning across page sections | MANUAL PASS after CMS and module refinement; short necessary constraints still recur in FAQs |
 | 7 | Correct product identity and current feature entitlement | PARTIAL. Creator AI and DeepFlush unidentified, so no specific module is sold as verified |
 | 8 | Authentic locally stored logos and proper alt text | PARTIAL. Crunchyroll recognizable logo; four temporary readable brand-name fallbacks |
-| 9 | SVG cards and actual symbol IDs | Pending stricter live verification on latest revision |
-| 10 | Four relevant, live related products | PARTIAL. Four published links each; Crunchyroll fourth adjacent video software, not direct streaming substitute |
+| 9 | SVG cards and actual symbol IDs | PASS: latest public browser run resolves all used local SVG symbols |
+| 10 | Four relevant, live related products | PARTIAL. Four published/in-stock links per product; Crunchyroll fourth is adjacent video software, not a direct streaming substitute |
 | 11 | Original commercial prices/checkout | PASS. $5 sale, $10 regular, original external contacts; unchanged activation |
 | 12 | Natural punctuation, no long em dashes | PASS automated and manually sampled |
-| 13 | Distinct meta, unique H1, canonical, hierarchy, breadcrumb | PASS in prior live tests; final recheck on revised commit pending |
+| 13 | Distinct meta, unique H1, canonical, hierarchy, breadcrumb | PASS in latest public browser tests; metadata and headings read back |
 | 14 | Five accurate FAQs and structured-data parity | PASS in prior tests; correct account caveats |
 | 15 | Read-back of five CMS records, profiles and guides | PASS (5/5 source records, 5/5 editorial modules) |
 | 16 | Redirects, assets, structured data, source leakage | PASS for recorded checks; no research-provider names were added publicly |
-| 17 | Commit, Astro/CMS/website/link/offline verification | Latest rerun pending |
-| 18 | Independent responsive and shop verification | Previous 15/15 pages and 5/5 shop queries PASS; latest rerun pending |
+| 17 | Commit, Astro/CMS/website/link/offline verification | PASS for fresh Astro, CMS, website and B13 validation; link/offline checks passed earlier and routes remain intact |
+| 18 | Independent responsive and shop verification | PASS: latest 15/15 responsive page views and 5/5 filtered shop cards; full-page desktop/mobile screenshots reviewed |
 | 19 | Real action-driven English with before/after proof | MANUAL PASS in written modules. See five numbered examples above |
 
-**Do not report unconditional 19/19.** Remaining evidence gaps are real and independent of source/build success. The owner has already confirmed payment/activation in earlier tests; they were not altered or repeated.
+**Result: 15/19 full and 4 PARTIAL (#2, #7, #8, #10). Do not report unconditional 19/19.** Remaining evidence gaps are real and independent of source/build success. The owner has already confirmed payment/activation in earlier tests; they were not altered or repeated.
+
+## Additional production display correction
+
+Desktop/mobile screenshot review caught a substantive mismatch: the unidentified Creator AI and DeepFlush listings were publicly labeled as animation or backlink software. The product-page hero/category label and shop cards now show **ACCESS VERIFICATION** instead. Their original CMS taxonomy remains untouched, as do their existing order links. Latest browser test asserts that the neutral label is present. No identifiable product module was invented to justify an old category.
+
+Fresh B13 CI run `47589519061`, Astro `47589519092`, CMS `47589519084`, site `47589519118` and public browser `47589519079` all completed successfully after the revised category output and manual editorial fixes.
 
 ## Source-safe editing rules
 
