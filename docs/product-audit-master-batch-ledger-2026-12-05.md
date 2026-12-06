@@ -199,7 +199,7 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B12: Remaining catalog (5 records)
 
-**B12 COMPLETE: 19/19 relevant gates PASS.** Three live purchase products and two correctly classified informational exceptions. Latest production test `47585623829` (artifact `15960118528`) passed **9/9 responsive product views, 3/3 shop cards, 6/6 special category/retired views**, and 3/3 editorial records, zero automated failures. Five source CI checks PASS. Original prices, slugs, payment links and activation code unchanged. Full report: `docs/b12-five-record-19-point-audit-2026-12-06.md`.
+**B12 COMPLETE: 19/19 relevant gates PASS.** Three live purchase products and two correctly classified informational exceptions. Second-pass deep QA also completed: five CMS records individually rewritten/audited, including removal of unsupported legacy claims, duplicate paragraphs and an unrelated retired-page image. Final strict production test `47586367931` (artifact `15960557899`) passed **9/9 responsive product views, 3/3 shop cards, 6/6 special category/retired views**, and **5/5 deep CMS + 3/3 active editorial source records**, zero automated failures. Five source CI checks PASS. Original prices, slugs, payment links and activation code unchanged. Full report: `docs/b12-five-record-19-point-audit-2026-12-06.md`.
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
