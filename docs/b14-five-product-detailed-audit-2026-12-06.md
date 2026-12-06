@@ -62,7 +62,7 @@ All five keep:
 | 14 | Five matching FAQs and JSON-LD schema | PASS automated public QA |
 | 15 | Read back five product records and dedicated modules | PASS source gate |
 | 16 | Internal links, broken images, source leakage and page structure | PASS automated checks |
-| 17 | GitHub commit, Astro build and quality workflows | PASS on successful source/build run; final post-category edit run must be checked separately |
+| 17 | GitHub commit, Astro build and quality workflows | PASS on successful source/build run; post-category source/build run `47598252993` PASS and browser run `47598253013` PASS |
 | 18 | 375/768/1440 responsive public pages and five shop search cards | 15/15 and 5/5 PASS in initial complete browser run; final post-category edit rerun must be checked |
 | 19 | Action-oriented worked examples rather than generic filler | PASS manual editorial review; each of the five has a distinct task |
 
@@ -72,3 +72,7 @@ All five keep:
 - `scripts/audit-b14-source.mjs` plus `.github/workflows/b14-quality.yml` test 5 CMS records, protected commercial fields, 4+4+4+8+5 sections, SEO data, link targets, punctuation and disclosure.
 - `scripts/audit-b14-live.mjs` plus `.github/workflows/b14-live.yml` test 15 responsive page views, 5 shop searches, 5 FAQPage schema entries, canonical/H1, order links, SVG symbols and image/overflow failures; upload screenshots and JSON report.
 - Initial live run `47598029900`: PASS 15/15 views, 5/5 catalog checks, zero errors. Copy-quality revised public run `47598079184`: PASS. Source and build `47598079208`: PASS.
+
+## Final post-category verification
+
+Latest commit's source validation, Astro build, CMS, website, internal links, offline readiness and Cloudflare checks all passed. Public browser run `47598253013` completed successfully: five product pages at 375, 768 and 1440 widths = **15/15 PASS**; all five shop searches and readable name cards = **5/5 PASS**, zero failures. Ecomhunt now displays the Ecom tools taxonomy instead of the original generic SEO category. Original order, pricing and activation implementation remain unchanged.
