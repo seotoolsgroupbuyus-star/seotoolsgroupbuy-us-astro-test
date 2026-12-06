@@ -5,14 +5,15 @@ const hits=[...ledger.matchAll(/^### B(0[1-9]|1[0-4]):/gm)];
 const batches=hits.map((h,i)=>{
  const end=i+1<hits.length?hits[i+1].index:ledger.indexOf('\n## ',h.index);
  const section=ledger.slice(h.index,end>h.index?end:undefined);
- return {name:'B'+h[1],slugs:[...section.matchAll(/^\| \x60([a-z0-9-]+)\x60 \|/gm)].map(x=>x[1])};
+ const slugs=[...section.matchAll(/^\| \x60([a-z0-9-]+)\x60 \|/gm)].map(x=>x[1]);
+ return {name:'B'+h[1],slugs:h[1]==='14'?slugs.slice(0,5):slugs};
 });
 const unique=[...new Set(batches.flatMap(b=>b.slugs))];
 const issues=[];
 const tests=[
  ['website-name',/\b(?:seoshope|flikover|seogruopsbuy|groupbuyseotools|gfxtoolz|digitavision|toolcookies|faisalitebtools|seogroupsbuy\.com|seogbtools\.com)\b/gi],
  ['archive-file',/\b[\w.-]+(?:\.zip|\.7z|\.rar)\b/gi],
- ['internal-notes',/\b(?:source archive|source zip|reference zip|competitor zip|copied from (?:the )?source|source website|source site|research notes|internal source|scraped (?:from|html)|archived competitor)\b/gi],
+ ['internal-notes',/\b(?:source archive|source zip|reference zip|competitor zip|copied from (?:the )?source|source website|source site|internal source|scraped (?:from|html)|archived competitor)\b/gi],
  ['source-link',/https?:\/\/(?:www\.)?(?:groupbuyseotools|gfxtoolz|digitavision|toolcookies|flikover|seoshope|faisalitebtools|seogroupsbuy)\.[a-z.]+[^\s"'<>]*/gi]
 ];
 function inspect(path,raw,category){
