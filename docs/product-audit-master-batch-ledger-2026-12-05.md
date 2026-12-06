@@ -245,12 +245,12 @@ Five published product records redesigned and audited on 2026-12-06 using the sa
 
 **Current-data exceptions:** DreamArt's exact current software identity and paid modules cannot be independently established from its older description. Epidemic Sound's soundtrack library access is not equivalent to a license for the buyer's own publishing channels, and the page explicitly explains this. FindNiche's newer official free research with limited queries is disclosed; no premium advantage is invented.
 
-**Automated validation:** B14 source/build `47598079208` PASS, B14 live `47598079184` PASS (15/15 product views, 5/5 shop queries). Ecomhunt category was subsequently corrected from SEO tools to Ecom tools; the latest post-category source and live workflows should be read before final sign-off. Source inspection and mobile screenshot montage were performed; no obvious layout overflow or section mismatch.
+**Automated validation:** B14 source/build `47598079208` PASS, B14 live `47598079184` PASS (15/15 product views, 5/5 shop queries). Ecomhunt category was subsequently corrected from SEO tools to Ecom tools; post-category source/build run `47598252993` PASS and responsive/filtered-shop browser run `47598253013` PASS (15/15 views, 5/5 shop cards, zero browser failures). Source inspection and mobile screenshot montage were performed; no obvious layout overflow or section mismatch.
 
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
 | `dreamart-image-ai` | Published, $5; current provider unverified | Prompt scenarios, output checks, licensing cautions, 8 guides and 5 FAQs completed | 3/3 responsive PASS; readable brand fallback |
-| `ecomhunt` | Published, $5; corrected ecommerce category | Product curation, Lucky, Tracker, supplier economics and 8 guides completed | 3/3 responsive PASS; last category update pending fresh test |
+| `ecomhunt` | Published, $5; corrected ecommerce category | Product curation, Lucky, Tracker, supplier economics and 8 guides completed | 3/3 responsive PASS; updated ecommerce category verified in latest live run |
 | `epidemicsound` | Published, $5; copyright rights require authorization | Music selection, sound effects, channel safelisting and 8 guides completed | 3/3 responsive PASS; no unjustified license promise |
 | `exploding-topics` | Published, $5; Pro entitlements require confirmation | Trends Database, Meta Trends, Trending Products, channel evidence; 8 guides | 3/3 responsive PASS; FAQ schema PASS |
 | `findniche` | Published, $5; official free option disclosed | Shopify/AliExpress/TikTok research with updated free-query context, 8 guides | 3/3 responsive PASS; FAQ schema PASS |
