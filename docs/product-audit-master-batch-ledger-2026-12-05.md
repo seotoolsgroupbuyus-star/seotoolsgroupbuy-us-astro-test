@@ -255,15 +255,23 @@ Five published product records redesigned and audited on 2026-12-06 using the sa
 | `exploding-topics` | Published, $5; Pro entitlements require confirmation | Trends Database, Meta Trends, Trending Products, channel evidence; 8 guides | 3/3 responsive PASS; FAQ schema PASS |
 | `findniche` | Published, $5; official free option disclosed | Free Etsy/Shopify/ads plus AliExpress/TikTok basics; Classic membership distinction, 8 guides | 3/3 responsive PASS; FAQ schema PASS |
 
-### B15: Remaining catalog (5 records)
+### B15: Creative tools and legacy product research (5 records)
 
-| Product slug | Track | Source + page audit | Live visual proof |
-|---|---|---|---|
-| `fotojet` | Published-status check | Pending full re-audit | Pending |
-| `freshdrop` | **Retirement/draft check first** | Pending full re-audit | Pending |
-| `get-stencil` | Published-status check | Pending full re-audit | Pending |
-| `gpl` | **Category/landing classification first** | Pending full re-audit | Pending |
-| `graphic-stock` | **Category/landing classification first** | Pending full re-audit | Pending |
+Five records audited and updated on 2026-12-06, one by one. Existing user-approved page structure, prices, Order Now destinations and payment/activation implementation unchanged. Separate exact HTML sources reviewed for all five. Five distinct profiles, four features, four audiences, four workflows, eight guides, five matched FAQs, source-specific examples and account limitations. Detailed 19-point gate and action-driven English notes: `docs/b15-five-product-detailed-audit-2026-12-06.md`.
+
+**Commercial safety:** Four published active records retain the original $5 sale / $10 regular price and `/contact/` route. **FreshDrop was already out of stock with no price and no checkout**, and is explicitly routed to the nonbuy informational page. Do not activate it without a verified current service. Get Stencil's historic domain now redirects to another Namecheap product; GraphicStock is the historical Storyblocks image-brand, and the real account entitlement has not been established. GPL describes a WordPress resource package rather than a single official app.
+
+**Quality gate:** 16/19 fully verified; #2 PARTIAL on incomplete original GPL package inventory, #7 PARTIAL on actual active vendor/seller entitlements, #8 OWNER-DEFERRED authentic logos. Specific written content and source checks PASS; no unverified subscription benefit, official license or current software identity claimed. The approved shared compact template is used on four active pages; FreshDrop remains safely unavailable.
+
+**Automated proof:** B15 source/build `47676871438` PASS; live browser `47676871454` PASS, **15/15 responsive views** at 375/768/1440, **4/4 active shop search cards**, five canonical/FAQ schema checks, zero failures. No source-site or archive names published in product text or comments.
+
+| Product slug | Content and classification | Current checks |
+|---|---|---|
+| `fotojet` | Three official FotoJet modes, templates, Plus limits, detailed collage and promo examples | 8 guides, 5 FAQs, mobile/tablet/desktop PASS |
+| `freshdrop` | Historic domain auction research; unavailable (no active checkout/price) | 8 editorial checks, informational/no-buy page and FAQ schema PASS |
+| `get-stencil` | Legacy Stencil graphic editor, Namecheap ownership and historic domain redirect | Current working editor access still unverified; 8 guides, responsive PASS |
+| `gpl` | WordPress resource bundle and separate item/asset licensing, package/security staging checks | Exact bundle manifest not supplied; 8 guides, responsive PASS |
+| `graphic-stock` | Former GraphicStock image library now Storyblocks; commercial license explanation | Seller's Storyblocks rights not independently confirmed; 8 guides, responsive PASS |
 
 ### B16: Remaining catalog (5 records)
 
