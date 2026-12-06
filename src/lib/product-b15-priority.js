@@ -136,16 +136,16 @@ export const b15={
       "Review the permitted use of template elements in client deliverables."
     ],
     "detail": {
-      "overviewIntro": "Apply the documented workflow to a realistic project.",
-      "featureIntro": "Functions and decisions relevant to this tool.",
-      "howIntro": "Start with a clear project brief and one specific output.",
-      "usefulHabit": "Use a collage grid for many pictures and the design workspace for a promotional layout.",
-      "limitsIntro": "FotoJet's official help distinguishes free features from custom size and saved-project functions.",
-      "guideIntro": "Eight practical checks for better results and responsible account use.",
-      "includedNote": "FotoJet's official help distinguishes free features from custom size and saved-project functions.",
-      "buyIntro": "Review the offering details before choosing account access.",
-      "review": "Pick collage, editing or design mode according to the desired output.",
-      "after": "Replace placeholder text and set consistent spacing, fonts and colors."
+      "overviewIntro": "Build a three-photo travel collage or a simple shop banner using the correct FotoJet mode.",
+      "featureIntro": "Use FotoJet's separate Collage, Design and Edit modes instead of mixing their controls.",
+      "howIntro": "Decide whether the finished asset needs a grid, image correction or a promotional canvas.",
+      "usefulHabit": "Keep faces inside collage cells and test type size on a phone before exporting.",
+      "limitsIntro": "Project saving and custom canvas sizes depend on FotoJet Plus and the actual offered account.",
+      "guideIntro": "Eight design tasks covering crops, templates, project saving and export.",
+      "includedNote": "Check FotoJet Plus functions and photo or template usage rights where relevant.",
+      "buyIntro": "Confirm that the needed FotoJet design mode and export format work in the provided account.",
+      "review": "Make a small sample collage and compare its output with your intended dimensions.",
+      "after": "Inspect the final image dimensions and try editing a saved project if that function matters."
     }
   },
   "freshdrop": {
@@ -285,25 +285,25 @@ export const b15={
       "Do not show a purchase CTA or assume seller access."
     ],
     "detail": {
-      "overviewIntro": "Apply the documented workflow to a realistic project.",
-      "featureIntro": "Functions and decisions relevant to this tool.",
-      "howIntro": "Start with a clear project brief and one specific output.",
-      "usefulHabit": "Historic search-engine signals and expired-domain datasets are not current evidence.",
-      "limitsIntro": "The existing FreshDrop record is out of stock without checkout or price.",
-      "guideIntro": "Eight practical checks for better results and responsible account use.",
-      "includedNote": "The existing FreshDrop record is out of stock without checkout or price.",
-      "buyIntro": "Review the offering details before choosing account access.",
-      "review": "Start with an operating domain marketplace, not an old FreshDrop screenshot.",
-      "after": "Review live referring pages for relevance and spam indicators."
+      "overviewIntro": "Read how historic FreshDrop domain research worked before choosing a current auction tool.",
+      "featureIntro": "Former listing filters and expiry signals, not available live FreshDrop functions.",
+      "howIntro": "Use an operating domain marketplace to shortlist relevant names.",
+      "usefulHabit": "Check historic content and live backlinks before deciding whether an old domain fits your site.",
+      "limitsIntro": "FreshDrop remains out of stock and no current dashboard or buying route is verified.",
+      "guideIntro": "Eight due-diligence tasks for domain auctions using current research services.",
+      "includedNote": "This historical reference does not supply a FreshDrop subscription.",
+      "buyIntro": "There is no active purchase option on this historical page.",
+      "review": "Define a name, extension and maximum bid before researching an auction listing.",
+      "after": "Document registration history and inspect link sources before bidding."
     }
   },
   "get-stencil": {
-    "overview": "For a webinar announcement, a traditional Stencil user would choose a social-size preset, set a readable event title and date, then compare a square and wide crop. The old editor's current availability must be checked before treating those actions as accessible today.",
+    "overview": "A former Stencil user could create a webinar graphic with a preset canvas, clear date and an image background, then adapt it to a square or wide crop. Today that workflow needs an active editor such as FotoJet or Canva because Get Stencil is discontinued.",
     "profile": {
       "name": "Get Stencil",
-      "tagline": "Historical social-image editor; current product access requires verification.",
+      "tagline": "Get Stencil closed in July 2026; review its historic design features.",
       "usage": "Social graphics and historic Stencil workspace",
-      "description": "Stencil was acquired by Namecheap in 2021. The old getstencil.com address now redirects to Namecheap's Logo Maker rather than the original social-image editor. This historic Stencil workflow should not be presented as proof of current paid access.",
+      "description": "Namecheap acquired Stencil in 2021, and the original social graphic editor closed in July 2026. The old getstencil.com address redirects to Namecheap Logo Maker, a different product. No working Stencil subscription is offered here.",
       "features": [
         [
           "Social Image Templates",
@@ -318,8 +318,8 @@ export const b15={
           "Provided a streamlined workspace for blog and campaign images."
         ],
         [
-          "Current Service Status",
-          "The legacy domain redirects to a different Namecheap product; active Stencil account rights are not confirmed."
+          "Service closure",
+          "The Stencil graphic editor was discontinued in July 2026. The old domain now points to another design product."
         ]
       ]
     },
@@ -356,40 +356,40 @@ export const b15={
           "Check the resulting image on the destination screen size."
         ],
         [
-          "Verify an alternative",
-          "Choose a working current editor if Stencil account access cannot be shown."
+          "Choose a current editor",
+          "Recreate the approved layout in an operating design tool instead of looking for the retired Stencil account."
         ]
       ],
       "insights": [
         [
-          "Historic capabilities",
-          "Archive descriptions can explain Stencil's workflow, not a working 2026 subscription."
+          "Historic features",
+          "Stencil's original social graphic templates and presets are no longer an available subscription."
         ],
         [
-          "Domain redirects",
-          "The original domain currently points to Logo Maker and does not establish active editor access."
+          "No active purchase",
+          "This historical guide does not offer Stencil access or promise restoration of stored projects."
         ]
       ],
       "faq": [
         [
-          "What was Get Stencil designed for?",
-          "Quick graphics for social channels, blogs and marketing."
+          "What was Get Stencil used for?",
+          "It was a social graphic editor for posts, blog covers and online advertisements."
         ],
         [
-          "Was Stencil acquired by Namecheap?",
-          "Yes. Namecheap announced the acquisition in November 2021."
+          "When did Stencil close?",
+          "The original Stencil editor closed in July 2026 after its acquisition by Namecheap."
         ],
         [
-          "Does getstencil.com open the original editor?",
-          "No. Its current public URL redirects to Namecheap Logo Maker."
+          "Is Namecheap Logo Maker the same app?",
+          "No. The redirected domain points to a different product."
         ],
         [
-          "Are original template libraries included?",
-          "That cannot be established from the old listings or redirect."
+          "Can I purchase the old Stencil editor here?",
+          "No. This listing is informational and not available to order."
         ],
         [
-          "Should I assume this is a working subscription?",
-          "No. Confirm access to the actual Stencil editor before any purchase."
+          "What can I use for new graphics?",
+          "FotoJet and Canva are operating alternatives for social graphics and layouts."
         ]
       ]
     },
@@ -419,31 +419,31 @@ export const b15={
         "Verify final dimensions and format from an actual available editor."
       ],
       [
-        "Understanding the current redirect",
-        "Do not mistake Namecheap Logo Maker for the old Stencil graphic editor."
+        "Recognizing the discontinued service",
+        "Get Stencil is closed; the redirected Namecheap Logo Maker is a different product."
       ],
       [
-        "Choosing a current alternative",
-        "Use a live design service when the named Stencil editor cannot be accessed."
+        "Rebuilding a social design",
+        "Use FotoJet or Canva to create a new banner rather than assuming old Stencil files can be retrieved."
       ]
     ],
     "included": [
-      "Determine whether the historical Stencil editor is still available.",
-      "Check any legitimate current account or alternative design service.",
-      "Verify template and image licenses if a workspace is demonstrated.",
-      "Do not assume old premium features from the current domain redirect."
+      "The original Stencil graphic editor closed in July 2026.",
+      "Namecheap Logo Maker at the redirected domain is a separate product.",
+      "No Stencil account, subscription or original project download is offered here.",
+      "Compare FotoJet, Canva or another operating design tool for new projects."
     ],
     "detail": {
-      "overviewIntro": "Apply the documented workflow to a realistic project.",
-      "featureIntro": "Functions and decisions relevant to this tool.",
-      "howIntro": "Start with a clear project brief and one specific output.",
-      "usefulHabit": "Archive descriptions can explain Stencil's workflow, not a working 2026 subscription.",
-      "limitsIntro": "The original domain currently points to Logo Maker and does not establish active editor access.",
-      "guideIntro": "Eight practical checks for better results and responsible account use.",
-      "includedNote": "The original domain currently points to Logo Maker and does not establish active editor access.",
-      "buyIntro": "Review the offering details before choosing account access.",
-      "review": "Choose the needed post dimensions and safe headline length.",
-      "after": "Check the resulting image on the destination screen size."
+      "overviewIntro": "Understand the former Stencil editing workflow and which active apps can replace it.",
+      "featureIntro": "Historic image editor features and the service's July 2026 closure.",
+      "howIntro": "Plan a webinar banner in an active editor rather than a discontinued Stencil account.",
+      "usefulHabit": "Keep headlines and important details inside the visible crop for each social placement.",
+      "limitsIntro": "Get Stencil is discontinued and this page does not offer an active subscription.",
+      "guideIntro": "Practical layout tasks that can now be done in an operating design app.",
+      "includedNote": "Historic Stencil memberships and saved projects are not offered here.",
+      "buyIntro": "This retired product cannot be purchased. Choose an available design service instead.",
+      "review": "Select the social size and design goal before comparing operating alternatives.",
+      "after": "Export from a current editor and inspect readability at the target display size."
     }
   },
   "gpl": {
@@ -583,16 +583,16 @@ export const b15={
       "Determine if vendor activation, API or support rights are included."
     ],
     "detail": {
-      "overviewIntro": "Apply the documented workflow to a realistic project.",
-      "featureIntro": "Functions and decisions relevant to this tool.",
-      "howIntro": "Start with a clear project brief and one specific output.",
-      "usefulHabit": "The code's redistribution rights and a developer's paid services are separate.",
-      "limitsIntro": "The exact products, update cadence, integrity and activation keys in this package are not supplied in the listing.",
-      "guideIntro": "Eight practical checks for better results and responsible account use.",
-      "includedNote": "The exact products, update cadence, integrity and activation keys in this package are not supplied in the listing.",
-      "buyIntro": "Review the offering details before choosing account access.",
-      "review": "List the plugin or theme name, current version and required feature.",
-      "after": "Install and run critical forms, payments and compatibility checks."
+      "overviewIntro": "Test a named WordPress plugin on staging with a clear update and rollback plan.",
+      "featureIntro": "Check included theme files, plugin versions, activation terms and update sources separately.",
+      "howIntro": "Start from a specific WordPress functionality and record its required PHP version.",
+      "usefulHabit": "Compare checksums and update sources before placing package files on production.",
+      "limitsIntro": "No exact collection, update guarantee, vendor key or API access is verified for this GPL package.",
+      "guideIntro": "Eight checks for license scope, file safety and WordPress compatibility.",
+      "includedNote": "GPL code permissions do not establish bundled image, support, API or update entitlements.",
+      "buyIntro": "Request a versioned package manifest and patch/update details before ordering.",
+      "review": "Identify the plugin's developer, version and compatibility requirements.",
+      "after": "Test form submissions and update behavior in staging with backups."
     }
   },
   "graphic-stock": {
@@ -732,16 +732,16 @@ export const b15={
       "Do not assume separate GraphicStock or other Storyblocks subscriptions."
     ],
     "detail": {
-      "overviewIntro": "Apply the documented workflow to a realistic project.",
-      "featureIntro": "Functions and decisions relevant to this tool.",
-      "howIntro": "Start with a clear project brief and one specific output.",
-      "usefulHabit": "Storyblocks now hosts the former GraphicStock images service.",
-      "limitsIntro": "An older reseller listing cannot prove Storyblocks plan coverage or transfer a personal license.",
-      "guideIntro": "Eight practical checks for better results and responsible account use.",
-      "includedNote": "An older reseller listing cannot prove Storyblocks plan coverage or transfer a personal license.",
-      "buyIntro": "Review the offering details before choosing account access.",
-      "review": "List subject, crop, output dimensions and intended use.",
-      "after": "Read restrictions for client distribution and commercial placement."
+      "overviewIntro": "Prepare a restaurant landing page image brief and locate the asset in Storyblocks.",
+      "featureIntro": "Former GraphicStock images are part of Storyblocks; confirm the enabled library and license.",
+      "howIntro": "List the intended photo, vector or illustration dimensions and the final publication.",
+      "usefulHabit": "Keep the asset ID and permitted license with the client project records.",
+      "limitsIntro": "An old GraphicStock listing cannot by itself grant current Storyblocks usage or distribution rights.",
+      "guideIntro": "Eight steps for choosing, reviewing and documenting authorized stock assets.",
+      "includedNote": "Ask for the current Storyblocks image collection and authorized download rights.",
+      "buyIntro": "Check that the existing contact offer actually covers the image library and required client usage.",
+      "review": "Search a test subject in the current Storyblocks image collection and compare its license.",
+      "after": "Document the licensed asset ID and deployment context for future audits."
     }
   }
 };
