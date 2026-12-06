@@ -41,6 +41,12 @@ for(const slug of slugs){
  check(record?.guides.length===8,prefix+'eight guides');
  check(record?.included.length===4,prefix+'four account checks');
  check(record?.detail&&Object.keys(record.detail).length>=10,prefix+'detailed intros');
+
+ const firstStep=record?.editorial?.workflow?.[0]?.[1]||'';
+ check(record?.detail?.howIntro!==firstStep,prefix+'how-to intro duplicates first workflow step');
+ const firstFeature=record?.profile?.description||'';
+ check(record?.detail?.featureIntro!==firstFeature,prefix+'feature intro duplicates profile description');
+
  check(!!b14CardSummary[slug]&&!!b14CopyQuality[slug],prefix+'shop/detail descriptions');
  const body=p.content.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
  check(body.split(/\s+/).length>=330,prefix+'CMS body too short');
