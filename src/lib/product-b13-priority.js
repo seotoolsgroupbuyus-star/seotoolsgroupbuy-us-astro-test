@@ -1,0 +1,748 @@
+export const b13={
+  "creator-ai": {
+    "overview": "A creator looking for a short product video should first identify the actual application rather than assume that a similarly named website supplies video editing. Ask to see its editing screen and export controls. If only text writing is available, this listing will not meet the video requirement.",
+    "included": [
+      "Confirm the service identity and functioning account before purchase.",
+      "Request a demonstration of the single most important creative task.",
+      "Check permitted input types and available download formats.",
+      "Ask whether shared projects or private client data are visible to others."
+    ],
+    "guides": [
+      [
+        "Matching the correct service",
+        "Record its actual website, account screen and identifiable feature names."
+      ],
+      [
+        "Testing a script task",
+        "Ask whether a topic, tone and length can be entered in the supplied interface."
+      ],
+      [
+        "Checking image tools",
+        "Identify whether editing, generation or only an image gallery is available."
+      ],
+      [
+        "Verifying video functions",
+        "Request a real export rather than assuming a video button is enabled."
+      ],
+      [
+        "Reviewing file formats",
+        "Match required resolution and format to the actual export menu."
+      ],
+      [
+        "Commercial-use rights",
+        "Read the verified product's permitted uses before client delivery."
+      ],
+      [
+        "Safe project preparation",
+        "Use a public sample instead of uploading a confidential client brief."
+      ],
+      [
+        "Choosing another application",
+        "If the required function is absent, compare a clearly identified tool instead."
+      ]
+    ],
+    "detail": {
+      "howIntro": "Identify the exact application before planning any creative project.",
+      "usefulHabit": "Request a demonstration of the one function that will determine whether this offer suits your work.",
+      "featureIntro": "These are verification steps, not confirmed premium modules.",
+      "guideIntro": "Eight concrete checks to avoid buying access to an unidentified application.",
+      "overviewIntro": "The name alone cannot tell you which app or account is supplied.",
+      "limitsIntro": "No video, script or export entitlement is confirmed until the application is identified.",
+      "includedNote": "These rows are verification questions. None of them promises access to an unverified module.",
+      "buyIntro": "Use the existing contact route to confirm service identity and available functionality before proceeding.",
+      "review": "Ask for the exact service identity and one working feature demonstration.",
+      "after": "Use the supplied instructions only after the account and permissions are verified."
+    },
+    "profile": {
+      "name": "Creator AI",
+      "tagline": "Verify the exact creator workspace and available functions before ordering.",
+      "usage": "Identity verification for a legacy creator-product listing",
+      "description": "Several unrelated services use similar Creator AI names. This listing has not established which provider or workspace is supplied. Confirm the exact tool before treating video, image, script or export functions as included.",
+      "features": [
+        [
+          "Service identity",
+          "Ask for the exact dashboard and service name; a matching label is not proof of a matching product."
+        ],
+        [
+          "Working demonstration",
+          "Request a non-sensitive example showing the function you want to use."
+        ],
+        [
+          "Deliverable format",
+          "Check whether the verified account can save or export the intended output."
+        ],
+        [
+          "License and permissions",
+          "Confirm how the actual provider handles projects and commercial usage."
+        ]
+      ]
+    },
+    "editorial": {
+      "audiences": [
+        [
+          "Video creators",
+          "Need a verified editor and a suitable video export option."
+        ],
+        [
+          "Copywriters",
+          "Need to identify whether script or caption writing is supported."
+        ],
+        [
+          "Small businesses",
+          "Need proof that an offered workspace can produce the intended campaign asset."
+        ],
+        [
+          "Freelancers",
+          "Need to confirm client-data rules before opening private project material."
+        ]
+      ],
+      "workflow": [
+        [
+          "Identify the application",
+          "Request the exact service and a current dashboard screenshot."
+        ],
+        [
+          "Choose the required task",
+          "State the asset you need, such as a script or short video."
+        ],
+        [
+          "Demonstrate one feature",
+          "Ask for a sample that proves the required module works."
+        ],
+        [
+          "Check use rights",
+          "Confirm export and commercial conditions before ordering."
+        ]
+      ],
+      "insights": [
+        [
+          "Identity remains unverified",
+          "No specific video editing or script generation package is confirmed by the record."
+        ],
+        [
+          "Access is account-specific",
+          "Features, credits, exports and licenses cannot be inferred from the product name."
+        ]
+      ],
+      "faq": [
+        [
+          "Is Creator AI a confirmed video editor?",
+          "Not from this listing. Confirm the exact offered application and enabled video functions first."
+        ],
+        [
+          "Can it create scripts?",
+          "Only if the identified account demonstrably includes a script tool."
+        ],
+        [
+          "Does this offer include commercial exports?",
+          "No export or license right is established until the specific provider and plan are verified."
+        ],
+        [
+          "Why must I check the account identity?",
+          "Similar names are used by different services with different features and terms."
+        ],
+        [
+          "What should I do before paying?",
+          "Request the service name, a working demonstration and the intended usage conditions."
+        ]
+      ]
+    }
+  },
+  "crunchyroll": {
+    "overview": "If you want to follow a currently airing anime, search for its exact title and season first. Open the episode list, check the audio language and subtitle options, and verify that it plays on the device you intend to use. A title advertised in one region may not be available in another.",
+    "included": [
+      "Ask whether browser-only or mobile and television playback is available.",
+      "Check audio and subtitle choices for your target title.",
+      "Confirm supported region and simultaneous-stream rules.",
+      "Ask whether saved watch history or profiles are private."
+    ],
+    "guides": [
+      [
+        "Checking a particular season",
+        "Locate the series and confirm the season and episodes you need are actually listed."
+      ],
+      [
+        "Choosing subtitles",
+        "Open an episode's language menu and inspect supported caption tracks."
+      ],
+      [
+        "Finding a dub",
+        "Check dubbed audio on the specific season, not merely on the series page."
+      ],
+      [
+        "Watching recent releases",
+        "Check the release schedule for the chosen title in your region."
+      ],
+      [
+        "Browser compatibility",
+        "Test the supported desktop browser before expecting television playback."
+      ],
+      [
+        "Playback quality",
+        "Review the account's available video-quality controls rather than assuming a resolution."
+      ],
+      [
+        "Household viewing",
+        "Confirm permitted simultaneous streams before planning shared viewing times."
+      ],
+      [
+        "Managing watch progress",
+        "Avoid treating a managed shared profile as your own permanent viewing history."
+      ]
+    ],
+    "detail": {
+      "howIntro": "Choose an anime title, verify your language and region, then check the offered playback device.",
+      "usefulHabit": "Search the exact season before buying; a series can exist in the catalog without the episodes or dub you want.",
+      "featureIntro": "Find out what you can watch on the account and on which device.",
+      "guideIntro": "Eight checks covering episodes, languages, releases and playback restrictions.",
+      "overviewIntro": "Start with the specific anime title rather than assuming that every region has the same library.",
+      "limitsIntro": "Confirm viewing region, device support and streams before ordering.",
+      "includedNote": "The listed categories describe playback checks, not guaranteed premium plan benefits.",
+      "buyIntro": "Use the existing contact link to confirm playback and stream limits before ordering.",
+      "review": "Confirm your anime title, region and playback device.",
+      "after": "Follow the access details sent after your order and open the permitted playback method."
+    },
+    "profile": {
+      "name": "Crunchyroll",
+      "tagline": "Compare anime availability, language tracks and viewing-device restrictions.",
+      "usage": "Anime streaming, subtitle and dub choices, seasonal episodes",
+      "description": "Crunchyroll streams anime series and films. Titles, dubbing, subtitles and supported playback features differ by country and plan. This listing uses an independently arranged account, so verify which device and region are supported before ordering.",
+      "features": [
+        [
+          "Anime library",
+          "Browse available series, films and seasons in your supported country."
+        ],
+        [
+          "Episode availability",
+          "Check whether a particular season or new episode is available for viewing."
+        ],
+        [
+          "Language choices",
+          "Inspect subtitles and dubbed-audio tracks on the title you actually want."
+        ],
+        [
+          "Playback devices",
+          "Confirm browser, phone or television access for the offered arrangement."
+        ]
+      ]
+    },
+    "editorial": {
+      "audiences": [
+        [
+          "Seasonal anime viewers",
+          "Check newly released episodes and local availability."
+        ],
+        [
+          "Dub viewers",
+          "Find shows with the preferred audio language."
+        ],
+        [
+          "Subtitle viewers",
+          "Check whether a specific subtitle track is offered."
+        ],
+        [
+          "Household viewers",
+          "Compare individual-plan options if several people must watch at once."
+        ]
+      ],
+      "workflow": [
+        [
+          "Search a title",
+          "Use the exact anime name and season to check availability."
+        ],
+        [
+          "Inspect playback options",
+          "Check subtitle, audio and episode choices."
+        ],
+        [
+          "Verify the device",
+          "Find out whether the supplied access supports your browser or app."
+        ],
+        [
+          "Start playback",
+          "Follow authorized account access instructions and respect stream limits."
+        ]
+      ],
+      "insights": [
+        [
+          "Regional licensing",
+          "A catalog shown in another country does not prove local playback rights."
+        ],
+        [
+          "Concurrent playback",
+          "Shared access does not guarantee several devices can stream simultaneously."
+        ]
+      ],
+      "faq": [
+        [
+          "Does Crunchyroll specialize in anime?",
+          "Yes. Its catalog includes anime series and films."
+        ],
+        [
+          "Will every show be available in my country?",
+          "No. Licensing and language availability vary by region."
+        ],
+        [
+          "Are subtitles and dubs available?",
+          "Many shows offer language choices, but specific tracks vary by title and market."
+        ],
+        [
+          "Can I use the account on a smart TV?",
+          "Only if that device is supported by the offered access arrangement."
+        ],
+        [
+          "Does this purchase include unlimited simultaneous streaming?",
+          "No such entitlement is established. Confirm the active account's stream rules."
+        ]
+      ]
+    }
+  },
+  "deepflush": {
+    "overview": "If you need a backlink report, ask for a working example using a public domain. A dashboard that only displays unrelated marketing widgets does not establish backlink analysis. The decision to order should depend on seeing the required report generated by the identified service.",
+    "included": [
+      "Confirm the exact software and provider identity.",
+      "Inspect a current working dashboard with the required module.",
+      "Ask to see a sample output or report and its export controls.",
+      "Confirm account access, restrictions and commercial-use conditions."
+    ],
+    "guides": [
+      [
+        "Finding the correct vendor",
+        "Match the vendor name, working URL and account dashboard before evaluating the offer."
+      ],
+      [
+        "Defining an SEO report",
+        "Write down the domain, report type and metrics required for your work."
+      ],
+      [
+        "Testing an example input",
+        "Use a public site to avoid submitting private client credentials."
+      ],
+      [
+        "Validating the output",
+        "Ask how a reported metric was produced and whether supporting data is visible."
+      ],
+      [
+        "Checking the report date",
+        "Inspect the timestamp and freshness of any displayed sample."
+      ],
+      [
+        "Inspecting export options",
+        "Find out whether a CSV, PDF or other downloadable result exists."
+      ],
+      [
+        "Assessing privacy",
+        "Do not share login details, customer lists or confidential projects with an unidentified service."
+      ],
+      [
+        "Selecting a verified alternative",
+        "If the requested module cannot be shown, choose a tool with a demonstrable workflow."
+      ]
+    ],
+    "detail": {
+      "howIntro": "Confirm the service identity, define the required report and inspect a real example.",
+      "usefulHabit": "An old catalog listing is not proof of a working tool. Ask to see the exact function in the current account.",
+      "featureIntro": "The following are buyer verification steps rather than established product modules.",
+      "guideIntro": "Eight checks for a legacy listing without a confirmed active tool interface.",
+      "overviewIntro": "Do not infer software functions from a product name in an old catalog.",
+      "limitsIntro": "A current interface, enabled reports and access rights have not been established.",
+      "includedNote": "None of these checkpoints guarantees backlink, crawl or other premium functionality.",
+      "buyIntro": "Contact support using the existing link to confirm the service and a working report before payment.",
+      "review": "Confirm the vendor and the exact report your project requires.",
+      "after": "Use the provided access instructions only once the offered tool and its permissions are established."
+    },
+    "profile": {
+      "name": "DeepFlush",
+      "tagline": "Check the provider and working functions of this older marketing-tool listing.",
+      "usage": "Unverified legacy tool identity and dashboard access",
+      "description": "The older DeepFlush record does not identify an independently verifiable current software interface or a dependable feature list. Treat descriptions of backlinks, crawling or AI functions as unconfirmed until an actual working service is demonstrated.",
+      "features": [
+        [
+          "Provider verification",
+          "Request the official software name and functioning login screen."
+        ],
+        [
+          "Dashboard inspection",
+          "Confirm which sections exist in the current account."
+        ],
+        [
+          "Report demonstration",
+          "Ask to see one reproducible report with a non-sensitive input."
+        ],
+        [
+          "Export and privacy checks",
+          "Verify report access, download settings and treatment of private data."
+        ]
+      ]
+    },
+    "editorial": {
+      "audiences": [
+        [
+          "SEO researchers",
+          "Need an identifiable report before relying on backlink data."
+        ],
+        [
+          "Agency buyers",
+          "Need to establish which function and output will be available."
+        ],
+        [
+          "Site owners",
+          "Need evidence that a chosen domain can be processed in the actual tool."
+        ],
+        [
+          "Technical reviewers",
+          "Need to confirm file exports and account permissions."
+        ]
+      ],
+      "workflow": [
+        [
+          "Identify the provider",
+          "Ask for the exact product website and current login area."
+        ],
+        [
+          "Specify the task",
+          "Describe the report or function you actually need."
+        ],
+        [
+          "Inspect a sample",
+          "Request a demonstration using publicly available input."
+        ],
+        [
+          "Verify the purchase fit",
+          "Check account limits and exports before payment."
+        ]
+      ],
+      "insights": [
+        [
+          "Functionality is not established",
+          "An old product label cannot confirm crawler or backlink-analysis functions."
+        ],
+        [
+          "Do not upload private data",
+          "Avoid sensitive domains, credentials or campaign files until the service is verified."
+        ]
+      ],
+      "faq": [
+        [
+          "Does DeepFlush provide backlink analysis?",
+          "That functionality is not independently verified by the existing listing."
+        ],
+        [
+          "Is the original product currently operating?",
+          "The provider identity and a working current interface still require confirmation."
+        ],
+        [
+          "Will I receive unlimited reports?",
+          "No credit, report or export allowance is confirmed."
+        ],
+        [
+          "Can I upload client data?",
+          "Avoid confidential material until the provider and data-handling rules are established."
+        ],
+        [
+          "What do I need before ordering?",
+          "A verified product identity, working demonstration and clear account limits."
+        ]
+      ]
+    }
+  },
+  "designsai": {
+    "overview": "A café preparing a new weekend menu campaign could first choose a logo and two brand colors, then adapt the same style for a square social post and short announcement video. Check whether the account provides the required asset formats before committing to production.",
+    "included": [
+      "Confirm the available logo and graphic tools in this account.",
+      "Check whether image and video tasks are enabled.",
+      "Inspect output sizes, downloaded formats and any watermarks.",
+      "Review permitted commercial use for every media asset."
+    ],
+    "guides": [
+      [
+        "Writing a brand brief",
+        "Specify tone, audience, colors and examples of the intended visual direction."
+      ],
+      [
+        "Evaluating a logo concept",
+        "Inspect legibility in a tiny profile avatar and on a wider header."
+      ],
+      [
+        "Preparing social graphics",
+        "Adapt the same headline for square and vertical layouts."
+      ],
+      [
+        "Checking a campaign palette",
+        "Keep two primary colors and readable contrast across all assets."
+      ],
+      [
+        "Reviewing generated images",
+        "Inspect unwanted text, odd product features and visual inconsistencies."
+      ],
+      [
+        "Planning short video assets",
+        "Write the message and choose a duration before selecting a video workflow."
+      ],
+      [
+        "Confirming download formats",
+        "Match PNG, vector or video exports to the actual campaign requirement."
+      ],
+      [
+        "Checking asset usage rights",
+        "Review logo ownership and third-party media restrictions before client delivery."
+      ]
+    ],
+    "detail": {
+      "howIntro": "Build a design brief, choose the correct creative module, and review the target output.",
+      "usefulHabit": "Check a logo at both small and large sizes before carrying it into campaign graphics.",
+      "featureIntro": "Separate logo development, graphics, video and output licensing into distinct tasks.",
+      "guideIntro": "Eight practical decisions from brand brief to licensed asset export.",
+      "overviewIntro": "Evaluate the creative asset you need rather than assuming every module is enabled.",
+      "limitsIntro": "Check the active modules, output formats and commercial permissions.",
+      "includedNote": "The described creative capabilities are categories to verify in this exact account.",
+      "buyIntro": "Use the existing order route after confirming which creative modules and formats are included.",
+      "review": "List the two or three creative deliverables you need and their export formats.",
+      "after": "Open the enabled module with a sample brief and inspect the asset before use."
+    },
+    "profile": {
+      "name": "Designs.ai",
+      "tagline": "Build campaign visuals while checking the active design modules and export rights.",
+      "usage": "Logo concepts, campaign graphics, video and creative-asset workflows",
+      "description": "Designs.ai brings multiple creative tasks into a common service. Branding, graphics and media generation have changed over time, and an offered account may not enable every advertised module. Check current workspace tools and the license for the output you want.",
+      "features": [
+        [
+          "Brand identity",
+          "Explore logo concepts and maintain a consistent visual direction."
+        ],
+        [
+          "Campaign graphics",
+          "Prepare social posts or marketing graphics for a defined audience."
+        ],
+        [
+          "Video creative",
+          "Check whether the offered account supports the needed video-creation workflow."
+        ],
+        [
+          "Media exports",
+          "Confirm file formats, resolution and commercial-use rights."
+        ]
+      ]
+    },
+    "editorial": {
+      "audiences": [
+        [
+          "Small businesses",
+          "Create initial visual directions for promotions."
+        ],
+        [
+          "Social marketers",
+          "Coordinate campaign graphics and short creative assets."
+        ],
+        [
+          "Brand consultants",
+          "Compare logo concepts and prepare a consistent palette."
+        ],
+        [
+          "Freelance designers",
+          "Develop quick drafts before final visual refinement."
+        ]
+      ],
+      "workflow": [
+        [
+          "Write a design brief",
+          "State the audience, message, style and required formats."
+        ],
+        [
+          "Select a module",
+          "Choose the tool for logo, image, graphic or video work."
+        ],
+        [
+          "Review variations",
+          "Check typography, crop and visual consistency at target sizes."
+        ],
+        [
+          "Export an asset",
+          "Confirm available resolution and license before publishing."
+        ]
+      ],
+      "insights": [
+        [
+          "Different workspaces",
+          "Older module names do not prove the same features are available today."
+        ],
+        [
+          "Commercial rights matter",
+          "Review licensing and logo ownership before sending creative assets to clients."
+        ]
+      ],
+      "faq": [
+        [
+          "Can Designs.ai help with logos?",
+          "Brand and logo creation are among its known uses; check the active module in this account."
+        ],
+        [
+          "Does it offer graphics for social media?",
+          "It is used for marketing visuals, subject to enabled tools and download rights."
+        ],
+        [
+          "Is video creation included in this offer?",
+          "Not automatically. Confirm the current workspace and relevant media tools."
+        ],
+        [
+          "Are designs automatically owned by the buyer?",
+          "No general ownership guarantee follows from access; check the applicable license."
+        ],
+        [
+          "What should I check before ordering?",
+          "Available tools, exports, watermark rules and commercial rights."
+        ]
+      ]
+    }
+  },
+  "doodly": {
+    "overview": "For a short explainer about recycling, write three narration points and assign one scene to each. Show the illustrated bin first, reveal the next graphic after the matching sentence, and leave time for the last message before export. This is a simple hand-drawn presentation, not frame-by-frame character animation.",
+    "included": [
+      "Check authorized desktop installation and available devices.",
+      "Confirm the drawing library, board styles and import tools.",
+      "Verify voiceover recording or imported audio capabilities.",
+      "Inspect resolution choices and video export permissions."
+    ],
+    "guides": [
+      [
+        "Building a three-scene storyboard",
+        "Use one illustration for the problem, one for the explanation and one for the outcome."
+      ],
+      [
+        "Choosing a board look",
+        "Compare whiteboard with blackboard for readability against your chosen line art."
+      ],
+      [
+        "Setting drawing order",
+        "Reveal the main object before its labels so the audience follows the explanation."
+      ],
+      [
+        "Matching narrator pacing",
+        "Adjust scene duration to finish the drawing shortly before the spoken line ends."
+      ],
+      [
+        "Importing a custom image",
+        "Test whether the imported graphic renders as intended before adding it to every scene."
+      ],
+      [
+        "Recording a voiceover",
+        "Read one short paragraph and adjust the animation so it does not outrun the audio."
+      ],
+      [
+        "Reducing clutter",
+        "Limit objects per scene and use a clean ending for the call to action."
+      ],
+      [
+        "Reviewing export quality",
+        "Render a short test, check legibility on mobile and confirm permitted resolution."
+      ]
+    ],
+    "detail": {
+      "howIntro": "Plan three concise scenes, place drawings and synchronize the narration.",
+      "usefulHabit": "Time each hand-drawn reveal to the spoken point so the viewer has time to understand it.",
+      "featureIntro": "Edit scenes, board styles, custom drawings and audio as separate production tasks.",
+      "guideIntro": "Eight practical whiteboard-video tasks from storyboard to final render.",
+      "overviewIntro": "See how a spoken explanation becomes an illustrated sequence.",
+      "limitsIntro": "Verify installation access, asset packs and video export rights.",
+      "includedNote": "The four checks describe software capabilities but do not grant unverified license or resolution rights.",
+      "buyIntro": "Confirm the Doodly installation and export options available through the existing order route.",
+      "review": "Check desktop installation, board styles, audio and export before buying.",
+      "after": "Follow the provided access instructions, build a short practice scene and confirm the enabled export."
+    },
+    "profile": {
+      "name": "Doodly",
+      "tagline": "Build illustrated explainer scenes with timed hand-drawn animation.",
+      "usage": "Whiteboard video scenes, imported graphics and synchronized narration",
+      "description": "Doodly creates sketch-style explainer videos using illustrated objects, scene timing and audio. Whiteboard, blackboard and other supported board styles change the look without changing the production workflow. Check installation rights, included libraries and export options in the offered account.",
+      "features": [
+        [
+          "Scene editor",
+          "Place illustrated objects on a timeline and adjust their drawing order."
+        ],
+        [
+          "Board backgrounds",
+          "Choose whiteboard, blackboard or other supported board styles."
+        ],
+        [
+          "Custom illustrations",
+          "Import images and inspect drawing paths where available."
+        ],
+        [
+          "Narration and export",
+          "Sync spoken audio with scenes and produce a reviewable video."
+        ]
+      ]
+    },
+    "editorial": {
+      "audiences": [
+        [
+          "Teachers",
+          "Explain a concept using short illustrated scenes."
+        ],
+        [
+          "Course creators",
+          "Match narration to diagrams and timing."
+        ],
+        [
+          "Marketing teams",
+          "Produce a simple product-process explainer."
+        ],
+        [
+          "Freelance editors",
+          "Assemble storyboard-based whiteboard videos for clients."
+        ]
+      ],
+      "workflow": [
+        [
+          "Write a narration outline",
+          "Split the explanation into short scene-sized ideas."
+        ],
+        [
+          "Arrange the doodles",
+          "Choose board style and position one main illustration per scene."
+        ],
+        [
+          "Set timing and sound",
+          "Align drawing motion to spoken sentences and transitions."
+        ],
+        [
+          "Render and review",
+          "Export a sample and inspect legibility and pacing."
+        ]
+      ],
+      "insights": [
+        [
+          "Installation and library access",
+          "Account licensing and available illustration packs need confirmation."
+        ],
+        [
+          "Export permissions",
+          "Do not assume HD, unlimited renders or a permanent local desktop license."
+        ]
+      ],
+      "faq": [
+        [
+          "Does Doodly create hand-drawn whiteboard videos?",
+          "Yes. Its editor animates illustrated objects in supported board styles."
+        ],
+        [
+          "Can I use my own illustrations?",
+          "Doodly supports imported images; test the available drawing controls in the offered installation."
+        ],
+        [
+          "Can narration be added?",
+          "The software supports voiceover recording or importing audio for scene timing."
+        ],
+        [
+          "Is Doodly a full character animation studio?",
+          "No. Its main workflow is sketch-style scene animation, not detailed frame-by-frame character animation."
+        ],
+        [
+          "Does this listing guarantee desktop installation and HD export?",
+          "No. Confirm installation authorization, asset libraries and output permissions for this account."
+        ]
+      ]
+    }
+  }
+};
+export const b13CopyQuality=Object.fromEntries(Object.entries(b13).map(([slug,record])=>[slug,record.detail]));
