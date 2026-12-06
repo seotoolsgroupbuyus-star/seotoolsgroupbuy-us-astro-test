@@ -211,19 +211,26 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B13: Remaining catalog (5 records)
 
-**B13 IMPLEMENTATION AND SOURCE AUDIT COMPLETE, FINAL VISUAL/BRAND GATE PARTIAL.** Five CMS records individually classified, original $5 listed values and existing contact/order routes preserved. Every published page has a dedicated overview, four feature headings, four audience cards, four workflow steps, two key limitations, four account checks, eight nonrepeating guides, five schema-matched FAQs and four relevant published related links. Creator AI and DeepFlush cannot be assigned a verified premium module or official provider from the available historical listing, so their pages explicitly request a working service demonstration and do not invent capabilities. The other three have verifiable product workflows with cautious account-access conditions. Fake initials PNGs and an unrelated image were detached, replaced by accurate readable brand-name fallbacks. Crunchyroll uses a recognizable locally stored SVG icon.
+**DETAILED SECOND-PASS AUDIT: IMPLEMENTED, REWRITTEN AND PUBLICLY VERIFIED; 15/19 gates fully supported, 4 PARTIAL.** Re-read five CMS JSON bodies and their dedicated editorial, feature and guide modules, actual relevant HTML inside the provided archive, route precedence, cards, icons, metadata, prices, live screenshots and shop search. Corrected misleading DeepFlush backlink excerpt, five repetitive legacy CMS bodies, B13 rendered semantic overlaps and false public category classification for the two unidentified products. No source website or archive names added to public content or code.
 
-**Quality status: 16/19 applicable acceptance checks clear with documented source/CI/public evidence; #2 is PARTIAL because the Creator AI listing does not provide matching substantive individual product HTML, #7 PARTIAL because Creator AI and DeepFlush service identities/account entitlements are unverified, #8 PARTIAL because authentic local brand logos for these four products are not yet verified.** Do not claim 19/19 or independently tested paid activation. The owner previously confirmed the protected payment flow.
+**Protected data:** All five original $5 sale prices, $10 regular prices, product slugs, existing contact/order URLs and activation code remain unchanged. DeepFlush's stored "Check Availability" button label is preserved in its CMS record. No paid order was repeated.
 
-Latest passing automated browser evidence at source revision `af7ab74b`: B13 live run `47588637763` passed all **15/15 responsive views** and **5/5 shop searches**, including current FAQ schema and related links. Source quality run `47588637691` PASS, Astro `47588637725` PASS, CMS `47588637685` PASS, website `47588637696` PASS, internal links `47588637717` PASS and offline readiness `47588637702` PASS. The newer brand-card verification run `47588738758` PASS also checked actual shop search results, locally recognized logo or readable brand-name fallback, and informative summaries for all five products. Screenshots and JSON were archived by that workflow. This is not proof that unverified original logos or account entitlements have been obtained. Manual screenshot aesthetics and actual paid account rights remain unverified.
+**Evidence:**
+- Fresh B13 source validation and Astro build on commit `b22bbc4f`: workflow `47589519061` PASS and `47589519092` PASS.
+- Fresh CMS integration `47589519084` PASS and website verification `47589519118` PASS.
+- Fresh public-page run `47589519079` PASS: 15/15 page viewport checks, 5/5 shop search/card checks, schema FAQs, related-product links, no broken images, resolved SVG IDs, no unexpected horizontal overflow, and neutral "ACCESS VERIFICATION" category for the two unidentified service listings.
+- Full-page 1440px desktop and 375px mobile screenshots individually reviewed; compact hero, title, CTA, body layout and mobile text appeared legible. Desktop and mobile screenshots are from the automated QA artifact, with the subsequent label-specific assertion passing on the latest revision.
+- Full point-by-point record and before/after editorial comparison: `docs/b13-detailed-19-point-reaudit-2026-12-06.md`.
 
-| Product slug | Track | Content and account status | Browser and image status |
-|---|---|---|---|
-| `creator-ai` | Published $5, existing contact/Order Now unchanged | Four buyer-verification capabilities, identity unverified; no invented video-editing package | 3/3 responsive PASS; fake initial logo detached; original logo pending |
-| `crunchyroll` | Published $5, original contact/Order Now unchanged | Regional anime catalog, episode, audio, device and simultaneous-stream checks | 3/3 responsive PASS; recognizable local logo |
-| `deepflush` | Published $5, existing contact/Check Availability unchanged | Current provider and premium reports not established, no fabricated backlink claims | 3/3 responsive PASS; unrelated legacy image detached; logo pending |
-| `designsai` | Published $5, original contact/Order Now unchanged | Brand, social, media and rights workflows; current account modules unverified | 3/3 responsive PASS; fake initials detached; official logo pending |
-| `doodly` | Published $5, original contact/Order Now unchanged | Whiteboard scene, imported drawings, voiceover and video-export tasks | 3/3 responsive PASS; readable brand fallback, original logo pending |
+**Four unresolved gates:** #2 historical per-product source support incomplete (only Doodly was substantial); #7 Creator AI and DeepFlush identities/current entitlements unverified; #8 authentic brand artwork missing for Creator AI, DeepFlush, Designs.ai and Doodly (safe wordmarks instead); #10 Crunchyroll has three true streaming alternatives and one adjacent video tool, so not all four links are equally relevant. No invented claims, source identity, specific price savings or usage entitlements were added to fill these gaps.
+
+| Product slug | Source, editorial and factual status | Latest public status |
+|---|---|---|
+| `creator-ai` | CMS and 8 guides rewritten; verification steps instead of inventing AI video modules; identity remains open | 3/3 responsive PASS, neutral category, readable wordmark |
+| `crunchyroll` | 4 features, 8 guides, 5 FAQs; revised regional episodes, subs/dubs, device and concurrent-playback explanations | 3/3 responsive PASS, recognizable local mark; one adjacent related item |
+| `deepflush` | Removed unsupported backlink SEO snippets, unrelated image and repeated generic copy; no confirmed working premium module | 3/3 responsive PASS, neutral category and honest fallback |
+| `designsai` | Old unrelated CMS prose replaced by task-specific creative workflows, format and rights checks | 3/3 responsive PASS; original brand logo pending |
+| `doodly` | Distinct storyboarding, drawing order, Smart Draw imports, narrator timing and render examples | 3/3 responsive PASS; original brand logo pending |
 
 ### B14: Remaining catalog (5 records)
 
