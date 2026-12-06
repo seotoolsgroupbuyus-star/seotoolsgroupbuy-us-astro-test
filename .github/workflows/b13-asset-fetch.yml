@@ -1,0 +1,24 @@
+name: Inspect B13 official brand assets
+on:
+  push:
+    paths:
+      - 'scripts/inspect-b13-logo-candidates.py'
+      - '.github/workflows/b13-asset-fetch.yml'
+  workflow_dispatch:
+jobs:
+  official-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install image verification
+        run: pip install pillow
+      - name: Download official-site candidate logos
+        run: python scripts/inspect-b13-logo-candidates.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b13-official-logo-candidates
+          path: reports/b13-logo-candidates/
