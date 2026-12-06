@@ -45,6 +45,13 @@ for(const slug of cases){
  assert(record.seoTitle&&record.seoDescription&&record.seoTitle.length<75,prefix+'SEO metadata missing or oversized');
  assert(!/[—–]/.test(plainBody+' '+record.excerpt),prefix+'legacy content punctuation');
  if(slug==='deepflush')assert(!/backlink research requirements|backlink tool access/i.test(record.excerpt+' '+record.shortDescription+' '+record.seoTitle),prefix+'unverified backlink offer remains in snippet');
+ if(slug==='deepflush'){
+   assert(record.categories.some(c=>c.slug==='seo-tools'),prefix+'historical SEO audit category absent');
+   assert(!record.categories.some(c=>/backlink/i.test(c.slug)),prefix+'unsupported backlink classification remains');
+   assert(/historical|older/i.test(record.content)&&/seo audit/i.test(record.content.toLowerCase()),prefix+'historical SEO audit context missing');
+   assert(/not been independently verified|not established|not confirmed/i.test(item.profile.description),prefix+'current provider disclaimer missing');
+   assert(/SEO AUDIT \(UNVERIFIED\)/.test(router),prefix+'unverified public category label missing');
+ }
  const text=JSON.stringify(item)+' '+record.content;
  assert(!/[—–]/.test(text),prefix+'unnecessary long punctuation');
  assert(!/\b(?:source archive|competitor zip|research notes|copied from)\b/i.test(text),prefix+'internal process wording');
