@@ -22,7 +22,7 @@ export const b13={
       ],
       [
         "Verifying video functions",
-        "Request a real export rather than assuming a video button is enabled."
+        "Inspect a completed media file for usable resolution, file type and playback."
       ],
       [
         "Reviewing file formats",
@@ -46,7 +46,7 @@ export const b13={
       "usefulHabit": "Request a demonstration of the one function that will determine whether this offer suits your work.",
       "featureIntro": "These are verification steps, not confirmed premium modules.",
       "guideIntro": "Eight concrete checks to avoid buying access to an unidentified application.",
-      "overviewIntro": "The name alone cannot tell you which app or account is supplied.",
+      "overviewIntro": "A similarly named application could provide entirely different creative tools.",
       "limitsIntro": "No video, script or export entitlement is confirmed until the application is identified.",
       "includedNote": "These rows are verification questions. None of them promises access to an unverified module.",
       "buyIntro": "Use the existing contact route to confirm service identity and available functionality before proceeding.",
@@ -65,7 +65,7 @@ export const b13={
         ],
         [
           "Working demonstration",
-          "Request a non-sensitive example showing the function you want to use."
+          "Show one public sample project being processed from an input to a saved result."
         ],
         [
           "Deliverable format",
@@ -99,7 +99,7 @@ export const b13={
       "workflow": [
         [
           "Identify the application",
-          "Request the exact service and a current dashboard screenshot."
+          "Match the account header, service URL and visible module names to the offered application."
         ],
         [
           "Choose the required task",
@@ -107,7 +107,7 @@ export const b13={
         ],
         [
           "Demonstrate one feature",
-          "Ask for a sample that proves the required module works."
+          "For a proposed video editor, watch a short project move from scene editing to export."
         ],
         [
           "Check use rights",
@@ -149,11 +149,11 @@ export const b13={
     }
   },
   "crunchyroll": {
-    "overview": "If you want to follow a currently airing anime, search for its exact title and season first. Open the episode list, check the audio language and subtitle options, and verify that it plays on the device you intend to use. A title advertised in one region may not be available in another.",
+    "overview": "If you want to follow a currently airing anime, search for its exact title and season first. Open the episode list, check the audio language and subtitle options, and verify that it plays on the device you intend to use. Regional licensing determines whether that particular season can be watched locally.",
     "included": [
       "Ask whether browser-only or mobile and television playback is available.",
       "Check audio and subtitle choices for your target title.",
-      "Confirm supported region and simultaneous-stream rules.",
+      "Ask how many simultaneous devices the specific account allows.",
       "Ask whether saved watch history or profiles are private."
     ],
     "guides": [
@@ -193,10 +193,10 @@ export const b13={
     "detail": {
       "howIntro": "Choose an anime title, verify your language and region, then check the offered playback device.",
       "usefulHabit": "Search the exact season before buying; a series can exist in the catalog without the episodes or dub you want.",
-      "featureIntro": "Find out what you can watch on the account and on which device.",
+      "featureIntro": "Compare local episode availability separately from the supplied playback method.",
       "guideIntro": "Eight checks covering episodes, languages, releases and playback restrictions.",
       "overviewIntro": "Start with the specific anime title rather than assuming that every region has the same library.",
-      "limitsIntro": "Confirm viewing region, device support and streams before ordering.",
+      "limitsIntro": "Check the permitted market and account concurrency policy, not just the show title.",
       "includedNote": "The listed categories describe playback checks, not guaranteed premium plan benefits.",
       "buyIntro": "Use the existing contact link to confirm playback and stream limits before ordering.",
       "review": "Confirm your anime title, region and playback device.",
@@ -210,11 +210,11 @@ export const b13={
       "features": [
         [
           "Anime library",
-          "Browse available series, films and seasons in your supported country."
+          "Search the exact anime title and inspect its season and episode listing."
         ],
         [
           "Episode availability",
-          "Check whether a particular season or new episode is available for viewing."
+          "Look for the latest episode of a selected series and note its local release listing."
         ],
         [
           "Language choices",
@@ -222,7 +222,7 @@ export const b13={
         ],
         [
           "Playback devices",
-          "Confirm browser, phone or television access for the offered arrangement."
+          "Identify the playback app or browser supported by the account you receive."
         ]
       ]
     },
@@ -320,7 +320,7 @@ export const b13={
       ],
       [
         "Validating the output",
-        "Ask how a reported metric was produced and whether supporting data is visible."
+        "Inspect available fields and definitions instead of trusting an unexplained score."
       ],
       [
         "Checking the report date",
@@ -355,19 +355,19 @@ export const b13={
       "name": "DeepFlush",
       "tagline": "Check the provider and working functions of this older marketing-tool listing.",
       "usage": "Unverified legacy tool identity and dashboard access",
-      "description": "The older DeepFlush record does not identify an independently verifiable current software interface or a dependable feature list. Treat descriptions of backlinks, crawling or AI functions as unconfirmed until an actual working service is demonstrated.",
+      "description": "The older DeepFlush listing provides no working dashboard, identifiable provider or dependable feature specification. Treat descriptions of backlinks, crawling or AI functions as unconfirmed until an actual working service is demonstrated.",
       "features": [
         [
           "Provider verification",
-          "Request the official software name and functioning login screen."
+          "Record the application's actual domain and the page on which a legitimate session opens."
         ],
         [
           "Dashboard inspection",
-          "Confirm which sections exist in the current account."
+          "List visible report menus and distinguish them from promotional labels."
         ],
         [
           "Report demonstration",
-          "Ask to see one reproducible report with a non-sensitive input."
+          "Use a public test input and ask for an output that can be independently inspected."
         ],
         [
           "Export and privacy checks",
@@ -405,7 +405,7 @@ export const b13={
         ],
         [
           "Inspect a sample",
-          "Request a demonstration using publicly available input."
+          "For a claimed domain report, request the exact input URL and a dated result."
         ],
         [
           "Verify the purchase fit",
@@ -450,9 +450,9 @@ export const b13={
     "overview": "A café preparing a new weekend menu campaign could first choose a logo and two brand colors, then adapt the same style for a square social post and short announcement video. Check whether the account provides the required asset formats before committing to production.",
     "included": [
       "Confirm the available logo and graphic tools in this account.",
-      "Check whether image and video tasks are enabled.",
+      "Open the relevant creative module and inspect its available input controls.",
       "Inspect output sizes, downloaded formats and any watermarks.",
-      "Review permitted commercial use for every media asset."
+      "Check whether third-party imagery and generated marks have separate usage restrictions."
     ],
     "guides": [
       [
@@ -495,7 +495,7 @@ export const b13={
       "guideIntro": "Eight practical decisions from brand brief to licensed asset export.",
       "overviewIntro": "Evaluate the creative asset you need rather than assuming every module is enabled.",
       "limitsIntro": "Check the active modules, output formats and commercial permissions.",
-      "includedNote": "The described creative capabilities are categories to verify in this exact account.",
+      "includedNote": "Treat the tool list as a task guide and check each needed output in the current workspace.",
       "buyIntro": "Use the existing order route after confirming which creative modules and formats are included.",
       "review": "List the two or three creative deliverables you need and their export formats.",
       "after": "Open the enabled module with a sample brief and inspect the asset before use."
@@ -504,7 +504,7 @@ export const b13={
       "name": "Designs.ai",
       "tagline": "Build campaign visuals while checking the active design modules and export rights.",
       "usage": "Logo concepts, campaign graphics, video and creative-asset workflows",
-      "description": "Designs.ai brings multiple creative tasks into a common service. Branding, graphics and media generation have changed over time, and an offered account may not enable every advertised module. Check current workspace tools and the license for the output you want.",
+      "description": "Designs.ai brings multiple creative tasks into a common service. Logo concepts, social graphics and video outputs may be handled in separate modules; verify the one that produces your deliverable. Check current workspace tools and the license for the output you want.",
       "features": [
         [
           "Brand identity",
@@ -520,7 +520,7 @@ export const b13={
         ],
         [
           "Media exports",
-          "Confirm file formats, resolution and commercial-use rights."
+          "Inspect the actual download menu and the relevant license for the final asset."
         ]
       ]
     },
@@ -599,7 +599,7 @@ export const b13={
     "overview": "For a short explainer about recycling, write three narration points and assign one scene to each. Show the illustrated bin first, reveal the next graphic after the matching sentence, and leave time for the last message before export. This is a simple hand-drawn presentation, not frame-by-frame character animation.",
     "included": [
       "Check authorized desktop installation and available devices.",
-      "Confirm the drawing library, board styles and import tools.",
+      "Check whether the included drawing library covers your lesson or marketing topic.",
       "Verify voiceover recording or imported audio capabilities.",
       "Inspect resolution choices and video export permissions."
     ],
@@ -644,7 +644,7 @@ export const b13={
       "guideIntro": "Eight practical whiteboard-video tasks from storyboard to final render.",
       "overviewIntro": "See how a spoken explanation becomes an illustrated sequence.",
       "limitsIntro": "Verify installation access, asset packs and video export rights.",
-      "includedNote": "The four checks describe software capabilities but do not grant unverified license or resolution rights.",
+      "includedNote": "Use the capability rows to plan a short sample animation; installation and license rights must be confirmed separately.",
       "buyIntro": "Confirm the Doodly installation and export options available through the existing order route.",
       "review": "Check desktop installation, board styles, audio and export before buying.",
       "after": "Follow the provided access instructions, build a short practice scene and confirm the enabled export."
