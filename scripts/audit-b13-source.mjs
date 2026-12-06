@@ -15,7 +15,7 @@ const related={
 crunchyroll:['chaupal-tv','netflix','prime-video','animoto'],
 deepflush:['ahrefs','majestic','serpstat','moz'],
 designsai:['canva','freepik','envato-elements','creative-fabrica'],
-doodly:['vyond','videoscribe','pictory','invideo-io']
+doodly:['vyond','capcut','pictory','invideo-io']
 };
 for(const slug of cases){
  const item=b13[slug];
