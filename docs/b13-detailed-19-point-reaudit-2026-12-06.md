@@ -88,3 +88,12 @@ Fresh B13 CI run `47589519061`, Astro `47589519092`, CMS `47589519084`, site `47
 ## Source-safe editing rules
 
 Only the named products themselves may appear as entities in customer copy. Do not add competitor-site names, archived website names, archive names, screenshots of research material or external provenance comments to public pages, product JSON, component comments or code symbols. The intended product facts are rewritten into independent natural English; source prices or trial and usage promises are excluded.
+
+## DeepFlush independent web verification update (2026-12-06)
+
+Independent web research corroborates that historical seller catalogs labeled DeepFlush an **SEO audit** tool. That classification is more specific than the old generic unidentified-software content. However, the historical product detail HTML contains no trustworthy audit-module names and no independently identifiable current official provider, product domain, live dashboard or functioning service proof was found. The same product name also exists in unrelated industries, so no matching name may be adopted as this software's vendor without account evidence.
+
+**Changes shipped:** Replaced the DeepFlush CMS overview with SEO audit questions and clear evidence standards; retained a historical qualifier; removed unsupported backlink category assignments; clarified that site crawls, backlink reports, exports and limits are not verified; rewrote four feature/check cards, eight task-specific guides, four audiences and five FAQs; and changed both detail and shop categories to **SEO AUDIT (UNVERIFIED)**. Source QA now rejects unsupported backlink labels and missing verification caveats. The original `deepflush` slug, $5/$10 prices, existing contact destination, `Check Availability` button, published status and payment implementation were preserved.
+
+**Decision:** Historical category classification is verified. Current independent provider and exact reseller account entitlements remain **UNVERIFIED**, so checklist #7 cannot truthfully be marked an unconditional pass. There is no basis to invent vendor URLs, credits or premium audit features. Original logo work was explicitly deferred by the owner.
+
