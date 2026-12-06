@@ -65,12 +65,15 @@ try{
    const cards=[...document.querySelectorAll('[data-static-card]')];
    const matches=cards.filter(card=>card.querySelector('a[href]')?.pathname==='/'+slug+'/');
    const visible=matches.filter(card=>getComputedStyle(card).display!=='none'&&!card.hidden);
-   return {links:matches.length,visible:visible.length,cardTotal:cards.length,firstLinks:cards.slice(0,4).map(card=>card.querySelector('a[href]')?.pathname||'')};
+   return {links:matches.length,visible:visible.length,cardTotal:cards.length,hasBrief:!!matches[0]?.querySelector('.stgb-related-card__brief'),hasBrand:!!matches[0]?.querySelector('.stgb-related-card__fallback, .stgb-related-card__img'),brandText:matches[0]?.querySelector('.stgb-related-card__fallback')?.textContent?.trim()||'',brandImage:matches[0]?.querySelector('.stgb-related-card__img')?.getAttribute('src')||''};
   },slug);
   report.shop.push({slug,...data});
   if(!data.links||!data.visible){
    failed('shop',slug,'Product missing from filtered catalog: '+JSON.stringify(data));
   }
+  if(data.visible&&(!data.hasBrief||!data.hasBrand))failed('shop',slug,'Missing branded card or informative summary: '+JSON.stringify(data));
+  if(data.visible&&slug==='crunchyroll'&&!data.brandImage.includes('/product-logos/crunchyroll.svg'))failed('shop',slug,'Original mark not used');
+  if(data.visible&&slug!=='crunchyroll'&&!data.brandText)failed('shop',slug,'Unverified initials shown instead of readable brand name');
   console.log('B13 SHOP',slug,data.visible?'PASS':'FAIL',JSON.stringify(data));
  }
  await shop.screenshot({path:'reports/b13-live/shop-desktop.png',fullPage:true});
