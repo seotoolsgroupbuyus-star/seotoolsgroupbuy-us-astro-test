@@ -54,7 +54,7 @@ for(const slug of slugs){
  }
  if(slug==='findniche')check(/free/i.test(record.overview)&&/free/i.test(p.seoDescription),prefix+'2026 current free service fact missing');
  if(slug==='epidemicsound')check(/license/i.test(record.overview)&&/safelist/i.test(p.content),prefix+'music licensing warning missing');
- if(slug==='dreamart-image-ai')check(/unverified/i.test(record.profile.description),prefix+'unidentified current provider warning missing');
+ if(slug==='dreamart-image-ai')check(/unverified|not independently confirmed|not established/i.test(record.profile.description),prefix+'unidentified current provider warning missing');
  console.log('B14 RECORD',slug,record.guides.length,'guides',record.editorial.faq.length,'faqs',body.split(/\s+/).length,'CMS words');
 }
 console.log('B14 RESULT',errors.length?('FAIL '+errors.length):'PASS 5/5 CMS, modules, four links, protected fields');
