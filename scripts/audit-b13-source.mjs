@@ -11,7 +11,7 @@ assert(template.includes('b13[entry.slug]')&&router.includes('b13[entry.slug]'),
 assert(router.includes('b13Related[entry.slug]'),'Curated related routing missing');
 assert(hero.includes('b13PendingOriginalLogo'),'Missing unverified logo guard');
 const related={
-'creator-ai':['chatgpt','invideo-io','pictory','canva'],
+'creator-ai':['frase','surfer-seo','writerzen','neuronwriter'],
 crunchyroll:['chaupal-tv','netflix','prime-video','skillshare'],
 deepflush:['ahrefs','majestic','serpstat','moz'],
 designsai:['canva','freepik','envato-elements','creative-fabrica'],
@@ -30,6 +30,7 @@ for(const slug of cases){
  assert(item.profile.features.length===4&&item.editorial.audiences.length===4&&item.editorial.workflow.length===4&&item.editorial.insights.length===2&&item.editorial.faq.length===5,prefix+'editorial coverage incomplete');
  assert(item.guides.length===8&&item.included.length===4,prefix+'guide coverage incomplete');
  assert(related[slug].length===4&&new Set(related[slug]).size===4,prefix+'related list mismatch');
+ if(slug==='creator-ai')assert(/creaitor/i.test(item.profile.description)&&/Article Wizard|SERP Beater/i.test(item.profile.features.flat().join(' ')),prefix+'specific software mapping missing');
  for(const other of related[slug]){
   assert(existsSync('content/products/'+other+'.json'),prefix+'related record missing '+other);
   if(existsSync('content/products/'+other+'.json')){
@@ -52,7 +53,7 @@ for(const slug of cases){
  assert(new Set(headings).size===8,prefix+'repeated guide title');
  const questions=item.editorial.faq.map(x=>x[0]);
  assert(new Set(questions).size===5,prefix+'repeated FAQ question');
- if(['creator-ai','deepflush'].includes(slug))assert(/unverified|not established|not confirmed|requires confirmation|does not identify|not independently verifiable|not been independently verified/i.test(item.profile.description),prefix+'identity warning missing');
+ if(['deepflush'].includes(slug))assert(/unverified|not established|not confirmed|requires confirmation|does not identify|not independently verifiable|not been independently verified/i.test(item.profile.description),prefix+'identity warning missing');
  console.log('B13 SOURCE',slug,'audited');
 }
 console.log('B13 SOURCE RESULT',errors.length?'FAIL':'PASS',errors.length);
