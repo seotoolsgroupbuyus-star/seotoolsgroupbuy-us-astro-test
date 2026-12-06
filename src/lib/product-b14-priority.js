@@ -1,0 +1,755 @@
+export const b14={
+  "ecomhunt": {
+    "overview": "For a home storage shop, use curated product listings to find three relevant organizers. Check Lucky filters and Tracker signals when available, then calculate delivered cost and margin from real supplier quotes. A popular product is not automatically a sound inventory decision.",
+    "profile": {
+      "name": "Ecomhunt",
+      "tagline": "Research curated dropshipping products and test real selling economics.",
+      "usage": "Product discovery and ecommerce research",
+      "description": "Ecomhunt publishes curated product picks and offers Lucky product filters and Tracker modules. These help create testable ideas, but featured products or estimated margins do not guarantee sales. Confirm which research modules the offered account enables.",
+      "features": [
+        [
+          "Curated Products",
+          "Inspect relevant shortlisted items and their market positioning."
+        ],
+        [
+          "Ecomhunt Lucky",
+          "Filter new product candidates by available niche and discovery settings."
+        ],
+        [
+          "Ecomhunt Tracker",
+          "Watch a shortlisted product's changing signals rather than relying on one screenshot."
+        ],
+        [
+          "Ad Inspiration",
+          "Review supplier and creative examples without assuming their results are profitable."
+        ]
+      ]
+    },
+    "editorial": {
+      "audiences": [
+        [
+          "New dropshippers",
+          "Select a manageable first product test instead of buying inventory blindly."
+        ],
+        [
+          "Store owners",
+          "Find possible new offers that fit an existing customer base."
+        ],
+        [
+          "Ad marketers",
+          "Turn a product angle into an original advertisement with testable claims."
+        ],
+        [
+          "Product analysts",
+          "Check supplier costs and competitive positioning before recommending items."
+        ]
+      ],
+      "workflow": [
+        [
+          "Define the niche",
+          "Pick buyer location, price range and the problem a product solves."
+        ],
+        [
+          "Review curated picks",
+          "Choose three candidate items and examine their available research details."
+        ],
+        [
+          "Investigate economics",
+          "Request real supplier, delivery and returns costs."
+        ],
+        [
+          "Test small",
+          "Measure your own advertising and sales results before scaling."
+        ]
+      ],
+      "insights": [
+        [
+          "Curation is not proof",
+          "Suggested margins exclude many fulfillment and customer acquisition costs."
+        ],
+        [
+          "Plan tiers differ",
+          "Official Ecomhunt feature and tracking limits vary by tier and reseller access."
+        ]
+      ],
+      "faq": [
+        [
+          "What is Ecomhunt?",
+          "A curated ecommerce product research service with discovery and tracking modules."
+        ],
+        [
+          "Is Ecomhunt Lucky available?",
+          "It is an official platform module. Verify the exact supplied account tier."
+        ],
+        [
+          "Does Ecomhunt guarantee winning products?",
+          "No. Product curation and advertising clues do not guarantee actual sales."
+        ],
+        [
+          "Can I track product changes?",
+          "Ecomhunt documents a Tracker feature, subject to account permissions."
+        ],
+        [
+          "Are supplier and advertising costs included in estimates?",
+          "Check real fulfillment and advertising costs yourself before deciding."
+        ]
+      ]
+    },
+    "included": [
+      "Confirm the actual curated product database and search filters.",
+      "Verify Ecomhunt Lucky and Tracker access and quotas.",
+      "Check availability of supplier and advertising examples.",
+      "Review saved projects and export restrictions."
+    ],
+    "guides": [
+      [
+        "Finding a useful niche",
+        "Define a specific buyer and problem rather than choosing the top-ranked item."
+      ],
+      [
+        "Evaluating the featured pick",
+        "Read the product details and compare their price clues with real competitors."
+      ],
+      [
+        "Using Lucky filters",
+        "Apply an available filter to narrow down items for your store category."
+      ],
+      [
+        "Monitoring interest",
+        "Record dated changes from Tracker for your shortlisted items."
+      ],
+      [
+        "Inspecting advertisements",
+        "Identify an original demonstration angle without copying competitor claims."
+      ],
+      [
+        "Checking the supplier",
+        "Compare minimum order, shipping, variants and return obligations."
+      ],
+      [
+        "Calculating margin",
+        "Include taxes, returns, payment fees, packaging and advertising costs."
+      ],
+      [
+        "Recording a controlled test",
+        "Track test budget, click costs, inquiries and actual orders."
+      ]
+    ],
+    "detail": {
+      "overviewIntro": "Learn the actual workflow before choosing access.",
+      "featureIntro": "Review named functions and the current account permissions.",
+      "howIntro": "Pick buyer location, price range and the problem a product solves.",
+      "usefulHabit": "Suggested margins exclude many fulfillment and customer acquisition costs.",
+      "limitsIntro": "Official Ecomhunt feature and tracking limits vary by tier and reseller access.",
+      "guideIntro": "Eight practical steps and decisions for this particular tool.",
+      "includedNote": "Confirm actual reports, limits and permitted rights before buying.",
+      "buyIntro": "Use the existing order route and confirm the exact account permissions.",
+      "review": "Pick buyer location, price range and the problem a product solves.",
+      "after": "Request real supplier, delivery and returns costs."
+    }
+  },
+  "epidemicsound": {
+    "overview": "For a six-minute tutorial, choose a quiet instrumental underneath speech and add a few interface sounds for clarity. Before the final upload, confirm that the actual production and channel are legally safelisted under an authorized Epidemic Sound license. Shared access alone does not grant those publishing rights.",
+    "profile": {
+      "name": "Epidemic Sound",
+      "tagline": "Search soundtracks and sound effects with proper publishing clearance.",
+      "usage": "Music library and licensed soundtracking",
+      "description": "Epidemic Sound provides music and sound effects to soundtrack online productions. An account login or download does not independently authorize a third party to publish tracks. Verify the actual plan, license holder, channel safelisting and commercial rights.",
+      "features": [
+        [
+          "Music Library",
+          "Find a track that matches mood, scene pacing and voiceover."
+        ],
+        [
+          "Sound Effects",
+          "Add selected transition or environment sounds where the edit needs them."
+        ],
+        [
+          "Search Filters",
+          "Explore genre, mood and other available discovery fields."
+        ],
+        [
+          "Channel Safelisting",
+          "Verify the intended publishing account is covered by an authorized license."
+        ]
+      ]
+    },
+    "editorial": {
+      "audiences": [
+        [
+          "YouTubers",
+          "Confirm their publishing channel is appropriately cleared before releasing a video."
+        ],
+        [
+          "Podcast editors",
+          "Choose music that leaves space for speech and review podcast usage rights."
+        ],
+        [
+          "Freelance video editors",
+          "Match scene rhythm to the soundtrack while checking client permissions."
+        ],
+        [
+          "Brand producers",
+          "Check whether paid advertising or commercial delivery needs another plan."
+        ]
+      ],
+      "workflow": [
+        [
+          "Choose the audio mood",
+          "Decide whether narration needs quiet background or a stronger musical build."
+        ],
+        [
+          "Preview and mix",
+          "Compare track transitions and speech intelligibility on a real edit."
+        ],
+        [
+          "Check the license",
+          "Request the plan owner, authorized user rights and channel clearing evidence."
+        ],
+        [
+          "Deliver when licensed",
+          "Keep license proof and publish only within the covered production."
+        ]
+      ],
+      "insights": [
+        [
+          "A download is not a license",
+          "Sharing credentials does not automatically clear a separate creator channel."
+        ],
+        [
+          "Rights depend on use",
+          "Personal publishing, client videos and digital advertising can require different licensing."
+        ]
+      ],
+      "faq": [
+        [
+          "Does Epidemic Sound offer music and effects?",
+          "Yes, the official platform provides both libraries."
+        ],
+        [
+          "Does group-buy access itself license my YouTube channel?",
+          "No. Channel rights require an authorized plan and clearing."
+        ],
+        [
+          "What is safelisting?",
+          "Connecting or clearing a covered channel or video under the account's licensing rules."
+        ],
+        [
+          "Can I use it in a brand advertisement?",
+          "Only if the actual license covers that intended commercial use."
+        ],
+        [
+          "Is downloading enough to avoid copyright claims?",
+          "No. Verify authorization and the proper channel or production license."
+        ]
+      ]
+    },
+    "included": [
+      "Confirm music search and preview availability.",
+      "Identify the exact official subscription and authorized users.",
+      "Request proof of channel/video safelisting where applicable.",
+      "Check downloads, client usage and advertising rights."
+    ],
+    "guides": [
+      [
+        "Finding a restrained soundtrack",
+        "Choose music that supports rather than competes with narration."
+      ],
+      [
+        "Filtering by mood",
+        "Compare a hopeful mood with a suspenseful one against the same scene."
+      ],
+      [
+        "Adding sound effects",
+        "Reserve short effects for cuts or meaningful actions."
+      ],
+      [
+        "Checking volume",
+        "Listen on phone speakers and keep spoken instructions intelligible."
+      ],
+      [
+        "Identifying the license owner",
+        "Check whose subscription and lawful account permissions apply."
+      ],
+      [
+        "Clearing a channel",
+        "Verify that the specific channel or production can be safelisted."
+      ],
+      [
+        "Handling client videos",
+        "Review professional and commercial rights before delivery."
+      ],
+      [
+        "Saving proof",
+        "Keep the valid clearing confirmation for the actual published project."
+      ]
+    ],
+    "detail": {
+      "overviewIntro": "Learn the actual workflow before choosing access.",
+      "featureIntro": "Review named functions and the current account permissions.",
+      "howIntro": "Decide whether narration needs quiet background or a stronger musical build.",
+      "usefulHabit": "Sharing credentials does not automatically clear a separate creator channel.",
+      "limitsIntro": "Personal publishing, client videos and digital advertising can require different licensing.",
+      "guideIntro": "Eight practical steps and decisions for this particular tool.",
+      "includedNote": "Confirm actual reports, limits and permitted rights before buying.",
+      "buyIntro": "Use the existing order route and confirm the exact account permissions.",
+      "review": "Decide whether narration needs quiet background or a stronger musical build.",
+      "after": "Request the plan owner, authorized user rights and channel clearing evidence."
+    }
+  },
+  "exploding-topics": {
+    "overview": "For a newsletter on workplace wellness, start with a relevant emerging topic, inspect its multi-year growth and then compare related Meta Trends. Before making a commercial recommendation, check real questions from potential customers and current search pages.",
+    "profile": {
+      "name": "Exploding Topics",
+      "tagline": "Find emerging trends using historical evidence and category context.",
+      "usage": "Trend discovery and research",
+      "description": "Exploding Topics provides a Trends Database, Meta Trends, Trending Products and Channel Breakdowns. These official research capabilities are not all automatically available with a managed account. Verify the exact analyses and tracking quotas before ordering.",
+      "features": [
+        [
+          "Trends Database",
+          "Review changing topic interest and the longer historical curve."
+        ],
+        [
+          "Meta Trends",
+          "Group smaller topics under a broader developing industry theme."
+        ],
+        [
+          "Trending Products",
+          "Investigate emerging goods without assuming they have proven demand."
+        ],
+        [
+          "Channel Breakdowns",
+          "Check the channels associated with rising interest where enabled."
+        ]
+      ]
+    },
+    "editorial": {
+      "audiences": [
+        [
+          "SEO editors",
+          "Choose useful emerging questions for an editorial calendar."
+        ],
+        [
+          "Product planners",
+          "Compare growing customer interests before deciding what to build."
+        ],
+        [
+          "Ecommerce researchers",
+          "Investigate early product ideas and independently test their economics."
+        ],
+        [
+          "Market analysts",
+          "Separate persistent growth from a seasonal spike."
+        ]
+      ],
+      "workflow": [
+        [
+          "Define a topic",
+          "Start with an industry or specific customer problem."
+        ],
+        [
+          "Read history",
+          "Review the trend's prior periods and changes in its growth curve."
+        ],
+        [
+          "Compare related topics",
+          "Inspect Meta Trends and adjacent product opportunities."
+        ],
+        [
+          "Validate externally",
+          "Check current search results and first-party customer evidence."
+        ]
+      ],
+      "insights": [
+        [
+          "Signals are not forecasts",
+          "Rising search interest does not establish future revenue or purchases."
+        ],
+        [
+          "Reports vary by plan",
+          "Advanced analyses, tracking slots and exports depend on the account."
+        ]
+      ],
+      "faq": [
+        [
+          "What is Exploding Topics?",
+          "A research platform for emerging topics, products and broader market shifts."
+        ],
+        [
+          "Can it guarantee future demand?",
+          "No. Its trend signals are not guaranteed sales predictions."
+        ],
+        [
+          "Are Meta Trends available?",
+          "They are a documented platform module, subject to access permissions."
+        ],
+        [
+          "Is every Pro tool included here?",
+          "No. Check the exact managed account and available analysis quotas."
+        ],
+        [
+          "Should I verify a trend elsewhere?",
+          "Yes. Use customer and market evidence before acting."
+        ]
+      ]
+    },
+    "included": [
+      "Check access to relevant trends and historical graphs.",
+      "Confirm Meta Trends and Trending Products availability.",
+      "Verify Channel Breakdowns, tracking and advanced analyses.",
+      "Check quotas, exports and permitted API access."
+    ],
+    "guides": [
+      [
+        "Choosing a research subject",
+        "Choose a specific audience need before selecting growing topics."
+      ],
+      [
+        "Reading the graph",
+        "Compare the first period with recent periods and note volatility."
+      ],
+      [
+        "Recognizing seasonal effects",
+        "Check whether the same topic peaks during the same season."
+      ],
+      [
+        "Exploring Meta Trends",
+        "Connect multiple related subjects to a broad industry shift."
+      ],
+      [
+        "Researching products",
+        "Investigate a relevant product trend and obtain genuine demand evidence."
+      ],
+      [
+        "Checking channels",
+        "If enabled, review whether search or social channels may explain the growth."
+      ],
+      [
+        "Planning a content experiment",
+        "Publish one useful answer and measure its actual engagement."
+      ],
+      [
+        "Comparing plan access",
+        "Check enabled analyses, tracking, exports and any API rights."
+      ]
+    ],
+    "detail": {
+      "overviewIntro": "Learn the actual workflow before choosing access.",
+      "featureIntro": "Review named functions and the current account permissions.",
+      "howIntro": "Start with an industry or specific customer problem.",
+      "usefulHabit": "Rising search interest does not establish future revenue or purchases.",
+      "limitsIntro": "Advanced analyses, tracking slots and exports depend on the account.",
+      "guideIntro": "Eight practical steps and decisions for this particular tool.",
+      "includedNote": "Confirm actual reports, limits and permitted rights before buying.",
+      "buyIntro": "Use the existing order route and confirm the exact account permissions.",
+      "review": "Start with an industry or specific customer problem.",
+      "after": "Inspect Meta Trends and adjacent product opportunities."
+    }
+  },
+  "findniche": {
+    "overview": "For desk organizers, compare Shopify product listings and AliExpress supplier offers, then inspect TikTok signals if available. FindNiche's official website now offers free research entry points with query limits. Test those before choosing any paid access.",
+    "profile": {
+      "name": "FindNiche",
+      "tagline": "Compare ecommerce research against the provider's newer free access.",
+      "usage": "Shopify, AliExpress and TikTok research",
+      "description": "FindNiche supports product and store research across ecommerce marketplaces. In 2026 its provider announced updated services with free access to selected features subject to query limits. Compare the currently free service before paying for a managed listing and check which benefits the offer adds.",
+      "features": [
+        [
+          "Shopify Research",
+          "Inspect store assortments and product presentation in a chosen niche."
+        ],
+        [
+          "AliExpress Research",
+          "Research candidate items and compare real supplier conditions."
+        ],
+        [
+          "TikTok Signals",
+          "Use available products and store signals as ideas rather than verified sales."
+        ],
+        [
+          "Advertising Research",
+          "Compare available ad concepts while independently checking unit economics."
+        ]
+      ]
+    },
+    "editorial": {
+      "audiences": [
+        [
+          "New store founders",
+          "Look at competing stores before choosing a product category."
+        ],
+        [
+          "Dropshippers",
+          "Cross-check suppliers, shipping and realistic product costs."
+        ],
+        [
+          "Social sellers",
+          "Research possible TikTok product opportunities in their market."
+        ],
+        [
+          "Agency researchers",
+          "Prepare market comparisons without overstating competitor sales."
+        ]
+      ],
+      "workflow": [
+        [
+          "Try the official free service",
+          "Check available features and current query restrictions directly."
+        ],
+        [
+          "Choose a platform",
+          "Focus on a Shopify, AliExpress or TikTok market."
+        ],
+        [
+          "Compare candidates",
+          "Inspect products and store positioning across several sellers."
+        ],
+        [
+          "Estimate true cost",
+          "Check shipping, fees, refunds and actual advertising expenses."
+        ]
+      ],
+      "insights": [
+        [
+          "Service model has changed",
+          "The official provider announced new free tools with limited queries in 2026."
+        ],
+        [
+          "Paid access needs a benefit",
+          "Verify exactly what this reseller account offers beyond official free functions."
+        ]
+      ],
+      "faq": [
+        [
+          "Does FindNiche still provide free access?",
+          "Its 2026 service update describes free selected features with limited queries."
+        ],
+        [
+          "Can I research Shopify stores?",
+          "The provider documents Shopify research, subject to current functions."
+        ],
+        [
+          "What about AliExpress products?",
+          "AliExpress product research is part of the provider's stated coverage."
+        ],
+        [
+          "Does this listing guarantee more premium features?",
+          "No. Compare the exact offered account against the official free option."
+        ],
+        [
+          "Are reported competitor sales exact?",
+          "No. Validate with first-party evidence and genuine supplier data."
+        ]
+      ]
+    },
+    "included": [
+      "Check the provider's current free research quotas.",
+      "Confirm Shopify, AliExpress and TikTok features enabled here.",
+      "Ask which extra reports or permissions the listed offer grants.",
+      "Verify export, search and project restrictions."
+    ],
+    "guides": [
+      [
+        "Reading the current official offering",
+        "Review the provider's newest features and free usage quotas."
+      ],
+      [
+        "Picking a relevant market",
+        "Specify the type of buyer and country for your products."
+      ],
+      [
+        "Studying Shopify stores",
+        "Compare positioning and assortments, not guessed private revenue."
+      ],
+      [
+        "Checking AliExpress suppliers",
+        "Review variants, delivery time, costs and seller terms."
+      ],
+      [
+        "Using TikTok information",
+        "Check whether current signals apply to your target customers."
+      ],
+      [
+        "Comparing advertisements",
+        "Extract a useful content angle without copying another seller."
+      ],
+      [
+        "Calculating real margin",
+        "Include taxes, payment fees, freight and customer returns."
+      ],
+      [
+        "Deciding on paid access",
+        "Only pay if the added permissions or quotas are clear and useful."
+      ]
+    ],
+    "detail": {
+      "overviewIntro": "Learn the actual workflow before choosing access.",
+      "featureIntro": "Review named functions and the current account permissions.",
+      "howIntro": "Check available features and current query restrictions directly.",
+      "usefulHabit": "The official provider announced new free tools with limited queries in 2026.",
+      "limitsIntro": "Verify exactly what this reseller account offers beyond official free functions.",
+      "guideIntro": "Eight practical steps and decisions for this particular tool.",
+      "includedNote": "Confirm actual reports, limits and permitted rights before buying.",
+      "buyIntro": "Use the existing order route and confirm the exact account permissions.",
+      "review": "Check available features and current query restrictions directly.",
+      "after": "Inspect products and store positioning across several sellers."
+    }
+  },
+  "dreamart-image-ai": {
+    "overview": "For a seasonal café poster, request one cup on a wooden table with warm daylight and space for a headline. Try that on the exact identified generator, inspect the handle and background, then check the exported size and license before using it for a business.",
+    "profile": {
+      "name": "DreamArt Image AI",
+      "tagline": "Create visual concept prompts and check actual output rights.",
+      "usage": "AI artwork prompts and image evaluation",
+      "description": "DreamArt appears in older listings as an AI art generator, but the historical material includes descriptions of other products. A current exact provider, model and account allowances remain unverified. Do not assume this offer includes any named model, preset or commercial license.",
+      "features": [
+        [
+          "Prompt Brief",
+          "Describe subject, environment and intended framing clearly."
+        ],
+        [
+          "Style Comparison",
+          "Compare a photographic idea with an illustration in a test project."
+        ],
+        [
+          "Visual Quality Check",
+          "Inspect hands, text, logos and product details before publishing."
+        ],
+        [
+          "Rights and Export Check",
+          "Verify the real download formats, credits and licensing for the provider."
+        ]
+      ]
+    },
+    "editorial": {
+      "audiences": [
+        [
+          "Graphic designers",
+          "Prepare concept references for a creative brief."
+        ],
+        [
+          "Product marketers",
+          "Test a scene concept without pretending it is a real product photo."
+        ],
+        [
+          "Illustrators",
+          "Explore composition and palettes before making original artwork."
+        ],
+        [
+          "Social creators",
+          "Plan thumbnail images with clear space for readable titles."
+        ]
+      ],
+      "workflow": [
+        [
+          "Describe the output",
+          "Specify the object, lighting, framing and aspect ratio."
+        ],
+        [
+          "Check the generator",
+          "Use a public sample prompt in the offered actual service."
+        ],
+        [
+          "Inspect details",
+          "Review generated text and object proportions for errors."
+        ],
+        [
+          "Verify delivery",
+          "Confirm output resolution, credits and commercial permission."
+        ]
+      ],
+      "insights": [
+        [
+          "Identity is not certain",
+          "Older copy mixes unrelated image-generator feature descriptions."
+        ],
+        [
+          "Usage rights depend on provider",
+          "No unrestricted commercial use or generation allowance is established."
+        ]
+      ],
+      "faq": [
+        [
+          "What is DreamArt listed as?",
+          "A historical AI artwork and image-generator listing."
+        ],
+        [
+          "Can I use text prompts?",
+          "Text-to-image is the described workflow; verify the actual account first."
+        ],
+        [
+          "Are image generations unlimited?",
+          "No account quota has been independently verified."
+        ],
+        [
+          "Can outputs be used commercially?",
+          "Only where the identified service and its license permit that use."
+        ],
+        [
+          "What file sizes can I download?",
+          "Confirm available export resolutions and formats before ordering."
+        ]
+      ]
+    },
+    "included": [
+      "Identify the current live generator and account.",
+      "Verify usable prompt and style controls.",
+      "Check image credits, files and dimensions.",
+      "Review the actual commercial-output license."
+    ],
+    "guides": [
+      [
+        "Writing a clear visual prompt",
+        "Name one subject, background and intended image proportions."
+      ],
+      [
+        "Choosing a style",
+        "Try a realistic direction and a flat illustration for comparison."
+      ],
+      [
+        "Checking generated lettering",
+        "Correct or replace distorted text in the final design."
+      ],
+      [
+        "Leaving room for a headline",
+        "Plan empty space rather than placing every element centrally."
+      ],
+      [
+        "Reviewing difficult objects",
+        "Inspect hands, repeated objects and packaging details carefully."
+      ],
+      [
+        "Confirming the available model",
+        "Ask the actual current provider and which controls are enabled."
+      ],
+      [
+        "Inspecting output formats",
+        "Request an authorized sample file and look at its dimensions."
+      ],
+      [
+        "Reviewing client rights",
+        "Confirm licensing before using the image in paid campaigns."
+      ]
+    ],
+    "detail": {
+      "overviewIntro": "Learn the actual workflow before choosing access.",
+      "featureIntro": "Review named functions and the current account permissions.",
+      "howIntro": "Specify the object, lighting, framing and aspect ratio.",
+      "usefulHabit": "Older copy mixes unrelated image-generator feature descriptions.",
+      "limitsIntro": "No unrestricted commercial use or generation allowance is established.",
+      "guideIntro": "Eight practical steps and decisions for this particular tool.",
+      "includedNote": "Confirm actual reports, limits and permitted rights before buying.",
+      "buyIntro": "Use the existing order route and confirm the exact account permissions.",
+      "review": "Specify the object, lighting, framing and aspect ratio.",
+      "after": "Review generated text and object proportions for errors."
+    }
+  }
+};
+export const b14CopyQuality=Object.fromEntries(Object.entries(b14).map(([slug,p])=>[slug,p.detail]));
+export const b14CardSummary={
+  "ecomhunt": "Review curated dropshipping products, Lucky filters and Tracker signals before testing real selling costs.",
+  "epidemicsound": "Search music and sound effects, then check channel safelisting and legitimate licensing.",
+  "exploding-topics": "Investigate growth graphs, Meta Trends and emerging products while checking Pro access limits.",
+  "findniche": "Compare Shopify and AliExpress research with the platform's current free query options.",
+  "dreamart-image-ai": "Test artwork prompts and output quality; verify the current generator and image rights."
+};
