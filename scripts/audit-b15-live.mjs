@@ -13,7 +13,7 @@ for(const slug of slugs){
   const page=await browser.newPage({viewport:{width,height}});
   const issues=[];
   try{
-   const response=await page.goto(base+'/'+slug+'/?quality=b15-20261206-faq-summary',{waitUntil:'domcontentloaded',timeout:35000});
+   const response=await page.goto(base+'/'+slug+'/?quality=b15-20261206-closure-audit',{waitUntil:'domcontentloaded',timeout:35000});
    if(!response||response.status()!==200)issues.push('HTTP page unavailable');
    const data=await page.evaluate(()=>({
     h1Count:document.querySelectorAll('h1').length,
@@ -35,23 +35,24 @@ for(const slug of slugs){
    if(data.h1Count!==1)issues.push('H1 count '+data.h1Count);
    if(!data.canonical.endsWith('/'+slug+'/'))issues.push('Incorrect canonical');
    if(!data.description)issues.push('Meta description missing');
-   if(slug!=='freshdrop'&&!data.marker)issues.push('Current B15 content marker missing');
+   if(!['freshdrop','get-stencil'].includes(slug)&&!data.marker)issues.push('Current B15 content marker missing');
    if(data.imageFailures.length)issues.push('Broken image');
+   if(slug==='get-stencil'&&!/discontinued|closed/i.test(data.text))issues.push('Stencil closure disclosure missing');
    if(slug==='get-stencil'&&!/Logo Maker/.test(data.text))issues.push('Legacy Stencil redirect warning missing');
    if(slug==='graphic-stock'&&!/Storyblocks/.test(data.text))issues.push('Storyblocks migration warning missing');
    if(slug==='freshdrop'&&!/unavailable|out of stock|out-of-stock|no active|not an active/i.test(data.text))issues.push('Retired FreshDrop notice missing');
    if(data.missingSvgIds.length)issues.push('Missing SVG symbols: '+[...new Set(data.missingSvgIds)].join(','));
    if(data.horizontalOverflow)issues.push('Unexpected horizontal overflow');
-   if(slug!=='freshdrop'&&!data.text.includes(b15[slug].profile.tagline))issues.push('New product introduction missing');
-   if(slug!=='freshdrop'&&data.sections.length!==8)issues.push('Expected 8 deep guides, found '+data.sections.length);
+   if(!['freshdrop','get-stencil'].includes(slug)&&!data.text.includes(b15[slug].profile.tagline))issues.push('New product introduction missing');
+   if(!['freshdrop','get-stencil'].includes(slug)&&data.sections.length!==8)issues.push('Expected 8 deep guides, found '+data.sections.length);
    const faqData=data.schema.filter(x=>x['@type']==='FAQPage').flatMap(x=>x.mainEntity||[]);
    if(faqData.length!==5)issues.push('Expected 5 structured FAQs');
-   if(slug!=='freshdrop'&&data.faqTitles.length!==5)issues.push('Visible FAQ count mismatch: '+data.faqTitles.length+' titles: '+data.faqTitles.slice(0,12).join(' | '));
+   if(!['freshdrop','get-stencil'].includes(slug)&&data.faqTitles.length!==5)issues.push('Visible FAQ count mismatch: '+data.faqTitles.length+' titles: '+data.faqTitles.slice(0,12).join(' | '));
    for(const [question] of b15[slug].editorial.faq)if(!faqData.some(x=>x.name===question))issues.push('FAQ missing: '+question);
-   if(slug!=='freshdrop'&&data.related.filter(x=>/^\/[a-z0-9-]+\/$/.test(x)).length<4)issues.push('Four related links not visible');
-   if(slug!=='freshdrop'&&!data.orderLinks.length)issues.push('Existing order action missing');
-   if(slug==='freshdrop'&&data.orderLinks.length)issues.push('Retired product still offers Order Now');
-   if(slug!=='freshdrop'&&!data.text.includes('$5'))issues.push('Original $5 offer not visible');
+   if(!['freshdrop','get-stencil'].includes(slug)&&data.related.filter(x=>/^\/[a-z0-9-]+\/$/.test(x)).length<4)issues.push('Four related links not visible');
+   if(!['freshdrop','get-stencil'].includes(slug)&&!data.orderLinks.length)issues.push('Existing order action missing');
+   if(['freshdrop','get-stencil'].includes(slug)&&data.orderLinks.length)issues.push('Retired product still offers Order Now');
+   if(!['freshdrop','get-stencil'].includes(slug)&&!data.text.includes('$5'))issues.push('Original $5 offer not visible');
    if(/source archive|competitor zip|research notes/i.test(data.text))issues.push('Internal editing language in public text');
    await page.screenshot({path:'reports/b15-live/'+slug+'-'+viewport+'.png',fullPage:true});
   }catch(e){issues.push(String(e).slice(0,200))}
@@ -66,7 +67,7 @@ try{
  const res=await shop.goto(base+'/shop/',{waitUntil:'domcontentloaded',timeout:35000});
  if(!res||res.status()!==200)failed('shop','desktop','Shop unavailable');
  await shop.waitForSelector('#shop-catalog-search',{timeout:10000});
- for(const slug of slugs.filter(x=>x!=='freshdrop')){
+ for(const slug of slugs.filter(x=>!['freshdrop','get-stencil'].includes(x))){
   await shop.locator('#shop-catalog-search').fill(slug.replaceAll('-',' '));
   await shop.waitForTimeout(300);
   const data=await shop.evaluate(slug=>{
