@@ -13,7 +13,7 @@ for(const slug of slugs){
   const page=await browser.newPage({viewport:{width,height}});
   const issues=[];
   try{
-   const response=await page.goto(base+'/'+slug+'/?quality=b15-20261206-faq-v2',{waitUntil:'domcontentloaded',timeout:35000});
+   const response=await page.goto(base+'/'+slug+'/?quality=b15-20261206-faq-summary',{waitUntil:'domcontentloaded',timeout:35000});
    if(!response||response.status()!==200)issues.push('HTTP page unavailable');
    const data=await page.evaluate(()=>({
     h1Count:document.querySelectorAll('h1').length,
@@ -27,7 +27,7 @@ for(const slug of slugs){
     missingSvgIds:[...document.querySelectorAll('.qb-page__body svg use')].map(x=>x.getAttribute('href')||x.getAttribute('xlink:href')||'').filter(v=>v.startsWith('#')&&!document.getElementById(v.slice(1))),
     horizontalOverflow:document.documentElement.scrollWidth>window.innerWidth+3,
     sections:[...document.querySelectorAll('.batch-deep-dive__article h3')].map(x=>x.textContent.trim()),
-    faqTitles:[...document.querySelectorAll('#bp-faq h3')].map(x=>x.textContent.trim()),
+    faqTitles:[...document.querySelectorAll('#bp-faq summary')].map(x=>x.textContent.trim()),
     orderLinks:[...document.querySelectorAll('a')].filter(a=>a.textContent.trim()==='Order Now').map(a=>a.href),
     related:[...document.querySelectorAll('#bp-alternatives a[href]')].map(a=>a.getAttribute('href')),
     schema:[...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(x=>{try{const o=JSON.parse(x.textContent);return (Array.isArray(o)?o:[o]).flatMap(y=>[y,...(y['@graph']||[])])}catch{return[]}})
