@@ -17,6 +17,15 @@ Compared the currently committed master ledger, all 65 distinct product JSON rec
 2. Frase: old legacy heading advertised $1 while actual stored selling price is $5. Removed the misleading price-specific heading, preserving all commercial data.
 3. B02: added ten specific guides (two each) so the five B02 pages have guide coverage on par with later batches. A JS escaping error in the initial edit was corrected and the Astro build subsequently passed.
 4. Added a repeatable cross-batch source scanner, an editorial coverage scanner, and a separate B01/B02 mobile-tablet-desktop browser QA workflow.
+5. Corrected B01/B02 FAQPage structured data mapping after the first 30-view live audit exposed the omission.
+
+## Cross-batch live finding: FAQ schema missing in B01/B02
+
+The first independent 30-view production run (`47592543926`) reached all ten B01/B02 public pages across 375px, 768px and 1440px. Its **only product-view failure was FAQPage structured data absent in all 30 views**. H1, canonical, description, image loading, SVG symbols, order links and horizontal scrolling checks reported no other issue; all 10 shop searches were found.
+
+Cause confirmed in `src/pages/[...slug].astro`: FAQ schema data was selected only from B03-B13 current editorial modules. Earlier B01 and B02 datasets were omitted from that selection despite visible FAQs in their page templates.
+
+**Fix pushed:** Include B02 FAQ records and the existing editorial FAQs for QuillBot, Moz, Ubersuggest, KWFinder and Majestic in the same JSON-LD generator as later batches. No visible FAQ text, price, checkout or activation was changed. Post-fix Astro build passed. Re-run of the 30-view/10-shop public browser validation is required before marking early-batch FAQ parity PASS.
 
 ## Remaining precise gaps from the static scan
 
