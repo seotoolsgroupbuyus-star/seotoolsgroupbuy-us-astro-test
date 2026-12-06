@@ -52,7 +52,18 @@ for(const slug of slugs){
   check(existsSync(target),prefix+'related missing '+ref);
   if(existsSync(target)){const other=JSON.parse(read(target));check(other.status==='publish'&&other.stockStatus!=='outofstock',prefix+'related not live '+ref);}
  }
- if(slug==='findniche')check(/free/i.test(record.overview)&&/free/i.test(p.seoDescription),prefix+'2026 current free service fact missing');
+ if(slug==='findniche'){
+  check(/free/i.test(record.overview)&&/free/i.test(p.seoDescription),prefix+'2026 current free service fact missing');
+  check(/Classic membership/i.test(record.profile.description)&&/Classic membership/i.test(p.content),prefix+'separate continuing Classic membership not explained');
+  check(/Etsy/i.test(record.profile.description)&&/Etsy/i.test(p.content),prefix+'new free Etsy research missing');
+  check(/Classic/i.test(record.editorial.faq.map(x=>x.join(' ')).join(' ')),prefix+'Classic rights FAQ missing');
+ }
+ if(slug==='ecomhunt'){
+  check(p.categories.some(c=>c.slug==='ecom-tools')&&!p.categories.some(c=>c.slug==='seo-tools'),prefix+'incorrect SEO category');
+  check(/Lucky/.test(JSON.stringify(record.profile.features))&&/Tracker/.test(JSON.stringify(record.profile.features)),prefix+'actual research modules missing');
+ }
+ if(slug==='exploding-topics')check(/Meta Trends/.test(record.overview)&&/Channel Breakdowns/.test(record.profile.description),prefix+'current trend modules not covered');
+
  if(slug==='epidemicsound')check(/license/i.test(record.overview)&&/safelist/i.test(p.content),prefix+'music licensing warning missing');
  if(slug==='dreamart-image-ai')check(/unverified|not independently confirmed|not established/i.test(record.profile.description),prefix+'unidentified current provider warning missing');
  console.log('B14 RECORD',slug,record.guides.length,'guides',record.editorial.faq.length,'faqs',body.split(/\s+/).length,'CMS words');
