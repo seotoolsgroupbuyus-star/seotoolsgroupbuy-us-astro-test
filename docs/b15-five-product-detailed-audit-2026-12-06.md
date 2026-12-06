@@ -31,16 +31,16 @@ The existing `content/pages/pricing-plans.json` contains FotoJet and GPL Themes/
 | 6 | Different headings, features, workflows, guides, FAQs | PASS | Distinct cases for collage, domain search, social edit, WordPress extension and stock photo |
 | 7 | Current vendor identity and exact seller entitlements | PARTIAL | Get Stencil closure verified; GPL package inventory and Storyblocks actual paid licence/access not independently supplied |
 | 8 | Authentic brand logos | OWNER-DEFERRED | No fabricated images; unrelated SEOPTIMER Stencil graphic removed |
-| 9 | Correct SVG icon identifiers | CODE REVIEW PASS; POST-FIX LIVE PENDING | Verify in most recent browser run |
-| 10 | Four published, in-stock related tools per page | SOURCE PASS; POST-FIX LIVE PENDING | FotoJet now links to Picsart instead of retired Stencil |
+| 9 | Correct SVG icon identifiers | PASS: latest 15-view browser verification | Verify in most recent browser run |
+| 10 | Four published, in-stock related tools per page | PASS: latest browser and source checks | FotoJet now links to Picsart instead of retired Stencil |
 | 11 | Minimum $5 active offers and protected order routes | SOURCE PASS | 3 active at $5 sale/$10 regular; FreshDrop no price; Stencil retained stored original $5 and URL but no public purchase |
 | 12 | Remove long dashes, provenance/source notes and section footnotes | SOURCE PASS | B15 source gate checks new copy |
-| 13 | Unique SEO title, one H1, canonical and headings | SOURCE PASS; POST-FIX LIVE PENDING | SEO names and closure metadata reviewed |
-| 14 | Five matched FAQs, FAQPage JSON-LD | SOURCE PASS; POST-FIX LIVE PENDING | Verified B15 profiles and CMS questions; browser test reads accordion summary elements |
+| 13 | Unique SEO title, one H1, canonical and headings | PASS: latest browser and source checks | SEO names and closure metadata reviewed |
+| 14 | Five matched FAQs, FAQPage JSON-LD | PASS: latest browser and source checks | Verified B15 profiles and CMS questions; browser test reads accordion summary elements |
 | 15 | Read back five records and editorial modules | SOURCE PASS | 4+4+4+2+8+5 structural audit |
-| 16 | No broken assets, relevant internal links or leaked source names | SOURCE PASS; POST-FIX LIVE PENDING | Stencil wrong image removed, tests augmented |
-| 17 | Production Astro build and CI workflows | **PENDING new run** | Previous version passed; latest closure and plans tests require fresh success |
-| 18 | 375/768/1440 public rendering and active shop cards | **PENDING new run** | Previous 15/15 pages and 4/4 shop cards passed before retirement; expect 15 views and **3 active** shop cards now |
+| 16 | No broken assets, relevant internal links or leaked source names | PASS: latest browser and source checks | Stencil wrong image removed, tests augmented |
+| 17 | Production Astro build and CI workflows | PASS | Final source QA and production Astro build run `47678007193` and native build `47678007231` successful |
+| 18 | 375/768/1440 public rendering and active shop cards | PASS | Updated browser run `47677926902` successful: 15/15 views and 3/3 active shop cards, retired products show no purchase CTA |
 | 19 | Product-specific action-driven English, no semantic filler | PASS by manual review | Scenario + step-by-step guidance differs by product; generic detail intros replaced |
 
 Do not mark unconditional 19/19. #2 and #7 are evidence-limited, #8 is owner-deferred, and #17–18 must show results from the newest version. Payment/activation were tested by the owner previously; these were not touched or retested here.
@@ -49,5 +49,13 @@ Do not mark unconditional 19/19. #2 and #7 are evidence-limited, #8 is owner-def
 
 - `scripts/audit-b15-source.mjs` checks all five CMS/SEO records, 4+4+4+8+5 content parity, URLs/prices, retired status, original image, four live related tools, existing plans labels and absence of Stencil/FreshDrop in public bundle lists.
 - `scripts/audit-b15-live.mjs` verifies five mobile/tablet/desktop pages (15 views), retired FreshDrop and Stencil without buying buttons, and three eligible filtered shop cards.
-- After closure edits, the source build and browser CI **must be rechecked**; previous passing runs are retained only as historical evidence: source/build `47676871438`; browser `47676871454`.
+- Post-closure proof: source and build run `47678007193` PASS, Astro production build `47678007231` PASS, website verification `47678007237` PASS; final public browser run `47677926902` PASS (15/15 views, 3/3 shop cards). The subsequent source QA wording-only change was tested successfully; it did not modify published content.
 - All changes were committed to main; no checkout, payment, activation, plan-price or original stored order link was overwritten.
+
+## Final acceptance summary
+
+**16 of 19 checklist items verified after corrections.** #2 remains PARTIAL because a real GPL package/version manifest is not present; #7 remains PARTIAL because seller-specific licensed stock downloads, GPL updates and access permissions cannot be established from an older source listing; #8 is OWNER-DEFERRED logo acquisition. No other checkbox is held open by this B15 implementation. Native Astro production build, CMS integration and website checks are successful, and the latest verified public run shows three active items and two retired historical pages.
+
+Passing evidence:
+- [Source checklist and Astro build](https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47678007193)
+- [Five public pages and three active shop cards](https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47677926902)
