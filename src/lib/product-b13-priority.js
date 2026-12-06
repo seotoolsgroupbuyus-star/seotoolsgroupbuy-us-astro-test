@@ -1,149 +1,149 @@
 export const b13={
   "creator-ai": {
-    "overview": "A creator looking for a short product video should first identify the actual application rather than assume that a similarly named website supplies video editing. Ask to see its editing screen and export controls. If only text writing is available, this listing will not meet the video requirement.",
+    "overview": "The archived Creator AI listing points to Creaitor AI, an AI writing and SEO content workspace. For a blog about home-office desks, research a main keyword, group related search terms, prepare an outline in the Article Wizard and edit the result in the SEO Editor. These are documented platform workflows, not a guarantee that this reseller account includes each module.",
     "included": [
-      "Confirm the service identity and functioning account before purchase.",
-      "Request a demonstration of the single most important creative task.",
-      "Check permitted input types and available download formats.",
-      "Ask whether shared projects or private client data are visible to others."
+      "Check whether Article Wizard and the document editor are available in the offered session.",
+      "Verify Keyword Research, clustering and SERP Beater access separately.",
+      "Check the enabled Brand Voice, AI Assistants and image-creation tools.",
+      "Confirm allowed documents, generation credits, exports and workspace privacy."
     ],
     "guides": [
       [
-        "Matching the correct service",
-        "Record its actual website, account screen and identifiable feature names."
+        "Researching a topic",
+        "Enter a primary query in Keyword Research, then inspect the related terms before selecting a useful article angle."
       ],
       [
-        "Testing a script task",
-        "Ask whether a topic, tone and length can be entered in the supplied interface."
+        "Grouping related keywords",
+        "Use clustering to separate closely related search intent from topics that deserve their own pages."
       ],
       [
-        "Checking image tools",
-        "Identify whether editing, generation or only an image gallery is available."
+        "Preparing a SERP Beater brief",
+        "Review competing search-result headings and add original details that answer missing reader questions."
       ],
       [
-        "Verifying video functions",
-        "Inspect a completed media file for usable resolution, file type and playback."
+        "Building an Article Wizard outline",
+        "Choose a title and reorganize the proposed sections before generating draft paragraphs."
       ],
       [
-        "Reviewing file formats",
-        "Match required resolution and format to the actual export menu."
+        "Editing an article",
+        "Review generated sections against the brief, remove unsupported claims and clarify instructions."
       ],
       [
-        "Commercial-use rights",
-        "Read the verified product's permitted uses before client delivery."
+        "Using the SEO Editor",
+        "Check the focus keyword, heading hierarchy, metadata and useful related terms without forcing repetition."
       ],
       [
-        "Safe project preparation",
-        "Use a public sample instead of uploading a confidential client brief."
+        "Applying brand voice",
+        "Use an authorized Brand Identity profile to keep vocabulary consistent across articles and campaign text."
       ],
       [
-        "Choosing another application",
-        "If the required function is absent, compare a clearly identified tool instead."
+        "Monitoring after publication",
+        "If rank tracking is enabled, review changes over time rather than treating an SEO score as a ranking promise."
       ]
     ],
     "detail": {
-      "howIntro": "Identify the exact application before planning any creative project.",
-      "usefulHabit": "Request a demonstration of the one function that will determine whether this offer suits your work.",
-      "featureIntro": "These are verification steps, not confirmed premium modules.",
-      "guideIntro": "Eight concrete checks to avoid buying access to an unidentified application.",
-      "overviewIntro": "A similarly named application could provide entirely different creative tools.",
-      "limitsIntro": "No video, script or export entitlement is confirmed until the application is identified.",
-      "includedNote": "These rows are verification questions. None of them promises access to an unverified module.",
-      "buyIntro": "Use the existing contact route to confirm service identity and available functionality before proceeding.",
-      "review": "Ask for the exact service identity and one working feature demonstration.",
-      "after": "Use the supplied instructions only after the account and permissions are verified."
+      "howIntro": "Choose a keyword, outline the reader's question, draft in the Article Wizard and edit in the SEO Editor.",
+      "usefulHabit": "Keep keyword research and article editing separate: first choose the intent, then improve the draft for readers.",
+      "featureIntro": "Creaitor's documented writing and SEO modules cover different stages of content production.",
+      "guideIntro": "Eight specific content tasks from keyword discovery to post-publication monitoring.",
+      "overviewIntro": "Use a blog article to show how keyword, outline and editorial steps connect.",
+      "limitsIntro": "Confirm actual modules, document permissions, generation credits and export rights for the offered account.",
+      "includedNote": "These are documented software capabilities to verify against this account; no unlimited modules or credits are promised.",
+      "buyIntro": "Use the existing order/contact route to check exactly which Creaitor AI writing and SEO modules are enabled before paying.",
+      "review": "Confirm the exact Creaitor AI workspace and the Article Wizard, SERP Beater or SEO Editor needed for your project.",
+      "after": "Open the permitted workspace with a public practice keyword and check the enabled article and editor controls."
     },
     "profile": {
       "name": "Creator AI",
-      "tagline": "Verify the exact creator workspace and available functions before ordering.",
-      "usage": "Identity verification for a legacy creator-product listing",
-      "description": "Several unrelated services use similar Creator AI names. This listing has not established which provider or workspace is supplied. Confirm the exact tool before treating video, image, script or export functions as included.",
+      "tagline": "Creaitor AI writing, article research and SEO editing workflows.",
+      "usage": "AI article drafts, SERP analysis, keywords and document editing",
+      "description": "The archived Creator AI entry identifies Creaitor AI, a content-writing platform with Article Wizard, SERP Beater, Keyword Research and an SEO Editor. Published feature documentation describes these modules, but the precise reseller-account permissions must be confirmed before ordering.",
       "features": [
         [
-          "Service identity",
-          "Ask for the exact dashboard and service name; a matching label is not proof of a matching product."
+          "Article Wizard",
+          "Generate an article outline and section drafts from a clear topic and focus keyword."
         ],
         [
-          "Working demonstration",
-          "Show one public sample project being processed from an input to a saved result."
+          "SERP Beater",
+          "Use search-result analysis to inform the structure of an SEO article."
         ],
         [
-          "Deliverable format",
-          "Check whether the verified account can save or export the intended output."
+          "Keyword Research",
+          "Explore related terms and group topics before planning the article."
         ],
         [
-          "License and permissions",
-          "Confirm how the actual provider handles projects and commercial usage."
+          "SEO Editor",
+          "Review headings, relevant terms and metadata after preparing the draft."
         ]
       ]
     },
     "editorial": {
       "audiences": [
         [
-          "Video creators",
-          "Need a verified editor and a suitable video export option."
+          "Content writers",
+          "Turn a keyword-led brief into a draft that can be edited for accuracy."
         ],
         [
-          "Copywriters",
-          "Need to identify whether script or caption writing is supported."
+          "SEO specialists",
+          "Use SERP analysis and keyword clustering to plan content coverage."
         ],
         [
-          "Small businesses",
-          "Need proof that an offered workspace can produce the intended campaign asset."
+          "Affiliate publishers",
+          "Organize a product-guide outline around genuine reader questions."
         ],
         [
-          "Freelancers",
-          "Need to confirm client-data rules before opening private project material."
+          "Agency editors",
+          "Maintain client-specific tone while checking permissions for shared projects."
         ]
       ],
       "workflow": [
         [
-          "Identify the application",
-          "Match the account header, service URL and visible module names to the offered application."
+          "Research the topic",
+          "Choose a focus keyword and inspect closely related search intent."
         ],
         [
-          "Choose the required task",
-          "State the asset you need, such as a script or short video."
+          "Prepare a useful outline",
+          "Use Article Wizard or SERP Beater to review section ideas."
         ],
         [
-          "Demonstrate one feature",
-          "For a proposed video editor, watch a short project move from scene editing to export."
+          "Draft and revise",
+          "Generate a starting article, fact-check statements and add first-hand examples."
         ],
         [
-          "Check use rights",
-          "Confirm export and commercial conditions before ordering."
+          "Optimize and publish",
+          "Review title, headings and metadata in the editor before publishing."
         ]
       ],
       "insights": [
         [
-          "Identity remains unverified",
-          "No specific video editing or script generation package is confirmed by the record."
+          "Account modules vary",
+          "Officially documented features do not prove that every module is enabled in the offered managed workspace."
         ],
         [
-          "Access is account-specific",
-          "Features, credits, exports and licenses cannot be inferred from the product name."
+          "Search outcomes are not guaranteed",
+          "An SEO score, SERP report or generated article does not promise search rankings or originality."
         ]
       ],
       "faq": [
         [
-          "Is Creator AI a confirmed video editor?",
-          "Not from this listing. Confirm the exact offered application and enabled video functions first."
+          "What is Creaitor AI used for?",
+          "It supports AI-assisted article creation, keyword research and SEO-focused document editing."
         ],
         [
-          "Can it create scripts?",
-          "Only if the identified account demonstrably includes a script tool."
+          "What does SERP Beater do?",
+          "It reviews search-result content and guides the structure of a keyword-focused article."
         ],
         [
-          "Does this offer include commercial exports?",
-          "No export or license right is established until the specific provider and plan are verified."
+          "Can I use Article Wizard for blog posts?",
+          "The official platform documents an Article Wizard that guides outlines and initial drafts; verify this account's access."
         ],
         [
-          "Why must I check the account identity?",
-          "Similar names are used by different services with different features and terms."
+          "Does the platform include keyword research?",
+          "Keyword Research and related SEO tools are documented, but modules and allowances depend on the account."
         ],
         [
-          "What should I do before paying?",
-          "Request the service name, a working demonstration and the intended usage conditions."
+          "Will group-buy access include every feature?",
+          "Not necessarily. Check the offered modules, credits, data permissions and export controls before ordering."
         ]
       ]
     }
@@ -748,7 +748,7 @@ export const b13={
 export const b13CopyQuality=Object.fromEntries(Object.entries(b13).map(([slug,record])=>[slug,record.detail]));
 
 export const b13CardSummary={
-  'creator-ai':'Identify the exact creator service and confirm a working feature demonstration before ordering. Check the asset format and commercial rights.',
+  'creator-ai':'Explore Creaitor AI article writing, SERP Beater, keyword research and SEO editing. Confirm the offered modules and credits.',
   crunchyroll:'Browse anime by season and region, then check subtitles, dubs and permitted playback devices before ordering.',
   deepflush:'Verify the current DeepFlush dashboard and requested report before purchase. No specific premium module is confirmed.',
   designsai:'Explore brand concepts, graphics and media workflows. Confirm enabled creative tools, output formats and commercial rights.',
