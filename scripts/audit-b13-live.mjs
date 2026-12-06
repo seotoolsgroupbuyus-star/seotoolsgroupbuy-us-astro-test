@@ -18,6 +18,7 @@ for(const slug of slugs){
    const data=await page.evaluate(()=>({
     h1Count:document.querySelectorAll('h1').length,
     title:document.querySelector('h1')?.textContent?.trim()||'',
+    visibleCategory:document.querySelector('#tzt-hero .eyebrow')?.textContent?.trim()||'',
     canonical:document.querySelector('link[rel="canonical"]')?.href||'',
     description:document.querySelector('meta[name="description"]')?.content||'',
     marker:!!document.querySelector('[data-b13-version="b13-content-v1"]'),
@@ -35,6 +36,7 @@ for(const slug of slugs){
    if(!data.canonical.endsWith('/'+slug+'/'))issues.push('Incorrect canonical');
    if(!data.description)issues.push('Meta description missing');
    if(!data.marker)issues.push('Current B13 content marker missing');
+   if(['creator-ai','deepflush'].includes(slug)&&data.visibleCategory!=='ACCESS VERIFICATION')issues.push('Unverified tool displayed as a confirmed product category');
    if(data.imageFailures.length)issues.push('Broken image');
    if(data.missingSvgIds.length)issues.push('Missing SVG symbols: '+[...new Set(data.missingSvgIds)].join(','));
    if(data.horizontalOverflow)issues.push('Unexpected horizontal overflow');
