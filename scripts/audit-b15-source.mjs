@@ -16,6 +16,9 @@ check(hero.includes("'fotojet','freshdrop','get-stencil','gpl','graphic-stock'")
 check(shop.includes("b15CardSummary[p.slug]"),'B15 shop listing summaries missing');
 check(page.includes('id="bp-plans"')&&page.includes('href="/pricing-plans/"'),'approved single-tool versus broader-plan section missing');
 check(page.includes('id="bp-compare"')&&page.includes('id="bp-faq"'),'comparison and FAQ design missing');
+const planHtml=JSON.parse(readFileSync('content/pages/pricing-plans.json','utf8')).content||'';
+check(!/Get\s*Stencil|FreshDrop/i.test(planHtml),'discontinued B15 tools still advertised in plan tool lists');
+check(/Fotojet/i.test(planHtml)&&/GPL Themes\/Plugins/i.test(planHtml),'previously approved plan tool labels were lost');
 for(const slug of slugs){
  const path='content/products/'+slug+'.json';
  const item=JSON.parse(readFileSync(path,'utf8'));
