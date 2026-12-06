@@ -5,6 +5,10 @@ on:
       - 'scripts/audit-cross-batches-b01-b13.mjs'
       - 'scripts/audit-cross-batch-editorial.mjs'
       - '.github/workflows/cross-batch-b01-b13.yml'
+      - 'content/products/**'
+      - 'src/lib/product-b0*-priority.js'
+      - 'src/lib/product-b1*-priority.js'
+      - 'docs/product-audit-master-batch-ledger-2026-12-05.md'
   workflow_dispatch:
 jobs:
   audit:
