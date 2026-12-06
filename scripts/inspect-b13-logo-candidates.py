@@ -28,6 +28,8 @@ def save(url,name):
 
 # This exact asset appears on the platform's own official pages.
 save('https://assets.designs.ai/images/dsai-logo/mobile.webp','designsai-official-candidate.png')
+save('https://designs.ai/favicon.ico','designsai-site-favicon.png')
+save('https://designs.ai/images/dsai-logo/mobile.webp','designsai-site-logo.png')
 
 # Discover only from the official web site; never borrow unrelated images.
 try:
@@ -38,6 +40,12 @@ try:
         if 'logo' in match.lower() and 'doodly' not in match.lower().replace('doodly.com',''):
             urls.add(urljoin('https://www.doodly.com/',match))
     # Site itself publicly identifies its logo as logowhite.png.
+    for term in ['logowhite','logo','brand']:
+        positions=[m.start() for m in re.finditer(term,doc,re.I)][:12]
+        for position in positions:
+            print('HTML FRAGMENT',term,repr(doc[max(0,position-160):position+200]))
+    for match in re.findall(r'[a-zA-Z0-9_./:%?=&-]*logo[a-zA-Z0-9_./:%?=&-]*\\.(?:png|webp|svg)',doc,re.I):
+        if len(match)<240: urls.add(urljoin('https://www.doodly.com/',match))
     candidates=sorted(urls,key=lambda x:(0 if 'logowhite' in x.lower() else 1,len(x)))
     print('OFFICIAL DOODLY LOGO CANDIDATES',json.dumps(candidates[:12]))
     for i,url in enumerate(candidates[:5]):
