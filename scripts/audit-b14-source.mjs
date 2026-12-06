@@ -32,6 +32,12 @@ for(const slug of slugs){
  check(record?.editorial?.workflow.length===4,prefix+'four workflow steps');
  check(record?.editorial?.insights.length===2,prefix+'two limitations');
  check(record?.editorial?.faq.length===5,prefix+'five FAQs');
+
+ const htmlFaq=String(p.content||'').slice(String(p.content||'').lastIndexOf('<h2>'));
+ const sourceFaqHeadings=[...htmlFaq.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/gi)].map(x=>x[1].replace(/<[^>]*>/g,'').trim());
+ const moduleFaqHeadings=(record?.editorial?.faq||[]).map(x=>x[0]);
+ check(sourceFaqHeadings.length===moduleFaqHeadings.length&&moduleFaqHeadings.every((question,i)=>question===sourceFaqHeadings[i]),prefix+'legacy CMS FAQs differ from visible FAQs');
+
  check(record?.guides.length===8,prefix+'eight guides');
  check(record?.included.length===4,prefix+'four account checks');
  check(record?.detail&&Object.keys(record.detail).length>=10,prefix+'detailed intros');
