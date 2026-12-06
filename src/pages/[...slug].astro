@@ -81,7 +81,7 @@ const batchFourteenContactOnly=new Set(['keyword-eye','hashtagforlikes','picovic
 const batchFifteenContactOnly=new Set(['ai-content-labs','designsai','dreamart-image-ai','nobuna','peppercontent','steven-ai','textwizard','theoptimizer','wrytly','onlinetools-ai']);
 const batchSixteenContactOnly=new Set(['ad-ecommerce','deepflush','graphicstock','spyhero','youai','exploding-topics','prezi','coursera','elevenlabs','murf-ai']);
 const buy=isProduct?purchaseLink(entry.externalUrl,siteSettings.paymentBaseUrl):null;
-const category=productCategoryName(entry).toUpperCase();
+const category=['creator-ai','deepflush'].includes(entry.slug)?'ACCESS VERIFICATION':productCategoryName(entry).toUpperCase();
 const pricing=productPrice(entry);
 const isRetiredProduct=isProduct&&(entry.slug==='alexa'||entry.stockStatus==='outofstock');
 const isCategoryGuide=isProduct&&entry.slug==='content-and-writing';
