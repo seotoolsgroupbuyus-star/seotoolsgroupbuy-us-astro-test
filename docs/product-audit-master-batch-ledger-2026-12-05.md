@@ -211,13 +211,19 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B13: Remaining catalog (5 records)
 
-| Product slug | Track | Source + page audit | Live visual proof |
+**B13 IMPLEMENTATION AND SOURCE AUDIT COMPLETE, FINAL VISUAL/BRAND GATE PARTIAL.** Five CMS records individually classified, original $5 listed values and existing contact/order routes preserved. Every published page has a dedicated overview, four feature headings, four audience cards, four workflow steps, two key limitations, four account checks, eight nonrepeating guides, five schema-matched FAQs and four relevant published related links. Creator AI and DeepFlush cannot be assigned a verified premium module or official provider from the available historical listing, so their pages explicitly request a working service demonstration and do not invent capabilities. The other three have verifiable product workflows with cautious account-access conditions. Fake initials PNGs and an unrelated image were detached, replaced by accurate readable brand-name fallbacks. Crunchyroll uses a recognizable locally stored SVG icon.
+
+**Quality status: 16/19 applicable acceptance checks clear with documented source/CI/public evidence; #2 is PARTIAL because the Creator AI listing does not provide matching substantive individual product HTML, #7 PARTIAL because Creator AI and DeepFlush service identities/account entitlements are unverified, #8 PARTIAL because authentic local brand logos for these four products are not yet verified.** Do not claim 19/19 or independently tested paid activation. The owner previously confirmed the protected payment flow.
+
+Latest passing automated browser evidence at source revision `af7ab74b`: B13 live run `47588637763` passed all **15/15 responsive views** and **5/5 shop searches**, including current FAQ schema and related links. Source quality run `47588637691` PASS, Astro `47588637725` PASS, CMS `47588637685` PASS, website `47588637696` PASS, internal links `47588637717` PASS and offline readiness `47588637702` PASS. Follow-up brand-card test on newer commits may require a new passing run. Manual screenshot aesthetics and actual paid account rights remain unverified.
+
+| Product slug | Track | Content and account status | Browser and image status |
 |---|---|---|---|
-| `creator-ai` | Published-status check | Pending full re-audit | Pending |
-| `crunchyroll` | Published-status check | Pending full re-audit | Pending |
-| `deepflush` | Published-status check | Pending full re-audit | Pending |
-| `designsai` | Published-status check | Pending full re-audit | Pending |
-| `doodly` | Published-status check | Pending full re-audit | Pending |
+| `creator-ai` | Published $5, existing contact/Order Now unchanged | Four buyer-verification capabilities, identity unverified; no invented video-editing package | 3/3 responsive PASS; fake initial logo detached; original logo pending |
+| `crunchyroll` | Published $5, original contact/Order Now unchanged | Regional anime catalog, episode, audio, device and simultaneous-stream checks | 3/3 responsive PASS; recognizable local logo |
+| `deepflush` | Published $5, existing contact/Check Availability unchanged | Current provider and premium reports not established, no fabricated backlink claims | 3/3 responsive PASS; unrelated legacy image detached; logo pending |
+| `designsai` | Published $5, original contact/Order Now unchanged | Brand, social, media and rights workflows; current account modules unverified | 3/3 responsive PASS; fake initials detached; official logo pending |
+| `doodly` | Published $5, original contact/Order Now unchanged | Whiteboard scene, imported drawings, voiceover and video-export tasks | 3/3 responsive PASS; readable brand fallback, original logo pending |
 
 ### B14: Remaining catalog (5 records)
 
