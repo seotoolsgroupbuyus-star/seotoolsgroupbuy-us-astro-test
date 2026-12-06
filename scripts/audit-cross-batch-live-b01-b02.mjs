@@ -42,6 +42,11 @@ for(const [batch,slug] of entries){
    if(/(?:source archive|competitor zip|internal audit)/i.test(data.body))issues.push('Internal editing notes in public page');
    const title=data.h1[0]||'';
    if(slug==='serpstat'&&/\$5\b/.test(title+' '+data.meta))issues.push('Outdated Serpstat $5 claim');
+   if(slug==='serpstat'){
+    const overview=data.body.split('What is Serpstat Group Buy?')[1]?.split('Serpstat features and workflows')[0]||'';
+    if(!/Serpstat combines several SEO research tasks/.test(overview))issues.push('Serpstat-specific overview missing');
+    if(/Majestic is a backlink research platform|Trust Flow, Citation Flow and Topical Trust Flow/.test(overview))issues.push('Majestic overview leaked into Serpstat page');
+   }
    await page.screenshot({path:'reports/cross-batch/b01-b02-live/'+slug+'-'+size+'.png',fullPage:true});
   }catch(e){issues.push(String(e).slice(0,250))}
   if(issues.length)run.failures.push({batch,slug,size,issues});
