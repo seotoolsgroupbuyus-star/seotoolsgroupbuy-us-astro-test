@@ -1,0 +1,16 @@
+name: B15 source and Astro quality gate
+on: [push, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate B15 five reviewed product records
+        run: node scripts/audit-b15-source.mjs
+      - name: Install site dependencies
+        run: npm install --no-audit --no-fund
+      - name: Build Astro site
+        run: npm run build
