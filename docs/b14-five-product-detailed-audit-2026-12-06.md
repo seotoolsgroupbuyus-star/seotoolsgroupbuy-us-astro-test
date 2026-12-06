@@ -124,3 +124,12 @@ Latest commit's source validation, Astro build, CMS, website, internal links, of
 - Current B14 responsive render/FAQ/related/shop browser run: [47598757565](https://github.com/seotoolsgroupbuyus-star/seotoolsgroupbuy-us-astro-test/actions/runs/47598757565) PASS, all 15 responsive page views and all five shop searches, zero failures.
 - Current Astro build: `47598757538` PASS; CMS integration and internal linking workflows passed for the same content version.
 - The only quality-gate exceptions are DreamArt exact identity (#2), paid account permissions (#7) and owner-deferred authentic logos (#8). No misleading unconditional 19/19 assertion is permitted.
+
+## Final targeted corrections after the second-pass review
+
+- **Repeated meanings:** Rewrote the repeated "how to use" introduction for all five products with a different concrete task from the first workflow step. Ecomhunt now opens with a supplier-cost comparison sheet; Epidemic Sound uses a cue sheet; Exploding Topics compares dated trend snapshots; FindNiche checks outputs across its two services; DreamArt tests two versions of a sample prompt. Also made the features, reviewing steps and buy intro more tool-specific.
+- **Related-product relevance:** Epidemic Sound's fourth related item changed from a video-creation platform to the published audio and speech-generation tool ElevenLabs. This is an adjacent audio workflow, **not** a replacement music catalog or a claim of interchangeable licensing.
+- **Commercial and rights clarity:** No published page claims that a managed Epidemic Sound login independently licenses channel publishing. Official safelisting terms require appropriate licensing and clearance. No paid membership or extra limits are invented for DreamArt or FindNiche.
+- **Prevent regression:** The B14 source quality gate now compares the CMS FAQ question headings with the actual displayed module FAQs, checks Ecomhunt taxonomy, FindNiche Classic-versus-free details, and rejects exact repeated how-to intro text.
+
+These content/QA changes were committed on the same original page template with no slug, price, buy URL, plan route or activation logic changes. Original-logo work continues to be owner-deferred.
