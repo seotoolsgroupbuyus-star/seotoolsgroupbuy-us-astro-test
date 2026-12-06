@@ -199,13 +199,15 @@ Updated 2026-12-05. This is a planning inventory, **not** a claim that listed pa
 
 ### B12: Remaining catalog (5 records)
 
+**B12 COMPLETE: 19/19 relevant gates PASS.** Three live purchase products and two correctly classified informational exceptions. Latest production test `47585623829` (artifact `15960118528`) passed **9/9 responsive product views, 3/3 shop cards, 6/6 special category/retired views**, and 3/3 editorial records, zero automated failures. Five source CI checks PASS. Original prices, slugs, payment links and activation code unchanged. Full report: `docs/b12-five-record-19-point-audit-2026-12-06.md`.
+
 | Product slug | Track | Source + page audit | Live visual proof |
 |---|---|---|---|
-| `content-and-writing` | **Category/landing classification first** | Pending full re-audit | Pending |
-| `content-samurai` | **Retirement/draft check first** | Pending full re-audit | Pending |
-| `copygenius` | Published-status check | Pending full re-audit | Pending |
-| `copymatic-ai` | Published-status check | Pending full re-audit | Pending |
-| `coursera` | Published-status check | Pending full re-audit | Pending |
+| `content-and-writing` | Category guide | Browse tools, no Product pricing/checkout | PASS 3/3 category views |
+| `content-samurai` | Retired out of stock | Discontinued Vidnami history, purchase disabled | PASS 3/3 retired views |
+| `copygenius` | Published $5 | Product and email copy, 8 guides, 5 FAQs, original logo | PASS 3/3 responsive + shop |
+| `copymatic-ai` | Published $5 | Long-form writing, rewrite/ads, 8 guides, 5 FAQs | PASS 3/3 responsive + shop |
+| `coursera` | Published $5 | Courses, assessments, identity-linked certificate rules | PASS 3/3 responsive + shop |
 
 ### B13: Remaining catalog (5 records)
 
