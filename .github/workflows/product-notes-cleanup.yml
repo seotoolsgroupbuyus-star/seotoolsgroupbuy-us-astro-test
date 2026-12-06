@@ -1,0 +1,16 @@
+name: Product standalone note cleanup verification
+on: [push, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify no standalone product table and section notes
+        run: node scripts/audit-standalone-product-notes.mjs
+      - name: Install
+        run: npm install --no-audit --no-fund
+      - name: Build site
+        run: npm run build
