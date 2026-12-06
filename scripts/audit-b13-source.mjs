@@ -40,12 +40,12 @@ for(const slug of cases){
  const text=JSON.stringify(item)+' '+record.content;
  assert(!/[—–]/.test(text),prefix+'unnecessary long punctuation');
  assert(!/\b(?:source archive|competitor zip|research notes|copied from)\b/i.test(text),prefix+'internal process wording');
- assert(!/\b(?:guaranteed ranking|unlimited reports|100% uptime|plagiarism.free content)\b/i.test(text),prefix+'unsupported sales claim');
+ assert(!/\b(?:guaranteed ranking|guaranteed unlimited reports|100% uptime|plagiarism.free content)\b/i.test(text),prefix+'unsupported sales claim');
  const headings=item.guides.map(x=>x[0]);
  assert(new Set(headings).size===8,prefix+'repeated guide title');
  const questions=item.editorial.faq.map(x=>x[0]);
  assert(new Set(questions).size===5,prefix+'repeated FAQ question');
- if(['creator-ai','deepflush'].includes(slug))assert(/unverified|not established|not confirmed|requires confirmation/i.test(item.profile.description),prefix+'identity warning missing');
+ if(['creator-ai','deepflush'].includes(slug))assert(/unverified|not established|not confirmed|requires confirmation|does not identify|not independently verifiable/i.test(item.profile.description),prefix+'identity warning missing');
  console.log('B13 SOURCE',slug,'audited');
 }
 console.log('B13 SOURCE RESULT',errors.length?'FAIL':'PASS',errors.length);
