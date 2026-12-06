@@ -161,7 +161,7 @@ const batchEighteenUnverifiedMedia=new Set(['screaming-frog-group-buy','gpl','cr
 const schemaEntry=(batchNineUnverifiedMedia.has(entry.slug)||batchSeventeenUnverifiedMedia.has(entry.slug)||batchEighteenUnverifiedMedia.has(entry.slug)||prioritySixUnverifiedMedia.has(entry.slug))?{...entry,featuredImage:""}:entry;
 const b03FaqSource=entry.slug==='canva'?b03Canva:(b03Remaining[entry.slug]||b04[entry.slug]||b05[entry.slug]||b06[entry.slug]||b07[entry.slug]||b08[entry.slug]||b09[entry.slug]||b10[entry.slug]||b11[entry.slug]||b12[entry.slug]);
 const b03FaqSchema=b03FaqSource?.editorial?.faq?.length?{'@context':'https://schema.org','@type':'FAQPage',mainEntity:b03FaqSource.editorial.faq.map(([question,answer])=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))}:null;
-const structuredData=[...(isCategoryGuide?[]:seoSchemaForEntry(schemaEntry,products)),...(breadcrumbData?[breadcrumbData]:[]),...(b03FaqSchema?[b03FaqSchema]:[])];
+const structuredData=[...((isCategoryGuide||entry.slug==='content-samurai')?[]:seoSchemaForEntry(schemaEntry,products)),...(breadcrumbData?[breadcrumbData]:[]),...(b03FaqSchema?[b03FaqSchema]:[])];
 
 const descriptionHtml=isProduct?unifyRichTextFaqs(removeEmptyMediaPlaceholders(layoutReviewScreenshots(prepareEditorContentHeadings(entry.title,entry.content)))):entry.content;
 const logoData=productLogoData(entry.title);
