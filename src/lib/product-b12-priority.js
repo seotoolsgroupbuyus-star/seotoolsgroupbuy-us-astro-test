@@ -139,7 +139,11 @@ export const b12={
       "howIntro": "Write a compact product brief, select the right marketing format and compare drafts against the actual offer.",
       "usefulHabit": "Write down the exact SKU and intended buyer before creating a product description. A good draft should keep that identity clear.",
       "featureIntro": "Product descriptions, headlines and email wording require a factual brief.",
-      "guideIntro": "Eight practical editorial tasks for ecommerce and promotional copy.",
+      "guideIntro": "Eight distinct tasks: product briefs, catalog descriptions, headline angles, email subjects, brand voice, claim review, variants and final approval.",
+      "overviewIntro": "See how a product brief becomes descriptions, headlines and email wording without inventing details.",
+      "limitsIntro": "Identify the templates, saved-draft options and customer-data boundaries relevant to your product catalog.",
+      "includedNote": "The four rows identify tasks to check in the offered account; they are not a promise of unrestricted writing credits.",
+      "buyIntro": "Select the CopyGenius listing, use its existing order link and follow the access details supplied for your order.",
       "review": "Verify templates, credits and saved draft permissions.",
       "after": "Try one public product brief before using client information."
     }
@@ -284,7 +288,11 @@ export const b12={
       "howIntro": "Choose the article, rewrite or advertising module that matches your assignment, then outline the deliverable.",
       "usefulHabit": "For blog drafting, give each section one reader question. Revise the outline if two sections answer the same question.",
       "featureIntro": "Use long-form drafting, ad copy and rewriting with editorial checks.",
-      "guideIntro": "Eight practical content tasks from outline to final edit.",
+      "guideIntro": "Eight different writing decisions: scope, outline, source checks, landing copy, ads, rewriting, openings and final structure.",
+      "overviewIntro": "Build an article outline, rewrite a passage or draft advertising copy using the appropriate Copymatic module.",
+      "limitsIntro": "Review which article, rewriting and ad modules are enabled and how word allowances and exports work.",
+      "includedNote": "Available templates and word credits depend on the managed workspace. Check the module needed for your assignment.",
+      "buyIntro": "Check the Copymatic modules needed for your project, use the saved Order Now route and follow the supplied setup instructions.",
       "review": "Confirm modules, word credits, saving and export availability.",
       "after": "Test a short public article outline before uploading private briefs."
     }
@@ -429,7 +437,11 @@ export const b12={
       "howIntro": "Choose a course whose prerequisites match your skills, then plan the lessons and assessed work.",
       "usefulHabit": "Inspect the first module and assessment types before planning weekly study sessions. Use the course syllabus rather than an estimated completion claim.",
       "featureIntro": "Explore courses, assessments and certificates with separate access requirements.",
-      "guideIntro": "Eight study decisions from course selection to verified learning outcomes.",
+      "guideIntro": "Eight learning decisions: prerequisites, syllabus, enrollment, practice, credential criteria, progress, projects and recognition.",
+      "overviewIntro": "Compare real course syllabuses, prerequisites and assignments before choosing a learning path.",
+      "limitsIntro": "Understand course-level access, graded activities and individual certificate requirements before enrolling.",
+      "includedNote": "Course visibility does not guarantee enrollment, graded submissions or certificates. Check each program under its own rules.",
+      "buyIntro": "Use the existing Coursera order destination to confirm the named course and authorized learning access before paying.",
       "review": "Review the named course's available access and assessment scope before ordering.",
       "after": "Use the account access details supplied after purchase to open the course catalog. Check enrollment rights before submitting graded work."
     }
