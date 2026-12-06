@@ -20,7 +20,7 @@ export const b12={
         ],
         [
           "Tone and editing",
-          "Review wording for claims, audience fit and repetition."
+          "Adjust vocabulary for a store's style while keeping the product's actual specifications intact."
         ]
       ]
     },
@@ -59,17 +59,17 @@ export const b12={
         ],
         [
           "Edit and publish",
-          "Remove unsupported claims, repetition and awkward tone."
+          "Choose the strongest version and adapt it for the final product page or campaign."
         ]
       ],
       "insights": [
         [
           "Drafts need review",
-          "Generated claims and product attributes require checking."
+          "Check dimensions, materials and other product facts against the seller's source sheet."
         ],
         [
           "Plan controls vary",
-          "Confirm enabled templates, credits and export permissions."
+          "Ask which writing formats and draft-saving options work in the offered account."
         ]
       ],
       "faq": [
@@ -97,9 +97,9 @@ export const b12={
     },
     "included": [
       "Confirm product-copy and headline templates in the offered workspace.",
-      "Check draft credits and save/export controls.",
+      "Confirm whether the account can keep separate drafts for several catalog products.",
       "Use verified attributes instead of sensitive customer information.",
-      "Review each draft for repeated claims and accuracy."
+      "Prepare a separate brief for each product variant so sizes and colors remain accurate."
     ],
     "guides": [
       [
@@ -124,7 +124,7 @@ export const b12={
       ],
       [
         "Checking unsupported promises",
-        "Identify superlatives or outcome claims that the evidence does not support."
+        "Replace an invented performance promise with a measurable product attribute or remove it."
       ],
       [
         "Avoiding duplicate descriptions",
@@ -132,7 +132,7 @@ export const b12={
       ],
       [
         "Approving the final draft",
-        "Check price, variant, spelling and any restricted claims before publication."
+        "Match the published description to the selected SKU, packaging and actual offer."
       ]
     ],
     "detail": {
@@ -203,13 +203,13 @@ export const b12={
         ],
         [
           "Edit for evidence",
-          "Remove unsupported statements and add useful examples."
+          "Check the draft against source notes, then add the missing steps or comparisons."
         ]
       ],
       "insights": [
         [
           "Outputs are not verified sources",
-          "Fact checking and editorial approval remain necessary."
+          "A generated article can omit critical context or introduce unsupported statements."
         ],
         [
           "Generation allowances differ",
@@ -243,7 +243,7 @@ export const b12={
       "Check availability of Blog Post Writer and Article Generator.",
       "Confirm marketing and rewriting modules.",
       "Inspect word credits and document save/export controls.",
-      "Use non-sensitive examples unless account permissions are clear."
+      "Test the selected writing format with a public topic before providing a client brief."
     ],
     "guides": [
       [
@@ -256,7 +256,7 @@ export const b12={
       ],
       [
         "Verifying article details",
-        "Compare claims with product documentation or firsthand notes."
+        "For a product tutorial, check each quoted specification against its current manual."
       ],
       [
         "Drafting a landing-page section",
@@ -272,11 +272,11 @@ export const b12={
       ],
       [
         "Removing formulaic wording",
-        "Replace generic introductions with a concrete step or example."
+        "Open with the reader's actual question and show the first decision or worked example."
       ],
       [
         "Checking the final article",
-        "Read for repeated ideas, unsupported promises and working internal links."
+        "Check that every section answers a different question and that the cited pages still open."
       ]
     ],
     "detail": {
@@ -308,7 +308,7 @@ export const b12={
         ],
         [
           "Certificates and programs",
-          "Check verification, subscription and credential rules before enrollment."
+          "Distinguish course completion from a verified credential and inspect the program's award requirements."
         ]
       ]
     },
@@ -343,7 +343,7 @@ export const b12={
         ],
         [
           "Confirm enrollment rules",
-          "Check course access and credential eligibility on an authorized account."
+          "Inspect the enrollment screen for the exact course and note which lessons or assessments are included."
         ],
         [
           "Complete the work",
@@ -384,51 +384,51 @@ export const b12={
       ]
     },
     "included": [
-      "Check a named course's syllabus and access mode.",
-      "Confirm assessments and credential rules before paying.",
-      "Keep progress and submissions under the authorized learner identity.",
-      "Do not promise separate certificates from shared logins."
+      "Compare the selected course's required skills, projects and expected weekly study hours.",
+      "Review whether practical assignments are available with the selected enrollment option.",
+      "Find out whether quizzes, peer-reviewed work and projects are included for this course.",
+      "Verify any required certificate identity checks through the course provider's rules."
     ],
     "guides": [
       [
         "Choosing a relevant course",
-        "Start from one practical skill and identify prerequisites."
+        "For entry-level Python, look for variables, functions and simple exercises before choosing a data-analysis track."
       ],
       [
         "Comparing two syllabuses",
-        "Review topics and projects rather than relying only on course ratings."
+        "Compare a course with weekly quizzes against one that asks for a finished project, then choose the practice format you need."
       ],
       [
         "Checking enrollment options",
-        "Compare course-level access with eligible subscriptions and programs."
+        "Inspect whether the chosen Specialization is included in the selected enrollment option or purchased separately."
       ],
       [
         "Planning weekly practice",
-        "Set aside time for assignments and a small independent project."
+        "Schedule two study sessions for lessons and one to implement the week's exercise independently."
       ],
       [
         "Understanding certificate eligibility",
-        "Read identity and completion requirements before paying for credential access."
+        "Look for required graded submissions and any identity check on the specific certificate page."
       ],
       [
         "Tracking real progress",
-        "Use the learner's own account to keep assessments and grades accurate."
+        "Record completed quizzes and unresolved topics in your own study log after each module."
       ],
       [
         "Building a portfolio project",
-        "Apply a concept from a lesson in independent work."
+        "After an introductory SQL module, write a query against a small sample dataset and explain the result."
       ],
       [
         "Evaluating credential value",
-        "Check whether the institution or employer recognizes the program for the intended goal."
+        "For a job application, compare the program's assessed projects with the skills requested in the role."
       ]
     ],
     "detail": {
-      "howIntro": "Choose a named course, review its syllabus and confirm personal credential eligibility.",
+      "howIntro": "Select a course by skill level, review its assignments and plan a realistic weekly study schedule.",
       "featureIntro": "Explore courses, assessments and certificates with separate access requirements.",
       "guideIntro": "Eight study decisions from course selection to verified learning outcomes.",
-      "review": "Check individual enrollment, identity and certificate rules.",
-      "after": "Compare course syllabuses before deciding whether to pay."
+      "review": "Review the named course's available access and assessment scope before ordering.",
+      "after": "Use the account access details supplied after purchase to open the course catalog. Check enrollment rights before submitting graded work."
     }
   }
 };
