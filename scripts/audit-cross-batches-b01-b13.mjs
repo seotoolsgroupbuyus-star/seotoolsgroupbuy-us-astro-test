@@ -34,47 +34,7 @@ for(const p of items){
  const hs=[...(p.content||'').matchAll(/<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/gi)].map(x=>({level:x[1],text:clean(x[2])}));
  for(const h of hs){
   const match=h.text.match(/(?:group buy|access|offer)[^$]{0,75}\$\s*(\d+(?:\.\d+)?)/i);
-  if(match&&Math.abs(Number(match[1])-price)>0.01)push('P1','legacy_heading_price_mismatch',p.slug,'Heading says 
- if(hs.some(h=>h.level==='1'))push('P1','cms_h1_duplicate',p.slug,'H1 inside CMS body');
- const freq=new Map;for(const h of hs){const key=h.text.toLowerCase();freq.set(key,(freq.get(key)||0)+1)}
- for(const [head,n] of freq)if(n>1)push('P2','repeat_cms_heading',p.slug,head+' x'+n);
- // The editorial renderer may resolve a verified local logo separately; empty legacy image is not itself a broken rendered asset.
- if(p.featuredImage&&!/^\//.test(p.featuredImage))push('P1','nonlocal_product_image',p.slug,p.featuredImage.slice(0,120));
- const paras=[...(p.content||'').matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map(x=>clean(x[1]).toLowerCase()).filter(x=>x.length>35);
- const seen=new Set;for(const para of paras){if(seen.has(para))push('P1','duplicate_cms_paragraph',p.slug,para.slice(0,110));seen.add(para)}
-}
-for(const field of ['seoTitle','seoDescription']){const groups=new Map;for(const p of items){const v=clean(p[field]).toLowerCase();if(!v)continue;const x=groups.get(v)||[];x.push(p.slug);groups.set(v,x)}for(const [key,slugs] of groups)if(slugs.length>1)push('P1','duplicate_'+field,slugs.join(','),key.slice(0,170))}
-const overlap=new Map;for(const p of items){const ls=overlap.get(p.slug)||[];ls.push(p.batch);overlap.set(p.slug,ls)}for(const [slug,b] of overlap)if(b.length>1)push('P0','duplicate_batch_assignment',slug,b.join(','));
-const oldBatches=batches.slice(0,2).map(b=>b.id);
-for(const b of batches)if(b.slugs.length!==5)push('P1','batch_size',b.id,b.slugs.length+' slugs');
-for(const b of batches.slice(0,2))push('P1','live_evidence_not_signed_off',b.id,'Ledger explicitly still marks mobile/desktop review pending');
-const report={generated:'2026-12-06',scope:'B01-B13',batches:batches.map(b=>({id:b.id,slugs:b.slugs})),recordCount:items.length,uniqueCount:new Set(items.map(x=>x.slug)).size,severityCounts:Object.fromEntries(['P0','P1','P2'].map(level=>[level,issues.filter(x=>x.severity===level).length])),issues};
-mkdirSync('reports/cross-batch',{recursive:true});
-writeFileSync('reports/cross-batch/b01-b13.json',JSON.stringify(report,null,2));
-console.log('CROSSBATCH_SCOPE',report.recordCount,report.uniqueCount,batches.length);
-console.log('CROSSBATCH_SEVERITIES',JSON.stringify(report.severityCounts));
-for(const issue of issues)console.log('CROSSBATCH_ISSUE',JSON.stringify(issue));
-+match[1]+' but recorded offer is 
- if(hs.some(h=>h.level==='1'))push('P1','cms_h1_duplicate',p.slug,'H1 inside CMS body');
- const freq=new Map;for(const h of hs){const key=h.text.toLowerCase();freq.set(key,(freq.get(key)||0)+1)}
- for(const [head,n] of freq)if(n>1)push('P2','repeat_cms_heading',p.slug,head+' x'+n);
- // The editorial renderer may resolve a verified local logo separately; empty legacy image is not itself a broken rendered asset.
- if(p.featuredImage&&!/^\//.test(p.featuredImage))push('P1','nonlocal_product_image',p.slug,p.featuredImage.slice(0,120));
- const paras=[...(p.content||'').matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map(x=>clean(x[1]).toLowerCase()).filter(x=>x.length>35);
- const seen=new Set;for(const para of paras){if(seen.has(para))push('P1','duplicate_cms_paragraph',p.slug,para.slice(0,110));seen.add(para)}
-}
-for(const field of ['seoTitle','seoDescription']){const groups=new Map;for(const p of items){const v=clean(p[field]).toLowerCase();if(!v)continue;const x=groups.get(v)||[];x.push(p.slug);groups.set(v,x)}for(const [key,slugs] of groups)if(slugs.length>1)push('P1','duplicate_'+field,slugs.join(','),key.slice(0,170))}
-const overlap=new Map;for(const p of items){const ls=overlap.get(p.slug)||[];ls.push(p.batch);overlap.set(p.slug,ls)}for(const [slug,b] of overlap)if(b.length>1)push('P0','duplicate_batch_assignment',slug,b.join(','));
-const oldBatches=batches.slice(0,2).map(b=>b.id);
-for(const b of batches)if(b.slugs.length!==5)push('P1','batch_size',b.id,b.slugs.length+' slugs');
-for(const b of batches.slice(0,2))push('P1','live_evidence_not_signed_off',b.id,'Ledger explicitly still marks mobile/desktop review pending');
-const report={generated:'2026-12-06',scope:'B01-B13',batches:batches.map(b=>({id:b.id,slugs:b.slugs})),recordCount:items.length,uniqueCount:new Set(items.map(x=>x.slug)).size,severityCounts:Object.fromEntries(['P0','P1','P2'].map(level=>[level,issues.filter(x=>x.severity===level).length])),issues};
-mkdirSync('reports/cross-batch',{recursive:true});
-writeFileSync('reports/cross-batch/b01-b13.json',JSON.stringify(report,null,2));
-console.log('CROSSBATCH_SCOPE',report.recordCount,report.uniqueCount,batches.length);
-console.log('CROSSBATCH_SEVERITIES',JSON.stringify(report.severityCounts));
-for(const issue of issues)console.log('CROSSBATCH_ISSUE',JSON.stringify(issue));
-+price+': '+h.text.slice(0,125));
+  if(match&&Math.abs(Number(match[1])-price)>0.01)push('P1','legacy_heading_price_mismatch',p.slug,'Heading says $'+match[1]+' but recorded offer is $'+price+': '+h.text.slice(0,125));
  }
  const trialTexts=(p.content||'').match(/<p[^>]*>[^<]*(?:free trial|money.back guarantee|unlimited access)[^<]*<\/p>/gi)||[];
  if(trialTexts.length)push('P2','review_legacy_promo_claims',p.slug,trialTexts.length+' potentially outdated trial/unlimited promises');
@@ -82,7 +42,7 @@ for(const issue of issues)console.log('CROSSBATCH_ISSUE',JSON.stringify(issue));
  if(hs.some(h=>h.level==='1'))push('P1','cms_h1_duplicate',p.slug,'H1 inside CMS body');
  const freq=new Map;for(const h of hs){const key=h.text.toLowerCase();freq.set(key,(freq.get(key)||0)+1)}
  for(const [head,n] of freq)if(n>1)push('P2','repeat_cms_heading',p.slug,head+' x'+n);
- // The editorial renderer may resolve a verified local logo separately; empty legacy image is not itself a broken rendered asset.
+ // Missing CMS image may be resolved by the approved separate local brand map; assess the rendered logo before flagging.
  if(p.featuredImage&&!/^\//.test(p.featuredImage))push('P1','nonlocal_product_image',p.slug,p.featuredImage.slice(0,120));
  const paras=[...(p.content||'').matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map(x=>clean(x[1]).toLowerCase()).filter(x=>x.length>35);
  const seen=new Set;for(const para of paras){if(seen.has(para))push('P1','duplicate_cms_paragraph',p.slug,para.slice(0,110));seen.add(para)}
