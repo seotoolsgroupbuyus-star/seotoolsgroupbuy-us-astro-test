@@ -447,28 +447,28 @@ export const b14={
     }
   },
   "findniche": {
-    "overview": "For desk organizers, compare Shopify product listings and AliExpress supplier offers, then inspect TikTok signals if available. FindNiche's official website now offers free research entry points with query limits. Test those before choosing any paid access.",
+    "overview": "Suppose you want to sell desk organizers. Use the new FindNiche platform to review available Shopify and Etsy listings, then compare AliExpress suppliers and TikTok product signals where accessible. Record any query or report limits. FindNiche Classic continues as a membership service for existing users, so ask whether the paid listing refers to Classic or offers something unavailable in the free platform.",
     "profile": {
       "name": "FindNiche",
-      "tagline": "Compare ecommerce research against the provider's newer free access.",
+      "tagline": "Compare the new free FindNiche with its continuing Classic membership service.",
       "usage": "Shopify, AliExpress and TikTok research",
-      "description": "FindNiche supports product and store research across ecommerce marketplaces. In 2026 its provider announced updated services with free access to selected features subject to query limits. Compare the currently free service before paying for a managed listing and check which benefits the offer adds.",
+      "description": "On September 18, 2026, FindNiche confirmed two services: a new free data platform and a separately maintained Classic membership platform. The new service covers basic Etsy and Shopify research, advertising analysis, and basic AliExpress and TikTok features. Find out which version this offered account provides before paying.",
       "features": [
         [
-          "Shopify Research",
-          "Inspect store assortments and product presentation in a chosen niche."
+          "Free research platform",
+          "Check current Etsy, Shopify, advertising, AliExpress and TikTok data available at no service fee."
         ],
         [
-          "AliExpress Research",
-          "Research candidate items and compare real supplier conditions."
+          "FindNiche Classic",
+          "Distinguish the separately maintained existing-membership service from the newer free tools."
         ],
         [
-          "TikTok Signals",
-          "Use available products and store signals as ideas rather than verified sales."
+          "Shopify and supplier checks",
+          "Compare store assortment and AliExpress product information before selecting an item."
         ],
         [
-          "Advertising Research",
-          "Compare available ad concepts while independently checking unit economics."
+          "Advertising and TikTok signals",
+          "Assess available creative and product signals without claiming exact competitor sales."
         ]
       ]
     },
@@ -493,81 +493,81 @@ export const b14={
       ],
       "workflow": [
         [
-          "Try the official free service",
-          "Check available features and current query restrictions directly."
+          "Check the correct service",
+          "Open the current free platform and identify any limitations before paying."
         ],
         [
-          "Choose a platform",
-          "Focus on a Shopify, AliExpress or TikTok market."
+          "Identify an actual requirement",
+          "Decide whether your work needs Etsy, Shopify, advertising, AliExpress or TikTok research."
         ],
         [
-          "Compare candidates",
-          "Inspect products and store positioning across several sellers."
+          "Compare with Classic",
+          "Ask which Classic membership capabilities, if any, the offered account actually enables."
         ],
         [
-          "Estimate true cost",
-          "Check shipping, fees, refunds and actual advertising expenses."
+          "Validate the decision",
+          "Compare source pricing, supplier logistics and real market interest."
         ]
       ],
       "insights": [
         [
-          "Service model has changed",
-          "The official provider announced new free tools with limited queries in 2026."
+          "Two versions coexist",
+          "The new free data platform and the separately operated Classic membership have different service models."
         ],
         [
-          "Paid access needs a benefit",
-          "Verify exactly what this reseller account offers beyond official free functions."
+          "Seller entitlement unconfirmed",
+          "This page cannot establish whether the $5 managed listing provides Classic or enhanced access."
         ]
       ],
       "faq": [
         [
-          "Does FindNiche still provide free access?",
-          "Its 2026 service update describes free selected features with limited queries."
+          "Did FindNiche stop all membership services?",
+          "No. The September 2026 announcement kept FindNiche Classic as a separate membership service alongside a new free platform."
         ],
         [
-          "Can I research Shopify stores?",
-          "The provider documents Shopify research, subject to current functions."
+          "Which features are offered on the new free platform?",
+          "Basic Etsy, Shopify and advertising data, plus basic AliExpress and TikTok functions, are documented. Check current use limits."
         ],
         [
-          "What about AliExpress products?",
-          "AliExpress product research is part of the provider's stated coverage."
+          "What is FindNiche Classic?",
+          "A separately maintained service retaining the original membership model for existing users."
         ],
         [
-          "Does this listing guarantee more premium features?",
-          "No. Compare the exact offered account against the official free option."
+          "Does this $5 listing include Classic membership?",
+          "That cannot be confirmed from the listing. Check the actual login and enabled modules before paying."
         ],
         [
-          "Are reported competitor sales exact?",
-          "No. Validate with first-party evidence and genuine supplier data."
+          "Can I rely on estimated competitor sales?",
+          "No. Validate demand and unit economics with real supplier and market information."
         ]
       ]
     },
     "included": [
-      "Check the provider's current free research quotas.",
-      "Confirm Shopify, AliExpress and TikTok features enabled here.",
-      "Ask which extra reports or permissions the listed offer grants.",
-      "Verify export, search and project restrictions."
+      "Identify whether the offered login opens the new free platform or FindNiche Classic.",
+      "Confirm which Etsy, Shopify, AliExpress, TikTok and advertising reports are enabled.",
+      "Compare free service usage restrictions with any claimed Classic membership benefits.",
+      "Check data freshness, downloads, account permissions and actual query allowances."
     ],
     "guides": [
       [
-        "Reading the current official offering",
-        "Review the provider's newest features and free usage quotas."
+        "Choosing the correct FindNiche version",
+        "Start with the current free platform; check whether the research you need requires the separately run Classic service."
       ],
       [
         "Picking a relevant market",
         "Specify the type of buyer and country for your products."
       ],
       [
-        "Studying Shopify stores",
-        "Compare positioning and assortments, not guessed private revenue."
+        "Checking Etsy and Shopify listings",
+        "Use the new site's basic product and store data to compare relevant offers, without assuming exact private sales."
       ],
       [
         "Checking AliExpress suppliers",
         "Review variants, delivery time, costs and seller terms."
       ],
       [
-        "Using TikTok information",
-        "Check whether current signals apply to your target customers."
+        "Reviewing AliExpress and TikTok coverage",
+        "Confirm which basic functions work on the new platform and whether Classic supplies a needed additional view."
       ],
       [
         "Comparing advertisements",
@@ -578,21 +578,21 @@ export const b14={
         "Include taxes, payment fees, freight and customer returns."
       ],
       [
-        "Deciding on paid access",
-        "Only pay if the added permissions or quotas are clear and useful."
+        "Evaluating this paid listing",
+        "Ask which login is supplied and what additional capabilities it provides beyond the public free service."
       ]
     ],
     "detail": {
-      "overviewIntro": "Compare supplier and store data for desk organizers before choosing a paid research path.",
-      "featureIntro": "Official ecommerce research modules, with the newer free access model in view.",
-      "howIntro": "Check available features and current query restrictions directly.",
-      "usefulHabit": "The official provider announced new free tools with limited queries in 2026.",
-      "limitsIntro": "Verify exactly what this reseller account offers beyond official free functions.",
-      "guideIntro": "Eight checks for product research and real sourcing economics.",
-      "includedNote": "The official provider advertises some free research with limited queries. The exact added value of this paid listing is not verified.",
-      "buyIntro": "Try the current free research site first, then verify any extra module rights or searches before payment.",
-      "review": "Start with the official free service and note which searches your workflow actually needs.",
-      "after": "Compare actual supplier offers and marketplace restrictions rather than estimated profits."
+      "overviewIntro": "Compare a specific desk-organizer research task on FindNiche's free and Classic services.",
+      "featureIntro": "The platform's free research coverage and separately run Classic membership.",
+      "howIntro": "Start by comparing the current free site with the distinct Classic membership service.",
+      "usefulHabit": "Record which data came from which FindNiche service and verify the actual product information.",
+      "limitsIntro": "The free service and Classic membership have separate access models; this listing does not identify its entitlement.",
+      "guideIntro": "Eight decisions from selecting the correct FindNiche version to validating supplier costs.",
+      "includedNote": "Neither Classic access nor extra report allowances are guaranteed by a paid listing alone.",
+      "buyIntro": "Ask whether the offered account is FindNiche Classic and what it adds over the current free platform.",
+      "review": "Test the relevant free research first, then request evidence of extra Classic features if needed.",
+      "after": "Compare the actual enabled modules with your research brief before depending on shared access."
     }
   },
   "dreamart-image-ai": {
