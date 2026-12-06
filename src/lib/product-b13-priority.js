@@ -746,3 +746,11 @@ export const b13={
   }
 };
 export const b13CopyQuality=Object.fromEntries(Object.entries(b13).map(([slug,record])=>[slug,record.detail]));
+
+export const b13CardSummary={
+  'creator-ai':'Identify the exact creator service and confirm a working feature demonstration before ordering. Check the asset format and commercial rights.',
+  crunchyroll:'Browse anime by season and region, then check subtitles, dubs and permitted playback devices before ordering.',
+  deepflush:'Verify the current DeepFlush dashboard and requested report before purchase. No specific premium module is confirmed.',
+  designsai:'Explore brand concepts, graphics and media workflows. Confirm enabled creative tools, output formats and commercial rights.',
+  doodly:'Arrange whiteboard scenes, add voiceovers and adjust drawing times. Confirm desktop access and permitted exports.'
+};
