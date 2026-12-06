@@ -14,6 +14,8 @@ check(renderer.includes("entry.slug!=='freshdrop'&&entry.slug!=='get-stencil'"),
 check(page.includes("data-b15-version")&&page.includes("b15CopyQuality[entry.slug]"),'B15 shared page markup missing');
 check(hero.includes("'fotojet','freshdrop','get-stencil','gpl','graphic-stock'"),'B15 shared compact hero not applied');
 check(shop.includes("b15CardSummary[p.slug]"),'B15 shop listing summaries missing');
+check(page.includes('id="bp-plans"')&&page.includes('href="/pricing-plans/"'),'approved single-tool versus broader-plan section missing');
+check(page.includes('id="bp-compare"')&&page.includes('id="bp-faq"'),'comparison and FAQ design missing');
 for(const slug of slugs){
  const path='content/products/'+slug+'.json';
  const item=JSON.parse(readFileSync(path,'utf8'));
@@ -48,11 +50,15 @@ for(const slug of slugs){
   check(existsSync(otherpath),pre+'related page missing '+other);
   if(existsSync(otherpath)){const target=JSON.parse(readFileSync(otherpath,'utf8'));check(target.status==='publish'&&target.stockStatus!=='outofstock',pre+'related tool not in stock '+other);}
  }
- if(slug==='get-stencil')check(/closed|discontinued/i.test(p.profile.description)&&/July 2026/.test(item.content)&&/Namecheap/.test(item.content),pre+'Stencil closure incorrectly presented');
+ if(slug==='get-stencil'){
+  check(/closed|discontinued/i.test(p.profile.description)&&/July 2026/.test(item.content)&&/Namecheap/.test(item.content),pre+'Stencil closure incorrectly presented');
+  check(!item.featuredImage||!/SEOPTIMER/i.test(item.featuredImage),pre+'wrong-brand SEOPTIMER image still on Stencil');
+  check(/closed|discontinued/i.test(item.excerpt||'')&&/closed|discontinued/i.test(item.seoDescription||''),pre+'retirement omitted from SEO copy');
+}
  if(slug==='graphic-stock')check(/Storyblocks/.test(p.profile.description)&&/Storyblocks/.test(item.content),pre+'historic Storyblocks identity missing');
  if(slug==='gpl')check(/licens/i.test(p.profile.description)&&/staging/i.test(item.content),pre+'GPL safety requirements missing');
  if(slug==='fotojet')check(/collage/i.test(p.overview)&&/Plus/i.test(item.content),pre+'FotoJet collage or premium limits missing');
- console.log('B15 SOURCE',slug,actual.split(/\s+/).length,'words',p.guides.length,'guides',p.editorial.faq.length,'FAQs',slug==='freshdrop'?'RETIRED':'PUBLISHED');
+ console.log('B15 SOURCE',slug,actual.split(/\s+/).length,'words',p.guides.length,'guides',p.editorial.faq.length,'FAQs',['freshdrop','get-stencil'].includes(slug)?'RETIRED':'PUBLISHED');
 }
 console.log('B15 SOURCE TOTAL',JSON.stringify({products:slugs.length,issues:fail.length}));
 fail.forEach(x=>console.error('B15 SOURCE FAIL',x));
